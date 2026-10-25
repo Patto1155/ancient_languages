@@ -1,0 +1,137 @@
+variant,id,base,site,marker,eligible,reasons,values,sum_preceding,total,residual,closure,null_probability,has_fraction
+strict_integer,HT9a,HT9,Haghia Triada,KU-RO,False,"['development', 'fraction_assumption_excluded']","['23/4', '10', '4', '2', '5/2', '5/2', '17/4', '127/4']",31,127/4,3/4,False,0.0,True
+strict_integer,HT9b,HT9,Haghia Triada,KU-RO,False,"['development', 'damage_or_uncertainty']","['3', '3', '8', '2', '2', '2', '4', '24']",24,24,0,True,0.125,False
+strict_integer,HT11a,HT11,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['3', '2', '1', '10', '1', '3', '15']",20,15,-5,False,0.0,False
+strict_integer,HT11b,HT11,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['40', '30', '50', '30', '30', '180']",180,180,0,True,0.16666666666666666,False
+strict_integer,HT13,HT13,Haghia Triada,KU-RO,False,"['development', 'damage_or_uncertainty', 'fraction_assumption_excluded']","['11/2', '56', '55/2', '18', '19', '5', '261/2']",131,261/2,-1/2,False,0.0,True
+strict_integer,HT25b,HT25,Haghia Triada,KU-RO,False,"['marker_not_unique', 'damage_or_uncertainty', 'nested_total_or_kiro']","['16', '28', '24', '52']",68,52,-16,False,0.0,False
+strict_integer,HT27a,HT27,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['90', '50', '51', '20', '43', '21', '5', '42', '335', '9', '31/3', '7']",2029/3,7,-2008/3,False,0.0,True
+strict_integer,HT39,HT39,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro', 'trailing_nonquantity_text']","['10', '8', '10', '100', '2']",128,2,-126,False,0.0,False
+strict_integer,HT40,HT40,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'trailing_nonquantity_text']","['207', '134']",207,134,-73,False,0.0,False
+strict_integer,HT46a,HT46,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'fraction_assumption_excluded']","['1', '87/2']",1,87/2,85/2,False,0.0,True
+strict_integer,HT67,HT67,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'nested_total_or_kiro']","['420', '400']",420,400,-20,False,0.0,False
+strict_integer,HT74,HT74,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'trailing_nonquantity_text']",['20'],0,20,20,False,0.0,False
+strict_integer,HT85a,HT85,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['12', '12', '6', '24', '5', '3', '4', '66']",66,66,0,True,0.125,False
+strict_integer,HT88,HT88,Haghia Triada,KU-RO,False,['nested_total_or_kiro'],"['20', '6', '7', '1', '1', '1', '1', '1', '1', '6']",39,6,-33,False,0.0,False
+strict_integer,HT89,HT89,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['23', '22', '24', '13', '5', '87', '11/4', '9/4', '6']",179,6,-173,False,0.0,True
+strict_integer,HT94a,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['62', '20', '7', '18', '4', '110', '5', '3', '2', '11', '29/2', '1/5']",513/2,1/5,-2563/10,False,0.0,True
+strict_integer,HT94b,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '5', '1', '1']",11,1,-10,False,0.0,False
+strict_integer,HT100,HT100,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['58', '12', '2', '5', '16', '97', '21/4', '2', '5/2', '2', '3', '3/4']",819/4,3/4,-204,False,0.0,True
+strict_integer,HT102,HT102,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['976', '33', '33', '10', '3', '10', '5', '1060']",1070,1060,-10,False,0.0,False
+strict_integer,HT104,HT104,Haghia Triada,KU-RO,False,"['damage_or_uncertainty', 'fraction_assumption_excluded']","['91/2', '41/2', '29', '95']",95,95,0,True,0.25,True
+strict_integer,HT109,HT109,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['4', '4', '129', '123']",137,123,-14,False,0.0,False
+strict_integer,HT110a,HT110,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['20', '1', '100', '15', '60']",136,60,-76,False,0.0,False
+strict_integer,HT116b,HT116,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['100', '15', '17']",115,17,-98,False,0.0,False
+strict_integer,HT117a,HT117,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '10', '1', '1', '1', '1', '1']",24,1,-23,False,0.0,False
+strict_integer,HT118,HT118,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['15', '10', '6', '4', '4', '1', '10', '30', '15']",80,15,-65,False,0.0,False
+strict_integer,HT119,HT119,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['34', '68', '13', '10', '7', '7', '10', '2', '8', '160']",159,160,1,False,0.0,False
+strict_integer,HT122a,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['2', '2', '2', '1', '2', '3', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '31', '1']",53,1,-52,False,0.0,False
+strict_integer,HT122b,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['7', '2', '2', '2', '2', '65', '97']",80,97,17,False,0.0,False
+strict_integer,HT123+124a,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_unique', 'marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['31', '33/4', '1', '63/2', '35/4', '16', '4', '3/4', '15', '17/4', '3/4', '187/2', '25', '6']",959/4,6,-935/4,False,0.0,True
+strict_integer,HT123+124b,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['11', '7/4', '4', '1', '10', '13/20', '3/8', '20', '5']",1951/40,5,-1751/40,False,0.0,True
+strict_integer,HT127b,HT127,Haghia Triada,KU-RO,False,"['marker_not_unique', 'damage_or_uncertainty', 'nested_total_or_kiro']","['13', '156', '72', '24', '15', '11', '292']",291,292,1,False,0.0,False
+strict_integer,HT130,HT130,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['3', '8', '6', '3']",17,3,-14,False,0.0,False
+strict_integer,PH(?)31a,PH(?)31,Phaistos,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '5', '3']",11,3,-8,False,0.0,False
+strict_integer,ZA15b,ZA15,Zakros,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '78', '17']",81,17,-64,False,0.0,False
+strict_fraction,HT9a,HT9,Haghia Triada,KU-RO,False,['development'],"['23/4', '10', '4', '2', '5/2', '5/2', '17/4', '127/4']",31,127/4,3/4,False,0.0,True
+strict_fraction,HT9b,HT9,Haghia Triada,KU-RO,False,"['development', 'damage_or_uncertainty']","['3', '3', '8', '2', '2', '2', '4', '24']",24,24,0,True,0.125,False
+strict_fraction,HT11a,HT11,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['3', '2', '1', '10', '1', '3', '15']",20,15,-5,False,0.0,False
+strict_fraction,HT11b,HT11,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['40', '30', '50', '30', '30', '180']",180,180,0,True,0.16666666666666666,False
+strict_fraction,HT13,HT13,Haghia Triada,KU-RO,False,"['development', 'damage_or_uncertainty']","['11/2', '56', '55/2', '18', '19', '5', '261/2']",131,261/2,-1/2,False,0.0,True
+strict_fraction,HT25b,HT25,Haghia Triada,KU-RO,False,"['marker_not_unique', 'damage_or_uncertainty', 'nested_total_or_kiro']","['16', '28', '24', '52']",68,52,-16,False,0.0,False
+strict_fraction,HT27a,HT27,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['90', '50', '51', '20', '43', '21', '5', '42', '335', '9', '31/3', '7']",2029/3,7,-2008/3,False,0.0,True
+strict_fraction,HT39,HT39,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro', 'trailing_nonquantity_text']","['10', '8', '10', '100', '2']",128,2,-126,False,0.0,False
+strict_fraction,HT40,HT40,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'trailing_nonquantity_text']","['207', '134']",207,134,-73,False,0.0,False
+strict_fraction,HT46a,HT46,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'damage_or_uncertainty']","['1', '87/2']",1,87/2,85/2,False,0.0,True
+strict_fraction,HT67,HT67,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'nested_total_or_kiro']","['420', '400']",420,400,-20,False,0.0,False
+strict_fraction,HT74,HT74,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'damage_or_uncertainty', 'trailing_nonquantity_text']",['20'],0,20,20,False,0.0,False
+strict_fraction,HT85a,HT85,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['12', '12', '6', '24', '5', '3', '4', '66']",66,66,0,True,0.125,False
+strict_fraction,HT88,HT88,Haghia Triada,KU-RO,False,['nested_total_or_kiro'],"['20', '6', '7', '1', '1', '1', '1', '1', '1', '6']",39,6,-33,False,0.0,False
+strict_fraction,HT89,HT89,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['23', '22', '24', '13', '5', '87', '11/4', '9/4', '6']",179,6,-173,False,0.0,True
+strict_fraction,HT94a,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['62', '20', '7', '18', '4', '110', '5', '3', '2', '11', '29/2', '1/5']",513/2,1/5,-2563/10,False,0.0,True
+strict_fraction,HT94b,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '5', '1', '1']",11,1,-10,False,0.0,False
+strict_fraction,HT100,HT100,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['58', '12', '2', '5', '16', '97', '21/4', '2', '5/2', '2', '3', '3/4']",819/4,3/4,-204,False,0.0,True
+strict_fraction,HT102,HT102,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['976', '33', '33', '10', '3', '10', '5', '1060']",1070,1060,-10,False,0.0,False
+strict_fraction,HT104,HT104,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['91/2', '41/2', '29', '95']",95,95,0,True,0.25,True
+strict_fraction,HT109,HT109,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['4', '4', '129', '123']",137,123,-14,False,0.0,False
+strict_fraction,HT110a,HT110,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['20', '1', '100', '15', '60']",136,60,-76,False,0.0,False
+strict_fraction,HT116b,HT116,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['100', '15', '17']",115,17,-98,False,0.0,False
+strict_fraction,HT117a,HT117,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '10', '1', '1', '1', '1', '1']",24,1,-23,False,0.0,False
+strict_fraction,HT118,HT118,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['15', '10', '6', '4', '4', '1', '10', '30', '15']",80,15,-65,False,0.0,False
+strict_fraction,HT119,HT119,Haghia Triada,KU-RO,False,['damage_or_uncertainty'],"['34', '68', '13', '10', '7', '7', '10', '2', '8', '160']",159,160,1,False,0.0,False
+strict_fraction,HT122a,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['2', '2', '2', '1', '2', '3', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '31', '1']",53,1,-52,False,0.0,False
+strict_fraction,HT122b,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['7', '2', '2', '2', '2', '65', '97']",80,97,17,False,0.0,False
+strict_fraction,HT123+124a,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_unique', 'marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['31', '33/4', '1', '63/2', '35/4', '16', '4', '3/4', '15', '17/4', '3/4', '187/2', '25', '6']",959/4,6,-935/4,False,0.0,True
+strict_fraction,HT123+124b,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['11', '7/4', '4', '1', '10', '13/20', '3/8', '20', '5']",1951/40,5,-1751/40,False,0.0,True
+strict_fraction,HT127b,HT127,Haghia Triada,KU-RO,False,"['marker_not_unique', 'damage_or_uncertainty', 'nested_total_or_kiro']","['13', '156', '72', '24', '15', '11', '292']",291,292,1,False,0.0,False
+strict_fraction,HT130,HT130,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['3', '8', '6', '3']",17,3,-14,False,0.0,False
+strict_fraction,PH(?)31a,PH(?)31,Phaistos,KU-RO,False,"['marker_not_terminal_quantity_label', 'damage_or_uncertainty', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '5', '3']",11,3,-8,False,0.0,False
+strict_fraction,ZA15b,ZA15,Zakros,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '78', '17']",81,17,-64,False,0.0,False
+damage_integer,HT9a,HT9,Haghia Triada,KU-RO,False,"['development', 'fraction_assumption_excluded']","['23/4', '10', '4', '2', '5/2', '5/2', '17/4', '127/4']",31,127/4,3/4,False,0.0,True
+damage_integer,HT9b,HT9,Haghia Triada,KU-RO,False,['development'],"['3', '3', '8', '2', '2', '2', '4', '24']",24,24,0,True,0.125,False
+damage_integer,HT11a,HT11,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '2', '1', '10', '1', '3', '15']",20,15,-5,False,0.0,False
+damage_integer,HT11b,HT11,Haghia Triada,KU-RO,True,[],"['40', '30', '50', '30', '30', '180']",180,180,0,True,0.16666666666666666,False
+damage_integer,HT13,HT13,Haghia Triada,KU-RO,False,"['development', 'fraction_assumption_excluded']","['11/2', '56', '55/2', '18', '19', '5', '261/2']",131,261/2,-1/2,False,0.0,True
+damage_integer,HT25b,HT25,Haghia Triada,KU-RO,False,"['marker_not_unique', 'nested_total_or_kiro']","['16', '28', '24', '52']",68,52,-16,False,0.0,False
+damage_integer,HT27a,HT27,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['90', '50', '51', '20', '43', '21', '5', '42', '335', '9', '31/3', '7']",2029/3,7,-2008/3,False,0.0,True
+damage_integer,HT39,HT39,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro', 'trailing_nonquantity_text']","['10', '8', '10', '100', '2']",128,2,-126,False,0.0,False
+damage_integer,HT40,HT40,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'trailing_nonquantity_text']","['207', '134']",207,134,-73,False,0.0,False
+damage_integer,HT46a,HT46,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'fraction_assumption_excluded']","['1', '87/2']",1,87/2,85/2,False,0.0,True
+damage_integer,HT67,HT67,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'nested_total_or_kiro']","['420', '400']",420,400,-20,False,0.0,False
+damage_integer,HT74,HT74,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'trailing_nonquantity_text']",['20'],0,20,20,False,0.0,False
+damage_integer,HT85a,HT85,Haghia Triada,KU-RO,True,[],"['12', '12', '6', '24', '5', '3', '4', '66']",66,66,0,True,0.125,False
+damage_integer,HT88,HT88,Haghia Triada,KU-RO,False,['nested_total_or_kiro'],"['20', '6', '7', '1', '1', '1', '1', '1', '1', '6']",39,6,-33,False,0.0,False
+damage_integer,HT89,HT89,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['23', '22', '24', '13', '5', '87', '11/4', '9/4', '6']",179,6,-173,False,0.0,True
+damage_integer,HT94a,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['62', '20', '7', '18', '4', '110', '5', '3', '2', '11', '29/2', '1/5']",513/2,1/5,-2563/10,False,0.0,True
+damage_integer,HT94b,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '5', '1', '1']",11,1,-10,False,0.0,False
+damage_integer,HT100,HT100,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['58', '12', '2', '5', '16', '97', '21/4', '2', '5/2', '2', '3', '3/4']",819/4,3/4,-204,False,0.0,True
+damage_integer,HT102,HT102,Haghia Triada,KU-RO,True,[],"['976', '33', '33', '10', '3', '10', '5', '1060']",1070,1060,-10,False,0.0,False
+damage_integer,HT104,HT104,Haghia Triada,KU-RO,False,['fraction_assumption_excluded'],"['91/2', '41/2', '29', '95']",95,95,0,True,0.25,True
+damage_integer,HT109,HT109,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['4', '4', '129', '123']",137,123,-14,False,0.0,False
+damage_integer,HT110a,HT110,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['20', '1', '100', '15', '60']",136,60,-76,False,0.0,False
+damage_integer,HT116b,HT116,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['100', '15', '17']",115,17,-98,False,0.0,False
+damage_integer,HT117a,HT117,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '10', '1', '1', '1', '1', '1']",24,1,-23,False,0.0,False
+damage_integer,HT118,HT118,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['15', '10', '6', '4', '4', '1', '10', '30', '15']",80,15,-65,False,0.0,False
+damage_integer,HT119,HT119,Haghia Triada,KU-RO,True,[],"['34', '68', '13', '10', '7', '7', '10', '2', '8', '160']",159,160,1,False,0.0,False
+damage_integer,HT122a,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['2', '2', '2', '1', '2', '3', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '31', '1']",53,1,-52,False,0.0,False
+damage_integer,HT122b,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['7', '2', '2', '2', '2', '65', '97']",80,97,17,False,0.0,False
+damage_integer,HT123+124a,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_unique', 'marker_not_terminal_quantity_label', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['31', '33/4', '1', '63/2', '35/4', '16', '4', '3/4', '15', '17/4', '3/4', '187/2', '25', '6']",959/4,6,-935/4,False,0.0,True
+damage_integer,HT123+124b,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fraction_assumption_excluded', 'nested_total_or_kiro']","['11', '7/4', '4', '1', '10', '13/20', '3/8', '20', '5']",1951/40,5,-1751/40,False,0.0,True
+damage_integer,HT127b,HT127,Haghia Triada,KU-RO,False,"['marker_not_unique', 'nested_total_or_kiro']","['13', '156', '72', '24', '15', '11', '292']",291,292,1,False,0.0,False
+damage_integer,HT130,HT130,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '8', '6', '3']",17,3,-14,False,0.0,False
+damage_integer,PH(?)31a,PH(?)31,Phaistos,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '5', '3']",11,3,-8,False,0.0,False
+damage_integer,ZA15b,ZA15,Zakros,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '78', '17']",81,17,-64,False,0.0,False
+damage_fraction,HT9a,HT9,Haghia Triada,KU-RO,False,['development'],"['23/4', '10', '4', '2', '5/2', '5/2', '17/4', '127/4']",31,127/4,3/4,False,0.0,True
+damage_fraction,HT9b,HT9,Haghia Triada,KU-RO,False,['development'],"['3', '3', '8', '2', '2', '2', '4', '24']",24,24,0,True,0.125,False
+damage_fraction,HT11a,HT11,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '2', '1', '10', '1', '3', '15']",20,15,-5,False,0.0,False
+damage_fraction,HT11b,HT11,Haghia Triada,KU-RO,True,[],"['40', '30', '50', '30', '30', '180']",180,180,0,True,0.16666666666666666,False
+damage_fraction,HT13,HT13,Haghia Triada,KU-RO,False,['development'],"['11/2', '56', '55/2', '18', '19', '5', '261/2']",131,261/2,-1/2,False,0.0,True
+damage_fraction,HT25b,HT25,Haghia Triada,KU-RO,False,"['marker_not_unique', 'nested_total_or_kiro']","['16', '28', '24', '52']",68,52,-16,False,0.0,False
+damage_fraction,HT27a,HT27,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['90', '50', '51', '20', '43', '21', '5', '42', '335', '9', '31/3', '7']",2029/3,7,-2008/3,False,0.0,True
+damage_fraction,HT39,HT39,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro', 'trailing_nonquantity_text']","['10', '8', '10', '100', '2']",128,2,-126,False,0.0,False
+damage_fraction,HT40,HT40,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'trailing_nonquantity_text']","['207', '134']",207,134,-73,False,0.0,False
+damage_fraction,HT46a,HT46,Haghia Triada,KU-RO,False,['fewer_than_two_preceding_quantities'],"['1', '87/2']",1,87/2,85/2,False,0.0,True
+damage_fraction,HT67,HT67,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'fewer_than_two_preceding_quantities', 'nested_total_or_kiro']","['420', '400']",420,400,-20,False,0.0,False
+damage_fraction,HT74,HT74,Haghia Triada,KU-RO,False,"['fewer_than_two_preceding_quantities', 'trailing_nonquantity_text']",['20'],0,20,20,False,0.0,False
+damage_fraction,HT85a,HT85,Haghia Triada,KU-RO,True,[],"['12', '12', '6', '24', '5', '3', '4', '66']",66,66,0,True,0.125,False
+damage_fraction,HT88,HT88,Haghia Triada,KU-RO,False,['nested_total_or_kiro'],"['20', '6', '7', '1', '1', '1', '1', '1', '1', '6']",39,6,-33,False,0.0,False
+damage_fraction,HT89,HT89,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['23', '22', '24', '13', '5', '87', '11/4', '9/4', '6']",179,6,-173,False,0.0,True
+damage_fraction,HT94a,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['62', '20', '7', '18', '4', '110', '5', '3', '2', '11', '29/2', '1/5']",513/2,1/5,-2563/10,False,0.0,True
+damage_fraction,HT94b,HT94,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '5', '1', '1']",11,1,-10,False,0.0,False
+damage_fraction,HT100,HT100,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['58', '12', '2', '5', '16', '97', '21/4', '2', '5/2', '2', '3', '3/4']",819/4,3/4,-204,False,0.0,True
+damage_fraction,HT102,HT102,Haghia Triada,KU-RO,True,[],"['976', '33', '33', '10', '3', '10', '5', '1060']",1070,1060,-10,False,0.0,False
+damage_fraction,HT104,HT104,Haghia Triada,KU-RO,True,[],"['91/2', '41/2', '29', '95']",95,95,0,True,0.25,True
+damage_fraction,HT109,HT109,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['4', '4', '129', '123']",137,123,-14,False,0.0,False
+damage_fraction,HT110a,HT110,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['20', '1', '100', '15', '60']",136,60,-76,False,0.0,False
+damage_fraction,HT116b,HT116,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['100', '15', '17']",115,17,-98,False,0.0,False
+damage_fraction,HT117a,HT117,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '10', '1', '1', '1', '1', '1']",24,1,-23,False,0.0,False
+damage_fraction,HT118,HT118,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['15', '10', '6', '4', '4', '1', '10', '30', '15']",80,15,-65,False,0.0,False
+damage_fraction,HT119,HT119,Haghia Triada,KU-RO,True,[],"['34', '68', '13', '10', '7', '7', '10', '2', '8', '160']",159,160,1,False,0.0,False
+damage_fraction,HT122a,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['2', '2', '2', '1', '2', '3', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '31', '1']",53,1,-52,False,0.0,False
+damage_fraction,HT122b,HT122,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['7', '2', '2', '2', '2', '65', '97']",80,97,17,False,0.0,False
+damage_fraction,HT123+124a,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_unique', 'marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['31', '33/4', '1', '63/2', '35/4', '16', '4', '3/4', '15', '17/4', '3/4', '187/2', '25', '6']",959/4,6,-935/4,False,0.0,True
+damage_fraction,HT123+124b,HT123+124,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['11', '7/4', '4', '1', '10', '13/20', '3/8', '20', '5']",1951/40,5,-1751/40,False,0.0,True
+damage_fraction,HT127b,HT127,Haghia Triada,KU-RO,False,"['marker_not_unique', 'nested_total_or_kiro']","['13', '156', '72', '24', '15', '11', '292']",291,292,1,False,0.0,False
+damage_fraction,HT130,HT130,Haghia Triada,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '8', '6', '3']",17,3,-14,False,0.0,False
+damage_fraction,PH(?)31a,PH(?)31,Phaistos,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['1', '1', '1', '1', '1', '1', '5', '3']",11,3,-8,False,0.0,False
+damage_fraction,ZA15b,ZA15,Zakros,KU-RO,False,"['marker_not_terminal_quantity_label', 'nested_total_or_kiro']","['3', '78', '17']",81,17,-64,False,0.0,False

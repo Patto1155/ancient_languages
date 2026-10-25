@@ -1,0 +1,45 @@
+{
+  "source_repository": "https://github.com/jgregoriods/rongopy",
+  "commit": "f7f6e80de273d756f68215b351c05df986e1fa70",
+  "retrieved": "2026-10-24",
+  "artifacts": [
+    "A",
+    "C",
+    "B",
+    "Q",
+    "G",
+    "P",
+    "R",
+    "E",
+    "D",
+    "S",
+    "H",
+    "K",
+    "N"
+  ],
+  "lines": 230,
+  "license": "Upstream repository GPL-3.0; upstream LICENSE retained. This is not an independently licensed corpus edition. Rights and exact critical-edition provenance of underlying transcriptions are not independently resolved. No scans/reproductions redistributed.",
+  "provenance": "tablets.json is supplied by Jonas Gregorio de Souza; README describes Barthel catalogue source and revisions. Treat as derivative computational snapshot, not complete critical edition. horley_parallels.csv provides exemplars, not a table aligning every parallel variant.",
+  "files": [
+    {
+      "path": "snapshot/LICENSE.md",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "snapshot/ga_lstm/tablets/tablets.json",
+      "sha256": "92d1a2946e7325ad61345dc49706e74a0181dac6991b4c2a62e878c6f2cd098c",
+      "bytes": 47278
+    },
+    {
+      "path": "snapshot/horley_encoding.py",
+      "sha256": "5177418f4b845965a05cf8d1d2faa8b0fbb872c1dc56ff0f0a5342a867829840",
+      "bytes": 12417
+    },
+    {
+      "path": "snapshot/horley_parallels.csv",
+      "sha256": "b0efbf094841289450e96fc0697f30e0d59e084a7fdc8b81e841196166d0333d",
+      "bytes": 8110
+    }
+  ]
+}

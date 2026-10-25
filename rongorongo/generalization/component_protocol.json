@@ -1,0 +1,9 @@
+{
+ "status":"Exploratory development-only sensitivity; not a replacement for failed primary and not a blind preregistration. Settings communicated to lead before running this check; file records them afterward. No evaluation mapping test is performed.",
+ "motivation":"Whole-molecule primary had11candidate rules all one-context, so none passed frozen discovery threshold. Assess whether explicit pre-existing Barthel component boundaries offer repeated development evidence without applying Horley's global learned map.",
+ "known_before_check":"Evaluation pool size under component segmentation11contexts/3families was already output by primary sensitivity, with no selected rule outcomes. Do not describe this as an untouched evaluation pool.",
+ "development":"H/P/Q only, same source snapshot, explicit numeric dot/colon components become tokens, damage boundaries retained.",
+ "unchanged":"Three-token flanks, at least2nonoverlapping development contexts, only1↔1/1↔2rules, no recursion/reordering/exceptions, same deterministic max10selection.",
+ "result":"26development contrastcontexts,27candidate rules,0qualified; no individual evaluation-rule scoring followed.",
+ "next":"Acquire external parallel alignments/photograph collation; do not lower thresholds posthoc to manufacture a supported rule."
+}

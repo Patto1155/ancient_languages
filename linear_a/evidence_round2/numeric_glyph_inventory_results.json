@@ -1,0 +1,148 @@
+{
+  "records": 1721,
+  "mismatch_records": 4,
+  "audit": [
+    {
+      "id": "HT61",
+      "only_in_words": {},
+      "only_in_continuous_transcription": {
+        "𐄐": 1,
+        "𐄋": 1,
+        "𐄊": 1
+      },
+      "words_numeric_sum": 6,
+      "continuous_numeric_sum": 25,
+      "words": [
+        "𐝫",
+        "\n",
+        "𐝫𐘻𐘠",
+        "𐄁",
+        "𐛲",
+        "𐄌𐝫"
+      ],
+      "continuous_transcription": "𐝫\n𐝫𐘻𐘠𐄁𐛲𐄌𐝫\n𐝫𐄁𐝫𐘅𐙉𐄐𐄋𐝃𐘾𐙂𐄊𐝫",
+      "facsimile_paths": [
+        "images/HT61-Facsimile.jpg"
+      ],
+      "edition_page": "papers/GORILA-Vol1.pdf#page=150"
+    },
+    {
+      "id": "HT62+73",
+      "only_in_words": {
+        "𐄐": 1,
+        "𐄋": 1,
+        "𐄊": 1
+      },
+      "only_in_continuous_transcription": {},
+      "words_numeric_sum": 130,
+      "continuous_numeric_sum": 111,
+      "words": [
+        "𐝫𐘞𐘴",
+        "𐄁",
+        "𐘃",
+        "𐄁",
+        "𐙍𐝫",
+        "\n",
+        "𐄁",
+        "𐝫𐘅",
+        "𐙉",
+        "𐄐𐄋",
+        "𐝃",
+        "\n",
+        "𐘾𐙂",
+        "𐄊𐝫",
+        "\n",
+        "𐝫𐄐𐄎",
+        "\n",
+        "𐘛𐘠𐝫",
+        "𐄁",
+        "𐄌",
+        "\n",
+        "𐘆𐝫",
+        "\n",
+        "𐝫𐄊",
+        "𐝃",
+        "\n",
+        "𐘾𐝫",
+        "\n",
+        "𐝫𐙇𐝫",
+        "𐝫𐄊",
+        "\n",
+        "𐘺𐝫",
+        "\n",
+        "𐝫𐘯",
+        "𐄐𐄍𐝫",
+        "\n",
+        "𐝫𐄑𐄋𐝫",
+        "\n",
+        "𐝫",
+        "\n",
+        "𐝫𐙂𐝫",
+        "\n",
+        "𐄁",
+        "𐝫𐄇𐝫",
+        "\n",
+        "𐘂𐘚𐘸𐝫",
+        "\n",
+        "𐝫𐄎",
+        "\n",
+        "𐘞𐘁𐘿𐝫",
+        "\n",
+        "𐝫𐄑𐄎",
+        "\n",
+        "𐝫",
+        "\n",
+        "𐝫"
+      ],
+      "continuous_transcription": "𐝫𐘞𐘴𐄁𐘃𐄁𐙍𐝫\n𐝫𐄐𐄎𐘛𐘠𐝫𐄁𐝫𐄌𐘆𐝫\n𐝫𐄊𐝃𐘾𐝫\n𐝫𐙇𐝫𐄊𐘺𐝫\n𐝫𐘯𐄐𐄍𐝫\n𐝫𐄑𐄋𐝫\n𐝫\n𐝫𐙂𐝫\n𐝫𐄇𐘂𐘚𐘸𐝫\n𐝫𐄎\n𐘞𐘁𐘿𐝫\n𐝫𐄑𐄎\n𐝫\n𐝫",
+      "facsimile_paths": [
+        "images/HT62+73-Facsimile.jpg"
+      ],
+      "edition_page": ""
+    },
+    {
+      "id": "HT135b",
+      "only_in_words": {},
+      "only_in_continuous_transcription": {
+        "𐄒": 1
+      },
+      "words_numeric_sum": 2,
+      "continuous_numeric_sum": 32,
+      "words": [
+        "𐝫",
+        "\n",
+        "𐄁",
+        "𐝫𐘳𐘗𐝫",
+        "\n",
+        "𐄈"
+      ],
+      "continuous_transcription": "𐝫\n𐝫𐄁𐝫𐘳𐘗𐝫\n𐄈\n𐘐𐄒𐝫",
+      "facsimile_paths": [
+        "images/HT135b-Facsimile.jpg"
+      ],
+      "edition_page": "papers/GORILA-Vol1.pdf#page=266"
+    },
+    {
+      "id": "HT136a",
+      "only_in_words": {
+        "𐄒": 1
+      },
+      "only_in_continuous_transcription": {},
+      "words_numeric_sum": 53,
+      "continuous_numeric_sum": 23,
+      "words": [
+        "𐝫𐘓",
+        "𐄒𐝫",
+        "\n",
+        "𐝫𐄑𐄉𐝫",
+        "\n",
+        "𐝫"
+      ],
+      "continuous_transcription": "𐄑𐄉𐝫\n𐝫",
+      "facsimile_paths": [
+        "images/HT136a-Facsimile.jpg"
+      ],
+      "edition_page": "papers/GORILA-Vol1.pdf#page=268"
+    }
+  ]
+}

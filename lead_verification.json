@@ -1,0 +1,102 @@
+{
+  "independent_integer_checks": [
+    {
+      "tablet": "HT11b",
+      "raw_unicode_integers": [
+        40,
+        30,
+        50,
+        30,
+        30,
+        180
+      ],
+      "residual": 0,
+      "warning": "Damage retained in source; equality does not establish completeness."
+    },
+    {
+      "tablet": "HT85a",
+      "raw_unicode_integers": [
+        12,
+        12,
+        6,
+        24,
+        5,
+        3,
+        4,
+        66
+      ],
+      "residual": 0,
+      "warning": "Damage retained in source; equality does not establish completeness."
+    },
+    {
+      "tablet": "HT102",
+      "raw_unicode_integers": [
+        976,
+        33,
+        33,
+        10,
+        3,
+        10,
+        5,
+        1060
+      ],
+      "residual": -10,
+      "warning": "Damage retained in source; equality does not establish completeness."
+    },
+    {
+      "tablet": "HT119",
+      "raw_unicode_integers": [
+        34,
+        68,
+        13,
+        10,
+        7,
+        7,
+        10,
+        2,
+        8,
+        160
+      ],
+      "residual": 1,
+      "warning": "Damage retained in source; equality does not establish completeness."
+    }
+  ],
+  "fraction_identity_audit": [
+    {
+      "tablet": "HT104",
+      "fraction_tokens": [
+        {
+          "glyph": "𐝆",
+          "label": "¹⁄₂"
+        },
+        {
+          "glyph": "𐝆",
+          "label": "¹⁄₂"
+        }
+      ]
+    },
+    {
+      "tablet": "HT13",
+      "fraction_tokens": [
+        {
+          "glyph": "𐝆𐝫",
+          "label": "¹⁄₂"
+        },
+        {
+          "glyph": "𐝆",
+          "label": "¹⁄₂"
+        },
+        {
+          "glyph": "𐝆",
+          "label": "¹⁄₂"
+        }
+      ]
+    }
+  ],
+  "rr_independent_optional_contexts_width3": 0,
+  "mamari_Ca6_8_numeric_components": {
+    "40": 23,
+    "41": 15
+  },
+  "scope": "Verifies execution and encoding consequences, not a decipherment or newly independent corpus."
+}

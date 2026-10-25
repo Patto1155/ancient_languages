@@ -1,0 +1,3109 @@
+{
+  "status": "Exploratory development-only representation sensitivity after failed primary selection. No thresholds changed; no evaluation rules scored.",
+  "development_contrast_contexts": 26,
+  "same_flattening_bookkeeping_pairs": 0,
+  "all_candidates": [
+    {
+      "rule": [
+        "eq",
+        21,
+        [
+          2
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            21,
+            [
+              2
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr2",
+            "center": 8,
+            "n": 1,
+            "start": 5,
+            "end": 12,
+            "window": [
+              [
+                66
+              ],
+              [
+                22
+              ],
+              [
+                344
+              ],
+              [
+                21
+              ],
+              [
+                1
+              ],
+              [
+                63
+              ],
+              [
+                70
+              ]
+            ],
+            "interior": [
+              [
+                21
+              ]
+            ],
+            "flat": [
+              21
+            ],
+            "raw_positions": [
+              6
+            ],
+            "raw": [
+              "21e"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr2",
+            "center": 15,
+            "n": 1,
+            "start": 12,
+            "end": 19,
+            "window": [
+              [
+                66
+              ],
+              [
+                22
+              ],
+              [
+                344
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ],
+              [
+                63
+              ],
+              [
+                70
+              ]
+            ],
+            "interior": [
+              [
+                2
+              ]
+            ],
+            "flat": [
+              2
+            ],
+            "raw_positions": [
+              12
+            ],
+            "raw": [
+              "2a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        240,
+        [
+          200
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            240,
+            [
+              200
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv7",
+            "center": 34,
+            "n": 1,
+            "start": 31,
+            "end": 38,
+            "window": [
+              [
+                200
+              ],
+              [
+                50
+              ],
+              [
+                1
+              ],
+              [
+                200
+              ],
+              [
+                50
+              ],
+              [
+                22
+              ],
+              [
+                200
+              ]
+            ],
+            "interior": [
+              [
+                200
+              ]
+            ],
+            "flat": [
+              200
+            ],
+            "raw_positions": [
+              20
+            ],
+            "raw": [
+              "1.200.50d"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv5",
+            "center": 52,
+            "n": 1,
+            "start": 49,
+            "end": 56,
+            "window": [
+              [
+                200
+              ],
+              [
+                50
+              ],
+              [
+                1
+              ],
+              [
+                240
+              ],
+              [
+                50
+              ],
+              [
+                22
+              ],
+              [
+                200
+              ]
+            ],
+            "interior": [
+              [
+                240
+              ]
+            ],
+            "flat": [
+              240
+            ],
+            "raw_positions": [
+              37
+            ],
+            "raw": [
+              "1.240.50a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        254,
+        [
+          245
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            254,
+            [
+              245
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv9",
+            "center": 34,
+            "n": 1,
+            "start": 31,
+            "end": 38,
+            "window": [
+              [
+                600
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ],
+              [
+                245
+              ],
+              [
+                79
+              ],
+              [
+                1
+              ],
+              [
+                600
+              ]
+            ],
+            "interior": [
+              [
+                245
+              ]
+            ],
+            "flat": [
+              245
+            ],
+            "raw_positions": [
+              23
+            ],
+            "raw": [
+              "2a.10.245"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv8",
+            "center": 5,
+            "n": 1,
+            "start": 2,
+            "end": 9,
+            "window": [
+              [
+                600
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ],
+              [
+                254
+              ],
+              [
+                79
+              ],
+              [
+                1
+              ],
+              [
+                600
+              ]
+            ],
+            "interior": [
+              [
+                254
+              ]
+            ],
+            "flat": [
+              254
+            ],
+            "raw_positions": [
+              3
+            ],
+            "raw": [
+              "254"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        256,
+        [
+          254
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            256,
+            [
+              254
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv9",
+            "center": 4,
+            "n": 1,
+            "start": 1,
+            "end": 8,
+            "window": [
+              [
+                95
+              ],
+              [
+                1
+              ],
+              [
+                290
+              ],
+              [
+                256
+              ],
+              [
+                450
+              ],
+              [
+                450
+              ],
+              [
+                600
+              ]
+            ],
+            "interior": [
+              [
+                256
+              ]
+            ],
+            "flat": [
+              256
+            ],
+            "raw_positions": [
+              4
+            ],
+            "raw": [
+              "256ai"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv7",
+            "center": 49,
+            "n": 1,
+            "start": 46,
+            "end": 53,
+            "window": [
+              [
+                95
+              ],
+              [
+                1
+              ],
+              [
+                290
+              ],
+              [
+                254
+              ],
+              [
+                450
+              ],
+              [
+                450
+              ],
+              [
+                600
+              ]
+            ],
+            "interior": [
+              [
+                254
+              ]
+            ],
+            "flat": [
+              254
+            ],
+            "raw_positions": [
+              33
+            ],
+            "raw": [
+              "254"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        290,
+        [
+          280
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            290,
+            [
+              280
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr6",
+            "center": 40,
+            "n": 1,
+            "start": 37,
+            "end": 44,
+            "window": [
+              [
+                376
+              ],
+              [
+                500
+              ],
+              [
+                440
+              ],
+              [
+                290
+              ],
+              [
+                2
+              ],
+              [
+                40
+              ],
+              [
+                50
+              ]
+            ],
+            "interior": [
+              [
+                290
+              ]
+            ],
+            "flat": [
+              290
+            ],
+            "raw_positions": [
+              34
+            ],
+            "raw": [
+              "290"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr7",
+            "center": 4,
+            "n": 1,
+            "start": 1,
+            "end": 8,
+            "window": [
+              [
+                376
+              ],
+              [
+                500
+              ],
+              [
+                440
+              ],
+              [
+                280
+              ],
+              [
+                2
+              ],
+              [
+                40
+              ],
+              [
+                50
+              ]
+            ],
+            "interior": [
+              [
+                280
+              ]
+            ],
+            "flat": [
+              280
+            ],
+            "raw_positions": [
+              4
+            ],
+            "raw": [
+              "280"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        356,
+        [
+          316
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            356,
+            [
+              316
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qv5",
+            "center": 11,
+            "n": 1,
+            "start": 8,
+            "end": 15,
+            "window": [
+              [
+                739
+              ],
+              [
+                40
+              ],
+              [
+                140
+              ],
+              [
+                316
+              ],
+              [
+                301
+              ],
+              [
+                4
+              ],
+              [
+                64
+              ]
+            ],
+            "interior": [
+              [
+                316
+              ]
+            ],
+            "flat": [
+              316
+            ],
+            "raw_positions": [
+              8
+            ],
+            "raw": [
+              "316bs"
+            ]
+          },
+          "b": {
+            "tab": "P",
+            "line": "Pv4",
+            "center": 46,
+            "n": 1,
+            "start": 43,
+            "end": 50,
+            "window": [
+              [
+                739
+              ],
+              [
+                40
+              ],
+              [
+                140
+              ],
+              [
+                356
+              ],
+              [
+                301
+              ],
+              [
+                4
+              ],
+              [
+                64
+              ]
+            ],
+            "interior": [
+              [
+                356
+              ]
+            ],
+            "flat": [
+              356
+            ],
+            "raw_positions": [
+              37
+            ],
+            "raw": [
+              "356"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        4,
+        [
+          1
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            4,
+            [
+              1
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qv8",
+            "center": 14,
+            "n": 1,
+            "start": 11,
+            "end": 18,
+            "window": [
+              [
+                45
+              ],
+              [
+                4
+              ],
+              [
+                45
+              ],
+              [
+                1
+              ],
+              [
+                52
+              ],
+              [
+                45
+              ],
+              [
+                4
+              ]
+            ],
+            "interior": [
+              [
+                1
+              ]
+            ],
+            "flat": [
+              1
+            ],
+            "raw_positions": [
+              14
+            ],
+            "raw": [
+              "1.52"
+            ]
+          },
+          "b": {
+            "tab": "P",
+            "line": "Pv7",
+            "center": 24,
+            "n": 1,
+            "start": 21,
+            "end": 28,
+            "window": [
+              [
+                45
+              ],
+              [
+                4
+              ],
+              [
+                45
+              ],
+              [
+                4
+              ],
+              [
+                52
+              ],
+              [
+                45
+              ],
+              [
+                4
+              ]
+            ],
+            "interior": [
+              [
+                4
+              ]
+            ],
+            "flat": [
+              4
+            ],
+            "raw_positions": [
+              14
+            ],
+            "raw": [
+              "4.52"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        405,
+        [
+          400
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            405,
+            [
+              400
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr9",
+            "center": 11,
+            "n": 1,
+            "start": 8,
+            "end": 15,
+            "window": [
+              [
+                6
+              ],
+              [
+                214
+              ],
+              [
+                1
+              ],
+              [
+                405
+              ],
+              [
+                755
+              ],
+              [
+                6
+              ],
+              [
+                770
+              ]
+            ],
+            "interior": [
+              [
+                405
+              ]
+            ],
+            "flat": [
+              405
+            ],
+            "raw_positions": [
+              10
+            ],
+            "raw": [
+              "405y.755.6"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr9",
+            "center": 49,
+            "n": 1,
+            "start": 46,
+            "end": 53,
+            "window": [
+              [
+                6
+              ],
+              [
+                214
+              ],
+              [
+                1
+              ],
+              [
+                400
+              ],
+              [
+                755
+              ],
+              [
+                6
+              ],
+              [
+                770
+              ]
+            ],
+            "interior": [
+              [
+                400
+              ]
+            ],
+            "flat": [
+              400
+            ],
+            "raw_positions": [
+              38
+            ],
+            "raw": [
+              "400y.755a.6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        421,
+        [
+          370
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            421,
+            [
+              370
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv5",
+            "center": 56,
+            "n": 1,
+            "start": 53,
+            "end": 60,
+            "window": [
+              [
+                215
+              ],
+              [
+                1
+              ],
+              [
+                52
+              ],
+              [
+                370
+              ],
+              [
+                20
+              ],
+              [
+                10
+              ],
+              [
+                21
+              ]
+            ],
+            "interior": [
+              [
+                370
+              ]
+            ],
+            "flat": [
+              370
+            ],
+            "raw_positions": [
+              39
+            ],
+            "raw": [
+              "370y"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv3",
+            "center": 49,
+            "n": 1,
+            "start": 46,
+            "end": 53,
+            "window": [
+              [
+                215
+              ],
+              [
+                1
+              ],
+              [
+                52
+              ],
+              [
+                421
+              ],
+              [
+                20
+              ],
+              [
+                10
+              ],
+              [
+                21
+              ]
+            ],
+            "interior": [
+              [
+                421
+              ]
+            ],
+            "flat": [
+              421
+            ],
+            "raw_positions": [
+              36
+            ],
+            "raw": [
+              "421y"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        464,
+        [
+          309
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            464,
+            [
+              309
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv8",
+            "center": 78,
+            "n": 1,
+            "start": 75,
+            "end": 82,
+            "window": [
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                180
+              ],
+              [
+                464
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                360
+              ]
+            ],
+            "interior": [
+              [
+                464
+              ]
+            ],
+            "flat": [
+              464
+            ],
+            "raw_positions": [
+              61
+            ],
+            "raw": [
+              "464c"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv7",
+            "center": 36,
+            "n": 1,
+            "start": 33,
+            "end": 40,
+            "window": [
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                180
+              ],
+              [
+                309
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                360
+              ]
+            ],
+            "interior": [
+              [
+                309
+              ]
+            ],
+            "flat": [
+              309
+            ],
+            "raw_positions": [
+              25
+            ],
+            "raw": [
+              "309a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        49,
+        [
+          48
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            49,
+            [
+              48
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr5",
+            "center": 36,
+            "n": 1,
+            "start": 33,
+            "end": 40,
+            "window": [
+              [
+                66
+              ],
+              [
+                3
+              ],
+              [
+                66
+              ],
+              [
+                49
+              ],
+              [
+                66
+              ],
+              [
+                1
+              ],
+              [
+                66
+              ]
+            ],
+            "interior": [
+              [
+                49
+              ]
+            ],
+            "flat": [
+              49
+            ],
+            "raw_positions": [
+              24
+            ],
+            "raw": [
+              "66a.49f.66a"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr5",
+            "center": 58,
+            "n": 1,
+            "start": 55,
+            "end": 62,
+            "window": [
+              [
+                66
+              ],
+              [
+                3
+              ],
+              [
+                66
+              ],
+              [
+                48
+              ],
+              [
+                66
+              ],
+              [
+                1
+              ],
+              [
+                66
+              ]
+            ],
+            "interior": [
+              [
+                48
+              ]
+            ],
+            "flat": [
+              48
+            ],
+            "raw_positions": [
+              40
+            ],
+            "raw": [
+              "66a.48f"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        52,
+        [
+          10
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            52,
+            [
+              10
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr7",
+            "center": 42,
+            "n": 1,
+            "start": 39,
+            "end": 46,
+            "window": [
+              [
+                243
+              ],
+              [
+                1
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                381
+              ],
+              [
+                22
+              ],
+              [
+                346
+              ]
+            ],
+            "interior": [
+              [
+                10
+              ]
+            ],
+            "flat": [
+              10
+            ],
+            "raw_positions": [
+              28
+            ],
+            "raw": [
+              "4.10x"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr8",
+            "center": 12,
+            "n": 1,
+            "start": 9,
+            "end": 16,
+            "window": [
+              [
+                243
+              ],
+              [
+                1
+              ],
+              [
+                4
+              ],
+              [
+                52
+              ],
+              [
+                381
+              ],
+              [
+                22
+              ],
+              [
+                346
+              ]
+            ],
+            "interior": [
+              [
+                52
+              ]
+            ],
+            "flat": [
+              52
+            ],
+            "raw_positions": [
+              9
+            ],
+            "raw": [
+              "4.52x"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        607,
+        [
+          307
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            607,
+            [
+              307
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr3",
+            "center": 13,
+            "n": 1,
+            "start": 10,
+            "end": 17,
+            "window": [
+              [
+                200
+              ],
+              [
+                4
+              ],
+              [
+                22
+              ],
+              [
+                307
+              ],
+              [
+                62
+              ],
+              [
+                6
+              ],
+              [
+                1
+              ]
+            ],
+            "interior": [
+              [
+                307
+              ]
+            ],
+            "flat": [
+              307
+            ],
+            "raw_positions": [
+              10
+            ],
+            "raw": [
+              "307"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr3",
+            "center": 26,
+            "n": 1,
+            "start": 23,
+            "end": 30,
+            "window": [
+              [
+                200
+              ],
+              [
+                4
+              ],
+              [
+                22
+              ],
+              [
+                607
+              ],
+              [
+                62
+              ],
+              [
+                6
+              ],
+              [
+                1
+              ]
+            ],
+            "interior": [
+              [
+                607
+              ]
+            ],
+            "flat": [
+              607
+            ],
+            "raw_positions": [
+              17
+            ],
+            "raw": [
+              "607a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        61,
+        [
+          6
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            61,
+            [
+              6
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr3",
+            "center": 24,
+            "n": 1,
+            "start": 21,
+            "end": 28,
+            "window": [
+              [
+                600
+              ],
+              [
+                4
+              ],
+              [
+                42
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                50
+              ],
+              [
+                3
+              ]
+            ],
+            "interior": [
+              [
+                6
+              ]
+            ],
+            "flat": [
+              6
+            ],
+            "raw_positions": [
+              16
+            ],
+            "raw": [
+              "6:42.3a"
+            ]
+          },
+          "b": {
+            "tab": "P",
+            "line": "Pr3",
+            "center": 32,
+            "n": 1,
+            "start": 29,
+            "end": 36,
+            "window": [
+              [
+                600
+              ],
+              [
+                4
+              ],
+              [
+                42
+              ],
+              [
+                61
+              ],
+              [
+                3
+              ],
+              [
+                50
+              ],
+              [
+                3
+              ]
+            ],
+            "interior": [
+              [
+                61
+              ]
+            ],
+            "flat": [
+              61
+            ],
+            "raw_positions": [
+              21
+            ],
+            "raw": [
+              "61y:42.3a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        630,
+        [
+          430
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            630,
+            [
+              430
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr3",
+            "center": 50,
+            "n": 1,
+            "start": 47,
+            "end": 54,
+            "window": [
+              [
+                3
+              ],
+              [
+                600
+              ],
+              [
+                3
+              ],
+              [
+                630
+              ],
+              [
+                381
+              ],
+              [
+                72
+              ],
+              [
+                450
+              ]
+            ],
+            "interior": [
+              [
+                630
+              ]
+            ],
+            "flat": [
+              630
+            ],
+            "raw_positions": [
+              30
+            ],
+            "raw": [
+              "630c"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr3",
+            "center": 70,
+            "n": 1,
+            "start": 67,
+            "end": 74,
+            "window": [
+              [
+                3
+              ],
+              [
+                600
+              ],
+              [
+                3
+              ],
+              [
+                430
+              ],
+              [
+                381
+              ],
+              [
+                72
+              ],
+              [
+                450
+              ]
+            ],
+            "interior": [
+              [
+                430
+              ]
+            ],
+            "flat": [
+              430
+            ],
+            "raw_positions": [
+              42
+            ],
+            "raw": [
+              "430c"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        710,
+        [
+          450
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            710,
+            [
+              450
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv4",
+            "center": 55,
+            "n": 1,
+            "start": 52,
+            "end": 59,
+            "window": [
+              [
+                209
+              ],
+              [
+                81
+              ],
+              [
+                50
+              ],
+              [
+                450
+              ],
+              [
+                52
+              ],
+              [
+                240
+              ],
+              [
+                69
+              ]
+            ],
+            "interior": [
+              [
+                450
+              ]
+            ],
+            "flat": [
+              450
+            ],
+            "raw_positions": [
+              44
+            ],
+            "raw": [
+              "450.52.240.69h"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv2",
+            "center": 40,
+            "n": 1,
+            "start": 37,
+            "end": 44,
+            "window": [
+              [
+                209
+              ],
+              [
+                81
+              ],
+              [
+                50
+              ],
+              [
+                710
+              ],
+              [
+                52
+              ],
+              [
+                240
+              ],
+              [
+                69
+              ]
+            ],
+            "interior": [
+              [
+                710
+              ]
+            ],
+            "flat": [
+              710
+            ],
+            "raw_positions": [
+              32
+            ],
+            "raw": [
+              "710x.52.240.69h"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        72,
+        [
+          71
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            72,
+            [
+              71
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr7",
+            "center": 18,
+            "n": 1,
+            "start": 15,
+            "end": 22,
+            "window": [
+              [
+                739
+              ],
+              [
+                200
+              ],
+              [
+                381
+              ],
+              [
+                71
+              ],
+              [
+                306
+              ],
+              [
+                3
+              ],
+              [
+                28
+              ]
+            ],
+            "interior": [
+              [
+                71
+              ]
+            ],
+            "flat": [
+              71
+            ],
+            "raw_positions": [
+              14
+            ],
+            "raw": [
+              "71e"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr7",
+            "center": 37,
+            "n": 1,
+            "start": 34,
+            "end": 41,
+            "window": [
+              [
+                739
+              ],
+              [
+                200
+              ],
+              [
+                381
+              ],
+              [
+                72
+              ],
+              [
+                306
+              ],
+              [
+                3
+              ],
+              [
+                28
+              ]
+            ],
+            "interior": [
+              [
+                72
+              ]
+            ],
+            "flat": [
+              72
+            ],
+            "raw_positions": [
+              29
+            ],
+            "raw": [
+              "381.72"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        81,
+        [
+          8
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            81,
+            [
+              8
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qv4",
+            "center": 11,
+            "n": 1,
+            "start": 8,
+            "end": 15,
+            "window": [
+              [
+                30
+              ],
+              [
+                44
+              ],
+              [
+                48
+              ],
+              [
+                8
+              ],
+              [
+                206
+              ],
+              [
+                430
+              ],
+              [
+                600
+              ]
+            ],
+            "interior": [
+              [
+                8
+              ]
+            ],
+            "flat": [
+              8
+            ],
+            "raw_positions": [
+              10
+            ],
+            "raw": [
+              "48a.8"
+            ]
+          },
+          "b": {
+            "tab": "P",
+            "line": "Pv3",
+            "center": 29,
+            "n": 1,
+            "start": 26,
+            "end": 33,
+            "window": [
+              [
+                30
+              ],
+              [
+                44
+              ],
+              [
+                48
+              ],
+              [
+                81
+              ],
+              [
+                206
+              ],
+              [
+                430
+              ],
+              [
+                600
+              ]
+            ],
+            "interior": [
+              [
+                81
+              ]
+            ],
+            "flat": [
+              81
+            ],
+            "raw_positions": [
+              25
+            ],
+            "raw": [
+              "48.81a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        82,
+        [
+          8
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            82,
+            [
+              8
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr5",
+            "center": 73,
+            "n": 1,
+            "start": 70,
+            "end": 77,
+            "window": [
+              [
+                451
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ]
+            ],
+            "interior": [
+              [
+                8
+              ]
+            ],
+            "flat": [
+              8
+            ],
+            "raw_positions": [
+              54
+            ],
+            "raw": [
+              "5:8d"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr6",
+            "center": 8,
+            "n": 1,
+            "start": 5,
+            "end": 12,
+            "window": [
+              [
+                451
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                82
+              ],
+              [
+                5
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ]
+            ],
+            "interior": [
+              [
+                82
+              ]
+            ],
+            "flat": [
+              82
+            ],
+            "raw_positions": [
+              8
+            ],
+            "raw": [
+              "5:82bx"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "eq",
+        84,
+        [
+          56
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "eq",
+            84,
+            [
+              56
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv6",
+            "center": 37,
+            "n": 1,
+            "start": 34,
+            "end": 41,
+            "window": [
+              [
+                209
+              ],
+              [
+                200
+              ],
+              [
+                451
+              ],
+              [
+                56
+              ],
+              [
+                34
+              ],
+              [
+                700
+              ],
+              [
+                204
+              ]
+            ],
+            "interior": [
+              [
+                56
+              ]
+            ],
+            "flat": [
+              56
+            ],
+            "raw_positions": [
+              26
+            ],
+            "raw": [
+              "56a"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv4",
+            "center": 39,
+            "n": 1,
+            "start": 36,
+            "end": 43,
+            "window": [
+              [
+                209
+              ],
+              [
+                200
+              ],
+              [
+                451
+              ],
+              [
+                84
+              ],
+              [
+                34
+              ],
+              [
+                700
+              ],
+              [
+                204
+              ]
+            ],
+            "interior": [
+              [
+                84
+              ]
+            ],
+            "flat": [
+              84
+            ],
+            "raw_positions": [
+              26
+            ],
+            "raw": [
+              "84a"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        110,
+        [
+          59,
+          141
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            110,
+            [
+              59,
+              141
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr5",
+            "center": 55,
+            "n": 1,
+            "start": 52,
+            "end": 59,
+            "window": [
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ],
+              [
+                110
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ]
+            ],
+            "interior": [
+              [
+                110
+              ]
+            ],
+            "flat": [
+              110
+            ],
+            "raw_positions": [
+              42
+            ],
+            "raw": [
+              "110a"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr5",
+            "center": 73,
+            "n": 2,
+            "start": 70,
+            "end": 78,
+            "window": [
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ],
+              [
+                59
+              ],
+              [
+                141
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ]
+            ],
+            "interior": [
+              [
+                59
+              ],
+              [
+                141
+              ]
+            ],
+            "flat": [
+              59,
+              141
+            ],
+            "raw_positions": [
+              51,
+              51
+            ],
+            "raw": [
+              "141h:59x",
+              "141h:59x"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        13,
+        [
+          59,
+          141
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            13,
+            [
+              59,
+              141
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr5",
+            "center": 59,
+            "n": 1,
+            "start": 56,
+            "end": 63,
+            "window": [
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ],
+              [
+                13
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ]
+            ],
+            "interior": [
+              [
+                13
+              ]
+            ],
+            "flat": [
+              13
+            ],
+            "raw_positions": [
+              46
+            ],
+            "raw": [
+              "13"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr5",
+            "center": 73,
+            "n": 2,
+            "start": 70,
+            "end": 78,
+            "window": [
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ],
+              [
+                59
+              ],
+              [
+                141
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ]
+            ],
+            "interior": [
+              [
+                59
+              ],
+              [
+                141
+              ]
+            ],
+            "flat": [
+              59,
+              141
+            ],
+            "raw_positions": [
+              51,
+              51
+            ],
+            "raw": [
+              "141h:59x",
+              "141h:59x"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        216,
+        [
+          214,
+          214
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            216,
+            [
+              214,
+              214
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr6",
+            "center": 44,
+            "n": 2,
+            "start": 41,
+            "end": 49,
+            "window": [
+              [
+                2
+              ],
+              [
+                40
+              ],
+              [
+                50
+              ],
+              [
+                214
+              ],
+              [
+                214
+              ],
+              [
+                1
+              ],
+              [
+                366
+              ],
+              [
+                76
+              ]
+            ],
+            "interior": [
+              [
+                214
+              ],
+              [
+                214
+              ]
+            ],
+            "flat": [
+              214,
+              214
+            ],
+            "raw_positions": [
+              38,
+              39
+            ],
+            "raw": [
+              "214",
+              "214"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr7",
+            "center": 8,
+            "n": 1,
+            "start": 5,
+            "end": 12,
+            "window": [
+              [
+                2
+              ],
+              [
+                40
+              ],
+              [
+                50
+              ],
+              [
+                216
+              ],
+              [
+                1
+              ],
+              [
+                366
+              ],
+              [
+                76
+              ]
+            ],
+            "interior": [
+              [
+                216
+              ]
+            ],
+            "flat": [
+              216
+            ],
+            "raw_positions": [
+              8
+            ],
+            "raw": [
+              "216s"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        551,
+        [
+          8,
+          386
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            551,
+            [
+              8,
+              386
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr5",
+            "center": 54,
+            "n": 1,
+            "start": 51,
+            "end": 58,
+            "window": [
+              [
+                554
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ],
+              [
+                110
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ]
+            ],
+            "interior": [
+              [
+                551
+              ]
+            ],
+            "flat": [
+              551
+            ],
+            "raw_positions": [
+              41
+            ],
+            "raw": [
+              "551d"
+            ]
+          },
+          "b": {
+            "tab": "P",
+            "line": "Pr5",
+            "center": 49,
+            "n": 2,
+            "start": 46,
+            "end": 54,
+            "window": [
+              [
+                554
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                8
+              ],
+              [
+                386
+              ],
+              [
+                110
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ]
+            ],
+            "interior": [
+              [
+                8
+              ],
+              [
+                386
+              ]
+            ],
+            "flat": [
+              8,
+              386
+            ],
+            "raw_positions": [
+              34,
+              34
+            ],
+            "raw": [
+              "386:8",
+              "386:8"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        551,
+        [
+          8,
+          61
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            551,
+            [
+              8,
+              61
+            ]
+          ],
+          "a": {
+            "tab": "Q",
+            "line": "Qr5",
+            "center": 62,
+            "n": 1,
+            "start": 59,
+            "end": 66,
+            "window": [
+              [
+                13
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                551
+              ],
+              [
+                200
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ]
+            ],
+            "interior": [
+              [
+                551
+              ]
+            ],
+            "flat": [
+              551
+            ],
+            "raw_positions": [
+              49
+            ],
+            "raw": [
+              "551d"
+            ]
+          },
+          "b": {
+            "tab": "P",
+            "line": "Pr5",
+            "center": 64,
+            "n": 2,
+            "start": 61,
+            "end": 69,
+            "window": [
+              [
+                13
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ],
+              [
+                8
+              ],
+              [
+                61
+              ],
+              [
+                200
+              ],
+              [
+                15
+              ],
+              [
+                22
+              ]
+            ],
+            "interior": [
+              [
+                8
+              ],
+              [
+                61
+              ]
+            ],
+            "flat": [
+              8,
+              61
+            ],
+            "raw_positions": [
+              46,
+              46
+            ],
+            "raw": [
+              "8.61",
+              "8.61"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        560,
+        [
+          600,
+          69
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            560,
+            [
+              600,
+              69
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pv6",
+            "center": 4,
+            "n": 2,
+            "start": 1,
+            "end": 9,
+            "window": [
+              [
+                209
+              ],
+              [
+                600
+              ],
+              [
+                200
+              ],
+              [
+                600
+              ],
+              [
+                69
+              ],
+              [
+                200
+              ],
+              [
+                560
+              ],
+              [
+                1
+              ]
+            ],
+            "interior": [
+              [
+                600
+              ],
+              [
+                69
+              ]
+            ],
+            "flat": [
+              600,
+              69
+            ],
+            "raw_positions": [
+              2,
+              2
+            ],
+            "raw": [
+              "200.600.69h",
+              "200.600.69h"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hv4",
+            "center": 7,
+            "n": 1,
+            "start": 4,
+            "end": 11,
+            "window": [
+              [
+                209
+              ],
+              [
+                600
+              ],
+              [
+                200
+              ],
+              [
+                560
+              ],
+              [
+                200
+              ],
+              [
+                560
+              ],
+              [
+                1
+              ]
+            ],
+            "interior": [
+              [
+                560
+              ]
+            ],
+            "flat": [
+              560
+            ],
+            "raw_positions": [
+              4
+            ],
+            "raw": [
+              "200.560"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rule": [
+        "split",
+        720,
+        [
+          6,
+          721
+        ]
+      ],
+      "nonoverlap_contexts": 1,
+      "all_contexts": 1,
+      "examples": [
+        {
+          "rule": [
+            "split",
+            720,
+            [
+              6,
+              721
+            ]
+          ],
+          "a": {
+            "tab": "P",
+            "line": "Pr4",
+            "center": 36,
+            "n": 2,
+            "start": 33,
+            "end": 41,
+            "window": [
+              [
+                13
+              ],
+              [
+                6
+              ],
+              [
+                65
+              ],
+              [
+                6
+              ],
+              [
+                721
+              ],
+              [
+                65
+              ],
+              [
+                26
+              ],
+              [
+                700
+              ]
+            ],
+            "interior": [
+              [
+                6
+              ],
+              [
+                721
+              ]
+            ],
+            "flat": [
+              6,
+              721
+            ],
+            "raw_positions": [
+              26,
+              27
+            ],
+            "raw": [
+              "65.6",
+              "721d"
+            ]
+          },
+          "b": {
+            "tab": "H",
+            "line": "Hr4",
+            "center": 57,
+            "n": 1,
+            "start": 54,
+            "end": 61,
+            "window": [
+              [
+                13
+              ],
+              [
+                6
+              ],
+              [
+                65
+              ],
+              [
+                720
+              ],
+              [
+                65
+              ],
+              [
+                26
+              ],
+              [
+                700
+              ]
+            ],
+            "interior": [
+              [
+                720
+              ]
+            ],
+            "flat": [
+              720
+            ],
+            "raw_positions": [
+              40
+            ],
+            "raw": [
+              "720V"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "selected": []
+}

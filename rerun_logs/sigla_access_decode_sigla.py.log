@@ -1,0 +1,301 @@
+{
+  "documents_in_decoded_map": 802,
+  "shared_objects_decoded": 56734,
+  "byte_and_object_counts_match_marshal_header": true,
+  "source": "https://sigla.phis.me/database.js",
+  "dataset_attribution": "Ester Salgarella and Simon Castellan; CC BY-NC-SA 4.0",
+  "selected_record_checks": {
+    "HT 104": {
+      "support": "Tablet",
+      "title": "HT 104",
+      "site": "Haghia Triada",
+      "catalogue_id_sequence": [
+        {
+          "occurrence": 1,
+          "catalogue_id": "AB59"
+        },
+        {
+          "occurrence": 2,
+          "catalogue_id": "AB3"
+        },
+        {
+          "occurrence": 3,
+          "catalogue_id": "A505"
+        },
+        {
+          "occurrence": 4,
+          "catalogue_id": "AB1"
+        },
+        {
+          "occurrence": 5,
+          "catalogue_id": "AB81"
+        },
+        {
+          "occurrence": 6,
+          "catalogue_id": "AB9"
+        },
+        {
+          "occurrence": 7,
+          "catalogue_id": "AB24"
+        },
+        {
+          "occurrence": 8,
+          "catalogue_id": "AB37"
+        },
+        {
+          "occurrence": 9,
+          "catalogue_id": "A707"
+        },
+        {
+          "occurrence": 10,
+          "catalogue_id": "AB28"
+        },
+        {
+          "occurrence": 11,
+          "catalogue_id": "AB51"
+        },
+        {
+          "occurrence": 12,
+          "catalogue_id": "AB37"
+        },
+        {
+          "occurrence": 13,
+          "catalogue_id": "A707"
+        },
+        {
+          "occurrence": 14,
+          "catalogue_id": "AB3"
+        },
+        {
+          "occurrence": 15,
+          "catalogue_id": "AB1"
+        },
+        {
+          "occurrence": 16,
+          "catalogue_id": "AB58"
+        },
+        {
+          "occurrence": 17,
+          "catalogue_id": "AB37"
+        },
+        {
+          "occurrence": 18,
+          "catalogue_id": "AB81"
+        },
+        {
+          "occurrence": 19,
+          "catalogue_id": "AB2"
+        }
+      ],
+      "A707_count": 2,
+      "limitation": "Integer numerals are not represented in this extracted annotation list. No integer balance is validated by this list."
+    },
+    "HT 13": {
+      "support": "Tablet",
+      "title": "HT 13",
+      "site": "Haghia Triada",
+      "catalogue_id_sequence": [
+        {
+          "occurrence": 1,
+          "catalogue_id": "AB77"
+        },
+        {
+          "occurrence": 2,
+          "catalogue_id": "AB10"
+        },
+        {
+          "occurrence": 3,
+          "catalogue_id": "AB45"
+        },
+        {
+          "occurrence": 4,
+          "catalogue_id": "AB59"
+        },
+        {
+          "occurrence": 5,
+          "catalogue_id": "AB131"
+        },
+        {
+          "occurrence": 6,
+          "catalogue_id": "AB4"
+        },
+        {
+          "occurrence": 7,
+          "catalogue_id": "AB27"
+        },
+        {
+          "occurrence": 8,
+          "catalogue_id": "AB17"
+        },
+        {
+          "occurrence": 9,
+          "catalogue_id": "A707"
+        },
+        {
+          "occurrence": 10,
+          "catalogue_id": "AB4"
+        },
+        {
+          "occurrence": 11,
+          "catalogue_id": "AB69"
+        },
+        {
+          "occurrence": 12,
+          "catalogue_id": "AB4"
+        },
+        {
+          "occurrence": 13,
+          "catalogue_id": "AB67"
+        },
+        {
+          "occurrence": 14,
+          "catalogue_id": "A707"
+        },
+        {
+          "occurrence": 15,
+          "catalogue_id": "AB81"
+        },
+        {
+          "occurrence": 16,
+          "catalogue_id": "AB79"
+        },
+        {
+          "occurrence": 17,
+          "catalogue_id": "AB30"
+        },
+        {
+          "occurrence": 18,
+          "catalogue_id": "AB1"
+        },
+        {
+          "occurrence": 19,
+          "catalogue_id": "AB41"
+        },
+        {
+          "occurrence": 20,
+          "catalogue_id": "AB118"
+        },
+        {
+          "occurrence": 21,
+          "catalogue_id": "AB28"
+        },
+        {
+          "occurrence": 22,
+          "catalogue_id": "AB51"
+        },
+        {
+          "occurrence": 23,
+          "catalogue_id": "AB24"
+        },
+        {
+          "occurrence": 24,
+          "catalogue_id": "AB41"
+        },
+        {
+          "occurrence": 25,
+          "catalogue_id": "AB81"
+        },
+        {
+          "occurrence": 26,
+          "catalogue_id": "AB2"
+        },
+        {
+          "occurrence": 27,
+          "catalogue_id": "A707"
+        }
+      ],
+      "A707_count": 3,
+      "limitation": "Integer numerals are not represented in this extracted annotation list. No integer balance is validated by this list."
+    },
+    "HT 119": {
+      "support": "Tablet",
+      "title": "HT 119",
+      "site": "Haghia Triada",
+      "catalogue_id_sequence": [
+        {
+          "occurrence": 1,
+          "catalogue_id": "A327"
+        },
+        {
+          "occurrence": 2,
+          "catalogue_id": "AB100"
+        },
+        {
+          "occurrence": 3,
+          "catalogue_id": "AB53"
+        },
+        {
+          "occurrence": 4,
+          "catalogue_id": "AB73"
+        },
+        {
+          "occurrence": 5,
+          "catalogue_id": "AB41"
+        },
+        {
+          "occurrence": 6,
+          "catalogue_id": "AB70"
+        },
+        {
+          "occurrence": 7,
+          "catalogue_id": "AB57"
+        },
+        {
+          "occurrence": 8,
+          "catalogue_id": "AB81"
+        },
+        {
+          "occurrence": 9,
+          "catalogue_id": "AB56"
+        },
+        {
+          "occurrence": 10,
+          "catalogue_id": "AB6"
+        },
+        {
+          "occurrence": 11,
+          "catalogue_id": "AB69"
+        },
+        {
+          "occurrence": 12,
+          "catalogue_id": "AB37"
+        },
+        {
+          "occurrence": 13,
+          "catalogue_id": "AB57"
+        },
+        {
+          "occurrence": 14,
+          "catalogue_id": "A345"
+        },
+        {
+          "occurrence": 15,
+          "catalogue_id": "A306"
+        },
+        {
+          "occurrence": 16,
+          "catalogue_id": "AB69"
+        },
+        {
+          "occurrence": 17,
+          "catalogue_id": "A327"
+        },
+        {
+          "occurrence": 18,
+          "catalogue_id": "AB65"
+        },
+        {
+          "occurrence": 19,
+          "catalogue_id": "AB81"
+        },
+        {
+          "occurrence": 20,
+          "catalogue_id": "AB2"
+        }
+      ],
+      "A707_count": 0,
+      "limitation": "Integer numerals are not represented in this extracted annotation list. No integer balance is validated by this list."
+    }
+  },
+  "scope": "Data access/schema audit; provisional field interpretation checked on three records. No phonetic or numeral-value inference."
+}

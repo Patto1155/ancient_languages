@@ -1,0 +1,8242 @@
+{
+  "label": "POSTHOC continuous-transcription representation sensitivity",
+  "models": {
+    "M0": {
+      "fraction_system": {
+        "variables": [
+          "𐝆",
+          "𐝕"
+        ],
+        "rank": 2,
+        "equations": 2,
+        "consistent": true,
+        "unique_values": {
+          "𐝆": "1/2",
+          "𐝕": "3/2"
+        },
+        "unique_values_in_unit_interval": {
+          "𐝆": true,
+          "𐝕": false
+        },
+        "free_variables": [],
+        "rref": [
+          [
+            "1",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "1",
+            "3/2"
+          ]
+        ],
+        "contradiction_certificates": []
+      },
+      "fraction_equations": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker_index": 37,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋𐝕"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 4,
+              "fraction_occurrences": [
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊𐝃"
+              ]
+            }
+          ],
+          "total": {
+            "start": 38,
+            "end": 39,
+            "integer": 31,
+            "fraction_occurrences": [
+              "𐝆",
+              "𐝃"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇𐝆𐝃"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ],
+            [
+              "𐝃",
+              -1
+            ]
+          ],
+          "b": 2,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘞",
+            "𐘁",
+            "𐄁",
+            "𐘃",
+            "𐄁",
+            "𐙍",
+            "𐄁",
+            "\n",
+            "𐘂",
+            "𐘦",
+            "𐄁",
+            "𐄋𐝕",
+            "𐙚",
+            "𐘹",
+            "\n",
+            "𐄐",
+            "𐘆",
+            "𐘅",
+            "𐘉",
+            "𐄊",
+            "𐘿",
+            "𐘫",
+            "\n",
+            "𐄈",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄈𐝆",
+            "𐘳",
+            "\n",
+            "𐘚",
+            "𐙌",
+            "𐄈𐝆",
+            "𐘇",
+            "𐘘",
+            "\n",
+            "𐄊𐝃",
+            "𐙂𐘁",
+            "𐄒𐄇𐝆𐝃"
+          ]
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker_index": 24,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 45,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓𐄋𐝆"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 20,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐝆"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 29,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄏"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 95,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄋"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": 2
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ]
+          ],
+          "b": 1,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘳",
+            "𐘂",
+            "𐄁",
+            "𐚷",
+            "𐄁",
+            "𐘀",
+            "𐙂",
+            "\n",
+            "𐘈",
+            "𐘗",
+            "𐘠",
+            "𐄓𐄋𐝆",
+            "𐘚",
+            "\n",
+            "𐘬",
+            "𐘠",
+            "𐄑𐝆",
+            "𐘂",
+            "𐘀",
+            "\n",
+            "𐘲",
+            "𐘠",
+            "𐄑𐄏",
+            "\n",
+            "𐙂𐘁",
+            "𐄘𐄋"
+          ]
+        }
+      ],
+      "leave_tablet_out": [
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "marker_index": 24,
+          "status": "underdetermined"
+        },
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "marker_index": 37,
+          "status": "unseen_fraction_glyph"
+        }
+      ],
+      "integer_equations": 9,
+      "integer_closures": 4,
+      "full_audit": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker_index": 37,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋𐝕"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 4,
+              "fraction_occurrences": [
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊𐝃"
+              ]
+            }
+          ],
+          "total": {
+            "start": 38,
+            "end": 39,
+            "integer": 31,
+            "fraction_occurrences": [
+              "𐝆",
+              "𐝃"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇𐝆𐝃"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ],
+            [
+              "𐝃",
+              -1
+            ]
+          ],
+          "b": 2,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘞",
+            "𐘁",
+            "𐄁",
+            "𐘃",
+            "𐄁",
+            "𐙍",
+            "𐄁",
+            "\n",
+            "𐘂",
+            "𐘦",
+            "𐄁",
+            "𐄋𐝕",
+            "𐙚",
+            "𐘹",
+            "\n",
+            "𐄐",
+            "𐘆",
+            "𐘅",
+            "𐘉",
+            "𐄊",
+            "𐘿",
+            "𐘫",
+            "\n",
+            "𐄈",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄈𐝆",
+            "𐘳",
+            "\n",
+            "𐘚",
+            "𐙌",
+            "𐄈𐝆",
+            "𐘇",
+            "𐘘",
+            "\n",
+            "𐄊𐝃",
+            "𐙂𐘁",
+            "𐄒𐄇𐝆𐝃"
+          ]
+        },
+        {
+          "id": "HT9b",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker_index": 40,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 21,
+              "end": 22,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 29,
+              "end": 30,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 33,
+              "end": 34,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 39,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 41,
+            "end": 42,
+            "integer": 24,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄑𐄊"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘰",
+            "𐄁",
+            "𐘮",
+            "𐘱",
+            "𐘢",
+            "𐝫",
+            "\n",
+            "—",
+            "\n",
+            "𐘾",
+            "𐙙",
+            "𐄁",
+            "𐘂",
+            "𐘦",
+            "𐄉",
+            "𐘇",
+            "𐘤",
+            "\n",
+            "𐄉",
+            "𐙚",
+            "𐘹",
+            "𐄎",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄈",
+            "\n",
+            "𐘿",
+            "𐘫",
+            "𐄈",
+            "𐘳",
+            "𐘚",
+            "𐙌",
+            "𐄈",
+            "\n",
+            "𐘆",
+            "𐘅",
+            "𐘉",
+            "𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄑𐄊"
+          ]
+        },
+        {
+          "id": "HT11a",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker_index": 17,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 18,
+            "end": 19,
+            "integer": 10,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄐"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 4,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘘",
+            "𐘴",
+            "𐝫",
+            "𐄁",
+            "𐝫",
+            "\n",
+            "𐄉",
+            "𐘾",
+            "𐘁",
+            "𐘅",
+            "𐄈",
+            "𐘇",
+            "\n",
+            "𐙮",
+            "𐘭",
+            "𐄇",
+            "𐙂𐘁",
+            "𐄐"
+          ]
+        },
+        {
+          "id": "HT11b",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker_index": 27,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 40,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 30,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 50,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 30,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒"
+              ]
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "integer": 30,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒"
+              ]
+            }
+          ],
+          "total": {
+            "start": 29,
+            "end": 30,
+            "integer": 180,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄗"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐘦",
+            "𐘯",
+            "𐘘",
+            "𐘽",
+            "\n",
+            "𐙅",
+            "𐘾",
+            "𐄓",
+            "𐘾",
+            "𐄒",
+            "\n",
+            "𐘾",
+            "𐄔",
+            "𐘘",
+            "𐙀",
+            "𐘅",
+            "\n",
+            "𐘾",
+            "𐄒",
+            "𐘞",
+            "𐘿",
+            "𐘭",
+            "𐄁",
+            "\n",
+            "𐘾",
+            "𐄒",
+            "𐙂𐘁",
+            "\n",
+            "𐄙𐄗"
+          ]
+        },
+        {
+          "id": "HT13",
+          "base": "HT13",
+          "site": "Haghia Triada",
+          "marker_index": 36,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄋𐝫𐝆𐝫"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 56,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔𐄌"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 27,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄍𐝆"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 18,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄎"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 19,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄏"
+              ]
+            },
+            {
+              "start": 34,
+              "end": 35,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            }
+          ],
+          "total": {
+            "start": 37,
+            "end": 38,
+            "integer": 130,
+            "fraction_occurrences": [
+              "𐝆"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄒𐝆"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ]
+          ],
+          "b": 0,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘾",
+            "𐘉",
+            "𐘦",
+            "𐘳",
+            "\n",
+            "𐙍",
+            "𐄁",
+            "𐘃",
+            "𐄁",
+            "𐘙",
+            "𐘍",
+            "𐄋𐝫𐝆𐝫",
+            "\n",
+            "𐘃",
+            "𐘹",
+            "𐄔𐄌",
+            "𐘃",
+            "𐘸",
+            "\n",
+            "𐄑𐄍𐝆",
+            "𐙂",
+            "𐙀",
+            "𐘝",
+            "𐄐𐄎",
+            "\n",
+            "𐘀",
+            "𐘤",
+            "𐙈",
+            "𐄐𐄏",
+            "𐘚",
+            "𐘬",
+            "\n",
+            "𐘗",
+            "𐘤",
+            "𐄋",
+            "\n",
+            "𐙂𐘁",
+            "𐄙𐄒𐝆"
+          ]
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker_index": 4,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [],
+          "total": {
+            "start": 5,
+            "end": 6,
+            "integer": 16,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄐𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 16,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐙂𐘁",
+            "𐄐𐄌"
+          ]
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker_index": 18,
+          "scope_start": 6,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 28,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄎"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 19,
+            "end": 20,
+            "integer": 52,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄔𐄈"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘣",
+            "𐘃",
+            "𐘁",
+            "𐄁",
+            "𐘚",
+            "\n",
+            "𐘠",
+            "𐙇",
+            "𐄑𐄎",
+            "𐙇",
+            "𐄑𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄔𐄈"
+          ]
+        },
+        {
+          "id": "HT27a",
+          "base": "HT27",
+          "site": "Haghia Triada",
+          "marker_index": 41,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 90,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄘"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 50,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐝫𐄔"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 51,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔𐄇"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄑𐝫"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 43,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄓𐄉𐝫"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 21,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄇"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            },
+            {
+              "start": 39,
+              "end": 40,
+              "integer": 42,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓𐄈"
+              ]
+            }
+          ],
+          "total": {
+            "start": 42,
+            "end": 43,
+            "integer": 335,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄛𐄒𐄋"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 13,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘠",
+            "𐘝",
+            "𐘳",
+            "𐄁",
+            "𐙛",
+            "𐄁",
+            "𐙇",
+            "𐄘",
+            "\n",
+            "𐝫𐄔",
+            "𐙅",
+            "𐄔𐄇",
+            "𐘙",
+            "𐄑𐝫",
+            "\n",
+            "𐘚",
+            "𐘻",
+            "𐘞",
+            "𐘴",
+            "𐄓𐄉𐝫",
+            "\n",
+            "𐘿",
+            "𐄑𐄇",
+            "𐘸",
+            "𐘀",
+            "𐝫",
+            "𐘸",
+            "\n",
+            "𐙠",
+            "𐄁",
+            "𐙂",
+            "𐙙",
+            "𐝫",
+            "𐘞",
+            "𐘴",
+            "𐘆",
+            "𐄋",
+            "\n",
+            "𐙇",
+            "𐄓𐄈",
+            "\n",
+            "𐙂𐘁",
+            "𐄛𐄒𐄋"
+          ]
+        },
+        {
+          "id": "HT39",
+          "base": "HT39",
+          "site": "Haghia Triada",
+          "marker_index": 23,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄐𐝫"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 100,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 72,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘳",
+            "𐘚",
+            "𐙌",
+            "𐄐𐝫",
+            "\n",
+            "𐝫",
+            "𐙂",
+            "𐘙",
+            "𐘶",
+            "𐄎",
+            "𐙂",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘞",
+            "𐙁",
+            "𐘠",
+            "𐄐",
+            "𐙂",
+            "𐘙",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐜯",
+            "𐄙"
+          ]
+        },
+        {
+          "id": "HT40",
+          "marker_index": 16,
+          "eligible": false,
+          "reasons": [
+            "no_total_quantity"
+          ]
+        },
+        {
+          "id": "HT46a",
+          "base": "HT46",
+          "site": "Haghia Triada",
+          "marker_index": 8,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄇𐝫"
+              ]
+            }
+          ],
+          "total": {
+            "start": 9,
+            "end": 10,
+            "integer": 43,
+            "fraction_occurrences": [
+              "𐝆"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄓𐄉𐝆"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": -1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              -1
+            ]
+          ],
+          "b": 42,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘕",
+            "𐘘",
+            "𐄇𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄓𐄉𐝆"
+          ]
+        },
+        {
+          "id": "HT67",
+          "base": "HT67",
+          "site": "Haghia Triada",
+          "marker_index": 5,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [],
+          "total": {
+            "start": 6,
+            "end": 7,
+            "integer": 420,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄜𐄑𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 420,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄜𐄑𐝫"
+          ]
+        },
+        {
+          "id": "HT74",
+          "base": "HT74",
+          "site": "Haghia Triada",
+          "marker_index": 5,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [],
+          "total": {
+            "start": 6,
+            "end": 7,
+            "integer": 20,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄑𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 20,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄑𐝫"
+          ]
+        },
+        {
+          "id": "HT85a",
+          "base": "HT85",
+          "site": "Haghia Triada",
+          "marker_index": 37,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 12,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄈"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 12,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄈"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 6,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄌"
+              ]
+            },
+            {
+              "start": 24,
+              "end": 25,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 35,
+              "end": 36,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 38,
+            "end": 39,
+            "integer": 66,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐝫𐄕𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘬",
+            "𐄁",
+            "𐜠",
+            "𐄁",
+            "𐙇",
+            "𐄁",
+            "\n",
+            "𐘀",
+            "𐘭",
+            "𐘀",
+            "𐄐𐄈",
+            "𐘰",
+            "𐘝",
+            "𐄐𐄈",
+            "\n",
+            "𐘉",
+            "𐙱",
+            "𐘍",
+            "𐄌",
+            "𐘀",
+            "𐘤",
+            "\n",
+            "𐙈",
+            "𐄑𐄊",
+            "𐙂",
+            "𐙀",
+            "𐘝",
+            "𐄋",
+            "\n",
+            "𐘃",
+            "𐘥",
+            "𐄉",
+            "𐘀",
+            "𐘙",
+            "𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐝫𐄕𐄌"
+          ]
+        },
+        {
+          "id": "HT88",
+          "base": "HT88",
+          "site": "Haghia Triada",
+          "marker_index": 42,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑"
+              ]
+            },
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 6,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄌"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 37,
+              "end": 38,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 41,
+              "end": 42,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 43,
+            "end": 44,
+            "integer": 6,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -33,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘬",
+            "𐛧",
+            "𐄑",
+            "𐘙",
+            "𐘍",
+            "\n",
+            "𐄌",
+            "𐘝",
+            "𐄁",
+            "𐘸",
+            "𐘸",
+            "𐘅",
+            "𐄍",
+            "\n",
+            "𐘸𐘁",
+            "𐄁",
+            "𐙂",
+            "𐘰",
+            "𐘰",
+            "𐄇",
+            "𐘾",
+            "𐘶",
+            "𐄇",
+            "\n",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘂",
+            "𐘱",
+            "𐘙",
+            "𐄇",
+            "𐘞",
+            "𐙁",
+            "\n",
+            "𐘁",
+            "𐄇",
+            "𐘀",
+            "𐘳",
+            "𐘙",
+            "𐄇",
+            "𐙂𐘁",
+            "𐄌"
+          ]
+        },
+        {
+          "id": "HT89",
+          "base": "HT89",
+          "site": "Haghia Triada",
+          "marker_index": 22,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 23,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄉"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 22,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄈"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 13,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄉"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            }
+          ],
+          "total": {
+            "start": 23,
+            "end": 24,
+            "integer": 87,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄗𐄍"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘞",
+            "𐘽",
+            "𐄁",
+            "𐙛",
+            "𐄁",
+            "𐙙",
+            "𐄑𐄉",
+            "\n",
+            "𐛕",
+            "𐄑𐄈",
+            "𐙁",
+            "𐘚",
+            "𐘻",
+            "𐄑𐄊",
+            "\n",
+            "𐛩",
+            "𐄐𐄉",
+            "𐘳",
+            "𐘴",
+            "𐄋",
+            "\n",
+            "𐙂𐘁",
+            "𐄗𐄍"
+          ]
+        },
+        {
+          "id": "HT94a",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker_index": 14,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 62,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄕𐄈"
+              ]
+            },
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 18,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄎"
+              ]
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 15,
+            "end": 16,
+            "integer": 110,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄐"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -1,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘾",
+            "𐘂",
+            "𐙇",
+            "𐄕𐄈",
+            "𐙅",
+            "𐄑",
+            "\n",
+            "𐛃",
+            "𐄍",
+            "𐛪",
+            "𐄐𐄎",
+            "𐘳",
+            "𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄙𐄐"
+          ]
+        },
+        {
+          "id": "HT94b",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker_index": 21,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 22,
+            "end": 23,
+            "integer": 5,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄋"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘸𐘁",
+            "𐄁",
+            "𐘹",
+            "𐙁",
+            "𐄇",
+            "𐘂",
+            "𐘳",
+            "𐘗",
+            "𐄇",
+            "\n",
+            "𐘦",
+            "𐘆",
+            "𐄇",
+            "𐘥",
+            "𐘸",
+            "𐘘",
+            "𐄇",
+            "𐘞",
+            "𐘘",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄋"
+          ]
+        },
+        {
+          "id": "HT100",
+          "base": "HT100",
+          "site": "Haghia Triada",
+          "marker_index": 15,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 2,
+              "end": 3,
+              "integer": 58,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔𐄎"
+              ]
+            },
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 12,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄈"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 16,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄌"
+              ]
+            }
+          ],
+          "total": {
+            "start": 16,
+            "end": 17,
+            "integer": 97,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄍"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 4,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐛧",
+            "𐄔𐄎",
+            "𐜝",
+            "\n",
+            "𐝫",
+            "𐛃",
+            "𐄐𐄈",
+            "𐘸",
+            "𐄈",
+            "𐙙",
+            "𐄋",
+            "𐛩",
+            "\n",
+            "𐄐𐄌",
+            "𐙂𐘁",
+            "𐄘𐄍"
+          ]
+        },
+        {
+          "id": "HT102",
+          "base": "HT102",
+          "site": "Haghia Triada",
+          "marker_index": 30,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 900,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄡"
+              ]
+            },
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 76,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄖𐄌"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 33,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄒𐄉𐝫"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 33,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒𐄉"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            }
+          ],
+          "total": {
+            "start": 31,
+            "end": 32,
+            "integer": 1060,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄢𐄕"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -10,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘾",
+            "𐘂",
+            "𐘞",
+            "𐘽",
+            "𐙉",
+            "𐄡",
+            "\n",
+            "𐄖𐄌",
+            "𐘰",
+            "𐘝",
+            "𐛭",
+            "𐄒𐄉𐝫",
+            "\n",
+            "𐙇",
+            "𐛭",
+            "𐄒𐄉",
+            "𐘆",
+            "𐘭",
+            "𐘅",
+            "𐄐",
+            "𐙁",
+            "\n",
+            "𐙀",
+            "𐄉",
+            "𐘣",
+            "𐄐",
+            "𐘚",
+            "𐘾",
+            "𐄋",
+            "\n",
+            "𐙂𐘁",
+            "𐄢𐄕"
+          ]
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker_index": 24,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 45,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓𐄋𐝆"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 20,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐝆"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 29,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄏"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 95,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄋"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": 2
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ]
+          ],
+          "b": 1,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘳",
+            "𐘂",
+            "𐄁",
+            "𐚷",
+            "𐄁",
+            "𐘀",
+            "𐙂",
+            "\n",
+            "𐘈",
+            "𐘗",
+            "𐘠",
+            "𐄓𐄋𐝆",
+            "𐘚",
+            "\n",
+            "𐘬",
+            "𐘠",
+            "𐄑𐝆",
+            "𐘂",
+            "𐘀",
+            "\n",
+            "𐘲",
+            "𐘠",
+            "𐄑𐄏",
+            "\n",
+            "𐙂𐘁",
+            "𐄘𐄋"
+          ]
+        },
+        {
+          "id": "HT109",
+          "base": "HT109",
+          "site": "Haghia Triada",
+          "marker_index": 11,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄊𐝫"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 12,
+            "end": 13,
+            "integer": 129,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄑𐄏"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 121,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘙",
+            "𐄊𐝫",
+            "\n",
+            "𐝫",
+            "𐘳",
+            "𐄊",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄙𐄑𐄏"
+          ]
+        },
+        {
+          "id": "HT110a",
+          "base": "HT110",
+          "site": "Haghia Triada",
+          "marker_index": 12,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 13,
+            "end": 14,
+            "integer": 100,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄙𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 79,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘤",
+            "𐘬",
+            "𐘟",
+            "𐙂",
+            "𐘻",
+            "\n",
+            "𐜚",
+            "𐄑",
+            "𐙂",
+            "𐘂",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄙𐝫"
+          ]
+        },
+        {
+          "id": "HT116b",
+          "base": "HT116",
+          "site": "Haghia Triada",
+          "marker_index": 0,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity"
+          ],
+          "entries": [],
+          "total": {
+            "start": 2,
+            "end": 3,
+            "integer": 100,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄙𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 100,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙂𐘁",
+            "𐙉",
+            "𐄙𐝫"
+          ]
+        },
+        {
+          "id": "HT117a",
+          "base": "HT117",
+          "site": "Haghia Triada",
+          "marker_index": 56,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 35,
+              "end": 36,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 39,
+              "end": 40,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 46,
+              "end": 47,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 50,
+              "end": 51,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 54,
+              "end": 55,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 57,
+            "end": 58,
+            "integer": 10,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄐"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙁",
+            "𐘾",
+            "𐘭",
+            "𐘃",
+            "𐄁",
+            "𐘸𐘁",
+            "𐄁",
+            "𐘉",
+            "𐘻",
+            "\n",
+            "𐘅",
+            "𐘤",
+            "𐄁",
+            "𐘉",
+            "𐘲",
+            "𐄇",
+            "𐘻",
+            "𐘹",
+            "𐄇",
+            "𐙂",
+            "\n",
+            "𐘴",
+            "𐘕",
+            "𐄇",
+            "𐙁",
+            "𐘘",
+            "𐄇",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘹",
+            "\n",
+            "𐘶",
+            "𐙁",
+            "𐄇",
+            "𐘉",
+            "𐘆",
+            "𐘻",
+            "𐄇",
+            "𐘻",
+            "𐘘",
+            "𐘳",
+            "\n",
+            "𐘴",
+            "𐘙",
+            "𐄇",
+            "𐘃",
+            "𐘱",
+            "𐘙",
+            "𐄇",
+            "𐘅",
+            "𐘀",
+            "𐘙",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄐"
+          ]
+        },
+        {
+          "id": "HT118",
+          "base": "HT118",
+          "site": "Haghia Triada",
+          "marker_index": 29,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 15,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄋"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 6,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄌"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 21,
+              "end": 22,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            }
+          ],
+          "total": {
+            "start": 30,
+            "end": 31,
+            "integer": 30,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -20,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙄",
+            "𐄁",
+            "𐛀",
+            "𐄁",
+            "𐙁",
+            "𐘆",
+            "\n",
+            "𐄐𐄋",
+            "𐘸",
+            "𐄐",
+            "𐘌",
+            "𐘌",
+            "\n",
+            "𐘘",
+            "𐄌",
+            "𐘸",
+            "𐄊",
+            "𐘇",
+            "𐘭",
+            "𐘲",
+            "\n",
+            "𐄊",
+            "𐘸",
+            "𐄇",
+            "𐘭",
+            "𐘘",
+            "𐙁",
+            "𐄐",
+            "\n",
+            "𐙂𐘁",
+            "𐄒"
+          ]
+        },
+        {
+          "id": "HT119",
+          "base": "HT119",
+          "site": "Haghia Triada",
+          "marker_index": 31,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 1,
+              "end": 2,
+              "integer": 34,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒𐄊"
+              ]
+            },
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 68,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄕𐄎"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 13,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄉"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            }
+          ],
+          "total": {
+            "start": 32,
+            "end": 33,
+            "integer": 160,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄕"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 1,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙳",
+            "𐄒𐄊",
+            "𐙇",
+            "𐄕𐄎",
+            "\n",
+            "𐘭",
+            "𐘻",
+            "𐘤",
+            "𐄐𐄉",
+            "𐘺",
+            "𐘱",
+            "𐄐",
+            "\n",
+            "𐙂",
+            "𐘰",
+            "𐘅",
+            "𐘹",
+            "𐄍",
+            "𐘠",
+            "𐄍",
+            "\n",
+            "𐘱",
+            "𐚅",
+            "𐄐",
+            "𐙚",
+            "𐘹",
+            "𐄈",
+            "𐙳",
+            "𐘶",
+            "\n",
+            "𐄎",
+            "𐙂𐘁",
+            "𐄙𐄕"
+          ]
+        },
+        {
+          "id": "HT122a",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker_index": 71,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐝫𐄈"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 33,
+              "end": 34,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 39,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 42,
+              "end": 43,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 45,
+              "end": 46,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 50,
+              "end": 51,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 54,
+              "end": 55,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 57,
+              "end": 58,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 61,
+              "end": 62,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 65,
+              "end": 66,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 69,
+              "end": 70,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 72,
+            "end": 73,
+            "integer": 31,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 9,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐘴",
+            "𐘭",
+            "𐄁",
+            "𐘉",
+            "𐘦",
+            "𐘍",
+            "𐄈",
+            "\n",
+            "𐝫𐄈",
+            "𐘀",
+            "𐘤",
+            "𐙈",
+            "𐄈",
+            "𐘂",
+            "\n",
+            "𐝫",
+            "𐄁",
+            "𐝫",
+            "𐘆",
+            "𐄇",
+            "𐘃",
+            "𐘸",
+            "𐄈",
+            "\n",
+            "𐘌",
+            "𐙠",
+            "𐘚",
+            "𐄉",
+            "𐘱",
+            "𐘻",
+            "𐘀",
+            "𐘙",
+            "𐄇",
+            "\n",
+            "𐘤",
+            "𐘀",
+            "𐘙",
+            "𐄇",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄇",
+            "𐘂",
+            "𐘦",
+            "𐄇",
+            "\n",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘂",
+            "𐘳",
+            "𐘗",
+            "𐄇",
+            "𐙚",
+            "𐘹",
+            "𐄇",
+            "\n",
+            "𐝫",
+            "𐘬",
+            "𐄇",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘀",
+            "𐘭",
+            "𐘀",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄒𐄇"
+          ]
+        },
+        {
+          "id": "HT122b",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker_index": 32,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄍𐝫"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            }
+          ],
+          "total": {
+            "start": 33,
+            "end": 34,
+            "integer": 65,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄕𐄋"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 50,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘧",
+            "𐘆",
+            "𐄁",
+            "𐚆",
+            "𐄁",
+            "𐙇",
+            "𐝫",
+            "\n",
+            "𐙚",
+            "𐘸",
+            "𐘷",
+            "𐄍𐝫",
+            "\n",
+            "𐝫",
+            "𐘇",
+            "𐘴",
+            "𐘶",
+            "𐘉",
+            "𐘦",
+            "𐘍",
+            "𐄈",
+            "𐘌",
+            "𐘌",
+            "\n",
+            "𐘘",
+            "𐄈",
+            "𐘆",
+            "𐄈",
+            "𐘀",
+            "𐘙",
+            "𐄈",
+            "\n",
+            "𐙂𐘁",
+            "𐄕𐄋"
+          ]
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker_index": 41,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 31,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒𐄇"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 8,
+              "fraction_occurrences": [
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎𐝃"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 1,
+              "fraction_occurrences": [
+                "𐝎"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇𐝎"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 31,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒𐄇𐝆"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝕"
+              ]
+            },
+            {
+              "start": 21,
+              "end": 22,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝎"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝎"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 16,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄌"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 4,
+              "fraction_occurrences": [
+                "𐝀"
+              ],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄊𐝀𐝫"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝆",
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝆𐝃"
+              ]
+            },
+            {
+              "start": 35,
+              "end": 36,
+              "integer": 15,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄋"
+              ]
+            },
+            {
+              "start": 37,
+              "end": 38,
+              "integer": 4,
+              "fraction_occurrences": [
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊𐝃"
+              ]
+            },
+            {
+              "start": 40,
+              "end": 41,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝕"
+              ]
+            }
+          ],
+          "total": {
+            "start": 44,
+            "end": 45,
+            "integer": 93,
+            "fraction_occurrences": [
+              "𐝆"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄉𐝆"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝃": 3,
+            "𐝎": 2,
+            "𐝆": 1,
+            "𐝕": 2,
+            "𐝀": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝎",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝎",
+              1
+            ],
+            [
+              "𐝀",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ]
+          ],
+          "b": -25,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘸",
+            "𐘳",
+            "𐘚",
+            "𐄁",
+            "𐙋",
+            "𐄒𐄇",
+            "\n",
+            "𐙜",
+            "𐄎𐝃",
+            "𐘸𐘁",
+            "𐄇𐝎",
+            "\n",
+            "𐘫",
+            "𐙍",
+            "𐙋",
+            "𐄒𐄇𐝆",
+            "𐙜",
+            "𐄎",
+            "\n",
+            "𐝕",
+            "𐘸𐘁",
+            "𐝎",
+            "𐘞",
+            "𐘘",
+            "𐙋",
+            "𐄐𐄌",
+            "\n",
+            "𐙜",
+            "𐄊𐝀𐝫",
+            "𐘸𐘁",
+            "𐝆𐝃",
+            "\n",
+            "𐘀",
+            "𐘹",
+            "𐙋",
+            "𐄐𐄋",
+            "𐙜",
+            "𐄊𐝃",
+            "\n",
+            "𐘸𐘁",
+            "𐝕",
+            "𐙂𐘁",
+            "𐙋",
+            "\n",
+            "𐄘𐄉𐝆"
+          ]
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker_index": 47,
+          "scope_start": 45,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity"
+          ],
+          "entries": [],
+          "total": {
+            "start": 48,
+            "end": 49,
+            "integer": 20,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐝫𐄑"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 20,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙜",
+            "𐄁",
+            "𐙂𐘁",
+            "𐝫𐄑"
+          ]
+        },
+        {
+          "id": "HT123+124b",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker_index": 38,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 2,
+              "end": 3,
+              "integer": 11,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄇"
+              ]
+            },
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 1,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇𐝕"
+              ]
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 24,
+              "end": 25,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝆",
+                "𐝉"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝆𐝉"
+              ]
+            },
+            {
+              "start": 31,
+              "end": 32,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝀"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝀"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝃",
+                "𐝄"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝃𐝄"
+              ]
+            }
+          ],
+          "total": {
+            "start": 39,
+            "end": 40,
+            "integer": 20,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄑"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": 1,
+            "𐝉": 1,
+            "𐝀": 1,
+            "𐝃": 1,
+            "𐝄": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝉",
+              1
+            ],
+            [
+              "𐝀",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝄",
+              1
+            ]
+          ],
+          "b": -7,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐙓",
+            "𐙜",
+            "𐄐𐄇",
+            "𐙢",
+            "𐄇𐝕",
+            "\n",
+            "𐘠",
+            "𐘀",
+            "𐘳",
+            "𐄁",
+            "𐘢",
+            "𐘞",
+            "𐄊",
+            "𐙓",
+            "\n",
+            "𐄇",
+            "𐙓",
+            "𐘬",
+            "𐄐",
+            "𐘹",
+            "𐘂",
+            "𐘆",
+            "𐘀",
+            "\n",
+            "𐝆𐝉",
+            "𐘾",
+            "𐘅",
+            "𐝫",
+            "𐘤",
+            "𐘬",
+            "\n",
+            "𐝀",
+            "𐘬",
+            "𐙁",
+            "𐘚",
+            "𐘅",
+            "𐝃𐝄",
+            "\n",
+            "𐙂𐘁",
+            "𐄑"
+          ]
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker_index": 8,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 6,
+              "end": 7,
+              "integer": 13,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄐𐄉𐝫"
+              ]
+            }
+          ],
+          "total": {
+            "start": 10,
+            "end": 11,
+            "integer": 156,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄔𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 143,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘗",
+            "𐄐𐄉𐝫",
+            "\n",
+            "𐙂𐘁",
+            "𐙛",
+            "𐄙𐄔𐄌"
+          ]
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker_index": 24,
+          "scope_start": 11,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 72,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄖𐄈"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 15,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄋"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 11,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄇"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 14,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 292,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄚𐄘𐄈"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 156,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙂",
+            "\n",
+            "𐄖𐄈",
+            "𐛫",
+            "𐄑𐄊",
+            "𐛖",
+            "𐄐𐄋",
+            "\n",
+            "𐙕",
+            "𐄐𐄇",
+            "𐛖",
+            "𐄐𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄚𐄘𐄈"
+          ]
+        },
+        {
+          "id": "HT130",
+          "base": "HT130",
+          "site": "Haghia Triada",
+          "marker_index": 14,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 2,
+              "end": 3,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            }
+          ],
+          "total": {
+            "start": 21,
+            "end": 22,
+            "integer": 8,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄎"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 5,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐘤",
+            "𐄉",
+            "\n",
+            "𐘞",
+            "𐘽",
+            "𐙗",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘽",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐝫",
+            "\n",
+            "—",
+            "\n",
+            "𐘤",
+            "𐙗",
+            "𐄎"
+          ]
+        },
+        {
+          "id": "PH(?)31a",
+          "base": "PH(?)31",
+          "site": "Phaistos",
+          "marker_index": 33,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐝫𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 35,
+            "end": 36,
+            "integer": 1,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄇"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -4,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘇",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘘",
+            "𐚾",
+            "𐄇",
+            "𐙁",
+            "𐘆",
+            "𐘑",
+            "𐄇",
+            "𐘐",
+            "𐝫",
+            "\n",
+            "𐄁",
+            "𐝫",
+            "𐘗",
+            "𐄇",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐙄",
+            "𐘤",
+            "𐘙",
+            "𐄇",
+            "𐘂",
+            "𐘳",
+            "𐘀",
+            "\n",
+            "𐝫𐄇",
+            "𐙂𐘁",
+            "𐚾",
+            "𐄇"
+          ]
+        },
+        {
+          "id": "ZA15b",
+          "base": "ZA15",
+          "site": "Zakros",
+          "marker_index": 8,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries"
+          ],
+          "entries": [
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            }
+          ],
+          "total": {
+            "start": 11,
+            "end": 12,
+            "integer": 78,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄖𐄎"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 75,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘾",
+            "𐘆",
+            "𐄁",
+            "𐙍",
+            "𐄉",
+            "\n",
+            "—",
+            "\n",
+            "𐙂𐘁",
+            "𐄁",
+            "𐙍",
+            "𐄖𐄎"
+          ]
+        }
+      ]
+    },
+    "M1": {
+      "fraction_system": {
+        "variables": [
+          "𐝆",
+          "𐝕"
+        ],
+        "rank": 2,
+        "equations": 2,
+        "consistent": true,
+        "unique_values": {
+          "𐝆": "1/2",
+          "𐝕": "3/2"
+        },
+        "unique_values_in_unit_interval": {
+          "𐝆": true,
+          "𐝕": false
+        },
+        "free_variables": [],
+        "rref": [
+          [
+            "1",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "1",
+            "3/2"
+          ]
+        ],
+        "contradiction_certificates": []
+      },
+      "fraction_equations": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker_index": 37,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋𐝕"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 4,
+              "fraction_occurrences": [
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊𐝃"
+              ]
+            }
+          ],
+          "total": {
+            "start": 38,
+            "end": 39,
+            "integer": 31,
+            "fraction_occurrences": [
+              "𐝆",
+              "𐝃"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇𐝆𐝃"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ],
+            [
+              "𐝃",
+              -1
+            ]
+          ],
+          "b": 2,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘞",
+            "𐘁",
+            "𐄁",
+            "𐘃",
+            "𐄁",
+            "𐙍",
+            "𐄁",
+            "\n",
+            "𐘂",
+            "𐘦",
+            "𐄁",
+            "𐄋𐝕",
+            "𐙚",
+            "𐘹",
+            "\n",
+            "𐄐",
+            "𐘆",
+            "𐘅",
+            "𐘉",
+            "𐄊",
+            "𐘿",
+            "𐘫",
+            "\n",
+            "𐄈",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄈𐝆",
+            "𐘳",
+            "\n",
+            "𐘚",
+            "𐙌",
+            "𐄈𐝆",
+            "𐘇",
+            "𐘘",
+            "\n",
+            "𐄊𐝃",
+            "𐙂𐘁",
+            "𐄒𐄇𐝆𐝃"
+          ]
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker_index": 24,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 45,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓𐄋𐝆"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 20,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐝆"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 29,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄏"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 95,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄋"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": 2
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ]
+          ],
+          "b": 1,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘳",
+            "𐘂",
+            "𐄁",
+            "𐚷",
+            "𐄁",
+            "𐘀",
+            "𐙂",
+            "\n",
+            "𐘈",
+            "𐘗",
+            "𐘠",
+            "𐄓𐄋𐝆",
+            "𐘚",
+            "\n",
+            "𐘬",
+            "𐘠",
+            "𐄑𐝆",
+            "𐘂",
+            "𐘀",
+            "\n",
+            "𐘲",
+            "𐘠",
+            "𐄑𐄏",
+            "\n",
+            "𐙂𐘁",
+            "𐄘𐄋"
+          ]
+        }
+      ],
+      "leave_tablet_out": [
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "marker_index": 24,
+          "status": "underdetermined"
+        },
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "marker_index": 37,
+          "status": "unseen_fraction_glyph"
+        }
+      ],
+      "integer_equations": 9,
+      "integer_closures": 5,
+      "full_audit": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker_index": 37,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋𐝕"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 2,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈𐝆"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 4,
+              "fraction_occurrences": [
+                "𐝃"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊𐝃"
+              ]
+            }
+          ],
+          "total": {
+            "start": 38,
+            "end": 39,
+            "integer": 31,
+            "fraction_occurrences": [
+              "𐝆",
+              "𐝃"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇𐝆𐝃"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ],
+            [
+              "𐝃",
+              -1
+            ]
+          ],
+          "b": 2,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘞",
+            "𐘁",
+            "𐄁",
+            "𐘃",
+            "𐄁",
+            "𐙍",
+            "𐄁",
+            "\n",
+            "𐘂",
+            "𐘦",
+            "𐄁",
+            "𐄋𐝕",
+            "𐙚",
+            "𐘹",
+            "\n",
+            "𐄐",
+            "𐘆",
+            "𐘅",
+            "𐘉",
+            "𐄊",
+            "𐘿",
+            "𐘫",
+            "\n",
+            "𐄈",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄈𐝆",
+            "𐘳",
+            "\n",
+            "𐘚",
+            "𐙌",
+            "𐄈𐝆",
+            "𐘇",
+            "𐘘",
+            "\n",
+            "𐄊𐝃",
+            "𐙂𐘁",
+            "𐄒𐄇𐝆𐝃"
+          ]
+        },
+        {
+          "id": "HT9b",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker_index": 40,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 21,
+              "end": 22,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 29,
+              "end": 30,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 33,
+              "end": 34,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 39,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 41,
+            "end": 42,
+            "integer": 24,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄑𐄊"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘰",
+            "𐄁",
+            "𐘮",
+            "𐘱",
+            "𐘢",
+            "𐝫",
+            "\n",
+            "—",
+            "\n",
+            "𐘾",
+            "𐙙",
+            "𐄁",
+            "𐘂",
+            "𐘦",
+            "𐄉",
+            "𐘇",
+            "𐘤",
+            "\n",
+            "𐄉",
+            "𐙚",
+            "𐘹",
+            "𐄎",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄈",
+            "\n",
+            "𐘿",
+            "𐘫",
+            "𐄈",
+            "𐘳",
+            "𐘚",
+            "𐙌",
+            "𐄈",
+            "\n",
+            "𐘆",
+            "𐘅",
+            "𐘉",
+            "𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄑𐄊"
+          ]
+        },
+        {
+          "id": "HT11a",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker_index": 17,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 18,
+            "end": 19,
+            "integer": 10,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄐"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 4,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘘",
+            "𐘴",
+            "𐝫",
+            "𐄁",
+            "𐝫",
+            "\n",
+            "𐄉",
+            "𐘾",
+            "𐘁",
+            "𐘅",
+            "𐄈",
+            "𐘇",
+            "\n",
+            "𐙮",
+            "𐘭",
+            "𐄇",
+            "𐙂𐘁",
+            "𐄐"
+          ]
+        },
+        {
+          "id": "HT11b",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker_index": 27,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 40,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 30,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 50,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 30,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒"
+              ]
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "integer": 30,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒"
+              ]
+            }
+          ],
+          "total": {
+            "start": 29,
+            "end": 30,
+            "integer": 180,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄗"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐘦",
+            "𐘯",
+            "𐘘",
+            "𐘽",
+            "\n",
+            "𐙅",
+            "𐘾",
+            "𐄓",
+            "𐘾",
+            "𐄒",
+            "\n",
+            "𐘾",
+            "𐄔",
+            "𐘘",
+            "𐙀",
+            "𐘅",
+            "\n",
+            "𐘾",
+            "𐄒",
+            "𐘞",
+            "𐘿",
+            "𐘭",
+            "𐄁",
+            "\n",
+            "𐘾",
+            "𐄒",
+            "𐙂𐘁",
+            "\n",
+            "𐄙𐄗"
+          ]
+        },
+        {
+          "id": "HT13",
+          "base": "HT13",
+          "site": "Haghia Triada",
+          "marker_index": 36,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄋𐝫𐝆𐝫"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 56,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔𐄌"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 27,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄍𐝆"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 18,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄎"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 19,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄏"
+              ]
+            },
+            {
+              "start": 34,
+              "end": 35,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            }
+          ],
+          "total": {
+            "start": 37,
+            "end": 38,
+            "integer": 130,
+            "fraction_occurrences": [
+              "𐝆"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄒𐝆"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ]
+          ],
+          "b": 0,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘾",
+            "𐘉",
+            "𐘦",
+            "𐘳",
+            "\n",
+            "𐙍",
+            "𐄁",
+            "𐘃",
+            "𐄁",
+            "𐘙",
+            "𐘍",
+            "𐄋𐝫𐝆𐝫",
+            "\n",
+            "𐘃",
+            "𐘹",
+            "𐄔𐄌",
+            "𐘃",
+            "𐘸",
+            "\n",
+            "𐄑𐄍𐝆",
+            "𐙂",
+            "𐙀",
+            "𐘝",
+            "𐄐𐄎",
+            "\n",
+            "𐘀",
+            "𐘤",
+            "𐙈",
+            "𐄐𐄏",
+            "𐘚",
+            "𐘬",
+            "\n",
+            "𐘗",
+            "𐘤",
+            "𐄋",
+            "\n",
+            "𐙂𐘁",
+            "𐄙𐄒𐝆"
+          ]
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker_index": 4,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [],
+          "total": {
+            "start": 5,
+            "end": 6,
+            "integer": 16,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄐𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 16,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐙂𐘁",
+            "𐄐𐄌"
+          ]
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker_index": 18,
+          "scope_start": 6,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 28,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄎"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 19,
+            "end": 20,
+            "integer": 52,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄔𐄈"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘣",
+            "𐘃",
+            "𐘁",
+            "𐄁",
+            "𐘚",
+            "\n",
+            "𐘠",
+            "𐙇",
+            "𐄑𐄎",
+            "𐙇",
+            "𐄑𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄔𐄈"
+          ]
+        },
+        {
+          "id": "HT27a",
+          "base": "HT27",
+          "site": "Haghia Triada",
+          "marker_index": 41,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 90,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄘"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 50,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐝫𐄔"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 51,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔𐄇"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄑𐝫"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 43,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄓𐄉𐝫"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 21,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄇"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            },
+            {
+              "start": 39,
+              "end": 40,
+              "integer": 42,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓𐄈"
+              ]
+            }
+          ],
+          "total": {
+            "start": 42,
+            "end": 43,
+            "integer": 335,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄛𐄒𐄋"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 13,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘠",
+            "𐘝",
+            "𐘳",
+            "𐄁",
+            "𐙛",
+            "𐄁",
+            "𐙇",
+            "𐄘",
+            "\n",
+            "𐝫𐄔",
+            "𐙅",
+            "𐄔𐄇",
+            "𐘙",
+            "𐄑𐝫",
+            "\n",
+            "𐘚",
+            "𐘻",
+            "𐘞",
+            "𐘴",
+            "𐄓𐄉𐝫",
+            "\n",
+            "𐘿",
+            "𐄑𐄇",
+            "𐘸",
+            "𐘀",
+            "𐝫",
+            "𐘸",
+            "\n",
+            "𐙠",
+            "𐄁",
+            "𐙂",
+            "𐙙",
+            "𐝫",
+            "𐘞",
+            "𐘴",
+            "𐘆",
+            "𐄋",
+            "\n",
+            "𐙇",
+            "𐄓𐄈",
+            "\n",
+            "𐙂𐘁",
+            "𐄛𐄒𐄋"
+          ]
+        },
+        {
+          "id": "HT39",
+          "base": "HT39",
+          "site": "Haghia Triada",
+          "marker_index": 23,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄐𐝫"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 100,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 72,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘳",
+            "𐘚",
+            "𐙌",
+            "𐄐𐝫",
+            "\n",
+            "𐝫",
+            "𐙂",
+            "𐘙",
+            "𐘶",
+            "𐄎",
+            "𐙂",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘞",
+            "𐙁",
+            "𐘠",
+            "𐄐",
+            "𐙂",
+            "𐘙",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐜯",
+            "𐄙"
+          ]
+        },
+        {
+          "id": "HT40",
+          "marker_index": 16,
+          "eligible": false,
+          "reasons": [
+            "no_total_quantity"
+          ]
+        },
+        {
+          "id": "HT46a",
+          "base": "HT46",
+          "site": "Haghia Triada",
+          "marker_index": 8,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄇𐝫"
+              ]
+            }
+          ],
+          "total": {
+            "start": 9,
+            "end": 10,
+            "integer": 43,
+            "fraction_occurrences": [
+              "𐝆"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄓𐄉𐝆"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": -1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              -1
+            ]
+          ],
+          "b": 42,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘕",
+            "𐘘",
+            "𐄇𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄓𐄉𐝆"
+          ]
+        },
+        {
+          "id": "HT67",
+          "base": "HT67",
+          "site": "Haghia Triada",
+          "marker_index": 5,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [],
+          "total": {
+            "start": 6,
+            "end": 7,
+            "integer": 420,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄜𐄑𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 420,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄜𐄑𐝫"
+          ]
+        },
+        {
+          "id": "HT74",
+          "base": "HT74",
+          "site": "Haghia Triada",
+          "marker_index": 5,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [],
+          "total": {
+            "start": 6,
+            "end": 7,
+            "integer": 20,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄑𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 20,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄑𐝫"
+          ]
+        },
+        {
+          "id": "HT85a",
+          "base": "HT85",
+          "site": "Haghia Triada",
+          "marker_index": 37,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 12,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄈"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 12,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄈"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 6,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄌"
+              ]
+            },
+            {
+              "start": 24,
+              "end": 25,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 35,
+              "end": 36,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 38,
+            "end": 39,
+            "integer": 66,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐝫𐄕𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘬",
+            "𐄁",
+            "𐜠",
+            "𐄁",
+            "𐙇",
+            "𐄁",
+            "\n",
+            "𐘀",
+            "𐘭",
+            "𐘀",
+            "𐄐𐄈",
+            "𐘰",
+            "𐘝",
+            "𐄐𐄈",
+            "\n",
+            "𐘉",
+            "𐙱",
+            "𐘍",
+            "𐄌",
+            "𐘀",
+            "𐘤",
+            "\n",
+            "𐙈",
+            "𐄑𐄊",
+            "𐙂",
+            "𐙀",
+            "𐘝",
+            "𐄋",
+            "\n",
+            "𐘃",
+            "𐘥",
+            "𐄉",
+            "𐘀",
+            "𐘙",
+            "𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐝫𐄕𐄌"
+          ]
+        },
+        {
+          "id": "HT88",
+          "base": "HT88",
+          "site": "Haghia Triada",
+          "marker_index": 42,
+          "scope_start": 16,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 37,
+              "end": 38,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 41,
+              "end": 42,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 43,
+            "end": 44,
+            "integer": 6,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐄁",
+            "𐙂",
+            "𐘰",
+            "𐘰",
+            "𐄇",
+            "𐘾",
+            "𐘶",
+            "𐄇",
+            "\n",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘂",
+            "𐘱",
+            "𐘙",
+            "𐄇",
+            "𐘞",
+            "𐙁",
+            "\n",
+            "𐘁",
+            "𐄇",
+            "𐘀",
+            "𐘳",
+            "𐘙",
+            "𐄇",
+            "𐙂𐘁",
+            "𐄌"
+          ]
+        },
+        {
+          "id": "HT89",
+          "base": "HT89",
+          "site": "Haghia Triada",
+          "marker_index": 22,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 23,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄉"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 22,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄈"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 13,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄉"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            }
+          ],
+          "total": {
+            "start": 23,
+            "end": 24,
+            "integer": 87,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄗𐄍"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘇",
+            "𐘞",
+            "𐘽",
+            "𐄁",
+            "𐙛",
+            "𐄁",
+            "𐙙",
+            "𐄑𐄉",
+            "\n",
+            "𐛕",
+            "𐄑𐄈",
+            "𐙁",
+            "𐘚",
+            "𐘻",
+            "𐄑𐄊",
+            "\n",
+            "𐛩",
+            "𐄐𐄉",
+            "𐘳",
+            "𐘴",
+            "𐄋",
+            "\n",
+            "𐙂𐘁",
+            "𐄗𐄍"
+          ]
+        },
+        {
+          "id": "HT94a",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker_index": 14,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 62,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄕𐄈"
+              ]
+            },
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 18,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄎"
+              ]
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 15,
+            "end": 16,
+            "integer": 110,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄐"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -1,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘾",
+            "𐘂",
+            "𐙇",
+            "𐄕𐄈",
+            "𐙅",
+            "𐄑",
+            "\n",
+            "𐛃",
+            "𐄍",
+            "𐛪",
+            "𐄐𐄎",
+            "𐘳",
+            "𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄙𐄐"
+          ]
+        },
+        {
+          "id": "HT94b",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker_index": 21,
+          "scope_start": 1,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 22,
+            "end": 23,
+            "integer": 5,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄋"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐄁",
+            "𐘹",
+            "𐙁",
+            "𐄇",
+            "𐘂",
+            "𐘳",
+            "𐘗",
+            "𐄇",
+            "\n",
+            "𐘦",
+            "𐘆",
+            "𐄇",
+            "𐘥",
+            "𐘸",
+            "𐘘",
+            "𐄇",
+            "𐘞",
+            "𐘘",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄋"
+          ]
+        },
+        {
+          "id": "HT100",
+          "base": "HT100",
+          "site": "Haghia Triada",
+          "marker_index": 15,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 2,
+              "end": 3,
+              "integer": 58,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄔𐄎"
+              ]
+            },
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 12,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄈"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 16,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄌"
+              ]
+            }
+          ],
+          "total": {
+            "start": 16,
+            "end": 17,
+            "integer": 97,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄍"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 4,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐛧",
+            "𐄔𐄎",
+            "𐜝",
+            "\n",
+            "𐝫",
+            "𐛃",
+            "𐄐𐄈",
+            "𐘸",
+            "𐄈",
+            "𐙙",
+            "𐄋",
+            "𐛩",
+            "\n",
+            "𐄐𐄌",
+            "𐙂𐘁",
+            "𐄘𐄍"
+          ]
+        },
+        {
+          "id": "HT102",
+          "base": "HT102",
+          "site": "Haghia Triada",
+          "marker_index": 30,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 5,
+              "end": 6,
+              "integer": 900,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄡"
+              ]
+            },
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 76,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄖𐄌"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 33,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄒𐄉𐝫"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 33,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒𐄉"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 5,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄋"
+              ]
+            }
+          ],
+          "total": {
+            "start": 31,
+            "end": 32,
+            "integer": 1060,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄢𐄕"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -10,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘾",
+            "𐘂",
+            "𐘞",
+            "𐘽",
+            "𐙉",
+            "𐄡",
+            "\n",
+            "𐄖𐄌",
+            "𐘰",
+            "𐘝",
+            "𐛭",
+            "𐄒𐄉𐝫",
+            "\n",
+            "𐙇",
+            "𐛭",
+            "𐄒𐄉",
+            "𐘆",
+            "𐘭",
+            "𐘅",
+            "𐄐",
+            "𐙁",
+            "\n",
+            "𐙀",
+            "𐄉",
+            "𐘣",
+            "𐄐",
+            "𐘚",
+            "𐘾",
+            "𐄋",
+            "\n",
+            "𐙂𐘁",
+            "𐄢𐄕"
+          ]
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker_index": 24,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 45,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄓𐄋𐝆"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 20,
+              "fraction_occurrences": [
+                "𐝆"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐝆"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 29,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄏"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 95,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄋"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝆": 2
+          },
+          "fraction_occurrences": [
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ]
+          ],
+          "b": 1,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐘳",
+            "𐘂",
+            "𐄁",
+            "𐚷",
+            "𐄁",
+            "𐘀",
+            "𐙂",
+            "\n",
+            "𐘈",
+            "𐘗",
+            "𐘠",
+            "𐄓𐄋𐝆",
+            "𐘚",
+            "\n",
+            "𐘬",
+            "𐘠",
+            "𐄑𐝆",
+            "𐘂",
+            "𐘀",
+            "\n",
+            "𐘲",
+            "𐘠",
+            "𐄑𐄏",
+            "\n",
+            "𐙂𐘁",
+            "𐄘𐄋"
+          ]
+        },
+        {
+          "id": "HT109",
+          "base": "HT109",
+          "site": "Haghia Triada",
+          "marker_index": 11,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄊𐝫"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 12,
+            "end": 13,
+            "integer": 129,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄑𐄏"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 121,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘙",
+            "𐄊𐝫",
+            "\n",
+            "𐝫",
+            "𐘳",
+            "𐄊",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐄙𐄑𐄏"
+          ]
+        },
+        {
+          "id": "HT110a",
+          "base": "HT110",
+          "site": "Haghia Triada",
+          "marker_index": 12,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 20,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑"
+              ]
+            },
+            {
+              "start": 10,
+              "end": 11,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 13,
+            "end": 14,
+            "integer": 100,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄙𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 79,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘤",
+            "𐘬",
+            "𐘟",
+            "𐙂",
+            "𐘻",
+            "\n",
+            "𐜚",
+            "𐄑",
+            "𐙂",
+            "𐘂",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄙𐝫"
+          ]
+        },
+        {
+          "id": "HT116b",
+          "base": "HT116",
+          "site": "Haghia Triada",
+          "marker_index": 0,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity"
+          ],
+          "entries": [],
+          "total": {
+            "start": 2,
+            "end": 3,
+            "integer": 100,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐄙𐝫"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 100,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙂𐘁",
+            "𐙉",
+            "𐄙𐝫"
+          ]
+        },
+        {
+          "id": "HT117a",
+          "base": "HT117",
+          "site": "Haghia Triada",
+          "marker_index": 56,
+          "scope_start": 6,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 35,
+              "end": 36,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 39,
+              "end": 40,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 46,
+              "end": 47,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 50,
+              "end": 51,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 54,
+              "end": 55,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 57,
+            "end": 58,
+            "integer": 10,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄐"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 0,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐄁",
+            "𐘉",
+            "𐘻",
+            "\n",
+            "𐘅",
+            "𐘤",
+            "𐄁",
+            "𐘉",
+            "𐘲",
+            "𐄇",
+            "𐘻",
+            "𐘹",
+            "𐄇",
+            "𐙂",
+            "\n",
+            "𐘴",
+            "𐘕",
+            "𐄇",
+            "𐙁",
+            "𐘘",
+            "𐄇",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘹",
+            "\n",
+            "𐘶",
+            "𐙁",
+            "𐄇",
+            "𐘉",
+            "𐘆",
+            "𐘻",
+            "𐄇",
+            "𐘻",
+            "𐘘",
+            "𐘳",
+            "\n",
+            "𐘴",
+            "𐘙",
+            "𐄇",
+            "𐘃",
+            "𐘱",
+            "𐘙",
+            "𐄇",
+            "𐘅",
+            "𐘀",
+            "𐘙",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄐"
+          ]
+        },
+        {
+          "id": "HT118",
+          "base": "HT118",
+          "site": "Haghia Triada",
+          "marker_index": 29,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 15,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄋"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "integer": 6,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄌"
+              ]
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 21,
+              "end": 22,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            }
+          ],
+          "total": {
+            "start": 30,
+            "end": 31,
+            "integer": 30,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -20,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙄",
+            "𐄁",
+            "𐛀",
+            "𐄁",
+            "𐙁",
+            "𐘆",
+            "\n",
+            "𐄐𐄋",
+            "𐘸",
+            "𐄐",
+            "𐘌",
+            "𐘌",
+            "\n",
+            "𐘘",
+            "𐄌",
+            "𐘸",
+            "𐄊",
+            "𐘇",
+            "𐘭",
+            "𐘲",
+            "\n",
+            "𐄊",
+            "𐘸",
+            "𐄇",
+            "𐘭",
+            "𐘘",
+            "𐙁",
+            "𐄐",
+            "\n",
+            "𐙂𐘁",
+            "𐄒"
+          ]
+        },
+        {
+          "id": "HT119",
+          "base": "HT119",
+          "site": "Haghia Triada",
+          "marker_index": 31,
+          "scope_start": 0,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 1,
+              "end": 2,
+              "integer": 34,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄒𐄊"
+              ]
+            },
+            {
+              "start": 3,
+              "end": 4,
+              "integer": 68,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄕𐄎"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "integer": 13,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄉"
+              ]
+            },
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄍"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 8,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄎"
+              ]
+            }
+          ],
+          "total": {
+            "start": 32,
+            "end": 33,
+            "integer": 160,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄕"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 1,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙳",
+            "𐄒𐄊",
+            "𐙇",
+            "𐄕𐄎",
+            "\n",
+            "𐘭",
+            "𐘻",
+            "𐘤",
+            "𐄐𐄉",
+            "𐘺",
+            "𐘱",
+            "𐄐",
+            "\n",
+            "𐙂",
+            "𐘰",
+            "𐘅",
+            "𐘹",
+            "𐄍",
+            "𐘠",
+            "𐄍",
+            "\n",
+            "𐘱",
+            "𐚅",
+            "𐄐",
+            "𐙚",
+            "𐘹",
+            "𐄈",
+            "𐙳",
+            "𐘶",
+            "\n",
+            "𐄎",
+            "𐙂𐘁",
+            "𐄙𐄕"
+          ]
+        },
+        {
+          "id": "HT122a",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker_index": 71,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 7,
+              "end": 8,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐝫𐄈"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 24,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 29,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            },
+            {
+              "start": 33,
+              "end": 34,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 39,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 42,
+              "end": 43,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 45,
+              "end": 46,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 50,
+              "end": 51,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 54,
+              "end": 55,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 57,
+              "end": 58,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 61,
+              "end": 62,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 65,
+              "end": 66,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 69,
+              "end": 70,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 72,
+            "end": 73,
+            "integer": 31,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 9,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐘴",
+            "𐘭",
+            "𐄁",
+            "𐘉",
+            "𐘦",
+            "𐘍",
+            "𐄈",
+            "\n",
+            "𐝫𐄈",
+            "𐘀",
+            "𐘤",
+            "𐙈",
+            "𐄈",
+            "𐘂",
+            "\n",
+            "𐝫",
+            "𐄁",
+            "𐝫",
+            "𐘆",
+            "𐄇",
+            "𐘃",
+            "𐘸",
+            "𐄈",
+            "\n",
+            "𐘌",
+            "𐙠",
+            "𐘚",
+            "𐄉",
+            "𐘱",
+            "𐘻",
+            "𐘀",
+            "𐘙",
+            "𐄇",
+            "\n",
+            "𐘤",
+            "𐘀",
+            "𐘙",
+            "𐄇",
+            "𐙰",
+            "𐘆",
+            "𐘴",
+            "𐄇",
+            "𐘂",
+            "𐘦",
+            "𐄇",
+            "\n",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘂",
+            "𐘳",
+            "𐘗",
+            "𐄇",
+            "𐙚",
+            "𐘹",
+            "𐄇",
+            "\n",
+            "𐝫",
+            "𐘬",
+            "𐄇",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐄇",
+            "𐘀",
+            "𐘭",
+            "𐘀",
+            "𐄇",
+            "\n",
+            "𐙂𐘁",
+            "𐄒𐄇"
+          ]
+        },
+        {
+          "id": "HT122b",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker_index": 32,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 11,
+              "end": 12,
+              "integer": 7,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄍𐝫"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 26,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            },
+            {
+              "start": 30,
+              "end": 31,
+              "integer": 2,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄈"
+              ]
+            }
+          ],
+          "total": {
+            "start": 33,
+            "end": 34,
+            "integer": 65,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄕𐄋"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 50,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘧",
+            "𐘆",
+            "𐄁",
+            "𐚆",
+            "𐄁",
+            "𐙇",
+            "𐝫",
+            "\n",
+            "𐙚",
+            "𐘸",
+            "𐘷",
+            "𐄍𐝫",
+            "\n",
+            "𐝫",
+            "𐘇",
+            "𐘴",
+            "𐘶",
+            "𐘉",
+            "𐘦",
+            "𐘍",
+            "𐄈",
+            "𐘌",
+            "𐘌",
+            "\n",
+            "𐘘",
+            "𐄈",
+            "𐘆",
+            "𐄈",
+            "𐘀",
+            "𐘙",
+            "𐄈",
+            "\n",
+            "𐙂𐘁",
+            "𐄕𐄋"
+          ]
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker_index": 41,
+          "scope_start": 40,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries"
+          ],
+          "entries": [
+            {
+              "start": 40,
+              "end": 41,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝕"
+              ]
+            }
+          ],
+          "total": {
+            "start": 44,
+            "end": 45,
+            "integer": 93,
+            "fraction_occurrences": [
+              "𐝆"
+            ],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄘𐄉𐝆"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": -1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              -1
+            ]
+          ],
+          "b": 93,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐝕",
+            "𐙂𐘁",
+            "𐙋",
+            "\n",
+            "𐄘𐄉𐝆"
+          ]
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker_index": 47,
+          "scope_start": 45,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity"
+          ],
+          "entries": [],
+          "total": {
+            "start": 48,
+            "end": 49,
+            "integer": 20,
+            "fraction_occurrences": [],
+            "uncertain": true,
+            "raw_tokens": [
+              "𐝫𐄑"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 20,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙜",
+            "𐄁",
+            "𐙂𐘁",
+            "𐝫𐄑"
+          ]
+        },
+        {
+          "id": "HT123+124b",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker_index": 38,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 2,
+              "end": 3,
+              "integer": 11,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄇"
+              ]
+            },
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 1,
+              "fraction_occurrences": [
+                "𐝕"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇𐝕"
+              ]
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "integer": 4,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄊"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "integer": 10,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐"
+              ]
+            },
+            {
+              "start": 24,
+              "end": 25,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝆",
+                "𐝉"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝆𐝉"
+              ]
+            },
+            {
+              "start": 31,
+              "end": 32,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝀"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝀"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 37,
+              "integer": 0,
+              "fraction_occurrences": [
+                "𐝃",
+                "𐝄"
+              ],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐝃𐝄"
+              ]
+            }
+          ],
+          "total": {
+            "start": 39,
+            "end": 40,
+            "integer": 20,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄑"
+            ]
+          },
+          "fraction_coefficients": {
+            "𐝕": 1,
+            "𐝆": 1,
+            "𐝉": 1,
+            "𐝀": 1,
+            "𐝃": 1,
+            "𐝄": 1
+          },
+          "fraction_occurrences": [
+            [
+              "𐝕",
+              1
+            ],
+            [
+              "𐝆",
+              1
+            ],
+            [
+              "𐝉",
+              1
+            ],
+            [
+              "𐝀",
+              1
+            ],
+            [
+              "𐝃",
+              1
+            ],
+            [
+              "𐝄",
+              1
+            ]
+          ],
+          "b": -7,
+          "has_fraction": true,
+          "raw_scope": [
+            "𐙓",
+            "𐙜",
+            "𐄐𐄇",
+            "𐙢",
+            "𐄇𐝕",
+            "\n",
+            "𐘠",
+            "𐘀",
+            "𐘳",
+            "𐄁",
+            "𐘢",
+            "𐘞",
+            "𐄊",
+            "𐙓",
+            "\n",
+            "𐄇",
+            "𐙓",
+            "𐘬",
+            "𐄐",
+            "𐘹",
+            "𐘂",
+            "𐘆",
+            "𐘀",
+            "\n",
+            "𐝆𐝉",
+            "𐘾",
+            "𐘅",
+            "𐝫",
+            "𐘤",
+            "𐘬",
+            "\n",
+            "𐝀",
+            "𐘬",
+            "𐙁",
+            "𐘚",
+            "𐘅",
+            "𐝃𐝄",
+            "\n",
+            "𐙂𐘁",
+            "𐄑"
+          ]
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker_index": 8,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 6,
+              "end": 7,
+              "integer": 13,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐄐𐄉𐝫"
+              ]
+            }
+          ],
+          "total": {
+            "start": 10,
+            "end": 11,
+            "integer": 156,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄙𐄔𐄌"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 143,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘗",
+            "𐄐𐄉𐝫",
+            "\n",
+            "𐙂𐘁",
+            "𐙛",
+            "𐄙𐄔𐄌"
+          ]
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker_index": 24,
+          "scope_start": 11,
+          "eligible": true,
+          "reasons": [],
+          "entries": [
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 72,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄖𐄈"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 16,
+              "integer": 24,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄑𐄊"
+              ]
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "integer": 15,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄋"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 11,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄇"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "integer": 14,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄐𐄊"
+              ]
+            }
+          ],
+          "total": {
+            "start": 25,
+            "end": 26,
+            "integer": 292,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄚𐄘𐄈"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 156,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐙂",
+            "\n",
+            "𐄖𐄈",
+            "𐛫",
+            "𐄑𐄊",
+            "𐛖",
+            "𐄐𐄋",
+            "\n",
+            "𐙕",
+            "𐄐𐄇",
+            "𐛖",
+            "𐄐𐄊",
+            "\n",
+            "𐙂𐘁",
+            "𐄚𐄘𐄈"
+          ]
+        },
+        {
+          "id": "HT130",
+          "base": "HT130",
+          "site": "Haghia Triada",
+          "marker_index": 14,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 2,
+              "end": 3,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            }
+          ],
+          "total": {
+            "start": 21,
+            "end": 22,
+            "integer": 8,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄎"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 5,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "𐘤",
+            "𐄉",
+            "\n",
+            "𐘞",
+            "𐘽",
+            "𐙗",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘽",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐙂𐘁",
+            "𐝫",
+            "\n",
+            "—",
+            "\n",
+            "𐘤",
+            "𐙗",
+            "𐄎"
+          ]
+        },
+        {
+          "id": "PH(?)31a",
+          "base": "PH(?)31",
+          "site": "Phaistos",
+          "marker_index": 33,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "uncertain_quantity",
+            "unresolved_standalone_damage"
+          ],
+          "entries": [
+            {
+              "start": 9,
+              "end": 10,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 14,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄇"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 33,
+              "integer": 1,
+              "fraction_occurrences": [],
+              "uncertain": true,
+              "raw_tokens": [
+                "𐝫𐄇"
+              ]
+            }
+          ],
+          "total": {
+            "start": 35,
+            "end": 36,
+            "integer": 1,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄇"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": -4,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘇",
+            "𐝫",
+            "\n",
+            "𐝫",
+            "𐘘",
+            "𐚾",
+            "𐄇",
+            "𐙁",
+            "𐘆",
+            "𐘑",
+            "𐄇",
+            "𐘐",
+            "𐝫",
+            "\n",
+            "𐄁",
+            "𐝫",
+            "𐘗",
+            "𐄇",
+            "𐙂",
+            "𐘰",
+            "𐘯",
+            "𐙄",
+            "𐘤",
+            "𐘙",
+            "𐄇",
+            "𐘂",
+            "𐘳",
+            "𐘀",
+            "\n",
+            "𐝫𐄇",
+            "𐙂𐘁",
+            "𐚾",
+            "𐄇"
+          ]
+        },
+        {
+          "id": "ZA15b",
+          "base": "ZA15",
+          "site": "Zakros",
+          "marker_index": 8,
+          "scope_start": 0,
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_entries"
+          ],
+          "entries": [
+            {
+              "start": 4,
+              "end": 5,
+              "integer": 3,
+              "fraction_occurrences": [],
+              "uncertain": false,
+              "raw_tokens": [
+                "𐄉"
+              ]
+            }
+          ],
+          "total": {
+            "start": 11,
+            "end": 12,
+            "integer": 78,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄖𐄎"
+            ]
+          },
+          "fraction_coefficients": {},
+          "fraction_occurrences": [],
+          "b": 75,
+          "has_fraction": false,
+          "raw_scope": [
+            "𐘾",
+            "𐘆",
+            "𐄁",
+            "𐙍",
+            "𐄉",
+            "\n",
+            "—",
+            "\n",
+            "𐙂𐘁",
+            "𐄁",
+            "𐙍",
+            "𐄖𐄎"
+          ]
+        }
+      ]
+    }
+  }
+}

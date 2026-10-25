@@ -1,0 +1,17 @@
+# Linear A accounting experiment: frozen protocol
+
+Frozen 2026-10-24, before calculating outcomes. This is a preregistered-in-session replication of a known scholarly hypothesis, not a blind decipherment.
+
+Development records inspected: HT13, HT9a, HT9b (all withheld from inference). Source: mwenge/lineara.xyz commit 9c81beba669a4ffec3f5b29d4e7748d02c060eff. Use `words` and `transliteratedWords`, never `translatedWords`.
+
+H1: In intact administrative tablet accounts, the unique terminal sign-group conventionally transliterated KU-RO marks an arithmetic total of the preceding recorded quantities. This is a claim about function, not sound or exact lexical translation. Strict test success requires exact additive closure outside development material and a higher closure rate than quantity-position permutation. Universal H1 fails with any eligible counterexample; narrower enriched-function H1 may survive.
+
+Quantity parser: adjacent pure ASCII integer tokens and conventional Unicode superscript fraction tokens constitute one additive group, separated by any nonquantity nonnewline token. Transcription array `\\n` tokens separate entries except adjacent numeral pieces must remain in same group only within an entry. Quantity must follow a sign label or a preceding quantity within entry. A slash fraction is parsed as its explicit conventional mathematical value; this is a sensitivity assumption, not a fresh reading of fraction signs. Integer-only strict analysis excludes any fraction tokens in record.
+
+Eligibility: administrative support exactly Tablet; one unambiguous KU-RO token; exactly one complete quantity group immediately following it (allow punctuation/newline); no quantities after that group; >=2 quantity groups before; no `𐝫`, replacement character, square brackets, question mark in raw transcription/words or transliteration; no other KU-RO or KI-RO before (nested account ambiguity). Strict intact integer analysis primary. Report all excluded KU-RO records and reason. Sensitivities: (a) permit damage, (b) permit conventional fractions, (c) combine a+b. Never repair an outcome after seeing it.
+
+Comparison labels fixed: KI-RO plus all other labels qualifying by identical structure. Exploratory comparator list is exhaustively reported and familywise permutation uses maximum closure count across labels, not cherry-picked p-values. A matched null randomly distinguishes one quantity in each actual account as the total; remaining quantities are summed. This preserves the entire within-account quantity multiset and number of quantities, a stronger null than unrelated random numerals. Group evaluation records by base tablet (faces same group) and duplicate ordered numeric templates; report cluster-level outcomes and exact/Monte Carlo null (10,000 replicates seed 20261024). Analysis is limited to retained site/genre; no cross-site generality claimed if corpus permits only HT.
+
+Positive control: 100 synthetic accounts containing 2–8 randomly generated positive integer entries plus their sum, with fixed terminal marker. Negative control: distinguish a uniformly random quantity as total. Neither uses language models or known Linear B readings. No claim about Linear B follows.
+
+Planned output: full audit table, exclusions, summed quantities/residuals, cluster summary, control results, raw source hash and parser. No language-family, morphology or phonetic inference will be attempted from arithmetic.

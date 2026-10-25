@@ -1,0 +1,178 @@
+[
+  {
+    "file": "HT61-photo.png",
+    "sha256": "2571e79253517be698ce42d4d73775e9603c3be035dda439d5bc3829f08d2469",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 150,
+    "printed_page": 114,
+    "source_raster_size": [
+      1315,
+      1726
+    ],
+    "crop_box_left_top_right_bottom": [
+      200,
+      1030,
+      615,
+      1510
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "HT61-tracing.png",
+    "sha256": "cc1fad484f9fa8638fd198132d2e5c528badfa84c45e1f85f4f90dca6c771489",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 150,
+    "printed_page": 114,
+    "source_raster_size": [
+      1315,
+      1726
+    ],
+    "crop_box_left_top_right_bottom": [
+      810,
+      1070,
+      1210,
+      1500
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "HT62-tracing.png",
+    "sha256": "7e0139d453a4d714ebb6a5523801ea00607fbe9d19b6d388bd4f83bcc5c64de5",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 152,
+    "printed_page": 116,
+    "source_raster_size": [
+      1315,
+      1726
+    ],
+    "crop_box_left_top_right_bottom": [
+      625,
+      725,
+      1030,
+      1040
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "HT135b-tracing.png",
+    "sha256": "fee826effb87e209ea32e539430608a9abbf682c93f47c921875f3122e5b3d67",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 266,
+    "printed_page": 230,
+    "source_raster_size": [
+      769,
+      1010
+    ],
+    "crop_box_left_top_right_bottom": [
+      440,
+      542,
+      668,
+      785
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "HT135b-photo.png",
+    "sha256": "574e87b14dd6ac736e55839712dce4730a9ccbb3572fe6a22d9de8e79e28bcac",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 266,
+    "printed_page": 230,
+    "source_raster_size": [
+      769,
+      1010
+    ],
+    "crop_box_left_top_right_bottom": [
+      439,
+      126,
+      686,
+      418
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "HT136a-tracing.png",
+    "sha256": "ae98a9810b1c3bbf664acbe9b960832389aa405c699e26ade691cb40bdb0607c",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 268,
+    "printed_page": 232,
+    "source_raster_size": [
+      1315,
+      1726
+    ],
+    "crop_box_left_top_right_bottom": [
+      365,
+      973,
+      558,
+      1337
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "HT136a-photo.png",
+    "sha256": "c74ef7ecdfd0a8690579647da4c56e2b407ebbd202d48d9debe09fbdc3b22b09",
+    "source": "GORILA",
+    "pdf_url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+    "pdf_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "pdf_page_one_based": 268,
+    "printed_page": 232,
+    "source_raster_size": [
+      1315,
+      1726
+    ],
+    "crop_box_left_top_right_bottom": [
+      276,
+      193,
+      575,
+      747
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  },
+  {
+    "file": "rr-expanded.png",
+    "sha256": "a6ff00356ac0b1a9cdc9283e4100fcd2e805652fa8ca015e8bcff10887bf07dd",
+    "source": "Horley2007",
+    "pdf_url": "https://evols.library.manoa.hawaii.edu/server/api/core/bitstreams/d68c64ef-12c2-4d79-ae8a-afb56a43c762/content",
+    "pdf_sha256": "6ba7855ddca2a5bd4d796f26cc9d665f2e720f40a4afc066f57b7312851dc309",
+    "pdf_page_one_based": 3,
+    "printed_page": 27,
+    "source_raster_size": [
+      1859,
+      2400
+    ],
+    "crop_box_left_top_right_bottom": [
+      95,
+      1310,
+      1100,
+      1590
+    ],
+    "transformation": "faithful rectangular crop, no glyph edits; PDF boxes are separate overlays",
+    "rights": "Source copyright retained; small attributed excerpts for research, not an open relicensing",
+    "lead_inspected": true
+  }
+]

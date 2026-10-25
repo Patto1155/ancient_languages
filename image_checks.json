@@ -1,0 +1,86 @@
+{
+  "status": "Lead visually inspected listed files using image viewer. Targeted evidence check only, not a new edition.",
+  "files": [
+    {
+      "tablet": "HT13",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT13-Facsimile.jpg",
+      "sha256": "a795464cae281a7432eafda4ff2ecd4612486c948123f8c163030e55b9208c1a",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT13",
+      "kind": "Inscription",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT13-Inscription.jpg",
+      "sha256": "25f3360e9555c8c97aa827414aff4abf1e081329e5ae52dc2523d99d98e0508a",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT88",
+      "kind": "Inscription",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT88-Inscription.jpg",
+      "sha256": "4da128edf7869b0a74780e82586642c9d65f00f1cd9af27fee274ead4c293d88",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT119",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT119-Facsimile.jpg",
+      "sha256": "82a107742e6e1f5e75772161dab3a4a1b02032df665ae45515c6c062bc6dbef2",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT119",
+      "kind": "Inscription",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT119-Inscription.jpg",
+      "sha256": "1e183c6a712a210bb1f448f631678fa85944ee5e042a67de3addbf3cf6d6db30",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT102",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT102-Facsimile.jpg",
+      "sha256": "2a884c68563f954562ea7b92e37e2432b454d39af5dfb95723300c1c4676f1df",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT11b",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT11b-Facsimile.jpg",
+      "sha256": "7dfe87c83189f651b5d9617d25c562d3c95a5bdd9fe908a838a9b60479b41cfe",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT104",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT104-Facsimile.jpg",
+      "sha256": "8a93c2238d97b4a5a22e303f8e3ba1751f1146ceb4e863fee7517b818de8e52d",
+      "rights": "Source attributes images to Ecole francaise d Athenes; not redistributed in archive."
+    },
+    {
+      "tablet": "HT9a",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT9a-Facsimile.jpg",
+      "sha256": "d8099481f81549e680ed1d926f0a23a473a2755a6f8441c9aa422e0121600866",
+      "rights": "EFA source; not redistributed."
+    },
+    {
+      "tablet": "HT123+124b",
+      "kind": "Facsimile",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT123+124b-Facsimile.jpg",
+      "sha256": "fa77eb99a2173e4c73268738ae8ebfbb985a0f79e8db5b5687896534a0d254a9",
+      "rights": "EFA source; not redistributed."
+    }
+  ],
+  "observations": {
+    "HT13": "Damaged first numerical area; terminal aggregate and fractional signs visible. Scholarly transcription preserves damage.",
+    "HT88": "Terminal six follows a six-unit list separated from prior account material. Specific labels remain conventional.",
+    "HT119": "Facsimile and photograph support terminal 160; printed crack/damage does not explain the mismatch159 vs160. No emendation proposed.",
+    "HT102": "Heavily damaged surface apparent; cannot treat all digit groups as complete.",
+    "HT11b": "Heading is damaged; exact arithmetic under received transcription.",
+    "HT104": "Two received half-signs and final95; header/edge damage remains.",
+    "HT9a": "Terminal numeral/fraction cluster inspected; no justified emendation adopted.",
+    "HT123+124b": "Mixed sign groups and central damage visible. Quantity-token clarity is insufficient to establish complete additive scope."
+  },
+  "Rongorongo": "No inspectable original/drawing pixels obtained; web image marker is not visual inspection."
+}

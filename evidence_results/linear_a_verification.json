@@ -1,0 +1,57 @@
+{
+  "method": "Exact Unicode numeral inventory; no ancient account-total assumptions",
+  "input_sha256": "a6a2858a2bb7394a76e10dceab6e12358cbeeec5ab477e7ee6be9e61b48f932e",
+  "records": 1721,
+  "before": [
+    {
+      "id": "HT61",
+      "word_integer_glyph_sum": 6,
+      "continuous_integer_glyph_sum": 25,
+      "excess_in_continuous": {
+        "𐄐": 1,
+        "𐄋": 1,
+        "𐄊": 1
+      },
+      "missing_in_continuous": {}
+    },
+    {
+      "id": "HT62+73",
+      "word_integer_glyph_sum": 130,
+      "continuous_integer_glyph_sum": 111,
+      "excess_in_continuous": {},
+      "missing_in_continuous": {
+        "𐄐": 1,
+        "𐄋": 1,
+        "𐄊": 1
+      }
+    },
+    {
+      "id": "HT135b",
+      "word_integer_glyph_sum": 2,
+      "continuous_integer_glyph_sum": 32,
+      "excess_in_continuous": {
+        "𐄒": 1
+      },
+      "missing_in_continuous": {}
+    },
+    {
+      "id": "HT136a",
+      "word_integer_glyph_sum": 53,
+      "continuous_integer_glyph_sum": 23,
+      "excess_in_continuous": {},
+      "missing_in_continuous": {
+        "𐄒": 1
+      }
+    }
+  ],
+  "after_mismatch_records": [],
+  "global_non_newline_codepoint_inventory_conserved": true,
+  "limitation": "Integer-glyph sums are diagnostic counts, not ancient account totals. Records include composite/duplicate representations. Physical line breaks are not restored by these ownership-only moves.",
+  "unresolved_variant": {
+    "record": "HT136a",
+    "moved_continuous": "U+10610 AB021F",
+    "words": "U+10613 AB022F",
+    "action": "preserved; no variant correction made"
+  },
+  "inspection": "GORILA I printed pp.114,116,230,232; PDF pages150,152,266,268. Photo and facsimile collated by lead."
+}

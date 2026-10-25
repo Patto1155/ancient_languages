@@ -1,0 +1,136 @@
+{
+  "retrieved": "2026-10-24",
+  "sources": [
+    {
+      "name": "Korovina2026",
+      "url": "https://aclanthology.org/2026.lt4hala-1.16.pdf",
+      "access_and_role": "Full PDF downloaded/text inspected. One-to-one syllabic hypothesis benchmark; not rerun."
+    },
+    {
+      "name": "rongopy",
+      "url": "https://github.com/jgregoriods/rongopy",
+      "access_and_role": "Pinned experimental source; GPL-3.0 retained; underlying edition apparatus incomplete."
+    },
+    {
+      "name": "Valerio2024",
+      "url": "https://www.researchgate.net/publication/383862124_The_Rongorongo_%27Lunar_Calendar%27_of_Rapa_Nui_Easter_Island_and_the_Type_of_Script",
+      "access_and_role": "Author-uploaded full text inspected; main OUP blocked. Local image retrieval403; no visual collation."
+    },
+    {
+      "name": "Horley2011",
+      "url": "https://doi.org/10.4000/jso.6314",
+      "access_and_role": "Abstract located; full OpenEdition blocked. Not claimed fully inspected."
+    },
+    {
+      "name": "Horley2021",
+      "url": "https://rapanuipress.com/producto/rongorongo-2",
+      "access_and_role": "Critical corpus identified via research bibliographies, not obtained/inspected."
+    },
+    {
+      "name": "Pakarati2023",
+      "url": "https://rapanuihistorian.substack.com/p/rongorongo-in-2023-pt-i",
+      "access_and_role": "Rapanui historian source inspected; contextual and methodological perspective."
+    },
+    {
+      "name": "Kieviet2017",
+      "url": "https://zenodo.org/records/235525",
+      "access_and_role": "Grammar reference identified; full grammar not analysed."
+    },
+    {
+      "name": "FerraraEtAl2024",
+      "url": "https://www.nature.com/articles/s41598-024-53063-7",
+      "access_and_role": "Full web article accessible. Wood dates not automatically inscription dates; not new experimental input."
+    },
+    {
+      "name": "ValerioEtAl2026",
+      "url": "https://doi.org/10.1371/journal.pone.0353287",
+      "access_and_role": "2026 paper metadata/abstract and data availability inspected.48oral lists; not a Rongorongo decipherment."
+    },
+    {
+      "name": "POLYLUNAR2026",
+      "url": "https://zenodo.org/records/20702913/files/POLYLUNAR.zip?download=1",
+      "access_and_role": "32672-byte archive downloaded; README and dataset inspected; fourRPN columns. Not analysed experimentally; archive licensing not independently resolved."
+    },
+    {
+      "name": "CambridgeLinearA",
+      "url": "https://www.repository.cam.ac.uk/items/f50c0df4-f355-4bc0-be2a-8e960b2bb5da",
+      "access_and_role": "Overview and accepted PDF web text inspected. Local PDF request timedout."
+    },
+    {
+      "name": "CambridgeLinearB",
+      "url": "https://www.classics.cam.ac.uk/research/projects/mycep/decipherment",
+      "access_and_role": "Introduction inspected; no LinearB experiment run."
+    },
+    {
+      "name": "GORILA",
+      "url": "https://mnamon.sns.it/index.php?id=19&lang=en&page=Risorse",
+      "access_and_role": "Critical corpus and publisher scans identified; selected GORILA-derived photographs/facsimiles inspected via pinned explorer."
+    },
+    {
+      "name": "RILA-S1",
+      "url": "https://editions.efa.gr/?id=1050&kroute=publication",
+      "access_and_role": "2025publisher metadata inspected; supplement full text not obtained."
+    },
+    {
+      "name": "SigLA",
+      "url": "https://sigla.phis.me/",
+      "access_and_role": "Home/about/help/paper inspected. CC BY-NC-SA4.0. Rawdatabase decoded in follow-up; byte/object counts verified;3selectedrecord catalogue-ID checks; integernumerals absent from selected annotationlists."
+    },
+    {
+      "name": "SigLAUpdates",
+      "url": "https://sigla.phis.me/about.html",
+      "access_and_role": "Coverage and2026 additions checked; allGORILA tablets is not allinscriptions."
+    },
+    {
+      "name": "LinearAExplorer",
+      "url": "https://github.com/mwenge/lineara.xyz",
+      "access_and_role": "Pinned experimental source. Suggested translation fields excluded. Underlying edition rights not blanket licensed by code disclaimer."
+    },
+    {
+      "name": "MnamonHT13",
+      "url": "https://mnamon.sns.it/index.php?id=19&lang=en&page=Esempi",
+      "access_and_role": "Edition example inspected; confirms HT13 damage and131 versus130.5 discrepancy."
+    },
+    {
+      "name": "CorazzaEtAl2021",
+      "url": "https://cris.unibo.it/handle/11585/789546",
+      "access_and_role": "Primary repository abstract/bibliography inspected; full fraction algorithm not rerun."
+    },
+    {
+      "name": "Thomas2020",
+      "url": "https://www.finnishsyntax.co.uk/wp-content/uploads/sites/3/2022/01/Reflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf",
+      "access_and_role": "Primary text inspected for alternate morphology foothold; hypotheses conditional, not adopted as validated."
+    },
+    {
+      "name": "YoungerHT102",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/commentary/HT102.html",
+      "access_and_role": "Pinned scholarly commentary inspected, including WI10 exclusion alternative; full commentary not redistributed."
+    },
+    {
+      "name": "YoungerHT119",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/commentary/HT119.html",
+      "access_and_role": "Pinned scholarly commentary inspected, known159 versus160; full commentary not redistributed."
+    },
+    {
+      "name": "GORILA_I_complete_scan_selected_pages",
+      "url": "https://github.com/mwenge/lineara.xyz/blob/9c81beba669a4ffec3f5b29d4e7748d02c060eff/papers/GORILA-Vol1.pdf",
+      "access_and_role": "Complete mirrored primary PDF downloaded; lead visually inspected printed pp114-117 and230-233. Only small attributed photo/tracing crops included in evidence packs."
+    },
+    {
+      "name": "Horley2007_visual_followup",
+      "url": "https://evols.library.manoa.hawaii.edu/server/api/core/bitstreams/d68c64ef-12c2-4d79-ae8a-afb56a43c762/content",
+      "access_and_role": "Full institutional PDF downloaded; lead inspected p27 Fig2. Source for delimiter order hypothesis, not a new scholarly reading."
+    },
+    {
+      "name": "Horley2010_visual_followup",
+      "url": "https://evols.library.manoa.hawaii.edu/server/api/core/bitstreams/8e1dcddb-7547-4fe0-8808-36f25825fbba/content",
+      "access_and_role": "Full PDF downloaded; p55Fig11 viewed. Guessed raw lozenge position not independently established and excluded from new findings."
+    },
+    {
+      "name": "LinearAExplorer_prior_issue6",
+      "url": "https://github.com/mwenge/lineara.xyz/issues/6",
+      "access_and_role": "June2026 issue body read; lists prior arithmetic/data defects. These two boundary pairs not listed in checked body; search is not an exhaustive priority proof."
+    }
+  ],
+  "continued": "2026-10-25 Australia/Sydney"
+}

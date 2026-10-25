@@ -1,0 +1,30 @@
+{
+  "records": 3,
+  "raw_closures": 2,
+  "clusters": 3,
+  "cluster_closures": 2,
+  "cluster_representatives": [
+    "HT11b",
+    "HT104",
+    "HT119"
+  ],
+  "cluster_members": [
+    [
+      "HT11b"
+    ],
+    [
+      "HT104"
+    ],
+    [
+      "HT119"
+    ]
+  ],
+  "exact_position_null_upper_tail": 0.041666666666666664,
+  "monte_carlo_p_plus_one": 0.041995800419958006,
+  "mean_null_closures": 0.41666666666666663,
+  "sites": {
+    "Haghia Triada": 3
+  }
+}
+KIRO {'records': 0, 'raw_closures': 0, 'clusters': 0, 'cluster_closures': 0, 'cluster_representatives': [], 'cluster_members': [], 'exact_position_null_upper_tail': 1.0, 'monte_carlo_p_plus_one': 1.0, 'mean_null_closures': 0, 'sites': {}}
+comp 19 {'records': 5, 'raw_closures': 3, 'clusters': 5, 'cluster_closures': 3, 'cluster_representatives': ['HT11b', 'HT85a', 'HT102', 'HT104', 'HT119'], 'cluster_members': [['HT11b'], ['HT85a'], ['HT102'], ['HT104'], ['HT119']], 'exact_position_null_upper_tail': 0.005208333333333333, 'monte_carlo_p_plus_one': 0.0064993500649935, 'mean_null_closures': 0.5416666666666666, 'sites': {'Haghia Triada': 5}, 'terminal_frequency': 13, 'bonferroni_all_labels_and_four_sensitivities_p': 0.3958333333333333}

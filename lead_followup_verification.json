@@ -1,0 +1,45 @@
+{
+  "words": {
+    "equations": {
+      "HT104": {
+        "coefficients": {
+          "𐝆": 2
+        },
+        "integer_residual": 1
+      },
+      "HT9a": {
+        "coefficients": {
+          "𐝆": 2,
+          "𐝃": 1
+        },
+        "integer_residual": 2
+      }
+    },
+    "HT104_conditional_J": "1/2",
+    "HT9a_other_fraction_glyph": "𐝃",
+    "forced_value": "1",
+    "proper_fraction_model_feasible": false
+  },
+  "transcription": {
+    "equations": {
+      "HT104": {
+        "coefficients": {
+          "𐝆": 2
+        },
+        "integer_residual": 1
+      },
+      "HT9a": {
+        "coefficients": {
+          "𐝕": 1,
+          "𐝆": 1
+        },
+        "integer_residual": 2
+      }
+    },
+    "HT104_conditional_J": "1/2",
+    "HT9a_other_fraction_glyph": "𐝕",
+    "forced_value": "3/2",
+    "proper_fraction_model_feasible": false
+  },
+  "interpretation": "Both received representations reject this whole-face additive model with every fraction in (0,1). They do not establish the forced bad values as actual readings. Scope, units, transcription and scribal error remain alternatives."
+}

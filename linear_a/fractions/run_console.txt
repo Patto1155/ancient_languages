@@ -1,0 +1,174 @@
+M0 {"candidate_scopes": 37, "eligible_fraction_equations": 3, "eligible_integer_equations": 11, "integer_exact": 6, "sites": {"Haghia Triada": 3}}
+{"variables": ["𐝀", "𐝃", "𐝄", "𐝆", "𐝉", "𐝕"], "rank": 3, "equations": 3, "consistent": true, "unique_values": {"𐝃": "1", "𐝆": "1/2"}, "unique_values_in_unit_interval": {"𐝃": false, "𐝆": true}, "free_variables": ["𐝄", "𐝉", "𐝕"], "rref": [["1", "0", "1", "0", "1", "1", "-17/2"], ["0", "1", "0", "0", "0", "0", "1"], ["0", "0", "0", "1", "0", "0", "1/2"]], "contradiction_certificates": []}
+LOO [{'id': 'HT104', 'base': 'HT104', 'marker_index': 16, 'status': 'underdetermined'}, {'id': 'HT123+124b', 'base': 'HT123+124', 'marker_index': 31, 'status': 'unseen_fraction_glyph'}, {'id': 'HT9a', 'base': 'HT9', 'marker_index': 33, 'status': 'underdetermined'}]
+ANCHOR [{'id': 'HT9a', 'marker_index': 33, 'status': 'unseen_fraction_glyph'}, {'id': 'HT123+124b', 'marker_index': 31, 'status': 'unseen_fraction_glyph'}]
+M1 {"candidate_scopes": 37, "eligible_fraction_equations": 3, "eligible_integer_equations": 11, "integer_exact": 7, "sites": {"Haghia Triada": 3}}
+{"variables": ["𐝀", "𐝃", "𐝄", "𐝆", "𐝉", "𐝕"], "rank": 3, "equations": 3, "consistent": true, "unique_values": {"𐝃": "1", "𐝆": "1/2"}, "unique_values_in_unit_interval": {"𐝃": false, "𐝆": true}, "free_variables": ["𐝄", "𐝉", "𐝕"], "rref": [["1", "0", "1", "0", "1", "1", "-17/2"], ["0", "1", "0", "0", "0", "0", "1"], ["0", "0", "0", "1", "0", "0", "1/2"]], "contradiction_certificates": []}
+LOO [{'id': 'HT104', 'base': 'HT104', 'marker_index': 16, 'status': 'underdetermined'}, {'id': 'HT123+124b', 'base': 'HT123+124', 'marker_index': 31, 'status': 'unseen_fraction_glyph'}, {'id': 'HT9a', 'base': 'HT9', 'marker_index': 33, 'status': 'underdetermined'}]
+ANCHOR [{'id': 'HT9a', 'marker_index': 33, 'status': 'unseen_fraction_glyph'}, {'id': 'HT123+124b', 'marker_index': 31, 'status': 'unseen_fraction_glyph'}]
+M0 {"variables": ["𐝆", "𐝕"], "rank": 2, "equations": 2, "consistent": true, "unique_values": {"𐝆": "1/2", "𐝕": "3/2"}, "unique_values_in_unit_interval": {"𐝆": true, "𐝕": false}, "free_variables": [], "rref": [["1", "0", "1/2"], ["0", "1", "3/2"]], "contradiction_certificates": []}
+[('HT9a', {'𐝕': 1, '𐝆': 1}, 2), ('HT104', {'𐝆': 2}, 1)]
+M1 {"variables": ["𐝆", "𐝕"], "rank": 2, "equations": 2, "consistent": true, "unique_values": {"𐝆": "1/2", "𐝕": "3/2"}, "unique_values_in_unit_interval": {"𐝆": true, "𐝕": false}, "free_variables": [], "rref": [["1", "0", "1/2"], ["0", "1", "3/2"]], "contradiction_certificates": []}
+[('HT9a', {'𐝕': 1, '𐝆': 1}, 2), ('HT104', {'𐝆': 2}, 1)]
+[
+  {
+    "id": "HT122b",
+    "base": "HT122",
+    "development": true,
+    "component_subtotals": [
+      {
+        "start": 53,
+        "end": 54,
+        "integer": 31,
+        "fraction_occurrences": [],
+        "uncertain": false,
+        "raw_tokens": [
+          "𐄒𐄇"
+        ],
+        "face": "HT122a",
+        "marker_index": 52
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "integer": 65,
+        "fraction_occurrences": [],
+        "uncertain": false,
+        "raw_tokens": [
+          "𐄕𐄋"
+        ],
+        "face": "HT122b",
+        "marker_index": 21
+      }
+    ],
+    "postsubtotal_entries": [
+      {
+        "start": 56,
+        "end": 57,
+        "integer": 1,
+        "fraction_occurrences": [],
+        "uncertain": false,
+        "raw_tokens": [
+          "𐄇"
+        ],
+        "face": "HT122a"
+      }
+    ],
+    "grand_total": {
+      "start": 25,
+      "end": 26,
+      "integer": 97,
+      "fraction_occurrences": [],
+      "uncertain": false,
+      "raw_tokens": [
+        "𐄘𐄍"
+      ]
+    },
+    "quantity_uncertainty": false,
+    "sufficient_components": true,
+    "models": {
+      "G0": {
+        "sum_integers": 96,
+        "grand_total_integer": 97,
+        "fraction_difference": {},
+        "integer_residual": 1,
+        "exact_scalar": false
+      },
+      "G1": {
+        "sum_integers": 97,
+        "grand_total_integer": 97,
+        "fraction_difference": {},
+        "integer_residual": 0,
+        "exact_scalar": true
+      }
+    },
+    "faces": [
+      {
+        "id": "HT122a",
+        "KURO_totals": [
+          {
+            "start": 53,
+            "end": 54,
+            "integer": 31,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄒𐄇"
+            ],
+            "face": "HT122a",
+            "marker_index": 52
+          }
+        ]
+      },
+      {
+        "id": "HT122b",
+        "KURO_totals": [
+          {
+            "start": 22,
+            "end": 23,
+            "integer": 65,
+            "fraction_occurrences": [],
+            "uncertain": false,
+            "raw_tokens": [
+              "𐄕𐄋"
+            ],
+            "face": "HT122b",
+            "marker_index": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HT131b",
+    "base": "HT131",
+    "development": false,
+    "component_subtotals": [],
+    "postsubtotal_entries": [],
+    "grand_total": {
+      "start": 13,
+      "end": 15,
+      "integer": 452,
+      "fraction_occurrences": [
+        "𐝆"
+      ],
+      "uncertain": true,
+      "raw_tokens": [
+        "𐝫𐄜𐄔𐄈",
+        "𐝆𐝫"
+      ]
+    },
+    "quantity_uncertainty": true,
+    "sufficient_components": false,
+    "models": {
+      "G0": {
+        "sum_integers": 0,
+        "grand_total_integer": 452,
+        "fraction_difference": {
+          "𐝆": -1
+        },
+        "integer_residual": 452,
+        "exact_scalar": false
+      },
+      "G1": {
+        "sum_integers": 0,
+        "grand_total_integer": 452,
+        "fraction_difference": {
+          "𐝆": -1
+        },
+        "integer_residual": 452,
+        "exact_scalar": false
+      }
+    },
+    "faces": [
+      {
+        "id": "HT131a",
+        "KURO_totals": []
+      },
+      {
+        "id": "HT131b",
+        "KURO_totals": []
+      }
+    ]
+  }
+]

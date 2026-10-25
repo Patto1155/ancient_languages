@@ -1,0 +1,12 @@
+RUN horley True 3
+{'sign200_frequency': 645, 'sign200_contexts': 0, 'withheld_families': [], 'label_permutation_p': 1.0, 'maxT_p': 1.0, 'line_shuffle_mean_contexts': 0.010101010101010102}
+RUN barthel_numeric_components True 3
+{'sign200_frequency': 183, 'sign200_contexts': 0, 'withheld_families': [], 'label_permutation_p': 1.0, 'maxT_p': 1.0, 'line_shuffle_mean_contexts': 0.0}
+RUN horley False 3
+{'sign200_frequency': 776, 'sign200_contexts': 0, 'withheld_families': [], 'label_permutation_p': 1.0, 'maxT_p': 1.0, 'line_shuffle_mean_contexts': 0.010101010101010102}
+RUN horley True 2
+{'sign200_frequency': 664, 'sign200_contexts': 1, 'withheld_families': ['C'], 'label_permutation_p': 1.0, 'maxT_p': 1.0, 'line_shuffle_mean_contexts': 1.101010101010101}
+RUN horley True 4
+{'sign200_frequency': 588, 'sign200_contexts': 0, 'withheld_families': [], 'label_permutation_p': 1.0, 'maxT_p': 1.0, 'line_shuffle_mean_contexts': 0.0}
+RUN barthel_molecules True 3
+{'sign200_frequency': 43, 'sign200_contexts': 0, 'withheld_families': [], 'label_permutation_p': 1.0, 'maxT_p': 1.0, 'line_shuffle_mean_contexts': 0.0}

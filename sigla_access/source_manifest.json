@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-10-24",
+  "source_url": "https://sigla.phis.me/database.js",
+  "source_sha256": "cc624f148fd84c94fd2910b0adf92ecace25f52f9175664122bdf8384a8f1b9d",
+  "derived_snapshot_sha256": "6822a2245959a038f9f7a924000695e79ae028c446ab2f1474c0ed69a84dcb85",
+  "attribution": "Ester Salgarella and Simon Castellan",
+  "license": "CC BY-NC-SA4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "changes": "Extracted serialized variable strings to JSON; selected annotation catalogue IDs to schema_audit.json",
+  "validation": "Decoder consumes exact header byte length and exact shared object count. Semantic field interpretation provisional, selected3records checked."
+}

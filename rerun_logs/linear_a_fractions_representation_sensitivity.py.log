@@ -1,0 +1,4 @@
+M0 {"variables": ["𐝆", "𐝕"], "rank": 2, "equations": 2, "consistent": true, "unique_values": {"𐝆": "1/2", "𐝕": "3/2"}, "unique_values_in_unit_interval": {"𐝆": true, "𐝕": false}, "free_variables": [], "rref": [["1", "0", "1/2"], ["0", "1", "3/2"]], "contradiction_certificates": []}
+[('HT9a', {'𐝕': 1, '𐝆': 1}, 2), ('HT104', {'𐝆': 2}, 1)]
+M1 {"variables": ["𐝆", "𐝕"], "rank": 2, "equations": 2, "consistent": true, "unique_values": {"𐝆": "1/2", "𐝕": "3/2"}, "unique_values_in_unit_interval": {"𐝆": true, "𐝕": false}, "free_variables": [], "rref": [["1", "0", "1/2"], ["0", "1", "3/2"]], "contradiction_certificates": []}
+[('HT9a', {'𐝕': 1, '𐝆': 1}, 2), ('HT104', {'𐝆': 2}, 1)]

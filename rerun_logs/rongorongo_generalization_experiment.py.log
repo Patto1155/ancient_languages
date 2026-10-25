@@ -1,0 +1,12 @@
+discovery contexts 10 candidate rules 11 selected []
+EVALUATE molecule
+shuffle 20
+shuffle 40
+shuffle 60
+shuffle 80
+retained contexts/families 0 0 []
+EVALUATE exact
+retained contexts/families 0 0 []
+EVALUATE components
+retained contexts/families 11 3 []
+synthetic True

@@ -1,0 +1,41 @@
+[
+  {
+    "donor": "HT61",
+    "recipient": "HT62+73",
+    "moved_text": "𐝫𐄁𐝫𐘅𐙉𐄐𐄋𐝃𐘾𐙂𐄊𐝫",
+    "moved_codepoints": [
+      "U+1076B",
+      "U+10101",
+      "U+1076B",
+      "U+10605",
+      "U+10649",
+      "U+10110",
+      "U+1010B",
+      "U+10743",
+      "U+1063E",
+      "U+10642",
+      "U+1010A",
+      "U+1076B"
+    ],
+    "old_donor": "𐝫\n𐝫𐘻𐘠𐄁𐛲𐄌𐝫\n𐝫𐄁𐝫𐘅𐙉𐄐𐄋𐝃𐘾𐙂𐄊𐝫",
+    "new_donor": "𐝫\n𐝫𐘻𐘠𐄁𐛲𐄌𐝫",
+    "old_recipient": "𐝫𐘞𐘴𐄁𐘃𐄁𐙍𐝫\n𐝫𐄐𐄎𐘛𐘠𐝫𐄁𐝫𐄌𐘆𐝫\n𐝫𐄊𐝃𐘾𐝫\n𐝫𐙇𐝫𐄊𐘺𐝫\n𐝫𐘯𐄐𐄍𐝫\n𐝫𐄑𐄋𐝫\n𐝫\n𐝫𐙂𐝫\n𐝫𐄇𐘂𐘚𐘸𐝫\n𐝫𐄎\n𐘞𐘁𐘿𐝫\n𐝫𐄑𐄎\n𐝫\n𐝫",
+    "new_recipient": "𐝫𐘞𐘴𐄁𐘃𐄁𐙍𐝫\n𐝫𐄁𐝫𐘅𐙉𐄐𐄋𐝃𐘾𐙂𐄊𐝫\n𐝫𐄐𐄎𐘛𐘠𐝫𐄁𐝫𐄌𐘆𐝫\n𐝫𐄊𐝃𐘾𐝫\n𐝫𐙇𐝫𐄊𐘺𐝫\n𐝫𐘯𐄐𐄍𐝫\n𐝫𐄑𐄋𐝫\n𐝫\n𐝫𐙂𐝫\n𐝫𐄇𐘂𐘚𐘸𐝫\n𐝫𐄎\n𐘞𐘁𐘿𐝫\n𐝫𐄑𐄎\n𐝫\n𐝫",
+    "operation": "ownership-only move; no sign substitutions"
+  },
+  {
+    "donor": "HT135b",
+    "recipient": "HT136a",
+    "moved_text": "𐘐𐄒𐝫",
+    "moved_codepoints": [
+      "U+10610",
+      "U+10112",
+      "U+1076B"
+    ],
+    "old_donor": "𐝫\n𐝫𐄁𐝫𐘳𐘗𐝫\n𐄈\n𐘐𐄒𐝫",
+    "new_donor": "𐝫\n𐝫𐄁𐝫𐘳𐘗𐝫\n𐄈",
+    "old_recipient": "𐄑𐄉𐝫\n𐝫",
+    "new_recipient": "𐘐𐄒𐝫\n𐄑𐄉𐝫\n𐝫",
+    "operation": "ownership-only move; no sign substitutions"
+  }
+]

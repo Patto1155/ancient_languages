@@ -1,0 +1,217 @@
+{
+  "warning": "Counting labels in this incomplete derivative corpus is not counting visible lunar crescents in a current critical edition. In particular the Horley map merges 40/41/42/43, which would erase orientation distinctions relevant to the calendar hypothesis.",
+  "lines": [
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": true,
+      "line": "Ca6",
+      "literal40": 1,
+      "literal41": 2
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": true,
+      "line": "Ca7",
+      "literal40": 11,
+      "literal41": 2
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": true,
+      "line": "Ca8",
+      "literal40": 7,
+      "literal41": 2
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": true,
+      "line": "Ca9",
+      "literal40": 2,
+      "literal41": 1
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": false,
+      "line": "Ca6",
+      "literal40": 1,
+      "literal41": 2
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": false,
+      "line": "Ca7",
+      "literal40": 11,
+      "literal41": 2
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": false,
+      "line": "Ca8",
+      "literal40": 7,
+      "literal41": 2
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": false,
+      "line": "Ca9",
+      "literal40": 2,
+      "literal41": 1
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": true,
+      "line": "Ca6",
+      "literal40": 2,
+      "literal41": 4
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": true,
+      "line": "Ca7",
+      "literal40": 13,
+      "literal41": 6
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": true,
+      "line": "Ca8",
+      "literal40": 8,
+      "literal41": 5
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": true,
+      "line": "Ca9",
+      "literal40": 2,
+      "literal41": 1
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": false,
+      "line": "Ca6",
+      "literal40": 2,
+      "literal41": 4
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": false,
+      "line": "Ca7",
+      "literal40": 13,
+      "literal41": 6
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": false,
+      "line": "Ca8",
+      "literal40": 8,
+      "literal41": 5
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": false,
+      "line": "Ca9",
+      "literal40": 2,
+      "literal41": 1
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": true,
+      "line": "Ca6",
+      "literal40": 6,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": true,
+      "line": "Ca7",
+      "literal40": 19,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": true,
+      "line": "Ca8",
+      "literal40": 13,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": true,
+      "line": "Ca9",
+      "literal40": 3,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": false,
+      "line": "Ca6",
+      "literal40": 6,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": false,
+      "line": "Ca7",
+      "literal40": 19,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": false,
+      "line": "Ca8",
+      "literal40": 13,
+      "literal41": 0
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": false,
+      "line": "Ca9",
+      "literal40": 3,
+      "literal41": 0
+    }
+  ],
+  "whole_corpus": [
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": true,
+      "tokens": 8079,
+      "inventory": 2700,
+      "200": 67
+    },
+    {
+      "encoding": "barthel_molecules",
+      "strict_damage": false,
+      "tokens": 8727,
+      "inventory": 3096,
+      "200": 67
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": true,
+      "tokens": 10896,
+      "inventory": 561,
+      "200": 244
+    },
+    {
+      "encoding": "barthel_numeric_components",
+      "strict_damage": false,
+      "tokens": 11663,
+      "inventory": 567,
+      "200": 277
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": true,
+      "tokens": 12364,
+      "inventory": 127,
+      "200": 859
+    },
+    {
+      "encoding": "horley",
+      "strict_damage": false,
+      "tokens": 13260,
+      "inventory": 127,
+      "200": 960
+    }
+  ]
+}

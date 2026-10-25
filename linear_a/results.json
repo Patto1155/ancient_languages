@@ -1,0 +1,3885 @@
+{
+  "settings": {
+    "seed": 20261024,
+    "replicates": 10000,
+    "development": [
+      "HT13",
+      "HT9a",
+      "HT9b"
+    ],
+    "corpus_sha256": "a6a2858a2bb7394a76e10dceab6e12358cbeeec5ab477e7ee6be9e61b48f932e"
+  },
+  "variants": {
+    "strict_integer": {
+      "summary": {
+        "records": 0,
+        "raw_closures": 0,
+        "clusters": 0,
+        "cluster_closures": 0,
+        "cluster_representatives": [],
+        "cluster_members": [],
+        "exact_position_null_upper_tail": 1.0,
+        "monte_carlo_p_plus_one": 1.0,
+        "mean_null_closures": 0,
+        "sites": {}
+      },
+      "audit": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "23/4",
+            "10",
+            "4",
+            "2",
+            "5/2",
+            "5/2",
+            "17/4",
+            "127/4"
+          ],
+          "sum_preceding": "31",
+          "total": "127/4",
+          "residual": "3/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT9b",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "3",
+            "3",
+            "8",
+            "2",
+            "2",
+            "2",
+            "4",
+            "24"
+          ],
+          "sum_preceding": "24",
+          "total": "24",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11a",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "2",
+            "1",
+            "10",
+            "1",
+            "3",
+            "15"
+          ],
+          "sum_preceding": "20",
+          "total": "15",
+          "residual": "-5",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11b",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "40",
+            "30",
+            "50",
+            "30",
+            "30",
+            "180"
+          ],
+          "sum_preceding": "180",
+          "total": "180",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.16666666666666666,
+          "has_fraction": false
+        },
+        {
+          "id": "HT13",
+          "base": "HT13",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "11/2",
+            "56",
+            "55/2",
+            "18",
+            "19",
+            "5",
+            "261/2"
+          ],
+          "sum_preceding": "131",
+          "total": "261/2",
+          "residual": "-1/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "16",
+            "28",
+            "24",
+            "52"
+          ],
+          "sum_preceding": "68",
+          "total": "52",
+          "residual": "-16",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT27a",
+          "base": "HT27",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "90",
+            "50",
+            "51",
+            "20",
+            "43",
+            "21",
+            "5",
+            "42",
+            "335",
+            "9",
+            "31/3",
+            "7"
+          ],
+          "sum_preceding": "2029/3",
+          "total": "7",
+          "residual": "-2008/3",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT39",
+          "base": "HT39",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "10",
+            "8",
+            "10",
+            "100",
+            "2"
+          ],
+          "sum_preceding": "128",
+          "total": "2",
+          "residual": "-126",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT40",
+          "base": "HT40",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "207",
+            "134"
+          ],
+          "sum_preceding": "207",
+          "total": "134",
+          "residual": "-73",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT46a",
+          "base": "HT46",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "1",
+            "87/2"
+          ],
+          "sum_preceding": "1",
+          "total": "87/2",
+          "residual": "85/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT67",
+          "base": "HT67",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "420",
+            "400"
+          ],
+          "sum_preceding": "420",
+          "total": "400",
+          "residual": "-20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT74",
+          "base": "HT74",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "20"
+          ],
+          "sum_preceding": "0",
+          "total": "20",
+          "residual": "20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT85a",
+          "base": "HT85",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "12",
+            "12",
+            "6",
+            "24",
+            "5",
+            "3",
+            "4",
+            "66"
+          ],
+          "sum_preceding": "66",
+          "total": "66",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT88",
+          "base": "HT88",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "6",
+            "7",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "6"
+          ],
+          "sum_preceding": "39",
+          "total": "6",
+          "residual": "-33",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT89",
+          "base": "HT89",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "23",
+            "22",
+            "24",
+            "13",
+            "5",
+            "87",
+            "11/4",
+            "9/4",
+            "6"
+          ],
+          "sum_preceding": "179",
+          "total": "6",
+          "residual": "-173",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94a",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "62",
+            "20",
+            "7",
+            "18",
+            "4",
+            "110",
+            "5",
+            "3",
+            "2",
+            "11",
+            "29/2",
+            "1/5"
+          ],
+          "sum_preceding": "513/2",
+          "total": "1/5",
+          "residual": "-2563/10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94b",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "11",
+          "total": "1",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT100",
+          "base": "HT100",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "58",
+            "12",
+            "2",
+            "5",
+            "16",
+            "97",
+            "21/4",
+            "2",
+            "5/2",
+            "2",
+            "3",
+            "3/4"
+          ],
+          "sum_preceding": "819/4",
+          "total": "3/4",
+          "residual": "-204",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT102",
+          "base": "HT102",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "976",
+            "33",
+            "33",
+            "10",
+            "3",
+            "10",
+            "5",
+            "1060"
+          ],
+          "sum_preceding": "1070",
+          "total": "1060",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "91/2",
+            "41/2",
+            "29",
+            "95"
+          ],
+          "sum_preceding": "95",
+          "total": "95",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.25,
+          "has_fraction": true
+        },
+        {
+          "id": "HT109",
+          "base": "HT109",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "4",
+            "4",
+            "129",
+            "123"
+          ],
+          "sum_preceding": "137",
+          "total": "123",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT110a",
+          "base": "HT110",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "1",
+            "100",
+            "15",
+            "60"
+          ],
+          "sum_preceding": "136",
+          "total": "60",
+          "residual": "-76",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT116b",
+          "base": "HT116",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "100",
+            "15",
+            "17"
+          ],
+          "sum_preceding": "115",
+          "total": "17",
+          "residual": "-98",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT117a",
+          "base": "HT117",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "10",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "24",
+          "total": "1",
+          "residual": "-23",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT118",
+          "base": "HT118",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "15",
+            "10",
+            "6",
+            "4",
+            "4",
+            "1",
+            "10",
+            "30",
+            "15"
+          ],
+          "sum_preceding": "80",
+          "total": "15",
+          "residual": "-65",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT119",
+          "base": "HT119",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "34",
+            "68",
+            "13",
+            "10",
+            "7",
+            "7",
+            "10",
+            "2",
+            "8",
+            "160"
+          ],
+          "sum_preceding": "159",
+          "total": "160",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122a",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "2",
+            "2",
+            "2",
+            "1",
+            "2",
+            "3",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "31",
+            "1"
+          ],
+          "sum_preceding": "53",
+          "total": "1",
+          "residual": "-52",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122b",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "7",
+            "2",
+            "2",
+            "2",
+            "2",
+            "65",
+            "97"
+          ],
+          "sum_preceding": "80",
+          "total": "97",
+          "residual": "17",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "31",
+            "33/4",
+            "1",
+            "63/2",
+            "35/4",
+            "16",
+            "4",
+            "3/4",
+            "15",
+            "17/4",
+            "3/4",
+            "187/2",
+            "25",
+            "6"
+          ],
+          "sum_preceding": "959/4",
+          "total": "6",
+          "residual": "-935/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT123+124b",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "11",
+            "7/4",
+            "4",
+            "1",
+            "10",
+            "13/20",
+            "3/8",
+            "20",
+            "5"
+          ],
+          "sum_preceding": "1951/40",
+          "total": "5",
+          "residual": "-1751/40",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "13",
+            "156",
+            "72",
+            "24",
+            "15",
+            "11",
+            "292"
+          ],
+          "sum_preceding": "291",
+          "total": "292",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT130",
+          "base": "HT130",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "8",
+            "6",
+            "3"
+          ],
+          "sum_preceding": "17",
+          "total": "3",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "PH(?)31a",
+          "base": "PH(?)31",
+          "site": "Phaistos",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "3"
+          ],
+          "sum_preceding": "11",
+          "total": "3",
+          "residual": "-8",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "ZA15b",
+          "base": "ZA15",
+          "site": "Zakros",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "78",
+            "17"
+          ],
+          "sum_preceding": "81",
+          "total": "17",
+          "residual": "-64",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        }
+      ]
+    },
+    "strict_fraction": {
+      "summary": {
+        "records": 0,
+        "raw_closures": 0,
+        "clusters": 0,
+        "cluster_closures": 0,
+        "cluster_representatives": [],
+        "cluster_members": [],
+        "exact_position_null_upper_tail": 1.0,
+        "monte_carlo_p_plus_one": 1.0,
+        "mean_null_closures": 0,
+        "sites": {}
+      },
+      "audit": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development"
+          ],
+          "values": [
+            "23/4",
+            "10",
+            "4",
+            "2",
+            "5/2",
+            "5/2",
+            "17/4",
+            "127/4"
+          ],
+          "sum_preceding": "31",
+          "total": "127/4",
+          "residual": "3/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT9b",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "3",
+            "3",
+            "8",
+            "2",
+            "2",
+            "2",
+            "4",
+            "24"
+          ],
+          "sum_preceding": "24",
+          "total": "24",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11a",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "2",
+            "1",
+            "10",
+            "1",
+            "3",
+            "15"
+          ],
+          "sum_preceding": "20",
+          "total": "15",
+          "residual": "-5",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11b",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "40",
+            "30",
+            "50",
+            "30",
+            "30",
+            "180"
+          ],
+          "sum_preceding": "180",
+          "total": "180",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.16666666666666666,
+          "has_fraction": false
+        },
+        {
+          "id": "HT13",
+          "base": "HT13",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "11/2",
+            "56",
+            "55/2",
+            "18",
+            "19",
+            "5",
+            "261/2"
+          ],
+          "sum_preceding": "131",
+          "total": "261/2",
+          "residual": "-1/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "16",
+            "28",
+            "24",
+            "52"
+          ],
+          "sum_preceding": "68",
+          "total": "52",
+          "residual": "-16",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT27a",
+          "base": "HT27",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "90",
+            "50",
+            "51",
+            "20",
+            "43",
+            "21",
+            "5",
+            "42",
+            "335",
+            "9",
+            "31/3",
+            "7"
+          ],
+          "sum_preceding": "2029/3",
+          "total": "7",
+          "residual": "-2008/3",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT39",
+          "base": "HT39",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "10",
+            "8",
+            "10",
+            "100",
+            "2"
+          ],
+          "sum_preceding": "128",
+          "total": "2",
+          "residual": "-126",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT40",
+          "base": "HT40",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "207",
+            "134"
+          ],
+          "sum_preceding": "207",
+          "total": "134",
+          "residual": "-73",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT46a",
+          "base": "HT46",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "1",
+            "87/2"
+          ],
+          "sum_preceding": "1",
+          "total": "87/2",
+          "residual": "85/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT67",
+          "base": "HT67",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "420",
+            "400"
+          ],
+          "sum_preceding": "420",
+          "total": "400",
+          "residual": "-20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT74",
+          "base": "HT74",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "damage_or_uncertainty",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "20"
+          ],
+          "sum_preceding": "0",
+          "total": "20",
+          "residual": "20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT85a",
+          "base": "HT85",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "12",
+            "12",
+            "6",
+            "24",
+            "5",
+            "3",
+            "4",
+            "66"
+          ],
+          "sum_preceding": "66",
+          "total": "66",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT88",
+          "base": "HT88",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "6",
+            "7",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "6"
+          ],
+          "sum_preceding": "39",
+          "total": "6",
+          "residual": "-33",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT89",
+          "base": "HT89",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "23",
+            "22",
+            "24",
+            "13",
+            "5",
+            "87",
+            "11/4",
+            "9/4",
+            "6"
+          ],
+          "sum_preceding": "179",
+          "total": "6",
+          "residual": "-173",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94a",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "62",
+            "20",
+            "7",
+            "18",
+            "4",
+            "110",
+            "5",
+            "3",
+            "2",
+            "11",
+            "29/2",
+            "1/5"
+          ],
+          "sum_preceding": "513/2",
+          "total": "1/5",
+          "residual": "-2563/10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94b",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "11",
+          "total": "1",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT100",
+          "base": "HT100",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "58",
+            "12",
+            "2",
+            "5",
+            "16",
+            "97",
+            "21/4",
+            "2",
+            "5/2",
+            "2",
+            "3",
+            "3/4"
+          ],
+          "sum_preceding": "819/4",
+          "total": "3/4",
+          "residual": "-204",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT102",
+          "base": "HT102",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "976",
+            "33",
+            "33",
+            "10",
+            "3",
+            "10",
+            "5",
+            "1060"
+          ],
+          "sum_preceding": "1070",
+          "total": "1060",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "91/2",
+            "41/2",
+            "29",
+            "95"
+          ],
+          "sum_preceding": "95",
+          "total": "95",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.25,
+          "has_fraction": true
+        },
+        {
+          "id": "HT109",
+          "base": "HT109",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "4",
+            "4",
+            "129",
+            "123"
+          ],
+          "sum_preceding": "137",
+          "total": "123",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT110a",
+          "base": "HT110",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "1",
+            "100",
+            "15",
+            "60"
+          ],
+          "sum_preceding": "136",
+          "total": "60",
+          "residual": "-76",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT116b",
+          "base": "HT116",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "100",
+            "15",
+            "17"
+          ],
+          "sum_preceding": "115",
+          "total": "17",
+          "residual": "-98",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT117a",
+          "base": "HT117",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "10",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "24",
+          "total": "1",
+          "residual": "-23",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT118",
+          "base": "HT118",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "15",
+            "10",
+            "6",
+            "4",
+            "4",
+            "1",
+            "10",
+            "30",
+            "15"
+          ],
+          "sum_preceding": "80",
+          "total": "15",
+          "residual": "-65",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT119",
+          "base": "HT119",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "damage_or_uncertainty"
+          ],
+          "values": [
+            "34",
+            "68",
+            "13",
+            "10",
+            "7",
+            "7",
+            "10",
+            "2",
+            "8",
+            "160"
+          ],
+          "sum_preceding": "159",
+          "total": "160",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122a",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "2",
+            "2",
+            "2",
+            "1",
+            "2",
+            "3",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "31",
+            "1"
+          ],
+          "sum_preceding": "53",
+          "total": "1",
+          "residual": "-52",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122b",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "7",
+            "2",
+            "2",
+            "2",
+            "2",
+            "65",
+            "97"
+          ],
+          "sum_preceding": "80",
+          "total": "97",
+          "residual": "17",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "31",
+            "33/4",
+            "1",
+            "63/2",
+            "35/4",
+            "16",
+            "4",
+            "3/4",
+            "15",
+            "17/4",
+            "3/4",
+            "187/2",
+            "25",
+            "6"
+          ],
+          "sum_preceding": "959/4",
+          "total": "6",
+          "residual": "-935/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT123+124b",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "11",
+            "7/4",
+            "4",
+            "1",
+            "10",
+            "13/20",
+            "3/8",
+            "20",
+            "5"
+          ],
+          "sum_preceding": "1951/40",
+          "total": "5",
+          "residual": "-1751/40",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "13",
+            "156",
+            "72",
+            "24",
+            "15",
+            "11",
+            "292"
+          ],
+          "sum_preceding": "291",
+          "total": "292",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT130",
+          "base": "HT130",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "8",
+            "6",
+            "3"
+          ],
+          "sum_preceding": "17",
+          "total": "3",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "PH(?)31a",
+          "base": "PH(?)31",
+          "site": "Phaistos",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "damage_or_uncertainty",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "3"
+          ],
+          "sum_preceding": "11",
+          "total": "3",
+          "residual": "-8",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "ZA15b",
+          "base": "ZA15",
+          "site": "Zakros",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "78",
+            "17"
+          ],
+          "sum_preceding": "81",
+          "total": "17",
+          "residual": "-64",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        }
+      ]
+    },
+    "damage_integer": {
+      "summary": {
+        "records": 4,
+        "raw_closures": 2,
+        "clusters": 4,
+        "cluster_closures": 2,
+        "cluster_representatives": [
+          "HT11b",
+          "HT85a",
+          "HT102",
+          "HT119"
+        ],
+        "cluster_members": [
+          [
+            "HT11b"
+          ],
+          [
+            "HT85a"
+          ],
+          [
+            "HT102"
+          ],
+          [
+            "HT119"
+          ]
+        ],
+        "exact_position_null_upper_tail": 0.020833333333333332,
+        "monte_carlo_p_plus_one": 0.021997800219978002,
+        "mean_null_closures": 0.29166666666666663,
+        "sites": {
+          "Haghia Triada": 4
+        }
+      },
+      "audit": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "23/4",
+            "10",
+            "4",
+            "2",
+            "5/2",
+            "5/2",
+            "17/4",
+            "127/4"
+          ],
+          "sum_preceding": "31",
+          "total": "127/4",
+          "residual": "3/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT9b",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development"
+          ],
+          "values": [
+            "3",
+            "3",
+            "8",
+            "2",
+            "2",
+            "2",
+            "4",
+            "24"
+          ],
+          "sum_preceding": "24",
+          "total": "24",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11a",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "2",
+            "1",
+            "10",
+            "1",
+            "3",
+            "15"
+          ],
+          "sum_preceding": "20",
+          "total": "15",
+          "residual": "-5",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11b",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "40",
+            "30",
+            "50",
+            "30",
+            "30",
+            "180"
+          ],
+          "sum_preceding": "180",
+          "total": "180",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.16666666666666666,
+          "has_fraction": false
+        },
+        {
+          "id": "HT13",
+          "base": "HT13",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "11/2",
+            "56",
+            "55/2",
+            "18",
+            "19",
+            "5",
+            "261/2"
+          ],
+          "sum_preceding": "131",
+          "total": "261/2",
+          "residual": "-1/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "16",
+            "28",
+            "24",
+            "52"
+          ],
+          "sum_preceding": "68",
+          "total": "52",
+          "residual": "-16",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT27a",
+          "base": "HT27",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "90",
+            "50",
+            "51",
+            "20",
+            "43",
+            "21",
+            "5",
+            "42",
+            "335",
+            "9",
+            "31/3",
+            "7"
+          ],
+          "sum_preceding": "2029/3",
+          "total": "7",
+          "residual": "-2008/3",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT39",
+          "base": "HT39",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "10",
+            "8",
+            "10",
+            "100",
+            "2"
+          ],
+          "sum_preceding": "128",
+          "total": "2",
+          "residual": "-126",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT40",
+          "base": "HT40",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "207",
+            "134"
+          ],
+          "sum_preceding": "207",
+          "total": "134",
+          "residual": "-73",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT46a",
+          "base": "HT46",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "1",
+            "87/2"
+          ],
+          "sum_preceding": "1",
+          "total": "87/2",
+          "residual": "85/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT67",
+          "base": "HT67",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "420",
+            "400"
+          ],
+          "sum_preceding": "420",
+          "total": "400",
+          "residual": "-20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT74",
+          "base": "HT74",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "20"
+          ],
+          "sum_preceding": "0",
+          "total": "20",
+          "residual": "20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT85a",
+          "base": "HT85",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "12",
+            "12",
+            "6",
+            "24",
+            "5",
+            "3",
+            "4",
+            "66"
+          ],
+          "sum_preceding": "66",
+          "total": "66",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT88",
+          "base": "HT88",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "6",
+            "7",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "6"
+          ],
+          "sum_preceding": "39",
+          "total": "6",
+          "residual": "-33",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT89",
+          "base": "HT89",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "23",
+            "22",
+            "24",
+            "13",
+            "5",
+            "87",
+            "11/4",
+            "9/4",
+            "6"
+          ],
+          "sum_preceding": "179",
+          "total": "6",
+          "residual": "-173",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94a",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "62",
+            "20",
+            "7",
+            "18",
+            "4",
+            "110",
+            "5",
+            "3",
+            "2",
+            "11",
+            "29/2",
+            "1/5"
+          ],
+          "sum_preceding": "513/2",
+          "total": "1/5",
+          "residual": "-2563/10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94b",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "11",
+          "total": "1",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT100",
+          "base": "HT100",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "58",
+            "12",
+            "2",
+            "5",
+            "16",
+            "97",
+            "21/4",
+            "2",
+            "5/2",
+            "2",
+            "3",
+            "3/4"
+          ],
+          "sum_preceding": "819/4",
+          "total": "3/4",
+          "residual": "-204",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT102",
+          "base": "HT102",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "976",
+            "33",
+            "33",
+            "10",
+            "3",
+            "10",
+            "5",
+            "1060"
+          ],
+          "sum_preceding": "1070",
+          "total": "1060",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fraction_assumption_excluded"
+          ],
+          "values": [
+            "91/2",
+            "41/2",
+            "29",
+            "95"
+          ],
+          "sum_preceding": "95",
+          "total": "95",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.25,
+          "has_fraction": true
+        },
+        {
+          "id": "HT109",
+          "base": "HT109",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "4",
+            "4",
+            "129",
+            "123"
+          ],
+          "sum_preceding": "137",
+          "total": "123",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT110a",
+          "base": "HT110",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "1",
+            "100",
+            "15",
+            "60"
+          ],
+          "sum_preceding": "136",
+          "total": "60",
+          "residual": "-76",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT116b",
+          "base": "HT116",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "100",
+            "15",
+            "17"
+          ],
+          "sum_preceding": "115",
+          "total": "17",
+          "residual": "-98",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT117a",
+          "base": "HT117",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "10",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "24",
+          "total": "1",
+          "residual": "-23",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT118",
+          "base": "HT118",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "15",
+            "10",
+            "6",
+            "4",
+            "4",
+            "1",
+            "10",
+            "30",
+            "15"
+          ],
+          "sum_preceding": "80",
+          "total": "15",
+          "residual": "-65",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT119",
+          "base": "HT119",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "34",
+            "68",
+            "13",
+            "10",
+            "7",
+            "7",
+            "10",
+            "2",
+            "8",
+            "160"
+          ],
+          "sum_preceding": "159",
+          "total": "160",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122a",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "2",
+            "2",
+            "2",
+            "1",
+            "2",
+            "3",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "31",
+            "1"
+          ],
+          "sum_preceding": "53",
+          "total": "1",
+          "residual": "-52",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122b",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "7",
+            "2",
+            "2",
+            "2",
+            "2",
+            "65",
+            "97"
+          ],
+          "sum_preceding": "80",
+          "total": "97",
+          "residual": "17",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "marker_not_terminal_quantity_label",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "31",
+            "33/4",
+            "1",
+            "63/2",
+            "35/4",
+            "16",
+            "4",
+            "3/4",
+            "15",
+            "17/4",
+            "3/4",
+            "187/2",
+            "25",
+            "6"
+          ],
+          "sum_preceding": "959/4",
+          "total": "6",
+          "residual": "-935/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT123+124b",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fraction_assumption_excluded",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "11",
+            "7/4",
+            "4",
+            "1",
+            "10",
+            "13/20",
+            "3/8",
+            "20",
+            "5"
+          ],
+          "sum_preceding": "1951/40",
+          "total": "5",
+          "residual": "-1751/40",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "13",
+            "156",
+            "72",
+            "24",
+            "15",
+            "11",
+            "292"
+          ],
+          "sum_preceding": "291",
+          "total": "292",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT130",
+          "base": "HT130",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "8",
+            "6",
+            "3"
+          ],
+          "sum_preceding": "17",
+          "total": "3",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "PH(?)31a",
+          "base": "PH(?)31",
+          "site": "Phaistos",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "3"
+          ],
+          "sum_preceding": "11",
+          "total": "3",
+          "residual": "-8",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "ZA15b",
+          "base": "ZA15",
+          "site": "Zakros",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "78",
+            "17"
+          ],
+          "sum_preceding": "81",
+          "total": "17",
+          "residual": "-64",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        }
+      ]
+    },
+    "damage_fraction": {
+      "summary": {
+        "records": 5,
+        "raw_closures": 3,
+        "clusters": 5,
+        "cluster_closures": 3,
+        "cluster_representatives": [
+          "HT11b",
+          "HT85a",
+          "HT102",
+          "HT104",
+          "HT119"
+        ],
+        "cluster_members": [
+          [
+            "HT11b"
+          ],
+          [
+            "HT85a"
+          ],
+          [
+            "HT102"
+          ],
+          [
+            "HT104"
+          ],
+          [
+            "HT119"
+          ]
+        ],
+        "exact_position_null_upper_tail": 0.005208333333333333,
+        "monte_carlo_p_plus_one": 0.0064993500649935,
+        "mean_null_closures": 0.5416666666666666,
+        "sites": {
+          "Haghia Triada": 5
+        }
+      },
+      "audit": [
+        {
+          "id": "HT9a",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development"
+          ],
+          "values": [
+            "23/4",
+            "10",
+            "4",
+            "2",
+            "5/2",
+            "5/2",
+            "17/4",
+            "127/4"
+          ],
+          "sum_preceding": "31",
+          "total": "127/4",
+          "residual": "3/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT9b",
+          "base": "HT9",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development"
+          ],
+          "values": [
+            "3",
+            "3",
+            "8",
+            "2",
+            "2",
+            "2",
+            "4",
+            "24"
+          ],
+          "sum_preceding": "24",
+          "total": "24",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11a",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "2",
+            "1",
+            "10",
+            "1",
+            "3",
+            "15"
+          ],
+          "sum_preceding": "20",
+          "total": "15",
+          "residual": "-5",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT11b",
+          "base": "HT11",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "40",
+            "30",
+            "50",
+            "30",
+            "30",
+            "180"
+          ],
+          "sum_preceding": "180",
+          "total": "180",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.16666666666666666,
+          "has_fraction": false
+        },
+        {
+          "id": "HT13",
+          "base": "HT13",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "development"
+          ],
+          "values": [
+            "11/2",
+            "56",
+            "55/2",
+            "18",
+            "19",
+            "5",
+            "261/2"
+          ],
+          "sum_preceding": "131",
+          "total": "261/2",
+          "residual": "-1/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT25b",
+          "base": "HT25",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "16",
+            "28",
+            "24",
+            "52"
+          ],
+          "sum_preceding": "68",
+          "total": "52",
+          "residual": "-16",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT27a",
+          "base": "HT27",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "90",
+            "50",
+            "51",
+            "20",
+            "43",
+            "21",
+            "5",
+            "42",
+            "335",
+            "9",
+            "31/3",
+            "7"
+          ],
+          "sum_preceding": "2029/3",
+          "total": "7",
+          "residual": "-2008/3",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT39",
+          "base": "HT39",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "10",
+            "8",
+            "10",
+            "100",
+            "2"
+          ],
+          "sum_preceding": "128",
+          "total": "2",
+          "residual": "-126",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT40",
+          "base": "HT40",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "207",
+            "134"
+          ],
+          "sum_preceding": "207",
+          "total": "134",
+          "residual": "-73",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT46a",
+          "base": "HT46",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities"
+          ],
+          "values": [
+            "1",
+            "87/2"
+          ],
+          "sum_preceding": "1",
+          "total": "87/2",
+          "residual": "85/2",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT67",
+          "base": "HT67",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "fewer_than_two_preceding_quantities",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "420",
+            "400"
+          ],
+          "sum_preceding": "420",
+          "total": "400",
+          "residual": "-20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT74",
+          "base": "HT74",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "fewer_than_two_preceding_quantities",
+            "trailing_nonquantity_text"
+          ],
+          "values": [
+            "20"
+          ],
+          "sum_preceding": "0",
+          "total": "20",
+          "residual": "20",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT85a",
+          "base": "HT85",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "12",
+            "12",
+            "6",
+            "24",
+            "5",
+            "3",
+            "4",
+            "66"
+          ],
+          "sum_preceding": "66",
+          "total": "66",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.125,
+          "has_fraction": false
+        },
+        {
+          "id": "HT88",
+          "base": "HT88",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "6",
+            "7",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "6"
+          ],
+          "sum_preceding": "39",
+          "total": "6",
+          "residual": "-33",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT89",
+          "base": "HT89",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "23",
+            "22",
+            "24",
+            "13",
+            "5",
+            "87",
+            "11/4",
+            "9/4",
+            "6"
+          ],
+          "sum_preceding": "179",
+          "total": "6",
+          "residual": "-173",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94a",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "62",
+            "20",
+            "7",
+            "18",
+            "4",
+            "110",
+            "5",
+            "3",
+            "2",
+            "11",
+            "29/2",
+            "1/5"
+          ],
+          "sum_preceding": "513/2",
+          "total": "1/5",
+          "residual": "-2563/10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT94b",
+          "base": "HT94",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "11",
+          "total": "1",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT100",
+          "base": "HT100",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "58",
+            "12",
+            "2",
+            "5",
+            "16",
+            "97",
+            "21/4",
+            "2",
+            "5/2",
+            "2",
+            "3",
+            "3/4"
+          ],
+          "sum_preceding": "819/4",
+          "total": "3/4",
+          "residual": "-204",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT102",
+          "base": "HT102",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "976",
+            "33",
+            "33",
+            "10",
+            "3",
+            "10",
+            "5",
+            "1060"
+          ],
+          "sum_preceding": "1070",
+          "total": "1060",
+          "residual": "-10",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT104",
+          "base": "HT104",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "91/2",
+            "41/2",
+            "29",
+            "95"
+          ],
+          "sum_preceding": "95",
+          "total": "95",
+          "residual": "0",
+          "closure": true,
+          "null_probability": 0.25,
+          "has_fraction": true
+        },
+        {
+          "id": "HT109",
+          "base": "HT109",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "4",
+            "4",
+            "129",
+            "123"
+          ],
+          "sum_preceding": "137",
+          "total": "123",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT110a",
+          "base": "HT110",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "20",
+            "1",
+            "100",
+            "15",
+            "60"
+          ],
+          "sum_preceding": "136",
+          "total": "60",
+          "residual": "-76",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT116b",
+          "base": "HT116",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "100",
+            "15",
+            "17"
+          ],
+          "sum_preceding": "115",
+          "total": "17",
+          "residual": "-98",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT117a",
+          "base": "HT117",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "10",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "sum_preceding": "24",
+          "total": "1",
+          "residual": "-23",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT118",
+          "base": "HT118",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "15",
+            "10",
+            "6",
+            "4",
+            "4",
+            "1",
+            "10",
+            "30",
+            "15"
+          ],
+          "sum_preceding": "80",
+          "total": "15",
+          "residual": "-65",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT119",
+          "base": "HT119",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": true,
+          "reasons": [],
+          "values": [
+            "34",
+            "68",
+            "13",
+            "10",
+            "7",
+            "7",
+            "10",
+            "2",
+            "8",
+            "160"
+          ],
+          "sum_preceding": "159",
+          "total": "160",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122a",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "2",
+            "2",
+            "2",
+            "1",
+            "2",
+            "3",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "31",
+            "1"
+          ],
+          "sum_preceding": "53",
+          "total": "1",
+          "residual": "-52",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT122b",
+          "base": "HT122",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "7",
+            "2",
+            "2",
+            "2",
+            "2",
+            "65",
+            "97"
+          ],
+          "sum_preceding": "80",
+          "total": "97",
+          "residual": "17",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT123+124a",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "31",
+            "33/4",
+            "1",
+            "63/2",
+            "35/4",
+            "16",
+            "4",
+            "3/4",
+            "15",
+            "17/4",
+            "3/4",
+            "187/2",
+            "25",
+            "6"
+          ],
+          "sum_preceding": "959/4",
+          "total": "6",
+          "residual": "-935/4",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT123+124b",
+          "base": "HT123+124",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "11",
+            "7/4",
+            "4",
+            "1",
+            "10",
+            "13/20",
+            "3/8",
+            "20",
+            "5"
+          ],
+          "sum_preceding": "1951/40",
+          "total": "5",
+          "residual": "-1751/40",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": true
+        },
+        {
+          "id": "HT127b",
+          "base": "HT127",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_unique",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "13",
+            "156",
+            "72",
+            "24",
+            "15",
+            "11",
+            "292"
+          ],
+          "sum_preceding": "291",
+          "total": "292",
+          "residual": "1",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "HT130",
+          "base": "HT130",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "8",
+            "6",
+            "3"
+          ],
+          "sum_preceding": "17",
+          "total": "3",
+          "residual": "-14",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "PH(?)31a",
+          "base": "PH(?)31",
+          "site": "Phaistos",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "3"
+          ],
+          "sum_preceding": "11",
+          "total": "3",
+          "residual": "-8",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        },
+        {
+          "id": "ZA15b",
+          "base": "ZA15",
+          "site": "Zakros",
+          "marker": "KU-RO",
+          "eligible": false,
+          "reasons": [
+            "marker_not_terminal_quantity_label",
+            "nested_total_or_kiro"
+          ],
+          "values": [
+            "3",
+            "78",
+            "17"
+          ],
+          "sum_preceding": "81",
+          "total": "17",
+          "residual": "-64",
+          "closure": false,
+          "null_probability": 0.0,
+          "has_fraction": false
+        }
+      ]
+    }
+  },
+  "comparators_strict_integer": {
+    "*23M": {
+      "records": 2,
+      "raw_closures": 0,
+      "clusters": 2,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT114a",
+        "HT121"
+      ],
+      "cluster_members": [
+        [
+          "HT114a"
+        ],
+        [
+          "HT121"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "terminal_frequency": 3,
+      "familywise_max_count_mc_p_plus_one": 1.0,
+      "bonferroni_exact_p": 1
+    },
+    "*304": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT90"
+      ],
+      "cluster_members": [
+        [
+          "HT90"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 6,
+      "familywise_max_count_mc_p_plus_one": 1.0,
+      "bonferroni_exact_p": 1
+    },
+    "NI": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT18"
+      ],
+      "cluster_members": [
+        [
+          "HT18"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 17,
+      "familywise_max_count_mc_p_plus_one": 1.0,
+      "bonferroni_exact_p": 1
+    },
+    "QE-RA₂-U": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT95a"
+      ],
+      "cluster_members": [
+        [
+          "HT95a"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "familywise_max_count_mc_p_plus_one": 1.0,
+      "bonferroni_exact_p": 1
+    }
+  },
+  "synthetic_control": {
+    "positive": 100,
+    "negative_random_total_position": 17,
+    "n": 100,
+    "language_content": false
+  },
+  "inventory": {
+    "representations": 1721,
+    "supports": {
+      "Tablet": 435,
+      "Nodule": 890,
+      "Sealing": 12,
+      "Roundel": 151,
+      "Clay vessel": 77,
+      "Graffito": 3,
+      "Metal object": 23,
+      "Stone object": 19,
+      "Stone vessel": 60,
+      "Lames (short thin tablet)": 18,
+      "Inked inscription": 9,
+      "Architecture": 6,
+      "3-sided bar": 5,
+      "4-sided bar": 5,
+      "Label": 1,
+      "Loom weight": 1,
+      "Triton": 1,
+      "clay vessel": 2,
+      "ivory object": 3
+    },
+    "kuro_records": 34,
+    "fraction_tokens": {
+      "³⁄₄": 27,
+      "¹⁄₂": 119,
+      "¹⁄₄": 56,
+      "³⁄₈": 5,
+      "¹⁄₈": 11,
+      "¹⁄₁₆": 26,
+      "¹⁄₃": 24,
+      "¹⁄₅": 22,
+      "13/20": 2,
+      "1/2": 1
+    },
+    "misaligned_arrays": [
+      "KNZg57b"
+    ]
+  }
+}

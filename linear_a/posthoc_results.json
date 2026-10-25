@@ -1,0 +1,2719 @@
+{
+  "label": "POSTHOC quantity-only uncertainty sensitivity; no blind validation",
+  "rule": "Keep prespecified damage+fraction structure rules, but reject uncertainty only inside quantity and KU-RO marker raw word tokens. Unknown commodity/header classifications permitted. Fractions remain conventional assumptions.",
+  "audit": [
+    {
+      "id": "HT9a",
+      "base": "HT9",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "development"
+      ],
+      "values": [
+        "23/4",
+        "10",
+        "4",
+        "2",
+        "5/2",
+        "5/2",
+        "17/4",
+        "127/4"
+      ],
+      "sum_preceding": "31",
+      "total": "127/4",
+      "residual": "3/4",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [],
+      "posthoc": true
+    },
+    {
+      "id": "HT9b",
+      "base": "HT9",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "development"
+      ],
+      "values": [
+        "3",
+        "3",
+        "8",
+        "2",
+        "2",
+        "2",
+        "4",
+        "24"
+      ],
+      "sum_preceding": "24",
+      "total": "24",
+      "residual": "0",
+      "closure": true,
+      "null_probability": 0.125,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 3,
+          "conventional_label": "WA-JA-PI",
+          "raw": "𐘮𐘱𐘢𐝫",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT11a",
+      "base": "HT11",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "3",
+        "2",
+        "1",
+        "10",
+        "1",
+        "3",
+        "15"
+      ],
+      "sum_preceding": "20",
+      "total": "15",
+      "residual": "-5",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "A-RU-RA",
+          "raw": "𐘇𐘘𐘴𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "3",
+          "raw": "𐝫𐄉",
+          "role": "quantity"
+        },
+        {
+          "index": 16,
+          "conventional_label": "VIR+[?]-I",
+          "raw": "𐙇𐘚",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT11b",
+      "base": "HT11",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": true,
+      "reasons": [],
+      "values": [
+        "40",
+        "30",
+        "50",
+        "30",
+        "30",
+        "180"
+      ],
+      "sum_preceding": "180",
+      "total": "180",
+      "residual": "0",
+      "closure": true,
+      "null_probability": 0.16666666666666666,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "DE-NU",
+          "raw": "𐝫𐘦𐘯",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT13",
+      "base": "HT13",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "development",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "11/2",
+        "56",
+        "55/2",
+        "18",
+        "19",
+        "5",
+        "261/2"
+      ],
+      "sum_preceding": "131",
+      "total": "261/2",
+      "residual": "-1/2",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 7,
+          "conventional_label": "5",
+          "raw": "𐄋𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 8,
+          "conventional_label": "¹⁄₂",
+          "raw": "𐝆𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT25b",
+      "base": "HT25",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_unique",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "16",
+        "28",
+        "24",
+        "52"
+      ],
+      "sum_preceding": "68",
+      "total": "52",
+      "residual": "-16",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 10,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        },
+        {
+          "index": 13,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT27a",
+      "base": "HT27",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "90",
+        "50",
+        "51",
+        "20",
+        "43",
+        "21",
+        "5",
+        "42",
+        "335",
+        "9",
+        "31/3",
+        "7"
+      ],
+      "sum_preceding": "2029/3",
+      "total": "7",
+      "residual": "-2008/3",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 5,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        },
+        {
+          "index": 8,
+          "conventional_label": "50",
+          "raw": "𐝫𐄔",
+          "role": "quantity"
+        },
+        {
+          "index": 16,
+          "conventional_label": "I-MI-SA-RA",
+          "raw": "𐝫𐘚𐘻𐘞𐘴",
+          "role": "other_label"
+        },
+        {
+          "index": 19,
+          "conventional_label": "QE",
+          "raw": "𐝫𐘿",
+          "role": "other_label"
+        },
+        {
+          "index": 22,
+          "conventional_label": "KI-DA",
+          "raw": "𐘸𐘀𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 24,
+          "conventional_label": "KI-*310",
+          "raw": "𐝫𐘸𐙠",
+          "role": "other_label"
+        },
+        {
+          "index": 26,
+          "conventional_label": "KU-*305",
+          "raw": "𐙂𐙙𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 28,
+          "conventional_label": "SA-RA-DI",
+          "raw": "𐝫𐘞𐘴𐘆",
+          "role": "other_label"
+        },
+        {
+          "index": 31,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT39",
+      "base": "HT39",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "trailing_nonquantity_text",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "10",
+        "8",
+        "10",
+        "100",
+        "2"
+      ],
+      "sum_preceding": "128",
+      "total": "2",
+      "residual": "-126",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 1,
+          "conventional_label": "10",
+          "raw": "𐄐𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 3,
+          "conventional_label": "KU-RE-JU",
+          "raw": "𐝫𐙂𐘙𐘶",
+          "role": "other_label"
+        },
+        {
+          "index": 6,
+          "conventional_label": "KU",
+          "raw": "𐙂𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 8,
+          "conventional_label": "SA-MA-TI",
+          "raw": "𐝫𐘞𐙁𐘠",
+          "role": "other_label"
+        },
+        {
+          "index": 11,
+          "conventional_label": "KU-RE",
+          "raw": "𐙂𐘙𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 13,
+          "conventional_label": "KU-RO",
+          "raw": "𐝫𐙂𐘁",
+          "role": "total_marker"
+        },
+        {
+          "index": 17,
+          "conventional_label": "KU+[ ]",
+          "raw": "𐝫𐛤",
+          "role": "other_label"
+        },
+        {
+          "index": 18,
+          "conventional_label": "2",
+          "raw": "𐄈𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 20,
+          "conventional_label": "DU+[ ]",
+          "raw": "𐛍𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 22,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT40",
+      "base": "HT40",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "fewer_than_two_preceding_quantities",
+        "trailing_nonquantity_text",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "207",
+        "134"
+      ],
+      "sum_preceding": "207",
+      "total": "134",
+      "residual": "-73",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 9,
+          "conventional_label": "GRA",
+          "raw": "𐙉𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 12,
+          "conventional_label": "KU-RO",
+          "raw": "𐙂𐘁𐝫",
+          "role": "total_marker"
+        },
+        {
+          "index": 14,
+          "conventional_label": "KU",
+          "raw": "𐙂𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 16,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT46a",
+      "base": "HT46",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "fewer_than_two_preceding_quantities",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "1",
+        "87/2"
+      ],
+      "sum_preceding": "1",
+      "total": "87/2",
+      "residual": "85/2",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "MU-RU",
+          "raw": "𐝫𐘕𐘘",
+          "role": "other_label"
+        },
+        {
+          "index": 3,
+          "conventional_label": "1",
+          "raw": "𐄇𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 5,
+          "conventional_label": "KU-RO",
+          "raw": "𐝫𐙂𐘁",
+          "role": "total_marker"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT67",
+      "base": "HT67",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "fewer_than_two_preceding_quantities",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "420",
+        "400"
+      ],
+      "sum_preceding": "420",
+      "total": "400",
+      "residual": "-20",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 4,
+          "conventional_label": "KU-RO",
+          "raw": "𐝫𐙂𐘁",
+          "role": "total_marker"
+        },
+        {
+          "index": 5,
+          "conventional_label": "420",
+          "raw": "𐄜𐄑𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 7,
+          "conventional_label": "NI",
+          "raw": "𐝫𐘝",
+          "role": "other_label"
+        },
+        {
+          "index": 10,
+          "conventional_label": "400",
+          "raw": "𐄜𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT74",
+      "base": "HT74",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "fewer_than_two_preceding_quantities",
+        "trailing_nonquantity_text",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "20"
+      ],
+      "sum_preceding": "0",
+      "total": "20",
+      "residual": "20",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 4,
+          "conventional_label": "KU-RO",
+          "raw": "𐝫𐙂𐘁",
+          "role": "total_marker"
+        },
+        {
+          "index": 5,
+          "conventional_label": "20",
+          "raw": "𐄑𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 7,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT85a",
+      "base": "HT85",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "12",
+        "12",
+        "6",
+        "24",
+        "5",
+        "3",
+        "4",
+        "66"
+      ],
+      "sum_preceding": "66",
+      "total": "66",
+      "residual": "0",
+      "closure": true,
+      "null_probability": 0.125,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 4,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        },
+        {
+          "index": 28,
+          "conventional_label": "KU-RO",
+          "raw": "𐙂𐘁𐝫",
+          "role": "total_marker"
+        },
+        {
+          "index": 29,
+          "conventional_label": "66",
+          "raw": "𐝫𐄕𐄌",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT88",
+      "base": "HT88",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "20",
+        "6",
+        "7",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "6"
+      ],
+      "sum_preceding": "39",
+      "total": "6",
+      "residual": "-33",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [],
+      "posthoc": true
+    },
+    {
+      "id": "HT89",
+      "base": "HT89",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "23",
+        "22",
+        "24",
+        "13",
+        "5",
+        "87",
+        "11/4",
+        "9/4",
+        "6"
+      ],
+      "sum_preceding": "179",
+      "total": "6",
+      "residual": "-173",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 31,
+          "conventional_label": "6",
+          "raw": "𐄌𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT94a",
+      "base": "HT94",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "62",
+        "20",
+        "7",
+        "18",
+        "4",
+        "110",
+        "5",
+        "3",
+        "2",
+        "11",
+        "29/2",
+        "1/5"
+      ],
+      "sum_preceding": "513/2",
+      "total": "1/5",
+      "residual": "-2563/10",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 1,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        },
+        {
+          "index": 27,
+          "conventional_label": "2",
+          "raw": "𐝫𐄈",
+          "role": "quantity"
+        },
+        {
+          "index": 38,
+          "conventional_label": "14",
+          "raw": "𐝫𐄐𐄊",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT94b",
+      "base": "HT94",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "5",
+        "1",
+        "1"
+      ],
+      "sum_preceding": "11",
+      "total": "1",
+      "residual": "-10",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 24,
+          "conventional_label": "RA",
+          "raw": "𐘴𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 26,
+          "conventional_label": "DE-ME-TE",
+          "raw": "𐝫𐘦𐘋𐘃",
+          "role": "other_label"
+        },
+        {
+          "index": 29,
+          "conventional_label": "*21F-TU",
+          "raw": "𐘐𐘹𐝫",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT100",
+      "base": "HT100",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "58",
+        "12",
+        "2",
+        "5",
+        "16",
+        "97",
+        "21/4",
+        "2",
+        "5/2",
+        "2",
+        "3",
+        "3/4"
+      ],
+      "sum_preceding": "819/4",
+      "total": "3/4",
+      "residual": "-204",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "VIR+KA",
+          "raw": "𐝫𐛧",
+          "role": "other_label"
+        },
+        {
+          "index": 3,
+          "conventional_label": "*304+PA",
+          "raw": "𐜝𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 4,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT102",
+      "base": "HT102",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "976",
+        "33",
+        "33",
+        "10",
+        "3",
+        "10",
+        "5",
+        "1060"
+      ],
+      "sum_preceding": "1070",
+      "total": "1060",
+      "residual": "-10",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 8,
+          "conventional_label": "33",
+          "raw": "𐄒𐄉𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 10,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐝫𐙇",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT104",
+      "base": "HT104",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": true,
+      "reasons": [],
+      "values": [
+        "91/2",
+        "41/2",
+        "29",
+        "95"
+      ],
+      "sum_preceding": "95",
+      "total": "95",
+      "residual": "0",
+      "closure": true,
+      "null_probability": 0.25,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 2,
+          "conventional_label": "TE+RO[",
+          "raw": "𐚷",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT109",
+      "base": "HT109",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "4",
+        "4",
+        "129",
+        "123"
+      ],
+      "sum_preceding": "137",
+      "total": "123",
+      "residual": "-14",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "RE",
+          "raw": "𐝫𐘙",
+          "role": "other_label"
+        },
+        {
+          "index": 3,
+          "conventional_label": "4",
+          "raw": "𐄊𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 5,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 7,
+          "conventional_label": "TA",
+          "raw": "𐝫𐘳",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT110a",
+      "base": "HT110",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "20",
+        "1",
+        "100",
+        "15",
+        "60"
+      ],
+      "sum_preceding": "136",
+      "total": "60",
+      "residual": "-76",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 8,
+          "conventional_label": "100",
+          "raw": "𐄙𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 10,
+          "conventional_label": "NI",
+          "raw": "𐝫𐘝",
+          "role": "other_label"
+        },
+        {
+          "index": 11,
+          "conventional_label": "15",
+          "raw": "𐄐𐄋𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 13,
+          "conventional_label": "60",
+          "raw": "𐝫𐄕",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT116b",
+      "base": "HT116",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "100",
+        "15",
+        "17"
+      ],
+      "sum_preceding": "115",
+      "total": "17",
+      "residual": "-98",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 2,
+          "conventional_label": "100",
+          "raw": "𐄙𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT117a",
+      "base": "HT117",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "10",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "sum_preceding": "24",
+      "total": "1",
+      "residual": "-23",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [],
+      "posthoc": true
+    },
+    {
+      "id": "HT118",
+      "base": "HT118",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "15",
+        "10",
+        "6",
+        "4",
+        "4",
+        "1",
+        "10",
+        "30",
+        "15"
+      ],
+      "sum_preceding": "80",
+      "total": "15",
+      "residual": "-65",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 30,
+          "conventional_label": "15",
+          "raw": "𐄐𐄋𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT119",
+      "base": "HT119",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": true,
+      "reasons": [],
+      "values": [
+        "34",
+        "68",
+        "13",
+        "10",
+        "7",
+        "7",
+        "10",
+        "2",
+        "8",
+        "160"
+      ],
+      "sum_preceding": "159",
+      "total": "160",
+      "residual": "1",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 3,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT122a",
+      "base": "HT122",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "2",
+        "2",
+        "2",
+        "1",
+        "2",
+        "3",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "31",
+        "1"
+      ],
+      "sum_preceding": "53",
+      "total": "1",
+      "residual": "-52",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "RA-RI",
+          "raw": "𐝫𐘴𐘭",
+          "role": "other_label"
+        },
+        {
+          "index": 3,
+          "conventional_label": "2",
+          "raw": "𐄈𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 5,
+          "conventional_label": "2",
+          "raw": "𐝫𐄈",
+          "role": "quantity"
+        },
+        {
+          "index": 10,
+          "conventional_label": "PA",
+          "raw": "𐘂𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 13,
+          "conventional_label": "DI",
+          "raw": "𐝫𐘆",
+          "role": "other_label"
+        },
+        {
+          "index": 43,
+          "conventional_label": "DU",
+          "raw": "𐝫𐘬",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT122b",
+      "base": "HT122",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "7",
+        "2",
+        "2",
+        "2",
+        "2",
+        "65",
+        "97"
+      ],
+      "sum_preceding": "80",
+      "total": "97",
+      "residual": "17",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 4,
+          "conventional_label": "VIR+[?]",
+          "raw": "𐙇𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 6,
+          "conventional_label": "*306-KI-TA₂",
+          "raw": "𐝫𐙚𐘸𐘷",
+          "role": "other_label"
+        },
+        {
+          "index": 7,
+          "conventional_label": "7",
+          "raw": "𐄍𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 9,
+          "conventional_label": "A-RA-JU-U-DE-ZA",
+          "raw": "𐝫𐘇𐘴𐘶𐘉𐘦𐘍",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT123+124a",
+      "base": "HT123+124",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_unique",
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "31",
+        "33/4",
+        "1",
+        "63/2",
+        "35/4",
+        "16",
+        "4",
+        "3/4",
+        "15",
+        "17/4",
+        "3/4",
+        "187/2",
+        "25",
+        "6"
+      ],
+      "sum_preceding": "959/4",
+      "total": "6",
+      "residual": "-935/4",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 31,
+          "conventional_label": "≈ ¹⁄₆",
+          "raw": "𐝀𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 33,
+          "conventional_label": "KI-RO",
+          "raw": "𐝫𐘸𐘁",
+          "role": "other_label"
+        },
+        {
+          "index": 56,
+          "conventional_label": "25",
+          "raw": "𐝫𐄑𐄋",
+          "role": "quantity"
+        },
+        {
+          "index": 60,
+          "conventional_label": "6",
+          "raw": "𐄌𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT123+124b",
+      "base": "HT123+124",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "11",
+        "7/4",
+        "4",
+        "1",
+        "10",
+        "13/20",
+        "3/8",
+        "20",
+        "5"
+      ],
+      "sum_preceding": "1951/40",
+      "total": "5",
+      "residual": "-1751/40",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true,
+      "uncertainty": [
+        {
+          "index": 23,
+          "conventional_label": "KA-NA",
+          "raw": "𐘾𐘅𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 25,
+          "conventional_label": "SI-DU",
+          "raw": "𐝫𐘤𐘬",
+          "role": "other_label"
+        },
+        {
+          "index": 35,
+          "conventional_label": "5",
+          "raw": "𐄋𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT127b",
+      "base": "HT127",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_unique",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "13",
+        "156",
+        "72",
+        "24",
+        "15",
+        "11",
+        "292"
+      ],
+      "sum_preceding": "291",
+      "total": "292",
+      "residual": "1",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 4,
+          "conventional_label": "NE",
+          "raw": "𐝫𐘗",
+          "role": "other_label"
+        },
+        {
+          "index": 5,
+          "conventional_label": "13",
+          "raw": "𐄐𐄉𐝫",
+          "role": "quantity"
+        },
+        {
+          "index": 23,
+          "conventional_label": "[[KI+MU]]",
+          "raw": "𐛖",
+          "role": "other_label"
+        },
+        {
+          "index": 24,
+          "conventional_label": "[[14]]",
+          "raw": "𐄐𐄊",
+          "role": "other_label"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "HT130",
+      "base": "HT130",
+      "site": "Haghia Triada",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "3",
+        "8",
+        "6",
+        "3"
+      ],
+      "sum_preceding": "17",
+      "total": "3",
+      "residual": "-14",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "SI",
+          "raw": "𐝫𐘤",
+          "role": "other_label"
+        },
+        {
+          "index": 6,
+          "conventional_label": "CYP",
+          "raw": "𐙗𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 8,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 10,
+          "conventional_label": "RA₂",
+          "raw": "𐝫𐘽𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 12,
+          "conventional_label": "KU-RO",
+          "raw": "𐝫𐙂𐘁𐝫",
+          "role": "total_marker"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "PH(?)31a",
+      "base": "PH(?)31",
+      "site": "Phaistos",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "damaged_numeric_or_marker_token"
+      ],
+      "values": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "5",
+        "3"
+      ],
+      "sum_preceding": "11",
+      "total": "3",
+      "residual": "-8",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [
+        {
+          "index": 0,
+          "conventional_label": "𐝫",
+          "raw": "𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 2,
+          "conventional_label": "A",
+          "raw": "𐝫𐘇𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 4,
+          "conventional_label": "RU",
+          "raw": "𐝫𐘘",
+          "role": "other_label"
+        },
+        {
+          "index": 12,
+          "conventional_label": "*22F",
+          "raw": "𐘓𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 15,
+          "conventional_label": "NE",
+          "raw": "𐝫𐘗",
+          "role": "other_label"
+        },
+        {
+          "index": 22,
+          "conventional_label": "PA-TA-DA",
+          "raw": "𐘂𐘳𐘀𐝫",
+          "role": "other_label"
+        },
+        {
+          "index": 23,
+          "conventional_label": "1",
+          "raw": "𐝫𐄇",
+          "role": "quantity"
+        },
+        {
+          "index": 33,
+          "conventional_label": "3",
+          "raw": "𐄉𐝫",
+          "role": "quantity"
+        }
+      ],
+      "posthoc": true
+    },
+    {
+      "id": "ZA15b",
+      "base": "ZA15",
+      "site": "Zakros",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "3",
+        "78",
+        "17"
+      ],
+      "sum_preceding": "81",
+      "total": "17",
+      "residual": "-64",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "uncertainty": [],
+      "posthoc": true
+    }
+  ],
+  "summary": {
+    "records": 3,
+    "raw_closures": 2,
+    "clusters": 3,
+    "cluster_closures": 2,
+    "cluster_representatives": [
+      "HT11b",
+      "HT104",
+      "HT119"
+    ],
+    "cluster_members": [
+      [
+        "HT11b"
+      ],
+      [
+        "HT104"
+      ],
+      [
+        "HT119"
+      ]
+    ],
+    "exact_position_null_upper_tail": 0.041666666666666664,
+    "monte_carlo_p_plus_one": 0.041995800419958006,
+    "mean_null_closures": 0.41666666666666663,
+    "sites": {
+      "Haghia Triada": 3
+    }
+  },
+  "KI-RO_audit_damage_fraction": [
+    {
+      "id": "HT1",
+      "base": "HT1",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "197",
+        "70",
+        "52",
+        "109",
+        "105"
+      ],
+      "sum_preceding": "428",
+      "total": "105",
+      "residual": "-323",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT15",
+      "base": "HT15",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "trailing_nonquantity_text"
+      ],
+      "values": [
+        "684",
+        "570",
+        "400"
+      ],
+      "sum_preceding": "1254",
+      "total": "400",
+      "residual": "-854",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT30",
+      "base": "HT30",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "trailing_nonquantity_text"
+      ],
+      "values": [
+        "4",
+        "29/2",
+        "36/5",
+        "17/2",
+        "1/5",
+        "1/2",
+        "1",
+        "8",
+        "1/2",
+        "1",
+        "1/5",
+        "1/5"
+      ],
+      "sum_preceding": "228/5",
+      "total": "1/5",
+      "residual": "-227/5",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true
+    },
+    {
+      "id": "HT34",
+      "base": "HT34",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "1/3",
+        "200",
+        "2",
+        "1/4",
+        "245",
+        "100",
+        "70",
+        "30",
+        "1/16",
+        "1/8"
+      ],
+      "sum_preceding": "31087/48",
+      "total": "1/8",
+      "residual": "-31081/48",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true
+    },
+    {
+      "id": "HT37",
+      "base": "HT37",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "6",
+        "1",
+        "11",
+        "15",
+        "17"
+      ],
+      "sum_preceding": "33",
+      "total": "17",
+      "residual": "-16",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT55a",
+      "base": "HT55",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro",
+        "trailing_nonquantity_text"
+      ],
+      "values": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "sum_preceding": "3",
+      "total": "1",
+      "residual": "-2",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT88",
+      "base": "HT88",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "20",
+        "6",
+        "7",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "6"
+      ],
+      "sum_preceding": "39",
+      "total": "6",
+      "residual": "-33",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT93b",
+      "base": "HT93",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "fewer_than_two_preceding_quantities",
+        "trailing_nonquantity_text"
+      ],
+      "values": [
+        "165"
+      ],
+      "sum_preceding": "0",
+      "total": "165",
+      "residual": "165",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT94b",
+      "base": "HT94",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "5",
+        "1",
+        "1"
+      ],
+      "sum_preceding": "11",
+      "total": "1",
+      "residual": "-10",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT117a",
+      "base": "HT117",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_terminal_quantity_label",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "10",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "sum_preceding": "24",
+      "total": "1",
+      "residual": "-23",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false
+    },
+    {
+      "id": "HT123+124a",
+      "base": "HT123+124",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "marker_not_unique",
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "31",
+        "33/4",
+        "1",
+        "63/2",
+        "35/4",
+        "16",
+        "4",
+        "3/4",
+        "15",
+        "17/4",
+        "3/4",
+        "187/2",
+        "25",
+        "6"
+      ],
+      "sum_preceding": "959/4",
+      "total": "6",
+      "residual": "-935/4",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true
+    },
+    {
+      "id": "HT123+124b",
+      "base": "HT123+124",
+      "site": "Haghia Triada",
+      "marker": "KI-RO",
+      "eligible": false,
+      "reasons": [
+        "nested_total_or_kiro"
+      ],
+      "values": [
+        "11",
+        "7/4",
+        "4",
+        "1",
+        "10",
+        "13/20",
+        "3/8",
+        "20",
+        "5"
+      ],
+      "sum_preceding": "1951/40",
+      "total": "5",
+      "residual": "-1751/40",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": true
+    }
+  ],
+  "KI-RO_summary_damage_fraction": {
+    "records": 0,
+    "raw_closures": 0,
+    "clusters": 0,
+    "cluster_closures": 0,
+    "cluster_representatives": [],
+    "cluster_members": [],
+    "exact_position_null_upper_tail": 1.0,
+    "monte_carlo_p_plus_one": 1.0,
+    "mean_null_closures": 0,
+    "sites": {}
+  },
+  "posthoc_comparators_damage_fraction": {
+    "*23M": {
+      "records": 2,
+      "raw_closures": 0,
+      "clusters": 2,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT114a",
+        "HT121"
+      ],
+      "cluster_members": [
+        [
+          "HT114a"
+        ],
+        [
+          "HT121"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "terminal_frequency": 3,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "*301": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT110b"
+      ],
+      "cluster_members": [
+        [
+          "HT110b"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "*304": {
+      "records": 2,
+      "raw_closures": 0,
+      "clusters": 2,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT90",
+        "HT131a"
+      ],
+      "cluster_members": [
+        [
+          "HT90"
+        ],
+        [
+          "HT131a"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "terminal_frequency": 6,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "*OLIV+TU": {
+      "records": 2,
+      "raw_closures": 0,
+      "clusters": 2,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT50a",
+        "HT101"
+      ],
+      "cluster_members": [
+        [
+          "HT50a"
+        ],
+        [
+          "HT101"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "DA-I": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT12"
+      ],
+      "cluster_members": [
+        [
+          "HT12"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "DU": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "ZA10b"
+      ],
+      "cluster_members": [
+        [
+          "ZA10b"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Zakros": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "KU": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "ARKH3a"
+      ],
+      "cluster_members": [
+        [
+          "ARKH3a"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Arkhalkhori": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "KU-RO": {
+      "records": 5,
+      "raw_closures": 3,
+      "clusters": 5,
+      "cluster_closures": 3,
+      "cluster_representatives": [
+        "HT11b",
+        "HT85a",
+        "HT102",
+        "HT104",
+        "HT119"
+      ],
+      "cluster_members": [
+        [
+          "HT11b"
+        ],
+        [
+          "HT85a"
+        ],
+        [
+          "HT102"
+        ],
+        [
+          "HT104"
+        ],
+        [
+          "HT119"
+        ]
+      ],
+      "exact_position_null_upper_tail": 0.005208333333333333,
+      "monte_carlo_p_plus_one": 0.0064993500649935,
+      "mean_null_closures": 0.5416666666666666,
+      "sites": {
+        "Haghia Triada": 5
+      },
+      "terminal_frequency": 13,
+      "bonferroni_all_labels_and_four_sensitivities_p": 0.3958333333333333
+    },
+    "MA-KA-I-TA": {
+      "records": 2,
+      "raw_closures": 0,
+      "clusters": 2,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "PK1",
+        "ZA5b"
+      ],
+      "cluster_members": [
+        [
+          "PK1"
+        ],
+        [
+          "ZA5b"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Palaikastro": 1,
+        "Zakros": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "MI": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT135a"
+      ],
+      "cluster_members": [
+        [
+          "HT135a"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "NI": {
+      "records": 3,
+      "raw_closures": 0,
+      "clusters": 3,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT18",
+        "HT125b",
+        "KH20"
+      ],
+      "cluster_members": [
+        [
+          "HT18"
+        ],
+        [
+          "HT125b"
+        ],
+        [
+          "KH20"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 2,
+        "Khania": 1
+      },
+      "terminal_frequency": 17,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "OLE": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT125a"
+      ],
+      "cluster_members": [
+        [
+          "HT125a"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 5,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "OLE+TA": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "KH19"
+      ],
+      "cluster_members": [
+        [
+          "KH19"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Khania": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "OLIV": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT21"
+      ],
+      "cluster_members": [
+        [
+          "HT21"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 5,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "PA": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT25a"
+      ],
+      "cluster_members": [
+        [
+          "HT25a"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "PO-TO-KU-RO": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT131b"
+      ],
+      "cluster_members": [
+        [
+          "HT131b"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "QE": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "KH50"
+      ],
+      "cluster_members": [
+        [
+          "KH50"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Khania": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "QE-RA₂-U": {
+      "records": 2,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT95a"
+      ],
+      "cluster_members": [
+        [
+          "HT95a",
+          "HT95b"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 2,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    },
+    "VIN": {
+      "records": 1,
+      "raw_closures": 0,
+      "clusters": 1,
+      "cluster_closures": 0,
+      "cluster_representatives": [
+        "HT35"
+      ],
+      "cluster_members": [
+        [
+          "HT35"
+        ]
+      ],
+      "exact_position_null_upper_tail": 1.0,
+      "monte_carlo_p_plus_one": 1.0,
+      "mean_null_closures": 0.0,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "terminal_frequency": 8,
+      "bonferroni_all_labels_and_four_sensitivities_p": 1
+    }
+  },
+  "all_candidate_labels_searched": {
+    "A-RA-NA-RE": 1,
+    "47": 1,
+    "MA-DI": 1,
+    "TA-PI-SI-DI": 1,
+    "WI-DU": 1,
+    "NI": 17,
+    "PA₃-NI-NA": 1,
+    "TE-TU": 1,
+    "DA-RU-*329": 1,
+    "KI-RE-TA-NA": 1,
+    "¹⁄₂": 2,
+    "KU-RO": 13,
+    "ME-ZA": 1,
+    "TA-NA-TI": 1,
+    "TA₂": 1,
+    "DA-I": 2,
+    "OLIV": 5,
+    "KI-RO": 3,
+    "ZE": 1,
+    "SI-DA-RE": 1,
+    "DU-ME-DI": 1,
+    "*188+KU": 1,
+    "*330+DA": 1,
+    "KO-RU": 1,
+    "E": 4,
+    "MA-RU-ME": 1,
+    "*539-*118": 1,
+    "PA": 2,
+    "U-NU-*21F": 1,
+    "*188-*86": 1,
+    "VIN": 8,
+    "RE": 3,
+    "OLE+DI": 2,
+    "3": 2,
+    "KA-DU-MA-NE": 1,
+    "OLE+TA": 2,
+    "*815-PA-TA-QE": 1,
+    "DI": 3,
+    "PA3+QE": 1,
+    "PU": 1,
+    "DU-ZU-WA": 1,
+    "QE": 2,
+    "TELA+*312": 1,
+    "KU+[ ]": 1,
+    "GRA": 8,
+    "PA-JA": 1,
+    "OLE+KI": 3,
+    "GRA+PA": 5,
+    "18": 1,
+    "*305": 3,
+    "KU": 2,
+    "KI-DA-RO": 2,
+    "KI": 3,
+    "*OLIV+TU": 2,
+    "SE": 2,
+    "KU-ME-TA": 1,
+    "TE": 2,
+    "OLE": 5,
+    "𐝫": 13,
+    "TU": 2,
+    "RI-JA": 1,
+    "SA": 1,
+    "A": 2,
+    "¹⁄₁₆": 1,
+    "GRA+KU": 3,
+    "SA-RO-QE": 1,
+    "ZU": 2,
+    "*21M": 1,
+    "*330+SA": 1,
+    "VIR+[?]": 3,
+    "I": 1,
+    "*304+[ ]": 2,
+    "QA-*310-I": 1,
+    "MI-NU-TE": 1,
+    "SA-RU": 1,
+    "A-TU": 1,
+    "*304": 6,
+    "KA": 1,
+    "*21F-TU": 1,
+    "QE-RA₂-U": 2,
+    "KA-RI-*310-I": 1,
+    "DA-RU-NE-TE": 1,
+    "RU-MA-TA": 1,
+    "OLE+NE": 1,
+    "KI-RA": 1,
+    "SI": 5,
+    "*332": 1,
+    "RA₂-TI": 1,
+    "A-RA-JU": 1,
+    "15": 1,
+    "*301": 2,
+    "CYP": 11,
+    "O": 1,
+    "MI": 2,
+    "*23M": 3,
+    "SA-VIN": 1,
+    "SU": 4,
+    "*306+MI": 1,
+    "DI-KI-SE": 1,
+    "PA-I-TO": 1,
+    "KU-DA": 1,
+    "PO-TO-KU-RO": 2,
+    "62": 1,
+    "DA-*47-KU": 1,
+    "GRA+DA": 1,
+    "TA-NE": 1,
+    "30": 1,
+    "OLE+U": 1,
+    "RI-KA-TA": 1,
+    "≈ ¹⁄₆": 1,
+    "7": 1,
+    "TA": 2,
+    "NA": 2,
+    "14": 1,
+    "70": 1,
+    "NU": 1,
+    "CYP+D": 4,
+    "CYP+K": 1,
+    "QA2+[?]+PU": 1,
+    "SI+TA2-*304": 1,
+    "*306": 1,
+    "*401+*304": 1,
+    "VIR+*307": 1,
+    "*131C": 2,
+    "*401+RO": 1,
+    "I-*331": 1,
+    "CYP+E": 1,
+    "MI+JA+RU": 2,
+    "*560-RE": 1,
+    "QA-NE": 1,
+    "¹⁄₃": 1,
+    "DI-NA": 1,
+    "1": 1,
+    "1000": 1,
+    "*315": 1,
+    "A-DI-NE": 1,
+    "PU-DE": 1,
+    "*401+RU": 1,
+    "NA-KI": 1,
+    "QA-PU": 1,
+    "KE": 1,
+    "I+*301": 1,
+    "𐝊𐝫": 1,
+    "HIDE+SA+B": 1,
+    "123": 1,
+    "HIDE+B": 1,
+    "HIDE+[?]": 3,
+    "A-KU-JU-PA-*118": 1,
+    "TO-*49-RE": 1,
+    "GRA-TI-E": 1,
+    "OLE-*307": 1,
+    "*316": 2,
+    "SE-SA-PA₃": 1,
+    "*418+L2": 1,
+    "*412-VS-VIN": 1,
+    "TI": 1,
+    "*21F": 1,
+    "*22M": 1,
+    "MA-KA-I-TA": 2,
+    "*806-VIN": 1,
+    "CAP": 1,
+    "*801": 1,
+    "*309B-RI-JU": 1,
+    "OLE+TU": 1,
+    "PA-OLE+MI": 1,
+    "ZA": 1,
+    "KA-DI": 1,
+    "O-TA-NI-ZA-SE": 1,
+    "40": 1,
+    "A-RA-TU": 1,
+    "KA-I-RO": 1,
+    "*22F": 4,
+    "DU-RE-ZA-SE": 1,
+    "DU": 2,
+    "28": 1,
+    "RU": 1,
+    "PA-NU-QE": 1,
+    "*363-KE-MA-SE": 1,
+    "VIN+RA": 1,
+    "KU-RA": 1,
+    "*118-MI": 1,
+    "DI-KI": 1,
+    "MA": 1,
+    "NE": 1,
+    "A-SU-PU-WA": 1,
+    "*47-TE": 1,
+    "ZA-SI-ZU": 1,
+    "*131B": 1,
+    "*308": 1,
+    "SI-DA-RO": 1,
+    "*409-VS": 1
+  }
+}

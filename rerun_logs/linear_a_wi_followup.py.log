@@ -1,0 +1,49 @@
+{
+  "protocol": "WI_FOLLOWUP_PROTOCOL.md",
+  "standalone_WI_records": 2,
+  "audit": [
+    {
+      "id": "HT102",
+      "site": "Haghia Triada",
+      "has_KURO": true,
+      "WI_quantities": [
+        "10"
+      ],
+      "base": "HT102",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "motivating_account"
+      ],
+      "values": [
+        "976",
+        "33",
+        "33",
+        "10",
+        "3",
+        "10",
+        "5",
+        "1060"
+      ],
+      "sum_preceding": "1070",
+      "total": "1060",
+      "residual": "-10",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "residual_after_WI_exclusion": "0"
+    },
+    {
+      "id": "KH37",
+      "site": "Khania",
+      "has_KURO": false,
+      "WI_quantities": [],
+      "eligible": false,
+      "reasons": [
+        "no_KURO"
+      ]
+    }
+  ],
+  "eligible_independent_tablets": 0,
+  "decision": "insufficient coverage"
+}

@@ -1,0 +1,175 @@
+{
+  "strict_integer": {
+    "records": 0,
+    "raw_closures": 0,
+    "clusters": 0,
+    "cluster_closures": 0,
+    "cluster_representatives": [],
+    "cluster_members": [],
+    "exact_position_null_upper_tail": 1.0,
+    "monte_carlo_p_plus_one": 1.0,
+    "mean_null_closures": 0,
+    "sites": {}
+  },
+  "strict_fraction": {
+    "records": 0,
+    "raw_closures": 0,
+    "clusters": 0,
+    "cluster_closures": 0,
+    "cluster_representatives": [],
+    "cluster_members": [],
+    "exact_position_null_upper_tail": 1.0,
+    "monte_carlo_p_plus_one": 1.0,
+    "mean_null_closures": 0,
+    "sites": {}
+  },
+  "damage_integer": {
+    "records": 4,
+    "raw_closures": 2,
+    "clusters": 4,
+    "cluster_closures": 2,
+    "cluster_representatives": [
+      "HT11b",
+      "HT85a",
+      "HT102",
+      "HT119"
+    ],
+    "cluster_members": [
+      [
+        "HT11b"
+      ],
+      [
+        "HT85a"
+      ],
+      [
+        "HT102"
+      ],
+      [
+        "HT119"
+      ]
+    ],
+    "exact_position_null_upper_tail": 0.020833333333333332,
+    "monte_carlo_p_plus_one": 0.021997800219978002,
+    "mean_null_closures": 0.29166666666666663,
+    "sites": {
+      "Haghia Triada": 4
+    }
+  },
+  "damage_fraction": {
+    "records": 5,
+    "raw_closures": 3,
+    "clusters": 5,
+    "cluster_closures": 3,
+    "cluster_representatives": [
+      "HT11b",
+      "HT85a",
+      "HT102",
+      "HT104",
+      "HT119"
+    ],
+    "cluster_members": [
+      [
+        "HT11b"
+      ],
+      [
+        "HT85a"
+      ],
+      [
+        "HT102"
+      ],
+      [
+        "HT104"
+      ],
+      [
+        "HT119"
+      ]
+    ],
+    "exact_position_null_upper_tail": 0.005208333333333333,
+    "monte_carlo_p_plus_one": 0.0064993500649935,
+    "mean_null_closures": 0.5416666666666666,
+    "sites": {
+      "Haghia Triada": 5
+    }
+  }
+}
+comparators {"*23M": {"records": 2, "raw_closures": 0, "clusters": 2, "cluster_closures": 0, "cluster_representatives": ["HT114a", "HT121"], "cluster_members": [["HT114a"], ["HT121"]], "exact_position_null_upper_tail": 1.0, "monte_carlo_p_plus_one": 1.0, "mean_null_closures": 0.0, "sites": {"Haghia Triada": 2}, "terminal_frequency": 3, "familywise_max_count_mc_p_plus_one": 1.0, "bonferroni_exact_p": 1}, "*304": {"records": 1, "raw_closures": 0, "clusters": 1, "cluster_closures": 0, "cluster_representatives": ["HT90"], "cluster_members": [["HT90"]], "exact_position_null_upper_tail": 1.0, "monte_carlo_p_plus_one": 1.0, "mean_null_closures": 0.0, "sites": {"Haghia Triada": 1}, "terminal_frequency": 6, "familywise_max_count_mc_p_plus_one": 1.0, "bonferroni_exact_p": 1}, "NI": {"records": 1, "raw_closures": 0, "clusters": 1, "cluster_closures": 0, "cluster_representatives": ["HT18"], "cluster_members": [["HT18"]], "exact_position_null_upper_tail": 1.0, "monte_carlo_p_plus_one": 1.0, "mean_null_closures": 0.0, "sites": {"Haghia Triada": 1}, "terminal_frequency": 17, "familywise_max_count_mc_p_plus_one": 1.0, "bonferroni_exact_p": 1}, "QE-RA₂-U": {"records": 1, "raw_closures": 0, "clusters": 1, "cluster_closures": 0, "cluster_representatives": ["HT95a"], "cluster_members": [["HT95a"]], "exact_position_null_upper_tail": 1.0, "monte_carlo_p_plus_one": 1.0, "mean_null_closures": 0.0, "sites": {"Haghia Triada": 1}, "terminal_frequency": 2, "familywise_max_count_mc_p_plus_one": 1.0, "bonferroni_exact_p": 1}}
+controls {'positive': 100, 'negative_random_total_position': 17, 'n': 100, 'language_content': False}
+{
+  "records": 3,
+  "raw_closures": 2,
+  "clusters": 3,
+  "cluster_closures": 2,
+  "cluster_representatives": [
+    "HT11b",
+    "HT104",
+    "HT119"
+  ],
+  "cluster_members": [
+    [
+      "HT11b"
+    ],
+    [
+      "HT104"
+    ],
+    [
+      "HT119"
+    ]
+  ],
+  "exact_position_null_upper_tail": 0.041666666666666664,
+  "monte_carlo_p_plus_one": 0.041995800419958006,
+  "mean_null_closures": 0.41666666666666663,
+  "sites": {
+    "Haghia Triada": 3
+  }
+}
+KIRO {'records': 0, 'raw_closures': 0, 'clusters': 0, 'cluster_closures': 0, 'cluster_representatives': [], 'cluster_members': [], 'exact_position_null_upper_tail': 1.0, 'monte_carlo_p_plus_one': 1.0, 'mean_null_closures': 0, 'sites': {}}
+comp 19 {'records': 5, 'raw_closures': 3, 'clusters': 5, 'cluster_closures': 3, 'cluster_representatives': ['HT11b', 'HT85a', 'HT102', 'HT104', 'HT119'], 'cluster_members': [['HT11b'], ['HT85a'], ['HT102'], ['HT104'], ['HT119']], 'exact_position_null_upper_tail': 0.005208333333333333, 'monte_carlo_p_plus_one': 0.0064993500649935, 'mean_null_closures': 0.5416666666666666, 'sites': {'Haghia Triada': 5}, 'terminal_frequency': 13, 'bonferroni_all_labels_and_four_sensitivities_p': 0.3958333333333333}
+{
+  "protocol": "WI_FOLLOWUP_PROTOCOL.md",
+  "standalone_WI_records": 2,
+  "audit": [
+    {
+      "id": "HT102",
+      "site": "Haghia Triada",
+      "has_KURO": true,
+      "WI_quantities": [
+        "10"
+      ],
+      "base": "HT102",
+      "marker": "KU-RO",
+      "eligible": false,
+      "reasons": [
+        "motivating_account"
+      ],
+      "values": [
+        "976",
+        "33",
+        "33",
+        "10",
+        "3",
+        "10",
+        "5",
+        "1060"
+      ],
+      "sum_preceding": "1070",
+      "total": "1060",
+      "residual": "-10",
+      "closure": false,
+      "null_probability": 0.0,
+      "has_fraction": false,
+      "residual_after_WI_exclusion": "0"
+    },
+    {
+      "id": "KH37",
+      "site": "Khania",
+      "has_KURO": false,
+      "WI_quantities": [],
+      "eligible": false,
+      "reasons": [
+        "no_KURO"
+      ]
+    }
+  ],
+  "eligible_independent_tablets": 0,
+  "decision": "insufficient coverage"
+}

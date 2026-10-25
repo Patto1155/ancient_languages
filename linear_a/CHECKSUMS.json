@@ -1,0 +1,19 @@
+{
+  "PREREGISTRATION.md": "1b74dabfe43adc5c087462a540c7b5affc12f2dfe4fa59052fdc12381b0478b3",
+  "README.md": "76b3bf5e951c78174a56e4c1b3189f7a71f3df0410ed20f751d0522dc37d697c",
+  "REPORT.md": "ab8e993e8603dac5ab13fb997ace9acb2b8fc441bb3c322af228a329b4e2e371",
+  "WI_FOLLOWUP_PROTOCOL.md": "36230cf72db16c484b735da2a9400e236ba12954a02b80c52ae4ba2b7dbe0453",
+  "audit.csv": "fa83de32ce4595749e828ab5cb179b62b60af7be129130fbc1205921d13ccc85",
+  "corpus_snapshot.json": "a6a2858a2bb7394a76e10dceab6e12358cbeeec5ab477e7ee6be9e61b48f932e",
+  "evidence/HT102-younger.html": "acd48cfa3b2c5aa7575776db0b1006d07f3d8a62caca7c0b09ec174f5475f003",
+  "evidence/HT119-younger.html": "2723f7c9bc41e155b9f3b7c5933b4da4c494468fbbd0c59acea03dd05eb11de7",
+  "experiment.py": "e641eaeead20105ecd71e19db103dffec12ac3ee06ac6f411d14c11fe4aa54dd",
+  "extract_corpus.js": "384b561f98d2b6770e93b1eb41f51a9c26e2953d8176c8318e96062d578e4031",
+  "posthoc_quantity_audit.py": "634040288b97a3ce2f75825f5cdc5dcc4cbad2582202d8454fa293787b99db2b",
+  "posthoc_results.json": "04e951290294fa25745da166b5e47d701df6369e686db23abb72f99af82fedf8",
+  "results.json": "190ba3149cc00a5114b9b631cb573a260fc7e3c37e9a890f076108cf32269e37",
+  "run_console.txt": "1c2f7643465b6bb04645919ec4e6f7d4065710b3efbf8138e8d45aae20c1618e",
+  "source_manifest.json": "fb2cb7629186e6d339003bc74de7f84b1cbdb6854a88d24d475faea70286fc6e",
+  "wi_followup.py": "96d5c0d8f0cb597b0a045ac9afd440a45ddad81de9faf6c21d267db0d7cec096",
+  "wi_results.json": "e84824303b323327491a9af32d90d288ca42a679d6c14ac32e62f03afebf4322"
+}
