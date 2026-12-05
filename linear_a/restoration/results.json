@@ -1,0 +1,3309 @@
+{
+  "summary": {
+    "records": 60,
+    "sites": 16,
+    "masks": 251,
+    "unique": 78,
+    "correct": 69,
+    "baseline_correct": 8,
+    "eligible_damage": 11,
+    "unique_damage": 4
+  },
+  "masks": [
+    {
+      "name": "APZa1",
+      "site": "Apodoulou",
+      "offset": 2,
+      "left": "𐘱𐘳",
+      "right": "𐙕𐘉",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa1",
+      "site": "Apodoulou",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘉𐘱",
+      "candidates": {},
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa1",
+      "site": "Apodoulou",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa8",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 4,
+      "left": "𐘤𐄁",
+      "right": "𐘢𐘅",
+      "candidates": {
+        "𐘚": [
+          "KOZa1",
+          "PKZa10"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 5,
+      "left": "𐄁𐘚",
+      "right": "𐘅𐙁",
+      "candidates": {
+        "𐘢": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐘢",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 13,
+      "left": "𐘚𐙂",
+      "right": "𐘅𐘹",
+      "candidates": {},
+      "target": "𐘰",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 14,
+      "left": "𐙂𐘰",
+      "right": "𐘹𐘅",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 15,
+      "left": "𐘰𐘅",
+      "right": "𐘅𐘃",
+      "candidates": {},
+      "target": "𐘹",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 22,
+      "left": "𐘢𐘻",
+      "right": "𐘃𐄁",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 23,
+      "left": "𐘻𐘅",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘃",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 25,
+      "left": "𐘃𐄁",
+      "right": "𐘅𐘱",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 26,
+      "left": "𐄁𐘚",
+      "right": "𐘱𐘙",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "APZa2",
+      "site": "Apodoulou",
+      "offset": 27,
+      "left": "𐘚𐘅",
+      "right": "𐘙𐘳",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "KOZa1",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa8",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "𐘱": [
+          "SYZa2",
+          "SYZa4",
+          "SYZa8"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 7,
+      "left": "𐘱𐄁",
+      "right": "𐘆𐘸",
+      "candidates": {
+        "𐘇": [
+          "PKZa12"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 8,
+      "left": "𐄁𐘱",
+      "right": "𐘸𐘹",
+      "candidates": {},
+      "target": "𐘆",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 9,
+      "left": "𐘱𐘆",
+      "right": "𐘹𐘹",
+      "candidates": {},
+      "target": "𐘸",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 10,
+      "left": "𐘆𐘸",
+      "right": "𐘹𐄁",
+      "candidates": {},
+      "target": "𐘹",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 11,
+      "left": "𐘸𐘹",
+      "right": "𐄁𐘱",
+      "candidates": {},
+      "target": "𐘹",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 13,
+      "left": "𐘹𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 14,
+      "left": "𐄁𐘱",
+      "right": "𐘞𐘴",
+      "candidates": {
+        "𐘞": [
+          "KNZa10",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 20,
+      "left": "𐘋𐄁",
+      "right": "𐘅𐘾",
+      "candidates": {
+        "𐘉": [
+          "TLZa1"
+        ]
+      },
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 21,
+      "left": "𐄁𐘉",
+      "right": "𐘾𐘅",
+      "candidates": {
+        "𐘅": [
+          "KOZa1",
+          "TLZa1"
+        ],
+        "𐘅𐘘": [
+          "PKZa11"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 31,
+      "left": "𐘚𐘢",
+      "right": "𐙁𐄁",
+      "candidates": {
+        "𐘅": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 32,
+      "left": "𐘢𐘅",
+      "right": "𐄁𐘤",
+      "candidates": {
+        "𐘻𐘅": [
+          "PKZa10"
+        ],
+        "𐙁": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 34,
+      "left": "𐙁𐄁",
+      "right": "𐘘𐘃",
+      "candidates": {
+        "𐘤": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐘤",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 35,
+      "left": "𐄁𐘤",
+      "right": "𐘃𐄁",
+      "candidates": {},
+      "target": "𐘘",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 36,
+      "left": "𐘤𐘘",
+      "right": "𐄁𐘳",
+      "candidates": {},
+      "target": "𐘃",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 38,
+      "left": "𐘃𐄁",
+      "right": "𐘅𐘴",
+      "candidates": {},
+      "target": "𐘳",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 39,
+      "left": "𐄁𐘳",
+      "right": "𐘴𐘃",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 40,
+      "left": "𐘳𐘅",
+      "right": "𐘃𐘉",
+      "candidates": {},
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 41,
+      "left": "𐘅𐘴",
+      "right": "𐘉𐘠",
+      "candidates": {},
+      "target": "𐘃",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 42,
+      "left": "𐘴𐘃",
+      "right": "𐘠𐘯",
+      "candidates": {},
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 43,
+      "left": "𐘃𐘉",
+      "right": "𐘯𐄁",
+      "candidates": {},
+      "target": "𐘠",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 44,
+      "left": "𐘉𐘠",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘯",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa3",
+      "site": "Iouktas",
+      "offset": 2,
+      "left": "𐄁𐘇",
+      "right": "𐘚𐙕",
+      "candidates": {},
+      "target": "𐘳",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa3",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa3",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "KOZa1",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa3",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa8",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa3",
+      "site": "Iouktas",
+      "offset": 6,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐙄",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa5",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘚𐘱",
+      "right": "𐘆𐘱",
+      "candidates": {},
+      "target": "𐘙",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa5",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘱𐘙",
+      "right": "𐘱𐄁",
+      "candidates": {},
+      "target": "𐘆",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa5",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐘙𐘆",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa5",
+      "site": "Iouktas",
+      "offset": 7,
+      "left": "𐘱𐄁",
+      "right": "𐘱𐘂",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 2,
+      "left": "𐘳𐘅",
+      "right": "𐙕𐘉",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘅𐘚",
+      "right": "𐘉𐘠",
+      "candidates": {},
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘠𐘯",
+      "candidates": {},
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐙕𐘉",
+      "right": "𐘯𐄁",
+      "candidates": {},
+      "target": "𐘠",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 6,
+      "left": "𐘉𐘠",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘯",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 8,
+      "left": "𐘯𐄁",
+      "right": "𐘅𐘳",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 9,
+      "left": "𐄁𐘚",
+      "right": "𐘳𐘚",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 10,
+      "left": "𐘚𐘅",
+      "right": "𐘚𐙀",
+      "candidates": {},
+      "target": "𐘳",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 11,
+      "left": "𐘅𐘳",
+      "right": "𐙀𐘆",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 12,
+      "left": "𐘳𐘚",
+      "right": "𐘆𐘤",
+      "candidates": {},
+      "target": "𐙀",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 13,
+      "left": "𐘚𐙀",
+      "right": "𐘤𐘾",
+      "candidates": {},
+      "target": "𐘆",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 14,
+      "left": "𐙀𐘆",
+      "right": "𐘾𐄁",
+      "candidates": {},
+      "target": "𐘤",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 15,
+      "left": "𐘆𐘤",
+      "right": "𐄁𐘱",
+      "candidates": {},
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 17,
+      "left": "𐘾𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 18,
+      "left": "𐄁𐘱",
+      "right": "𐘞𐘴",
+      "candidates": {
+        "𐘞": [
+          "KNZa10",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 19,
+      "left": "𐘱𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {
+        "𐘞": [
+          "PKZa27",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa6",
+      "site": "Iouktas",
+      "offset": 20,
+      "left": "𐘞𐘞",
+      "right": "𐘋𐄁",
+      "candidates": {
+        "𐘴": [
+          "PKZa11",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa7",
+      "site": "Iouktas",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa7",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "KOZa1",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa7",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa8",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa7",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "𐘱": [
+          "SYZa2",
+          "SYZa4",
+          "SYZa8"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa8",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘇𐘅",
+      "right": "𐙕𐘮",
+      "candidates": {},
+      "target": "𐘠",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa8",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘅𐘠",
+      "right": "𐘮𐘱",
+      "candidates": {},
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa9",
+      "site": "Iouktas",
+      "offset": 7,
+      "left": "𐘋𐄁",
+      "right": "𐘅𐘾",
+      "candidates": {
+        "𐘉": [
+          "TLZa1"
+        ]
+      },
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa11",
+      "site": "Iouktas",
+      "offset": 13,
+      "left": "𐘉𐘠",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘯",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa11",
+      "site": "Iouktas",
+      "offset": 15,
+      "left": "𐘯𐄁",
+      "right": "𐘅𐘚",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa11",
+      "site": "Iouktas",
+      "offset": 16,
+      "left": "𐄁𐘚",
+      "right": "𐘚𐘀",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa12",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐄁𐘱",
+      "right": "𐘞𐘴",
+      "candidates": {
+        "𐘞": [
+          "KNZa10",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa12",
+      "site": "Iouktas",
+      "offset": 6,
+      "left": "𐘱𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {
+        "𐘞": [
+          "PKZa27",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa12",
+      "site": "Iouktas",
+      "offset": 7,
+      "left": "𐘞𐘞",
+      "right": "𐘋𐄁",
+      "candidates": {
+        "𐘴": [
+          "PKZa11",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa12",
+      "site": "Iouktas",
+      "offset": 8,
+      "left": "𐘞𐘴",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘋",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa15",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘚𐘢",
+      "right": "𐙁𐄁",
+      "candidates": {
+        "𐘅": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa15",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐘢𐘅",
+      "right": "𐄁𐘤",
+      "candidates": {
+        "𐘻𐘅": [
+          "PKZa10"
+        ],
+        "𐙁": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐙌𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 4,
+      "left": "𐄁𐘱",
+      "right": "𐘞𐘴",
+      "candidates": {
+        "𐘞": [
+          "KNZa10",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 5,
+      "left": "𐘱𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {
+        "𐘞": [
+          "PKZa27",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 6,
+      "left": "𐘞𐘞",
+      "right": "𐘋𐄁",
+      "candidates": {
+        "𐘴": [
+          "PKZa11",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 7,
+      "left": "𐘞𐘴",
+      "right": "𐄁𐘉",
+      "candidates": {
+        "𐘋": [
+          "PKZa11",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘋",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 9,
+      "left": "𐘋𐄁",
+      "right": "𐘅𐘘",
+      "candidates": {
+        "𐘉": [
+          "PKZa11"
+        ]
+      },
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 10,
+      "left": "𐄁𐘉",
+      "right": "𐘘𐘾",
+      "candidates": {
+        "𐘅": [
+          "PKZa11",
+          "PKZa12"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 3,
+      "left": "𐘳𐘯",
+      "right": "𐘠𐄁",
+      "candidates": {},
+      "target": "𐘕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 4,
+      "left": "𐘯𐘕",
+      "right": "𐄁𐘱",
+      "candidates": {},
+      "target": "𐘠",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 6,
+      "left": "𐘠𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {
+        "𐘱": [
+          "PSZa2"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 7,
+      "left": "𐄁𐘱",
+      "right": "𐘞𐘴",
+      "candidates": {
+        "𐘞": [
+          "IOZa12",
+          "IOZa16",
+          "IOZa2",
+          "IOZa6",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 8,
+      "left": "𐘱𐘞",
+      "right": "𐘴𐙁",
+      "candidates": {},
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 9,
+      "left": "𐘞𐘞",
+      "right": "𐙁𐘅",
+      "candidates": {},
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 10,
+      "left": "𐘞𐘴",
+      "right": "𐘅𐄁",
+      "candidates": {},
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 11,
+      "left": "𐘴𐙁",
+      "right": "𐄁𐘀",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KNZa10",
+      "site": "Knossos",
+      "offset": 20,
+      "left": "𐘬𐘮",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘄",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa11",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐘹",
+      "candidates": {},
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐘹𐘘",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 6,
+      "left": "𐘮𐘱",
+      "right": "𐘘𐘞",
+      "candidates": {},
+      "target": "𐘹",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 7,
+      "left": "𐘱𐘹",
+      "right": "𐘞𐄁",
+      "candidates": {},
+      "target": "𐘘",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 8,
+      "left": "𐘹𐘘",
+      "right": "𐄁𐘬",
+      "candidates": {},
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 14,
+      "left": "𐘙𐄁",
+      "right": "𐘀𐘇",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 15,
+      "left": "𐄁𐘚",
+      "right": "𐘇𐄁",
+      "candidates": {},
+      "target": "𐘀",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 16,
+      "left": "𐘚𐘀",
+      "right": "𐄁𐘉",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 18,
+      "left": "𐘇𐄁",
+      "right": "𐘅𐘾",
+      "candidates": {},
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 19,
+      "left": "𐄁𐘉",
+      "right": "𐘾𐘅",
+      "candidates": {
+        "𐘅": [
+          "IOZa2",
+          "TLZa1"
+        ],
+        "𐘅𐘘": [
+          "PKZa11"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 20,
+      "left": "𐘉𐘅",
+      "right": "𐘅𐘤",
+      "candidates": {
+        "𐘾": [
+          "PKZa27",
+          "PKZa8",
+          "SYZa2",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 21,
+      "left": "𐘅𐘾",
+      "right": "𐘤𐄁",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 22,
+      "left": "𐘾𐘅",
+      "right": "𐄁𐘚",
+      "candidates": {
+        "𐘠": [
+          "PKZa11"
+        ]
+      },
+      "target": "𐘤",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 24,
+      "left": "𐘤𐄁",
+      "right": "𐘢𐘅",
+      "candidates": {
+        "𐘚": [
+          "APZa2",
+          "PKZa10"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 25,
+      "left": "𐄁𐘚",
+      "right": "𐘅𐙁",
+      "candidates": {
+        "𐘢": [
+          "APZa2"
+        ]
+      },
+      "target": "𐘢",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 26,
+      "left": "𐘚𐘢",
+      "right": "𐙁𐄁",
+      "candidates": {
+        "𐘅": [
+          "IOZa15",
+          "IOZa2"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 27,
+      "left": "𐘢𐘅",
+      "right": "𐄁𐘤",
+      "candidates": {
+        "𐘻𐘅": [
+          "PKZa10"
+        ],
+        "𐙁": [
+          "IOZa15",
+          "IOZa2"
+        ]
+      },
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "KOZa1",
+      "site": "Kophinas",
+      "offset": 29,
+      "left": "𐙁𐄁",
+      "right": "𐘘𐘃",
+      "candidates": {
+        "𐘤": [
+          "IOZa2"
+        ]
+      },
+      "target": "𐘤",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "LACHZa1",
+      "site": "Larani",
+      "offset": 2,
+      "left": "𐘻𐄁",
+      "right": "𐘀𐘉",
+      "candidates": {},
+      "target": "𐘭",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "LACHZa1",
+      "site": "Larani",
+      "offset": 3,
+      "left": "𐄁𐘭",
+      "right": "𐘉𐄁",
+      "candidates": {},
+      "target": "𐘀",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "LACHZa1",
+      "site": "Larani",
+      "offset": 4,
+      "left": "𐘭𐘀",
+      "right": "𐄁𐘈",
+      "candidates": {},
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘯𐄁",
+      "right": "𐘡𐄁",
+      "candidates": {},
+      "target": "𐘰",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐄁𐘰",
+      "right": "𐄁𐘱",
+      "candidates": {},
+      "target": "𐘡",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 6,
+      "left": "𐘡𐄁",
+      "right": "𐘆𐘸",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 7,
+      "left": "𐄁𐘱",
+      "right": "𐘸𐘃",
+      "candidates": {},
+      "target": "𐘆",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 8,
+      "left": "𐘱𐘆",
+      "right": "𐘃𐘃",
+      "candidates": {},
+      "target": "𐘸",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 15,
+      "left": "𐘙𐄁",
+      "right": "𐘋𐘚",
+      "candidates": {},
+      "target": "𐘹",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 16,
+      "left": "𐄁𐘹",
+      "right": "𐘚𐘱",
+      "candidates": {},
+      "target": "𐘋",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 17,
+      "left": "𐘹𐘋",
+      "right": "𐘱𐘞",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 23,
+      "left": "𐘉𐘅",
+      "right": "𐘅𐘤",
+      "candidates": {
+        "𐘾": [
+          "KOZa1",
+          "SYZa2",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa9",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐘱𐘉",
+      "right": "𐙁𐘚",
+      "candidates": {},
+      "target": "𐘂",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa9",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐘉𐘂",
+      "right": "𐘚𐘀",
+      "candidates": {},
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa10",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘤𐄁",
+      "right": "𐘢𐘅",
+      "candidates": {
+        "𐘚": [
+          "APZa2",
+          "KOZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa10",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐄁𐘚",
+      "right": "𐘅𐘻",
+      "candidates": {},
+      "target": "𐘢",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa10",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐘚𐘢",
+      "right": "𐘻𐘅",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa10",
+      "site": "Palaikastro",
+      "offset": 6,
+      "left": "𐘢𐘅",
+      "right": "𐘅𐄁",
+      "candidates": {},
+      "target": "𐘻",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa10",
+      "site": "Palaikastro",
+      "offset": 7,
+      "left": "𐘅𐘻",
+      "right": "𐄁𐘤",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘡",
+      "candidates": {},
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘡𐄁",
+      "candidates": {},
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘇",
+      "candidates": {},
+      "target": "𐘡",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 7,
+      "left": "𐘡𐄁",
+      "right": "𐘆𐘸",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 8,
+      "left": "𐄁𐘇",
+      "right": "𐘸𐘃",
+      "candidates": {},
+      "target": "𐘆",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 9,
+      "left": "𐘇𐘆",
+      "right": "𐘃𐘃",
+      "candidates": {},
+      "target": "𐘸",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 18,
+      "left": "𐘙𐄁",
+      "right": "𐘃𐘭",
+      "candidates": {},
+      "target": "𐘢",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 19,
+      "left": "𐄁𐘢",
+      "right": "𐘭𐄁",
+      "candidates": {},
+      "target": "𐘃",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 20,
+      "left": "𐘢𐘃",
+      "right": "𐄁𐘇",
+      "candidates": {},
+      "target": "𐘭",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 22,
+      "left": "𐘭𐄁",
+      "right": "𐘺𐘇",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 23,
+      "left": "𐄁𐘇",
+      "right": "𐘇𐘗",
+      "candidates": {},
+      "target": "𐘺",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 24,
+      "left": "𐘇𐘺",
+      "right": "𐘗𐄁",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 25,
+      "left": "𐘺𐘇",
+      "right": "𐄁𐘇",
+      "candidates": {},
+      "target": "𐘗",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 27,
+      "left": "𐘗𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 28,
+      "left": "𐄁𐘇",
+      "right": "𐘞𐘴",
+      "candidates": {},
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 29,
+      "left": "𐘇𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {},
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 30,
+      "left": "𐘞𐘞",
+      "right": "𐘋𐄁",
+      "candidates": {
+        "𐘴": [
+          "IOZa12",
+          "IOZa16",
+          "IOZa6",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 31,
+      "left": "𐘞𐘴",
+      "right": "𐄁𐘉",
+      "candidates": {
+        "𐘋": [
+          "IOZa16",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘋",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 33,
+      "left": "𐘋𐄁",
+      "right": "𐘅𐘘",
+      "candidates": {
+        "𐘉": [
+          "IOZa16"
+        ]
+      },
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 34,
+      "left": "𐄁𐘉",
+      "right": "𐘘𐘾",
+      "candidates": {
+        "𐘅": [
+          "IOZa16"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 35,
+      "left": "𐘉𐘅",
+      "right": "𐘾𐘅",
+      "candidates": {
+        "": [
+          "IOZa2",
+          "KOZa1",
+          "SYZa2",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘘",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 36,
+      "left": "𐘅𐘘",
+      "right": "𐘅𐘠",
+      "candidates": {},
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 37,
+      "left": "𐘘𐘾",
+      "right": "𐘠𐄁",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 38,
+      "left": "𐘾𐘅",
+      "right": "𐄁𐘚",
+      "candidates": {
+        "𐘤": [
+          "KOZa1"
+        ]
+      },
+      "target": "𐘠",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 40,
+      "left": "𐘠𐄁",
+      "right": "𐘢𐘅",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 41,
+      "left": "𐄁𐘚",
+      "right": "𐘅𐘻",
+      "candidates": {},
+      "target": "𐘢",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 42,
+      "left": "𐘚𐘢",
+      "right": "𐘻𐘅",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 53,
+      "left": "𐄁𐘚",
+      "right": "𐘱𐘂",
+      "candidates": {
+        "": [
+          "IOZa5"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 54,
+      "left": "𐘚𐘅",
+      "right": "𐘂𐘌",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa8",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘇",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 7,
+      "left": "𐘱𐄁",
+      "right": "𐘆𐘸",
+      "candidates": {
+        "𐘱": [
+          "IOZa2"
+        ]
+      },
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 8,
+      "left": "𐄁𐘇",
+      "right": "𐘸𐘃",
+      "candidates": {},
+      "target": "𐘆",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 25,
+      "left": "𐘗𐄁",
+      "right": "𐘅𐘘",
+      "candidates": {},
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 26,
+      "left": "𐄁𐘉",
+      "right": "𐘘𐘾",
+      "candidates": {
+        "𐘅": [
+          "IOZa16"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa12",
+      "site": "Palaikastro",
+      "offset": 34,
+      "left": "𐘤𐄁",
+      "right": "𐘂𐘬",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa14",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘹𐘋",
+      "right": "𐄁𐘱",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa14",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐘚𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa15",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘱𐘆",
+      "right": "𐘃𐘃",
+      "candidates": {},
+      "target": "𐘸",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa15",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐘆𐘸",
+      "right": "𐘃𐘬",
+      "candidates": {},
+      "target": "𐘃",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa15",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐘸𐘃",
+      "right": "𐘬𐘜",
+      "candidates": {},
+      "target": "𐘃",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa15",
+      "site": "Palaikastro",
+      "offset": 6,
+      "left": "𐘃𐘃",
+      "right": "𐘜𐘙",
+      "candidates": {},
+      "target": "𐘬",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa16",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐘞𐄁",
+      "right": "𐘙𐘱",
+      "candidates": {},
+      "target": "𐘜",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa18",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘃𐄁",
+      "right": "𐘀𐄁",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa18",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐄁𐘚",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "𐘀𐘻": [
+          "SYZa1"
+        ]
+      },
+      "target": "𐘀",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa27",
+      "site": "Palaikastro",
+      "offset": 2,
+      "left": "𐘱𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {
+        "𐘞": [
+          "IOZa12",
+          "IOZa16",
+          "IOZa6",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa27",
+      "site": "Palaikastro",
+      "offset": 3,
+      "left": "𐘞𐘞",
+      "right": "𐘋𐘉",
+      "candidates": {},
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa27",
+      "site": "Palaikastro",
+      "offset": 4,
+      "left": "𐘞𐘴",
+      "right": "𐘉𐘅",
+      "candidates": {},
+      "target": "𐘋",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa27",
+      "site": "Palaikastro",
+      "offset": 5,
+      "left": "𐘴𐘋",
+      "right": "𐘅𐘾",
+      "candidates": {},
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa27",
+      "site": "Palaikastro",
+      "offset": 6,
+      "left": "𐘋𐘉",
+      "right": "𐘾𐘅",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PKZa27",
+      "site": "Palaikastro",
+      "offset": 7,
+      "left": "𐘉𐘅",
+      "right": "𐘅𐘤",
+      "candidates": {
+        "𐘾": [
+          "KOZa1",
+          "SYZa2",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PRZa1",
+      "site": "Prassa",
+      "offset": 7,
+      "left": "𐘥𐘈",
+      "right": "𐘚𐘱",
+      "candidates": {},
+      "target": "𐘄",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PRZa1",
+      "site": "Prassa",
+      "offset": 8,
+      "left": "𐘈𐘄",
+      "right": "𐘱𐘇",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PRZa1",
+      "site": "Prassa",
+      "offset": 9,
+      "left": "𐘄𐘚",
+      "right": "𐘇𐘞",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PRZa1",
+      "site": "Prassa",
+      "offset": 10,
+      "left": "𐘚𐘱",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘇",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PSZa2",
+      "site": "Psykhro",
+      "offset": 3,
+      "left": "𐘙𐘚",
+      "right": "𐘳𐘅",
+      "candidates": {},
+      "target": "𐘥",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PSZa2",
+      "site": "Psykhro",
+      "offset": 4,
+      "left": "𐘚𐘥",
+      "right": "𐘅𐘚",
+      "candidates": {},
+      "target": "𐘳",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PSZa2",
+      "site": "Psykhro",
+      "offset": 5,
+      "left": "𐘥𐘳",
+      "right": "𐘚𐙕",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PSZa2",
+      "site": "Psykhro",
+      "offset": 6,
+      "left": "𐘳𐘅",
+      "right": "𐙕𐘠",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PSZa2",
+      "site": "Psykhro",
+      "offset": 7,
+      "left": "𐘅𐘚",
+      "right": "𐘠𐄁",
+      "candidates": {},
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "PSZa2",
+      "site": "Psykhro",
+      "offset": 16,
+      "left": "𐘠𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {
+        "𐘱": [
+          "KNZa10"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 3,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 4,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 5,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 6,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘚",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 8,
+      "left": "𐘱𐄁",
+      "right": "𐘀𐘻",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 9,
+      "left": "𐄁𐘚",
+      "right": "𐘻𐄁",
+      "candidates": {},
+      "target": "𐘀",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa1",
+      "site": "Syme",
+      "offset": 10,
+      "left": "𐘚𐘀",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "": [
+          "PKZa18"
+        ]
+      },
+      "target": "𐘻",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "𐘱": [
+          "IOZa2",
+          "IOZa7"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 7,
+      "left": "𐘱𐄁",
+      "right": "𐘲𐙁",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 8,
+      "left": "𐄁𐘱",
+      "right": "𐙁𐘹",
+      "candidates": {},
+      "target": "𐘲",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 9,
+      "left": "𐘱𐘲",
+      "right": "𐘹𐙋",
+      "candidates": {},
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 15,
+      "left": "𐘉𐘅",
+      "right": "𐘅𐘤",
+      "candidates": {
+        "𐘾": [
+          "KOZa1",
+          "PKZa27",
+          "PKZa8",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 16,
+      "left": "𐘅𐘾",
+      "right": "𐘤𐙖",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 17,
+      "left": "𐘾𐘅",
+      "right": "𐙖𐘇",
+      "candidates": {},
+      "target": "𐘤",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa2",
+      "site": "Syme",
+      "offset": 18,
+      "left": "𐘅𐘤",
+      "right": "𐘇𐘱",
+      "candidates": {},
+      "target": "𐙖",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa3",
+      "site": "Syme",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "𐘱": [
+          "IOZa2",
+          "IOZa7"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 7,
+      "left": "𐘱𐄁",
+      "right": "𐘚𐘩",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 8,
+      "left": "𐄁𐘱",
+      "right": "𐘩𐘍",
+      "candidates": {},
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 9,
+      "left": "𐘱𐘚",
+      "right": "𐘍𐄁",
+      "candidates": {},
+      "target": "𐘩",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 10,
+      "left": "𐘚𐘩",
+      "right": "𐄁𐘰",
+      "candidates": {},
+      "target": "𐘍",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa4",
+      "site": "Syme",
+      "offset": 12,
+      "left": "𐘍𐄁",
+      "right": "𐘝𐘣",
+      "candidates": {},
+      "target": "𐘰",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa5",
+      "site": "Syme",
+      "offset": 4,
+      "left": "𐘱𐄁",
+      "right": "𐘮𐘰",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa8",
+      "site": "Syme",
+      "offset": 5,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "TLZa1"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa8",
+      "site": "Syme",
+      "offset": 6,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘱",
+      "candidates": {
+        "𐘱": [
+          "IOZa2",
+          "IOZa7"
+        ]
+      },
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "SYZa9",
+      "site": "Syme",
+      "offset": 2,
+      "left": "𐘱𐘂",
+      "right": "𐘱𐘈",
+      "candidates": {},
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐙕𐘮",
+      "candidates": {
+        "𐘚": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa3",
+          "SYZa4"
+        ]
+      },
+      "target": "𐘚",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 3,
+      "left": "𐘳𐘚",
+      "right": "𐘮𐘱",
+      "candidates": {
+        "𐙕": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4"
+        ]
+      },
+      "target": "𐙕",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 4,
+      "left": "𐘚𐙕",
+      "right": "𐘱𐄁",
+      "candidates": {
+        "𐘉": [
+          "APZa1"
+        ],
+        "𐘮": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "PKZa12",
+          "SYZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa8"
+        ]
+      },
+      "target": "𐘮",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 5,
+      "left": "𐙕𐘮",
+      "right": "𐄁𐘵",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 7,
+      "left": "𐘱𐄁",
+      "right": "𐘲𐘌",
+      "candidates": {},
+      "target": "𐘵",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 8,
+      "left": "𐄁𐘵",
+      "right": "𐘌𐘙",
+      "candidates": {},
+      "target": "𐘲",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 9,
+      "left": "𐘵𐘲",
+      "right": "𐘙𐄁",
+      "candidates": {},
+      "target": "𐘌",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 10,
+      "left": "𐘲𐘌",
+      "right": "𐄁𐘱",
+      "candidates": {},
+      "target": "𐘙",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 12,
+      "left": "𐘙𐄁",
+      "right": "𐘞𐘞",
+      "candidates": {},
+      "target": "𐘱",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 13,
+      "left": "𐄁𐘱",
+      "right": "𐘞𐘴",
+      "candidates": {
+        "𐘞": [
+          "IOZa12",
+          "IOZa16",
+          "IOZa2",
+          "IOZa6",
+          "KNZa10"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 14,
+      "left": "𐘱𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {
+        "𐘞": [
+          "IOZa12",
+          "IOZa16",
+          "IOZa6",
+          "PKZa27"
+        ]
+      },
+      "target": "𐘞",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 15,
+      "left": "𐘞𐘞",
+      "right": "𐘋𐄁",
+      "candidates": {
+        "𐘴": [
+          "IOZa12",
+          "IOZa16",
+          "IOZa6",
+          "PKZa11"
+        ]
+      },
+      "target": "𐘴",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 16,
+      "left": "𐘞𐘴",
+      "right": "𐄁𐘉",
+      "candidates": {
+        "𐘋": [
+          "IOZa16",
+          "PKZa11"
+        ]
+      },
+      "target": "𐘋",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 18,
+      "left": "𐘋𐄁",
+      "right": "𐘅𐘾",
+      "candidates": {
+        "𐘉": [
+          "IOZa2",
+          "IOZa9"
+        ]
+      },
+      "target": "𐘉",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 19,
+      "left": "𐄁𐘉",
+      "right": "𐘾𐘅",
+      "candidates": {
+        "𐘅": [
+          "IOZa2",
+          "KOZa1"
+        ],
+        "𐘅𐘘": [
+          "PKZa11"
+        ]
+      },
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "TLZa1",
+      "site": "Troullos",
+      "offset": 20,
+      "left": "𐘉𐘅",
+      "right": "𐘅𐘤",
+      "candidates": {
+        "𐘾": [
+          "KOZa1",
+          "PKZa27",
+          "PKZa8",
+          "SYZa2"
+        ]
+      },
+      "target": "𐘾",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "VRYZa1",
+      "site": "Vrysinas",
+      "offset": 3,
+      "left": "𐘚𐘢",
+      "right": "𐙁𐘤",
+      "candidates": {},
+      "target": "𐘅",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "VRYZa1",
+      "site": "Vrysinas",
+      "offset": 4,
+      "left": "𐘢𐘅",
+      "right": "𐘤𐘘",
+      "candidates": {},
+      "target": "𐙁",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "VRYZa1",
+      "site": "Vrysinas",
+      "offset": 5,
+      "left": "𐘅𐙁",
+      "right": "𐘘𐘃",
+      "candidates": {},
+      "target": "𐘤",
+      "baseline": "𐘱"
+    },
+    {
+      "name": "VRYZa1",
+      "site": "Vrysinas",
+      "offset": 6,
+      "left": "𐙁𐘤",
+      "right": "𐘃𐄁",
+      "candidates": {},
+      "target": "𐘘",
+      "baseline": "𐘱"
+    }
+  ],
+  "damage": [
+    {
+      "name": "IOZa2",
+      "site": "Iouktas",
+      "offset": 17,
+      "left": "𐘞𐘴",
+      "right": "𐘋𐄁",
+      "candidates": {
+        "": [
+          "PKZa11",
+          "TLZa1"
+        ]
+      }
+    },
+    {
+      "name": "IOZa9",
+      "site": "Iouktas",
+      "offset": 3,
+      "left": "𐘞𐘞",
+      "right": "𐘴𐘋",
+      "candidates": {
+        "": [
+          "PKZa11",
+          "PKZa27",
+          "TLZa1"
+        ]
+      }
+    },
+    {
+      "name": "IOZa9",
+      "site": "Iouktas",
+      "offset": 10,
+      "left": "𐘅𐘾",
+      "right": "𐘅𐘤",
+      "candidates": {
+        "": [
+          "KOZa1",
+          "PKZa27",
+          "PKZa8",
+          "SYZa2",
+          "TLZa1"
+        ]
+      }
+    },
+    {
+      "name": "IOZa16",
+      "site": "Iouktas",
+      "offset": 13,
+      "left": "𐘘𐘾",
+      "right": "𐘅𐘤",
+      "candidates": {}
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 20,
+      "left": "𐘱𐘞",
+      "right": "𐘉𐘅",
+      "candidates": {}
+    },
+    {
+      "name": "PKZa8",
+      "site": "Palaikastro",
+      "offset": 26,
+      "left": "𐘅𐘤",
+      "right": "𐘚𐘢",
+      "candidates": {}
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 12,
+      "left": "𐘃𐘃",
+      "right": "𐄁𐄁",
+      "candidates": {}
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 15,
+      "left": "𐄁𐄁",
+      "right": "𐘙𐄁",
+      "candidates": {}
+    },
+    {
+      "name": "PKZa11",
+      "site": "Palaikastro",
+      "offset": 45,
+      "left": "𐘻𐘅",
+      "right": "𐘤𐘘",
+      "candidates": {}
+    },
+    {
+      "name": "PRZa1",
+      "site": "Prassa",
+      "offset": 4,
+      "left": "𐘲𐘃",
+      "right": "𐘥𐘈",
+      "candidates": {}
+    },
+    {
+      "name": "SYZa8",
+      "site": "Syme",
+      "offset": 2,
+      "left": "𐘇𐘳",
+      "right": "𐘚𐙕",
+      "candidates": {
+        "": [
+          "IOZa2",
+          "IOZa3",
+          "IOZa7",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "TLZa1"
+        ]
+      }
+    }
+  ]
+}
