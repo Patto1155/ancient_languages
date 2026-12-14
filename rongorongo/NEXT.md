@@ -1,6 +1,6 @@
 # Next session — expand the Rongorongo catalogue
 
-The next session is for collecting evidence. The A–Z baseline and five provisional objects remain separate. Start with [coverage](atlas/coverage.csv), the [candidate register](atlas/candidates.json), [source manifest](atlas/sources.json) and [independent recount](atlas/audit_counts.json).
+The next session is for collecting evidence. The A–Z baseline and supplementary objects remain separate. Start with [coverage](atlas/coverage.csv), the [candidate register](atlas/candidates.json), [source manifest](atlas/sources.json) and [independent recount](atlas/audit_counts.json).
 
 1. Check the Kell Hand, Topaze stick fragment and Boucher pendant first. They have published leads but no verified character sequences in this repository. Also search for additional objects and new photographs or editions of existing objects. Record unsuccessful searches.
 2. Check museum accession numbers, aliases and provenance before assigning an object ID. Distinguish a new object from a second photograph, tracing, cast, renamed fragment or proposed join. Record source URL, date, rights, image or page locator and a digest for each available file. Keep restricted material local.

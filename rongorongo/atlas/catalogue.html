@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rongorongo object catalogue</title>
+<style>
+:root{color-scheme:light;--ink:#203630;--muted:#546861;--line:#d8ded8;--paper:#f6f4ee;--green:#143c37}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{background:var(--green);color:#fff;padding:2.2rem clamp(1rem,4vw,4rem)}h1{margin:0;font:clamp(1.8rem,4.5vw,3rem)/1.1 Georgia,serif}
+main{padding:1.2rem clamp(.75rem,3vw,3rem) 2rem}label{font-weight:600}input,select{font:inherit;padding:.5rem;border:1px solid #899e95;border-radius:.3rem;background:#fff;color:var(--ink)}
+.controls{display:flex;gap:.8rem 1.2rem;flex-wrap:wrap;align-items:center;margin-bottom:.55rem}#rows{color:var(--muted)}p{margin:.4rem 0 1rem;color:var(--muted)}
+.table{overflow:auto;max-height:78vh;background:#fff;border:1px solid var(--line);border-radius:.45rem}table{border-collapse:separate;border-spacing:0;width:100%;min-width:1230px}
+th,td{text-align:left;vertical-align:top;padding:.72rem;border-bottom:1px solid var(--line)}th{position:sticky;top:0;background:#e5eee8;z-index:1;font-size:.85rem}td{font-size:.85rem}td:first-child{width:170px}td:nth-child(2){font-weight:650;min-width:135px}td:nth-child(6){min-width:175px}td:last-child{min-width:180px}tbody tr:nth-child(even){background:#f8faf7}
+a{color:#065c4e;text-underline-offset:.15em}img{display:block;width:145px;height:85px;object-fit:contain;background:#f4f3ed;margin-bottom:.35rem}small{display:block;color:var(--muted)}[hidden]{display:none}
+</style>
+</head>
+<body>
+<header><h1>Rongorongo object catalogue</h1></header>
+<main>
+<div class="controls">
+<label>Search <input id="query" type="search" placeholder="Name, museum, material…"></label>
+<label>Scope <select id="scope"><option value="">All objects</option><option>A–Z</option><option>Supplement</option></select></label>
+<output id="rows" aria-live="polite"></output>
+</div>
+<p>Entry counts describe each source edition. The supplement includes provisional records. Dimensions and materials follow the linked sources.</p>
+<div class="table" tabindex="0" role="region" aria-label="Scrollable object catalogue">
+<table><thead><tr><th scope="col">Image</th><th scope="col">Object</th><th scope="col">Holding</th><th scope="col">Material and condition</th><th scope="col">Collection and dating</th><th scope="col">Inscription coverage</th><th scope="col">Notes</th><th scope="col">Sources and editions</th></tr></thead>
+<tbody>
+<!--OBJECTS-->
+</tbody></table>
+</div>
+</main>
+<script>
+const query = document.querySelector('#query');
+const scope = document.querySelector('#scope');
+const count = document.querySelector('#rows');
+const rows = [...document.querySelectorAll('tbody tr')];
+function filter() {
+  const term = query.value.trim().toLocaleLowerCase();
+  let visible = 0;
+  for (const row of rows) {
+    row.hidden = Boolean(scope.value && row.dataset.scope !== scope.value)
+      || !row.textContent.toLocaleLowerCase().includes(term);
+    if (!row.hidden) visible++;
+  }
+  count.textContent = `${visible} of ${rows.length} objects`;
+}
+query.addEventListener('input', filter);
+scope.addEventListener('change', filter);
+for (const image of document.images) {
+  const markUnavailable = () => {
+    image.parentElement.hidden = true;
+    const note = document.createElement('small');
+    note.textContent = 'Thumbnail unavailable. Open the image source.';
+    image.parentElement.parentElement.append(note);
+  };
+  if (image.complete && !image.naturalWidth) markUnavailable();
+  else image.addEventListener('error', markUnavailable, {once: true});
+}
+filter();
+</script>
+</body>
+</html>

@@ -1,0 +1,430 @@
+{
+  "A": {
+    "name": "Tahua",
+    "holding": "Congregation of the Sacred Hearts, Rome",
+    "material": "European ash",
+    "dimensions_mm": "909 × 115 × 26",
+    "condition": "Fine",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo detail",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_A-a_Tahua_center.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rongorongo_A-a_Tahua_center.jpg"
+    },
+    "collection": "Gathered in 1869 and sent to Bishop Jaussen in Tahiti.",
+    "collection_source": "https://doi.org/10.1038/s41598-024-53063-7"
+  },
+  "B": {
+    "name": "Aruku Kurenga",
+    "holding": "Congregation of the Sacred Hearts, Rome",
+    "material": "Pacific rosewood",
+    "dimensions_mm": "415 × 152 × 29",
+    "condition": "Fine",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_B-r_Aruku-Kurenga.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Rongorongo_B-r_Aruku-Kurenga.jpg"
+    },
+    "collection": "Gathered in 1869 and sent to Bishop Jaussen in Tahiti.",
+    "collection_source": "https://doi.org/10.1038/s41598-024-53063-7"
+  },
+  "C": {
+    "name": "Mamari",
+    "holding": "Congregation of the Sacred Hearts, Rome",
+    "material": "Pacific rosewood",
+    "dimensions_mm": "290 × 194 × 23",
+    "condition": "Damaged areas",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Archival photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_C-a_Mamari.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Rongorongo_C-a_Mamari.jpg"
+    },
+    "collection": "Gathered in 1869 and sent to Bishop Jaussen in Tahiti.",
+    "collection_source": "https://doi.org/10.1038/s41598-024-53063-7"
+  },
+  "D": {
+    "name": "Échancrée",
+    "holding": "Congregation of the Sacred Hearts, Rome",
+    "material": "Podocarpus latifolia",
+    "dimensions_mm": "239 × 123 × 24",
+    "condition": "Notched; reused as a cord spool",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_D-a_%C3%89chancr%C3%A9e_%28natural%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rongorongo_D-a_%C3%89chancr%C3%A9e_%28natural%29.jpg"
+    },
+    "collection": "Gathered in 1869 and sent to Bishop Jaussen in Tahiti.",
+    "collection_source": "https://doi.org/10.1038/s41598-024-53063-7",
+    "dating": "1493–1509 CE estimated tree felling, not inscription date",
+    "dating_source": "https://doi.org/10.1038/s41598-024-53063-7",
+    "witnesses": [
+      {
+        "label": "3D-based transcription (Lastilla et al.)",
+        "source": "https://doi.org/10.1093/llc/fqab045",
+        "status": "Referenced; transcription not collated"
+      },
+      {
+        "label": "INSCRIBE 3D surface model",
+        "source": "https://www.inscribercproject.com/Rongorongo.php",
+        "status": "Linked source"
+      },
+      {
+        "label": "Da1.7 · competing sign identifications",
+        "source": "https://doi.org/10.1093/llc/fqab045",
+        "status": "§4.1 gives 381 and 741 as alternatives."
+      },
+      {
+        "label": "Da3.2 · competing identifications for the right component",
+        "source": "https://doi.org/10.1093/llc/fqab045",
+        "status": "§4.2.4 discusses 41 versus 11; the internal strokes appear intentional."
+      },
+      {
+        "label": "Db6.14 · possible 22f",
+        "source": "https://doi.org/10.1093/llc/fqab045",
+        "status": "§4.2.9 proposes 22f in place of 41 based on surviving marks."
+      }
+    ]
+  },
+  "E": {
+    "name": "Keiti",
+    "holding": "Formerly Leuven, Belgium",
+    "condition": "Original destroyed; archival imagery survives",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Archival photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_E-r_Keiti_raw.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Rongorongo_E-r_Keiti_raw.jpg"
+    }
+  },
+  "F": {
+    "name": "Chauvet Fragment",
+    "holding": "Private collection (published report)",
+    "condition": "Fragment",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Published photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_F-a_Stephen-Chauvet_fragment.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rongorongo_F-a_Stephen-Chauvet_fragment.jpg"
+    }
+  },
+  "G": {
+    "name": "Small Santiago",
+    "holding": "Museo Nacional de Historia Natural, Santiago",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_G-r_Small_Santiago_%28color%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Rongorongo_G-r_Small_Santiago_%28color%29.jpg"
+    },
+    "accession": "MNHN 5497.314",
+    "witnesses": [
+      {
+        "label": "Historical photo and accession record",
+        "source": "https://muse.jhu.edu/pub/5/article/881161/pdf#page=27",
+        "status": "Pair of original tablets"
+      }
+    ]
+  },
+  "H": {
+    "name": "Large Santiago",
+    "holding": "Museo Nacional de Historia Natural, Santiago",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_H-r_Great_Santiago.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Rongorongo_H-r_Great_Santiago.jpg"
+    },
+    "accession": "MNHN 5498.315",
+    "witnesses": [
+      {
+        "label": "Historical photo and accession record",
+        "source": "https://muse.jhu.edu/pub/5/article/881161/pdf#page=27",
+        "status": "Pair of original tablets"
+      }
+    ]
+  },
+  "I": {
+    "name": "Santiago Staff",
+    "holding": "Museo Nacional de Historia Natural, Santiago",
+    "material": "Wood",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo detail",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_I_Santiago_Staff_%28color%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rongorongo_I_Santiago_Staff_%28color%29.jpg"
+    },
+    "collection": "Entered the Santiago museum collection in 1870 with the O’Higgins expedition material.",
+    "collection_source": "https://publicaciones.mnhn.gob.cl/668/articles-65695_archivo_01.pdf"
+  },
+  "J": {
+    "name": "Large Reimiro",
+    "holding": "British Museum, London",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo detail",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_Ja1.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Rongorongo_Ja1.jpg"
+    }
+  },
+  "K": {
+    "name": "Small London",
+    "holding": "British Museum, London",
+    "dimensions_mm": "218 × 68 × 20",
+    "condition": "Good",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_K-r_Small_London.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Rongorongo_K-r_Small_London.jpg"
+    }
+  },
+  "L": {
+    "name": "London Reimiro",
+    "holding": "British Museum, London",
+    "dimensions_mm": "423 × 178 × 15",
+    "condition": "Fine",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_L_rei_miro_2.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Rongorongo_L_rei_miro_2.jpg"
+    }
+  },
+  "M": {
+    "name": "Large Vienna",
+    "holding": "Weltmuseum Wien, Vienna",
+    "material": "Pacific rosewood",
+    "dimensions_mm": "285 × 145 × 23",
+    "condition": "Poor",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_M-a_Great_Vienna.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Rongorongo_M-a_Great_Vienna.jpg"
+    }
+  },
+  "N": {
+    "name": "Small Vienna",
+    "holding": "Weltmuseum Wien, Vienna",
+    "material": "Podocarpus latifolius",
+    "dimensions_mm": "260 × 53 × 21",
+    "condition": "Good",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_N-b_Small_Vienna.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Rongorongo_N-b_Small_Vienna.jpg"
+    }
+  },
+  "O": {
+    "name": "Berlin",
+    "holding": "Ethnologisches Museum, Berlin",
+    "material": "Driftwood",
+    "dimensions_mm": "1030 × 130",
+    "condition": "Poor",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo detail",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_O_Boomerang_%28closeup%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rongorongo_O_Boomerang_%28closeup%29.jpg"
+    },
+    "collection": "Acquired after the Hyäne expedition of 1882; arrived in Berlin in 1883.",
+    "collection_source": "https://doi.org/10.1080/15564894.2021.1950874",
+    "accession": "VI 4878"
+  },
+  "P": {
+    "name": "Great St. Petersburg",
+    "holding": "Kunstkamera, Saint Petersburg",
+    "material": "Toromiro (CEIPP identification)",
+    "dimensions_mm": "620 × 144 × 27",
+    "condition": "Fine",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_P-r_Great_St_Petersburg.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Rongorongo_P-r_Great_St_Petersburg.jpg"
+    }
+  },
+  "Q": {
+    "name": "Small St. Petersburg",
+    "holding": "Kunstkamera, Saint Petersburg",
+    "material": "Sophora tetraptera (CEIPP identification)",
+    "dimensions_mm": "418 × 112 × 28",
+    "condition": "Good",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_Q-v_Small_St_Petersburg.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Rongorongo_Q-v_Small_St_Petersburg.jpg"
+    }
+  },
+  "R": {
+    "name": "Small Washington",
+    "holding": "Smithsonian National Museum of Natural History, Washington, DC",
+    "dimensions_mm": "245 × 95 × 18",
+    "condition": "Good",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Archival photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ra%2C_Smithsonian_A129773-0%2C_from_negative_31150C.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ra%2C_Smithsonian_A129773-0%2C_from_negative_31150C.jpg"
+    },
+    "accession": "A129773-0"
+  },
+  "S": {
+    "name": "Large Washington",
+    "holding": "Smithsonian National Museum of Natural History, Washington, DC",
+    "material": "Podocarpus latifolius",
+    "dimensions_mm": "642 × 122 × 18",
+    "condition": "Good",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_S-a_Great_Washington.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Rongorongo_S-a_Great_Washington.jpg"
+    }
+  },
+  "T": {
+    "name": "Honolulu B-3629",
+    "holding": "Bernice Pauahi Bishop Museum, Honolulu",
+    "dimensions_mm": "305 × 95 × 20",
+    "condition": "Poor",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_tablet_%284275771908%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Rongorongo_tablet_%284275771908%29.jpg"
+    },
+    "accession": "B-3629"
+  },
+  "U": {
+    "name": "Honolulu B-3623",
+    "holding": "Bernice Pauahi Bishop Museum, Honolulu",
+    "dimensions_mm": "680 × 80 × 22",
+    "condition": "Poor",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Image reference",
+      "source": "https://www.kohaumotu.org/Rongorongo/U/Ua.html"
+    },
+    "accession": "B-3623"
+  },
+  "V": {
+    "name": "Honolulu B-3622",
+    "holding": "Bernice Pauahi Bishop Museum, Honolulu",
+    "dimensions_mm": "710 × 88 × 30",
+    "condition": "Poor",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Tracing",
+      "source": "https://commons.wikimedia.org/wiki/File:Fischer_Va.png",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fischer_Va.png"
+    },
+    "accession": "B-3622"
+  },
+  "W": {
+    "name": "Honolulu B-3621",
+    "holding": "Bernice Pauahi Bishop Museum, Honolulu",
+    "dimensions_mm": "63 × 20 × 15",
+    "condition": "Fragment",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Image reference",
+      "source": "https://www.kohaumotu.org/Rongorongo/svg/W_svg_codes_b.html"
+    }
+  },
+  "X": {
+    "name": "Tangata Manu",
+    "holding": "American Museum of Natural History, New York",
+    "material": "Toromiro (CEIPP identification)",
+    "dimensions_mm": "440 (CEIPP length)",
+    "condition": "Fine",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_X_Birdman.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Rongorongo_X_Birdman.jpg"
+    }
+  },
+  "Y": {
+    "name": "Snuffbox",
+    "holding": "Paris (CEIPP lists Musée de l’Homme)",
+    "dimensions_mm": "71 × 50 × 29",
+    "condition": "Fine",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rongorongo_Y_front_%26_back.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Rongorongo_Y_front_%26_back.jpg"
+    }
+  },
+  "Z": {
+    "name": "Poike",
+    "holding": "Museo Nacional de Historia Natural, Santiago",
+    "dimensions_mm": "106 × 60–27",
+    "condition": "Worn; attribution disputed",
+    "source": "https://kohaumotu.org/rongorongo_org/corpus/1.html",
+    "media": {
+      "kind": "Image reference",
+      "source": "https://kohaumotu.org/rongorongo_org/translit/z.html"
+    },
+    "collection": "Reportedly found by Pedro Paté; received by the Santiago museum in 1938 via Sebastián Englert.",
+    "collection_source": "https://www.mhnv.gob.cl/sites/www.mhnv.gob.cl/files/images/articles-53253_archivo_01.pdf#page=190",
+    "note": "Z refers to Poike in this atlas. Horley uses Z for a different object, the Annapolis bird."
+  },
+  "RANGITOKI": {
+    "material": "Bark cloth",
+    "collection": "Reported gift in 1869, based on family testimony.",
+    "media": {
+      "kind": "Published photo / tracing",
+      "source": "https://commons.wikimedia.org/wiki/File:Rangitoki_fragment.png",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rangitoki_fragment.png"
+    }
+  },
+  "LUTZ": {
+    "media": {
+      "kind": "Figure reference",
+      "locator": "Figure 1"
+    }
+  },
+  "KELL": {
+    "material": "Wood",
+    "collection": "Associated with the 1868 HMS Topaze visit.",
+    "media": {
+      "kind": "Publication reference"
+    }
+  },
+  "TOPAZE": {
+    "material": "Wood",
+    "collection": "Reportedly collected during the 1868 HMS Topaze visit.",
+    "media": {
+      "kind": "Publication reference"
+    }
+  },
+  "BOUCHER": {
+    "material": "Wood",
+    "collection": "Reportedly acquired in December 1843 during the Margaret Rait visit.",
+    "media": {
+      "kind": "Publication reference",
+      "locator": "Article reports original-object photography"
+    },
+    "holding": "Private collection (publication report)"
+  },
+  "HORLEY_A": {
+    "media": {
+      "kind": "Catalogue reference",
+      "locator": "Horley 2021, pp. 40–44"
+    },
+    "witnesses": [
+      {
+        "label": "Description of the two cranial signs",
+        "source": "https://www.academia.edu/172339642/New_Analysis_of_the_Berlin_Tablet_VI_4878_and_Experimental_Study_of_Ro%C5%8Boro%C5%8Bo_Carving_Techniques",
+        "status": "Sign identities and catalogue photograph pending"
+      }
+    ],
+    "label": "#A"
+  }
+}

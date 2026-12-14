@@ -1,6 +1,7 @@
 """Build a self-contained local viewer with lazy decompression by object."""
 from pathlib import Path
 import sqlite3,json,base64,gzip
+from catalogue import render as render_catalogue
 root=Path(__file__).resolve().parent
 db=sqlite3.connect(root/'local/atlas.sqlite')
 def js(x):
@@ -25,6 +26,7 @@ for a,b,ed,n in db.execute('select * from anchors'):
 out=root/'local/Atlas.html'
 template=(root/'viewer.html').read_text()
 out.write_text(template.replace('/*PAYLOAD*/','const candidates='+js(json.loads((root/'candidates.json').read_text()))+',names='+js(items)+',data='+js(pack(lines))+',paths='+js({k:pack(v) for k,v in paths.items()})))
+render_catalogue(db, root/'local/Catalogue.html')
 print(len(ids),'entries;',out.stat().st_size,'bytes')
 
 import csv

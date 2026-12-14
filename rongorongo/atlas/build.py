@@ -3,6 +3,8 @@ from pathlib import Path
 import collections, csv, hashlib, html, json, re, sqlite3, string
 import xml.etree.ElementTree as ET
 
+from catalogue import install as install_catalogue
+
 ROOT = Path(__file__).resolve().parent
 L = ROOT/'local'
 db = sqlite3.connect(L/'working.sqlite')
@@ -161,6 +163,7 @@ for c in json.loads((ROOT/'candidates.json').read_text()):
     for i,group in enumerate(c['groups'],1):
         db.executemany('INSERT INTO candidate_marks VALUES (?,?,?,?)',
                        [(c['id'],i,j,raw) for j,raw in enumerate(group,1)])
+install_catalogue(db)
 assert db.execute('SELECT count(*) FROM nonempty_marks').fetchone()[0]==73259
 db.commit()
 for row in db.execute('SELECT edition,count(distinct lines.id),count(*),count(drawing),sum(status="unknown") FROM lines JOIN marks ON line=lines.id GROUP BY edition'):
