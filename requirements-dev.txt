@@ -1,0 +1,3 @@
+-r requirements.txt
+# Only the interactive atlas smoke test needs a browser.
+playwright==1.61.0

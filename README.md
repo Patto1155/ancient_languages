@@ -1,6 +1,16 @@
 # Ancient languages research
 
-Start with [HANDOVER.md](HANDOVER.md). Evidence packs are in [evidence_packs](evidence_packs). Run `python lead_evidence_audit.py` for the latest fast check; `python run_all.py` for all experiments. No new sound value or translation is established.
+The active project is **Rongorongo**. Start with the [next-session brief](rongorongo/NEXT.md), [sign atlas](rongorongo/atlas/README.md) and [latest controlled comparisons](followup/ROUND.md). No new phonetic reading or translation has been established.
+
+The merged Linear A work includes the [KO Za 1 source check](linear_a/source_crosswalk/README.md) and [cross-site restoration benchmark](linear_a/restoration/README.md). The [original handover](HANDOVER.md) and [evidence packs](evidence_packs) describe the earlier checkpoint.
+
+## Reproduce the current checks
+
+Run `python3 verify_research.py` from a clean checkout with Python 3.12 and Git. This offline command reruns the ownership audit, Linear A restoration and morphology, and Rongorongo context and ordering tests. It checks tracked results and regenerates four detailed event ledgers listed in [generated.sha256](generated.sha256). Those ledgers stay local. The independent atlas checks below require the research inputs. The original `run_all.py` covers the earlier checkpoint.
+
+For the browser test, use a virtual environment and run `python -m pip install -r requirements-dev.txt` followed by `python -m playwright install chromium`. Follow the [atlas rebuild instructions](rongorongo/atlas/README.md) before running `python rongorongo/atlas/verify.py`. The generated viewer, source downloads and database remain local. Run the [Linear B benchmark](followup/benchmark/README.md) separately with network access.
+
+Open a pull request for new research or catalogue changes. Include the source and rights information, checks run, uncertainties and any changed results. The offline workflow runs on pull requests and on pushes to main.
 
 # Decipherment research checkpoint
 
