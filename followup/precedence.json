@@ -1,0 +1,190 @@
+{
+  "B": {
+    "tests": 44,
+    "hits": 11,
+    "rows": [
+      {
+        "site": "Knossos",
+        "order": [
+          "VIR",
+          "MUL"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 6,
+        "hits": 5
+      },
+      {
+        "site": "Knossos",
+        "order": [
+          "OVIS",
+          "CAP"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Knossos",
+        "order": [
+          "MUL",
+          "TA"
+        ],
+        "train": 29,
+        "train_hits": 29,
+        "test": 2,
+        "hits": 0
+      },
+      {
+        "site": "Pylos",
+        "order": [
+          "TA",
+          "MUL"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 29,
+        "hits": 0
+      },
+      {
+        "site": "Pylos",
+        "order": [
+          "NI",
+          "VIN"
+        ],
+        "train": 5,
+        "train_hits": 5,
+        "test": 1,
+        "hits": 0
+      },
+      {
+        "site": "Pylos",
+        "order": [
+          "OVIS",
+          "CAP"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Pylos",
+        "order": [
+          "HORD",
+          "NI"
+        ],
+        "train": 10,
+        "train_hits": 10,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Pylos",
+        "order": [
+          "VIR",
+          "MUL"
+        ],
+        "train": 7,
+        "train_hits": 6,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Thebes",
+        "order": [
+          "VIR",
+          "MUL"
+        ],
+        "train": 7,
+        "train_hits": 6,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Thebes",
+        "order": [
+          "OVIS",
+          "CAP"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 1,
+        "hits": 1
+      }
+    ]
+  },
+  "A": {
+    "tests": 6,
+    "hits": 5,
+    "rows": [
+      {
+        "site": "Khania",
+        "order": [
+          "CYP",
+          "NI"
+        ],
+        "train": 5,
+        "train_hits": 5,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Khania",
+        "order": [
+          "NI",
+          "VIN"
+        ],
+        "train": 8,
+        "train_hits": 8,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Arkhalkhori",
+        "order": [
+          "GRA",
+          "OLIV"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 1,
+        "hits": 0
+      },
+      {
+        "site": "Arkhalkhori",
+        "order": [
+          "GRA",
+          "OLE"
+        ],
+        "train": 6,
+        "train_hits": 6,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Arkhalkhori",
+        "order": [
+          "GRA",
+          "VIN"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 1,
+        "hits": 1
+      },
+      {
+        "site": "Arkhalkhori",
+        "order": [
+          "OLE",
+          "VIN"
+        ],
+        "train": 2,
+        "train_hits": 2,
+        "test": 1,
+        "hits": 1
+      }
+    ]
+  }
+}

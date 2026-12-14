@@ -1,0 +1,470 @@
+[
+  {
+    "id": "rongopy",
+    "url": "https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json",
+    "file": "rongorongo/snapshot/ga_lstm/tablets/tablets.json",
+    "sha256": "92d1a2946e7325ad61345dc49706e74a0181dac6991b4c2a62e878c6f2cd098c"
+  },
+  {
+    "id": "parallels",
+    "url": "https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/horley_parallels.csv",
+    "file": "rongorongo/snapshot/horley_parallels.csv",
+    "sha256": "b0efbf094841289450e96fc0697f30e0d59e084a7fdc8b81e841196166d0333d"
+  },
+  {
+    "id": "rrtop",
+    "url": "https://rongorongo.top/api/v1/corpus",
+    "file": "rongorongo/atlas/local/corpus.json",
+    "sha256": "69ae8b0de9c75dce2ffab4b32de20dcccc243099ebea9b8bfc51c8552cd2a8b3"
+  },
+  {
+    "id": "ceipp-A",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/a.html",
+    "file": "rongorongo/atlas/local/a.html",
+    "sha256": "a045731f5c4dc71e93baf1a74c3d6ec0bb2ab720c7cceda124322cc6a9534726"
+  },
+  {
+    "id": "ceipp-B",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/b.html",
+    "file": "rongorongo/atlas/local/b.html",
+    "sha256": "9e6c21e81cb2647936fdc8c1248fde9268a960c4fb1f8abc76dffce3d4bfff03"
+  },
+  {
+    "id": "ceipp-C",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/mamari.html",
+    "file": "rongorongo/atlas/local/mamari.html",
+    "sha256": "fadac4783d627b2b7d8df0712c6a3ae71ea209e74ad6c02ae6588a01757b91f9"
+  },
+  {
+    "id": "ceipp-D",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/d.html",
+    "file": "rongorongo/atlas/local/d.html",
+    "sha256": "0173f56d66a4d5dabbfc6601c333fe57c3770b4cea364e07d979255c41033df8"
+  },
+  {
+    "id": "ceipp-E",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/e.html",
+    "file": "rongorongo/atlas/local/e.html",
+    "sha256": "dca8f020d1d7d9f22ba70a719886b384cdec3766f2019767b618287647753134"
+  },
+  {
+    "id": "ceipp-F",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/f.html",
+    "file": "rongorongo/atlas/local/f.html",
+    "sha256": "9e12f69f52f8ab4b24e61f80ec9eafea431b0dadb4e66afcdc9f5d7ab323d49b"
+  },
+  {
+    "id": "ceipp-G",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/g.html",
+    "file": "rongorongo/atlas/local/g.html",
+    "sha256": "8bff0680e96061ec555a510263f9af724ee77fe642323429f226d0923eeeb749"
+  },
+  {
+    "id": "ceipp-H",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/h.html",
+    "file": "rongorongo/atlas/local/h.html",
+    "sha256": "bdd4d0db4eed0a9957aec2c4db6334f56ca6db4268c09e06c52ca2339c04d699"
+  },
+  {
+    "id": "ceipp-I",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/i.html",
+    "file": "rongorongo/atlas/local/i.html",
+    "sha256": "55ebcefa3c5b8b8cc10180ca43e9f42b969e64e30bed01c79a73b2175a351c45"
+  },
+  {
+    "id": "ceipp-J",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/j.html",
+    "file": "rongorongo/atlas/local/j.html",
+    "sha256": "a04c68c20e12bc674428bfecb9c9dbaaf6f72b794b4026c2570779bed208bb34"
+  },
+  {
+    "id": "ceipp-K",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/k.html",
+    "file": "rongorongo/atlas/local/k.html",
+    "sha256": "0e1a3ca3d19636a9625f90d9e13ac50260c589d5ddd498606ab312cb8808ba2d"
+  },
+  {
+    "id": "ceipp-L",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/l.html",
+    "file": "rongorongo/atlas/local/l.html",
+    "sha256": "12bc89940202cc761e1fe75d4a04654c079e2125016a3398f9c2d56305b8cf8d"
+  },
+  {
+    "id": "ceipp-M",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/m.html",
+    "file": "rongorongo/atlas/local/m.html",
+    "sha256": "1ef72d569d7e8e28758ee6a1888fcaf5fa429f7b7efe0c3da8d2bfb77a726dc2"
+  },
+  {
+    "id": "ceipp-N",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/n.html",
+    "file": "rongorongo/atlas/local/n.html",
+    "sha256": "7d5e6ab67c2e9b682c30a0ec76e731d97fa37f754ad4e4ff0b7885779dd3aa2c"
+  },
+  {
+    "id": "ceipp-O",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/o.html",
+    "file": "rongorongo/atlas/local/o.html",
+    "sha256": "144f0c5b8b03c204093842ffe96f30a506abe1fb51fb8f9d97d0597e7d04f6b8"
+  },
+  {
+    "id": "ceipp-P",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/p.html",
+    "file": "rongorongo/atlas/local/p.html",
+    "sha256": "0113b8e2598980fd4ac8d72420c5cc3dba744667f1a2387cdba844a41aafb451"
+  },
+  {
+    "id": "ceipp-Q",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/q.html",
+    "file": "rongorongo/atlas/local/q.html",
+    "sha256": "7d557713363bd3f59934638a858bf0606a2862c6d309b01cae07a07c9ae1217b"
+  },
+  {
+    "id": "ceipp-R",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/r.html",
+    "file": "rongorongo/atlas/local/r.html",
+    "sha256": "f30334c17b19fd93eea092bd9f9eb33a60f0469f6fceaffe1c4e5bb26f1b7c65"
+  },
+  {
+    "id": "ceipp-S",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/s.html",
+    "file": "rongorongo/atlas/local/s.html",
+    "sha256": "053d442a4b9753da74dc5eb036750afdd0d2edb7069e73994d87d51ff8e7c2e7"
+  },
+  {
+    "id": "ceipp-T",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/t.html",
+    "file": "rongorongo/atlas/local/t.html",
+    "sha256": "19590e1411b9be58df797b1064559417ff66c9ed65336d9d0ec1de641a2f8d19"
+  },
+  {
+    "id": "ceipp-U",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/u.html",
+    "file": "rongorongo/atlas/local/u.html",
+    "sha256": "cef94b59e1bcc6d7f225892e00d25df232d114bb40bfb293e68536042cda2816"
+  },
+  {
+    "id": "ceipp-V",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/v.html",
+    "file": "rongorongo/atlas/local/v.html",
+    "sha256": "1de6102270d522e27f3c7b3899d58f24c5e2d05ab3995c67dcf5f7a52c59bd1a"
+  },
+  {
+    "id": "ceipp-W",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/w.html",
+    "file": "rongorongo/atlas/local/w.html",
+    "sha256": "1bc09cc56b07abc874d9695b46ccb6b7c26eab6c5ea64579529a24b33f5ed944"
+  },
+  {
+    "id": "ceipp-X",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/x.html",
+    "file": "rongorongo/atlas/local/x.html",
+    "sha256": "78112809ff6226c748af6d69a32edd66d4d615767bcb50edc19dfecc8dd2b09b"
+  },
+  {
+    "id": "ceipp-Y",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/y.html",
+    "file": "rongorongo/atlas/local/y.html",
+    "sha256": "216c538cd9fc0d9e516d1bb0d68f89fe5c2933f3261ce11f22b9f9681a854c18"
+  },
+  {
+    "id": "ceipp-Z",
+    "url": "https://kohaumotu.org/rongorongo_org/translit/z.html",
+    "file": "rongorongo/atlas/local/z.html",
+    "sha256": "604fff6fbf4661de8ac0e7513e48e2c13927b2c2039285ff008a2ce3a8b70262"
+  },
+  {
+    "id": "barthel-A",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/A_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/A_svg_codes_b.html",
+    "sha256": "96b7fb9ad6459ee2aa24a1b44e8921545db22a1bbcde00bc03dd1a5075cae958"
+  },
+  {
+    "id": "fischer-A",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/A_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/A_svg_codes_f.html",
+    "sha256": "b77fe6d780759dc3fcf42091155286fb1fdfc916cf78c80ece3fd4ff095fdefd"
+  },
+  {
+    "id": "barthel-B",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/B_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/B_svg_codes_b.html",
+    "sha256": "7da74c65bcb551ec95a23a19add7cdceb3150751dc4ba8684803e44639e93037"
+  },
+  {
+    "id": "fischer-B",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/B_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/B_svg_codes_f.html",
+    "sha256": "29432ffacceb4c889db55be8bad104c985672c9424132f694d1b2bad9f8019be"
+  },
+  {
+    "id": "barthel-C",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/C_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/C_svg_codes_b.html",
+    "sha256": "f1c8d80d8e090f35696f67ac2024cfb9ccb96ed3cd9dba9ac3fcb8b9cf71c202"
+  },
+  {
+    "id": "fischer-C",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/C_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/C_svg_codes_f.html",
+    "sha256": "3d2b1eb35fe0cb244ec0fce11218082692628dba0b24e2e91edf88861be42fe2"
+  },
+  {
+    "id": "barthel-D",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/D_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/D_svg_codes_b.html",
+    "sha256": "0bd5fedc1df933635ee72e7fc0870ed3a0e58be9d211e91c71614d4af5cba703"
+  },
+  {
+    "id": "fischer-D",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/D_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/D_svg_codes_f.html",
+    "sha256": "8097aaa3dfc240703af75c3d104fcb09634c06288e818fee82a9984618ecf308"
+  },
+  {
+    "id": "barthel-E",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/E_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/E_svg_codes_b.html",
+    "sha256": "be9944893a2ecbbfe0f326e9ea523b66998a365ae727c8748b5cf34e7de38383"
+  },
+  {
+    "id": "fischer-E",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/E_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/E_svg_codes_f.html",
+    "sha256": "f9b09f006beebcdc539e1862747f3cde1e809954e31eb76df7ac2e7cfe9d7bb0"
+  },
+  {
+    "id": "barthel-F",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/F_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/F_svg_codes_b.html",
+    "sha256": "92ae380407b82a379616b14459760163f4da9529028cc732d21a0f9b60218e89"
+  },
+  {
+    "id": "fischer-F",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/F_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/F_svg_codes_f.html",
+    "sha256": "c7a4e12d0c47e1b65f44c0017f483d1226b58cfa9a81bc2528b7dc9687fa5c98"
+  },
+  {
+    "id": "barthel-G",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/G_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/G_svg_codes_b.html",
+    "sha256": "6771f804e6f1b133697174edbe561e0395b55b5bef5b3e8bad666a15f1c9ab57"
+  },
+  {
+    "id": "fischer-G",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/G_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/G_svg_codes_f.html",
+    "sha256": "422711862c76423c837eb502cf0296cc416790eede8e068e44a3092733134aee"
+  },
+  {
+    "id": "barthel-H",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/H_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/H_svg_codes_b.html",
+    "sha256": "bc7f50cb125bb671f9952336f205cd827b547a30d131b3478b1a8600eb3a688b"
+  },
+  {
+    "id": "fischer-H",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/H_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/H_svg_codes_f.html",
+    "sha256": "ef4ac79532023a51b4b41dec8a7695ef607f67b611ba092bd41970edd6daf2f3"
+  },
+  {
+    "id": "barthel-I",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/I_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/I_svg_codes_b.html",
+    "sha256": "cf6418e104f5d904f7983266296d804c74c89c8cf1b924d4bffa8e818c57ccc3"
+  },
+  {
+    "id": "fischer-I",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/I_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/I_svg_codes_f.html",
+    "sha256": "99aed26353a5dcf79d921c14aea9b64776285f3c6c8d2b41d8c6c2c924d4a16b"
+  },
+  {
+    "id": "barthel-J",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/J_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/J_svg_codes_b.html",
+    "sha256": "4e49c4e33a65fea6d14f7918f4263d8c951ade06c6a6b5b26b86a100624506f6"
+  },
+  {
+    "id": "fischer-J",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/J_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/J_svg_codes_f.html",
+    "sha256": "e6cd8b5eeddbab4a4d0559195b15c0d6ed4ef759d8dbceec6086211f5ccbeb86"
+  },
+  {
+    "id": "barthel-K",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/K_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/K_svg_codes_b.html",
+    "sha256": "2cdcf12e441ea194b87a182e34046ea56acfca88f440aa63f3c36e6cec7f9bb9"
+  },
+  {
+    "id": "fischer-K",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/K_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/K_svg_codes_f.html",
+    "sha256": "ce0e570b6a10adef43732d1f9f229a6e58fdc9ce77b2ea34f46080ae4e17b473"
+  },
+  {
+    "id": "barthel-L",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/L_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/L_svg_codes_b.html",
+    "sha256": "0a894a1752d02af1860d6b1a82f6420e5cd1e159133b812be65d46c4d58545a1"
+  },
+  {
+    "id": "fischer-L",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/L_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/L_svg_codes_f.html",
+    "sha256": "a4518d6718853ec214c4eb956563cfcfed82715f43e4f2f10c92c911afb8cbe1"
+  },
+  {
+    "id": "barthel-M",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/M_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/M_svg_codes_b.html",
+    "sha256": "669382a5b7a09963404f891645d15e20e81b7e83dbc1669be9a8db2a2f0cb6e1"
+  },
+  {
+    "id": "fischer-M",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/M_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/M_svg_codes_f.html",
+    "sha256": "86ddb0a09195a7a8d82c9085ab379c444f36bb014e03a95abdf1b5313a72b7b2"
+  },
+  {
+    "id": "barthel-N",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/N_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/N_svg_codes_b.html",
+    "sha256": "7ae0412f229ddaf8430f8ea08e86f9ff5b23c102247b00465288948ff26ff7fe"
+  },
+  {
+    "id": "fischer-N",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/N_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/N_svg_codes_f.html",
+    "sha256": "869a023c4689204a0029f988f0ab83f01fbb8b7b0c5a9a45b8094de9fc1e6ed0"
+  },
+  {
+    "id": "barthel-O",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/O_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/O_svg_codes_b.html",
+    "sha256": "f8b626c71970a8a8e2eadc0f44b0d9b28f28f275ed5e35114195523fbdded728"
+  },
+  {
+    "id": "fischer-O",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/O_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/O_svg_codes_f.html",
+    "sha256": "6487204fe48a6bd81f6e838c07a1cdd679800a5667529761c7c7a87ba6d1e6b6"
+  },
+  {
+    "id": "barthel-P",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/P_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/P_svg_codes_b.html",
+    "sha256": "27a19f29b23e085a519ccc064e2133ebf6a875e57185f3bb0f681955c6def1a3"
+  },
+  {
+    "id": "fischer-P",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/P_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/P_svg_codes_f.html",
+    "sha256": "3ac983b32573d7b82c1f6a37240bc47ff87a83543e049e3c4fed043750126d2a"
+  },
+  {
+    "id": "barthel-Q",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/Q_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/Q_svg_codes_b.html",
+    "sha256": "eae7d28c88d7931d13ada03b50a3d0fcd9f7b8ef6bddfdaad8d7f67bf642bc5e"
+  },
+  {
+    "id": "fischer-Q",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/Q_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/Q_svg_codes_f.html",
+    "sha256": "e784fef54019f2a2ce60b4f6ddefce24b3d1d17a64ce5758c15732ec96166f38"
+  },
+  {
+    "id": "barthel-R",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/R_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/R_svg_codes_b.html",
+    "sha256": "5d7c2efb522d93600a42771216b9de3cba3b29845b1a1a16439290ec5698ea5e"
+  },
+  {
+    "id": "fischer-R",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/R_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/R_svg_codes_f.html",
+    "sha256": "9e46776795d308b60acb3cf07ac7069bfd12609099d1587c3e40916102883abe"
+  },
+  {
+    "id": "barthel-S",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/S_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/S_svg_codes_b.html",
+    "sha256": "cf64a5b7fb8ee02f05b097bf7bcc8f6f1af981053491bd7cf1f8030853b39dc2"
+  },
+  {
+    "id": "fischer-S",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/S_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/S_svg_codes_f.html",
+    "sha256": "0eb1c9dd2bea91a7359de08b34f654a2916792e74d367b3d50d154d25854afc0"
+  },
+  {
+    "id": "barthel-T",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/T_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/T_svg_codes_b.html",
+    "sha256": "41fe7cacac6527590a578e730ebbd8f371a10b483a53e38252c387683c7bb21b"
+  },
+  {
+    "id": "fischer-T",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/T_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/T_svg_codes_f.html",
+    "sha256": "9953a4766ea7df22bc5b7667465e0367ca6b219877ecac8aafa1af2f8586d5e0"
+  },
+  {
+    "id": "barthel-U",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/U_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/U_svg_codes_b.html",
+    "sha256": "da0d046a441d1cfdc46ddec7e30b32945f8162918edd5c20ff542531bafe7bfe"
+  },
+  {
+    "id": "fischer-U",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/U_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/U_svg_codes_f.html",
+    "sha256": "c3904e4e8becbc3e003cc51f6b2574af914a611608e3be56160f3db02647cc1d"
+  },
+  {
+    "id": "barthel-V",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/V_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/V_svg_codes_b.html",
+    "sha256": "f0fadbf627d49094408fc9e2ea363d5573b541662078408e9ea57ed63a174adc"
+  },
+  {
+    "id": "fischer-V",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/V_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/V_svg_codes_f.html",
+    "sha256": "19f90d03d7f6215d96c7278ebf5c50e0c3cef94680d599c0dee3be5bbff70bce"
+  },
+  {
+    "id": "barthel-W",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/W_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/W_svg_codes_b.html",
+    "sha256": "85599f97e8358308a39dc51a5453d363f77884c3c59a208f110d850b838cbf0e"
+  },
+  {
+    "id": "fischer-W",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/W_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/W_svg_codes_f.html",
+    "sha256": "3de86d0a558d8fafcc67f2ad689119690f5385481cbdf1040a6b7e9840976551"
+  },
+  {
+    "id": "barthel-X",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/X_svg_codes_b.html",
+    "file": "rongorongo/atlas/local/X_svg_codes_b.html",
+    "sha256": "31a6563defd118ae59eed054e755b3ada193f2f2d3f9b31efa0ffa45eb48fdf1"
+  },
+  {
+    "id": "fischer-X",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/X_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/X_svg_codes_f.html",
+    "sha256": "ca61b38232711ae42c5cb93ac8f3608d6792ee3bb34eafc0bac8ebcc692a24c8"
+  },
+  {
+    "id": "fischer-Y",
+    "url": "https://www.kohaumotu.org/Rongorongo/svg/Y_svg_codes_f.html",
+    "file": "rongorongo/atlas/local/Y_svg_codes_f.html",
+    "sha256": "4564cc0905c295034ee1753a5bd42fbb8868b9341cb0ce24fd00d50c3d166e43"
+  }
+]

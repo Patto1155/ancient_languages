@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Rongorongo · Sign atlas</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ec;color:#1c3331;font:15px system-ui;margin:0}header{background:#143c3b;color:#fff;padding:23px 5vw}main{max-width:1260px;margin:auto;padding:20px 4vw}h1{font:34px Georgia;margin:0 0 7px}header small{color:#bddecf}h2{font:24px Georgia;margin:0}label{font-size:12px;font-weight:600}select,input,button{font:inherit;color:inherit;border:1px solid #b8c2bb;background:white;border-radius:6px;padding:9px}button{cursor:pointer}button:hover,button:focus-visible{border-color:#007866;background:#edf7ed}button:disabled{opacity:.4}select,input{display:block;margin:4px 0;font-size:15px;max-width:100%}.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}#focus{padding:17px 0;margin:16px 0;border-block:1px solid #bac5bb}#matches{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px;margin:12px 0}#context{display:flex;overflow:auto;gap:5px;margin:12px 0}#context button{min-width:77px}small,.muted{font-size:13px;color:#506763}a{color:#056656}code{font-size:14px}.active{outline:2px solid #08776c;outline-offset:-2px;background:#dbf2e6}svg{width:100%;height:74px;display:block;fill:#182a28}#context svg{height:94px}.note{font-size:13px;max-width:82ch;line-height:1.6}#other button{font-size:13px}strong{display:block}#count{flex:1}#find{width:170px}.spacer{flex:1}#focus small{display:block}#matches small{display:block;margin-top:4px}
+</style>
+<header><h1>Rongorongo · Sign atlas</h1><small>26 catalogue objects &nbsp; / &nbsp; individual occurrences across five source layers</small></header>
+<main><details id="extra" style="margin-bottom:20px;padding:14px;background:#e1eee7;border-radius:8px"><summary style="cursor:pointer;font-weight:650">Beyond A–Z · 5 candidate objects</summary>
+<p class=note>These objects have published attributions of varying certainty. They are excluded from the main counts and matching experiments. Select a label to search the main catalogue for that number.</p><div id="registry"></div></details><div class=row>
+<label>Object<select id=obj><option value="">All objects</option></select></label>
+<label>Source<select id=ed><option value="">All sources</option><option value=ceipp>CEIPP</option><option value=barthel>Barthel · vector</option><option value=fischer>Fischer · vector</option><option value=rongopy>rongopy</option><option value=rrtop>Rongorongo.top</option></select></label>
+<label>Line<select id=ln><option value="">All lines</option></select></label>
+<label>Sign or sequence<input id=find placeholder="e.g. 28 76 11 76"></label>
+<label>Condition<select id=state><option value="">All entries</option><option>numbered</option><option>flagged</option><option>unknown</option><option>gap</option><option>divider</option><option>empty</option></select></label><button id=clear>Clear filters</button>
+</div>
+<section id=focus>Opening local index…</section>
+<div class=row><b id=count></b><button id=prev>← Back</button><span id=pg></span><button id=next>Next →</button></div>
+<div id=matches></div>
+<p class=note>Numbers search base codes. Separate codes with spaces to find consecutive components within a line, ignoring joins. Non-numeric text matches a raw label. Click any entry to inspect its neighbours. Source addresses are one-based within each edition. The same carving can appear several times. Blank or damaged positions have no inferred reading.</p>
+<p class=note>Vector paths by P. Spaelti via <a href="https://www.kohaumotu.org/Rongorongo/svg/index.html">Kohaumotu</a>, after Barthel and Fischer. Other layers from <a href="https://kohaumotu.org/rongorongo_org/corpus/1.html">CEIPP</a>, <a href="https://github.com/jgregoriods/rongopy">rongopy</a> and <a href="https://rongorongo.top/about">Rongorongo Research Platform</a>. Local research copy. Rights remain with each source. Outlines show editorial tracings, not photographs. Cross-links are tentative matches based on unique five-code contexts.</p></main>
+<script>
+/*PAYLOAD*/
+const $=x=>document.getElementById(x), text=(tag,txt)=>{let x=document.createElement(tag);x.textContent=txt;return x};
+async function unpack(s){let bytes=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()}
+const cache=new Map();let lines,results=[],page=0,selected,version=0;const size=24;
+function parse(id){let j=id.lastIndexOf('/'),k=id.slice(0,j),i=Number(id.slice(j+1))-1;return [lines[k],i,lines[k][4][i]]}
+function key(line,i){return line+'/'+String(i+1).padStart(4,'0')}
+function link(id){let r=parse(id)[2];return r[6].ceipp||id}
+function drawing(id){let [l,i,r]=parse(id);if(r[7])return id;let a=parse(link(id))[2][6];return a.barthel||a.fischer}
+async function draw(id,slot){let d=drawing(id);if(!d)return;let t=parse(d)[0][0];if(!cache.has(t)){if(cache.size>=4)cache.delete(cache.keys().next().value);cache.set(t,unpack(paths[t]))}
+let path=(await cache.get(t))[d];if(!slot.isConnected||!path)return;
+let ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg'),p=document.createElementNS(ns,'path');p.setAttribute('d',path);s.append(p);slot.prepend(s);let b=p.getBBox();if(!b.width||!b.height){p.setAttribute('stroke','#182a28');p.setAttribute('stroke-width','0.45')}s.setAttribute('viewBox',[b.x-3,b.y-4,b.width+6,b.height+8].join(' '));s.setAttribute('aria-label',d);slot.title=d;
+if(d!=id)slot.append(text('small','≈ '+d.split('/')[0]))}
+function card(id,short=false){let [l,i,r]=parse(id),btn=text('button','');btn.append(text('strong',(r[2]||'')+(r[0]||'∅')),text('small',short?'#'+(i+1):id));if(id==selected)btn.className='active';btn.onclick=()=>{inspect(id);$('focus').scrollIntoView({block:'nearest'})};draw(id,btn);return btn}
+function inspect(id){selected=id;let [l,i,r]=parse(id),k=id.slice(0,id.lastIndexOf('/')),h=$('focus');h.replaceChildren();let bar=text('div','');bar.className='row';let a=text('a','Open source ↗');a.href=l[3];a.target='_blank';a.rel='noopener';bar.append(text('h2',names[l[0]]+' · '+(r[0]||'∅')),text('code',id),a);h.append(bar,text('small',r[3]+' · '+(r[7]||('unit '+r[4]+' · component '+r[5]))));
+let ctx=text('div','');ctx.id='context';h.append(ctx);for(let j=Math.max(0,i-4);j<Math.min(l[4].length,i+5);j++)ctx.append(card(key(k,j),true));ctx.scrollLeft=Math.max(0,ctx.querySelector('.active').offsetLeft-ctx.offsetLeft-ctx.clientWidth/2+40);
+let other=text('div','Suggested matches');other.id='other';other.className='row';let ids=[link(id),...Object.values(parse(link(id))[2][6])].filter(s=>s!=id);for(let alt of ids){let b=text('button',alt);b.onclick=()=>inspect(alt);other.append(b)}if(!ids.length)other.append(text('small','No unique context match'));h.append(other);for(let b of $('matches').children)b.classList.toggle('active',b.dataset.id===id)}
+function show(){let n=Math.ceil(results.length/size);$('count').textContent=results.length.toLocaleString()+' source slots';$('pg').textContent=(n?page+1:0)+' / '+n;$('prev').disabled=!page;$('next').disabled=page+1>=n;$('matches').replaceChildren(...results.slice(page*size,page*size+size).map(id=>{let b=card(id);b.dataset.id=id;return b}))}
+function search(reset=false){const term=$('find').value.trim(),nums=/^\d+(\s+\d+)*$/.test(term)?term.split(/\s+/).map(Number):null;
+let allowed=Object.entries(lines).filter(([k,[t,e]])=>(!$('obj').value||t==$('obj').value)&&(!$('ed').value||e==$('ed').value));
+if(reset){$('ln').replaceChildren(new Option('All lines',''));for(let label of [...new Set(allowed.map(x=>x[1][2]))].sort())$('ln').add(new Option(label,label))}
+results=[];for(let [k,[t,e,l,url,rs]] of allowed){if($('ln').value&&$('ln').value!=l)continue;rs.forEach((r,i)=>{if($('state').value&&$('state').value!=r[3])return;if(term&&!(nums?nums.every((x,j)=>rs[i+j]?.[1]===x):r[0]===term))return;results.push(key(k,i))})}
+page=0;if(results.length)inspect(results[0]);else $('focus').textContent='No matches. Try clearing a filter.';show()}
+function registry(){
+ for(const c of candidates){
+  let box=text('article','');box.style.cssText='border-top:1px solid #afc7c0;padding:12px 0';
+  let cite=text('a',c.reference+' ↗');cite.href=c.url;cite.target='_blank';cite.rel='noopener';
+  box.append(text('strong',c.name),cite,text('p',c.note));box.className='note';
+  let parts=text('div','');parts.className='row';
+  if(!c.groups.length)parts.append(text('small','Catalogue only · transcription pending'));
+  c.groups.forEach((group,i)=>{
+    let span=text('span','');span.append(text('small',String(i+1)+' '));
+    group.forEach((raw,j)=>{
+      if(j)span.append(' · ');
+      let b=text('button',raw);let match=raw.match(/^V?(\d+)[h?]?$/);
+      if(match)b.onclick=()=>{$('clear').click();$('find').value=match[1];search();$('focus').scrollIntoView()};else b.disabled=true;
+      span.append(b)
+    });parts.append(span)
+  });
+  box.append(parts);$('registry').append(box)
+ }
+}
+async function start(){lines=await unpack(data);for(let [k,v] of Object.entries(names))$('obj').add(new Option(k+' · '+v,k));$('ed').value='ceipp';$('obj').value='I';$('find').value='28 76 11 76';for(let id of ['obj','ed','state','ln'])$(id).onchange=()=>search(id=='obj'||id=='ed');$('find').oninput=()=>search();$('clear').onclick=()=>{for(let id of ['obj','ed','find','state'])$(id).value='';search(true)};$('prev').onclick=()=>{page--;show()};$('next').onclick=()=>{page++;show()};search(true);registry()}
+start().catch(e=>$('focus').textContent='Use a current browser with gzip decompression. '+e.message);
+</script></html>

@@ -1,0 +1,84 @@
+{
+  "ZA": {
+    "all": {
+      "baseline_stem_accuracy": 0.7113,
+      "model_stem_accuracy": 0.5655,
+      "total": 64,
+      "intervening": 18,
+      "baseline_correct": 46,
+      "model_correct": 38,
+      "stems": 56,
+      "tablets": 14
+    },
+    "by_ending": {
+      "DU": {
+        "baseline_stem_accuracy": null,
+        "model_stem_accuracy": null,
+        "total": 0,
+        "intervening": 0,
+        "baseline_correct": 0,
+        "model_correct": 0,
+        "stems": 0,
+        "tablets": 0
+      },
+      "PA": {
+        "baseline_stem_accuracy": 1.0,
+        "model_stem_accuracy": 0.0,
+        "total": 1,
+        "intervening": 0,
+        "baseline_correct": 1,
+        "model_correct": 0,
+        "stems": 1,
+        "tablets": 1
+      },
+      "RA₂": {
+        "baseline_stem_accuracy": 0.0,
+        "model_stem_accuracy": 1.0,
+        "total": 1,
+        "intervening": 1,
+        "baseline_correct": 0,
+        "model_correct": 1,
+        "stems": 1,
+        "tablets": 1
+      },
+      "SE": {
+        "baseline_stem_accuracy": 0.9167,
+        "model_stem_accuracy": 0.0833,
+        "total": 10,
+        "intervening": 2,
+        "baseline_correct": 8,
+        "model_correct": 2,
+        "stems": 8,
+        "tablets": 7
+      },
+      "TE": {
+        "baseline_stem_accuracy": 0.75,
+        "model_stem_accuracy": 0.25,
+        "total": 4,
+        "intervening": 1,
+        "baseline_correct": 3,
+        "model_correct": 1,
+        "stems": 4,
+        "tablets": 2
+      }
+    },
+    "examples": [
+      "ZA4a TU-ME-SE 18",
+      "ZA5a O-TA-NI-ZA-SE 6",
+      "ZA6a PU₂-RA₂ GRA+PA",
+      "ZA8 TA-I-NU-MA-PA ¹⁄₂",
+      "ZA8 MA-KA-I-SE 2",
+      "ZA9 WI-RA-RE-MI-TE *22F",
+      "ZA10a A-TA-NA-TE 1",
+      "ZA10a DU-RE-ZA-SE 2",
+      "ZA10b DU-RE-ZA-SE *131B",
+      "ZA10b MA-KI-DE-TE 5",
+      "ZA10b KA-KU-NE-TE ¹⁄₂",
+      "ZA14 TU-MI-TI-ZA-SE 45",
+      "ZA15a MI-ZA-SE 3",
+      "ZA15a *363-KE-MA-SE 5",
+      "ZA20 DU-RE-ZA-SE MI",
+      "ZA20 RU-MA-TA-SE 3"
+    ]
+  }
+}

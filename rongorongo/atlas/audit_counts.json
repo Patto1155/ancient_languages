@@ -1,0 +1,55 @@
+{
+  "ceipp": {
+    "lines": 301,
+    "units": 11150,
+    "components": 15013,
+    "ranges": 66,
+    "notes": []
+  },
+  "rongopy": {
+    "lines": 230,
+    "units": 8949,
+    "components": 12001,
+    "empty_slots": 2,
+    "ranges": 1,
+    "nonempty_units": 8947,
+    "nonempty_components": 11999,
+    "notes": [
+      "Pv1 slot 1 ambiguous ??200",
+      "Ra6 missing terminator",
+      "Ra6 empty slot 34",
+      "Sa3 empty slot 9",
+      "Sa3 slot 10 ambiguous 59f4"
+    ]
+  },
+  "rrtop": {
+    "ligatures": 3429,
+    "lines": 338,
+    "units": 11003,
+    "components": 14977,
+    "empty_lines": 47,
+    "notes": []
+  },
+  "barthel": {
+    "files": 24,
+    "nonincreasing_x": 79,
+    "lines": 294,
+    "units": 15428,
+    "components": 15428,
+    "lines_with_skipped_ids": 118,
+    "skipped_ids_through_last": 467,
+    "empty_svg_sections": 10,
+    "notes": []
+  },
+  "fischer": {
+    "files": 25,
+    "nonincreasing_x": 93,
+    "lines": 317,
+    "units": 15842,
+    "components": 15842,
+    "lines_with_skipped_ids": 130,
+    "skipped_ids_through_last": 392,
+    "notes": []
+  },
+  "sqlite_comparison": "All ordered slots, raw components, joins, drawings and metadata match. No duplicate unit IDs."
+}

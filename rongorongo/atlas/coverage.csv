@@ -1,0 +1,131 @@
+object,name,edition,lines,entries,paths,unidentified,gaps
+A,Tahua,barthel,16,1837,1837,9,0
+A,Tahua,ceipp,16,1820,0,13,0
+A,Tahua,fischer,16,1842,1842,11,0
+A,Tahua,rongopy,16,1832,0,13,0
+A,Tahua,rrtop,16,1832,0,6,0
+B,Aruku Kurenga,barthel,22,1299,1299,12,0
+B,Aruku Kurenga,ceipp,22,1306,0,9,0
+B,Aruku Kurenga,fischer,22,1302,1302,13,0
+B,Aruku Kurenga,rongopy,22,1303,0,9,0
+B,Aruku Kurenga,rrtop,22,1286,0,9,0
+C,Mamari,barthel,28,1011,1011,26,0
+C,Mamari,ceipp,28,1004,0,19,0
+C,Mamari,fischer,28,1021,1021,33,0
+C,Mamari,rongopy,28,999,0,19,0
+C,Mamari,rrtop,28,999,0,20,0
+D,Échancrée,barthel,14,289,289,49,0
+D,Échancrée,ceipp,14,267,0,26,1
+D,Échancrée,fischer,14,292,292,52,0
+D,Échancrée,rongopy,14,267,0,26,1
+D,Échancrée,rrtop,14,266,0,26,0
+E,Keiti,barthel,17,890,890,10,0
+E,Keiti,ceipp,17,887,0,7,0
+E,Keiti,fischer,17,893,893,11,0
+E,Keiti,rongopy,17,892,0,7,0
+E,Keiti,rrtop,17,881,0,6,0
+F,Chauvet Fragment,barthel,5,48,48,11,0
+F,Chauvet Fragment,ceipp,11,65,0,11,9
+F,Chauvet Fragment,fischer,10,69,69,23,0
+F,Chauvet Fragment,rongopy,0,0,0,0,0
+F,Chauvet Fragment,rrtop,10,46,0,9,0
+G,Small Santiago,barthel,16,730,730,24,0
+G,Small Santiago,ceipp,16,716,0,10,0
+G,Small Santiago,fischer,16,733,733,25,0
+G,Small Santiago,rongopy,16,716,0,10,0
+G,Small Santiago,rrtop,16,706,0,10,0
+H,Large Santiago,barthel,24,1656,1656,54,0
+H,Large Santiago,ceipp,24,1620,0,6,14
+H,Large Santiago,fischer,24,1668,1668,66,0
+H,Large Santiago,rongopy,24,1620,0,20,0
+H,Large Santiago,rrtop,24,1584,0,18,0
+I,Santiago Staff,barthel,14,2539,2539,99,0
+I,Santiago Staff,ceipp,14,2471,0,38,0
+I,Santiago Staff,fischer,14,2562,2562,111,0
+I,Santiago Staff,rongopy,0,0,0,0,0
+I,Santiago Staff,rrtop,14,2472,0,37,0
+J,Large Reimiro,barthel,1,2,2,0,0
+J,Large Reimiro,ceipp,1,2,0,0,0
+J,Large Reimiro,fischer,1,2,2,0,0
+J,Large Reimiro,rongopy,0,0,0,0,0
+J,Large Reimiro,rrtop,1,2,0,0,0
+K,Small London,barthel,10,272,272,48,0
+K,Small London,ceipp,10,231,0,11,1
+K,Small London,fischer,10,268,268,48,0
+K,Small London,rongopy,10,231,0,12,0
+K,Small London,rrtop,10,227,0,9,0
+L,London Reimiro,barthel,1,53,53,2,0
+L,London Reimiro,ceipp,1,51,0,0,0
+L,London Reimiro,fischer,1,53,53,2,0
+L,London Reimiro,rongopy,0,0,0,0,0
+L,London Reimiro,rrtop,1,51,0,0,0
+M,Large Vienna,barthel,9,87,87,39,0
+M,Large Vienna,ceipp,9,68,0,17,3
+M,Large Vienna,fischer,9,123,123,75,0
+M,Large Vienna,rongopy,0,0,0,0,0
+M,Large Vienna,rrtop,10,70,0,13,0
+N,Small Vienna,barthel,10,268,268,34,0
+N,Small Vienna,ceipp,10,257,0,23,0
+N,Small Vienna,fischer,10,264,264,31,0
+N,Small Vienna,rongopy,10,257,0,23,0
+N,Small Vienna,rrtop,10,253,0,19,0
+O,Berlin,barthel,7,153,153,16,0
+O,Berlin,ceipp,7,117,0,25,0
+O,Berlin,fischer,9,257,257,12,0
+O,Berlin,rongopy,0,0,0,0,0
+O,Berlin,rrtop,28,148,0,12,0
+P,Great St. Petersburg,barthel,22,1612,1612,40,0
+P,Great St. Petersburg,ceipp,22,1580,0,6,9
+P,Great St. Petersburg,fischer,22,1628,1628,58,0
+P,Great St. Petersburg,rongopy,22,1575,0,13,0
+P,Great St. Petersburg,rrtop,22,1569,0,7,0
+Q,Small St. Petersburg,barthel,18,970,970,63,0
+Q,Small St. Petersburg,ceipp,18,950,0,30,18
+Q,Small St. Petersburg,fischer,18,979,979,70,0
+Q,Small St. Petersburg,rongopy,18,950,0,48,0
+Q,Small St. Petersburg,rrtop,18,935,0,33,0
+R,Small Washington,barthel,17,494,494,36,0
+R,Small Washington,ceipp,17,492,0,34,1
+R,Small Washington,fischer,17,494,494,26,0
+R,Small Washington,rongopy,17,524,0,66,0
+R,Small Washington,rrtop,18,488,0,29,0
+S,Large Washington,barthel,16,878,878,65,0
+S,Large Washington,ceipp,17,836,0,66,1
+S,Large Washington,fischer,17,914,914,62,0
+S,Large Washington,rongopy,16,835,0,66,0
+S,Large Washington,rrtop,18,861,0,49,0
+T,Honolulu B-3629,barthel,11,200,200,46,0
+T,Honolulu B-3629,ceipp,11,174,0,26,2
+T,Honolulu B-3629,fischer,11,233,233,65,0
+T,Honolulu B-3629,rongopy,0,0,0,0,0
+T,Honolulu B-3629,rrtop,11,184,0,30,0
+U,Honolulu B-3623,barthel,4,60,60,19,0
+U,Honolulu B-3623,ceipp,4,33,0,7,2
+U,Honolulu B-3623,fischer,5,66,66,24,0
+U,Honolulu B-3623,rongopy,0,0,0,0,0
+U,Honolulu B-3623,rrtop,15,55,0,14,0
+V,Honolulu B-3622,barthel,2,29,29,1,0
+V,Honolulu B-3622,ceipp,1,26,0,0,0
+V,Honolulu B-3622,fischer,2,29,29,1,0
+V,Honolulu B-3622,rongopy,0,0,0,0,0
+V,Honolulu B-3622,rrtop,2,28,0,0,0
+W,Honolulu B-3621,barthel,3,11,11,8,0
+W,Honolulu B-3621,ceipp,1,1,0,0,1
+W,Honolulu B-3621,fischer,4,13,13,10,0
+W,Honolulu B-3621,rongopy,0,0,0,0,0
+W,Honolulu B-3621,rrtop,4,3,0,0,0
+X,Tangata Manu,barthel,7,40,40,15,0
+X,Tangata Manu,ceipp,7,36,0,11,1
+X,Tangata Manu,fischer,7,40,40,15,0
+X,Tangata Manu,rongopy,0,0,0,0,0
+X,Tangata Manu,rrtop,9,31,0,2,0
+Y,Snuffbox,barthel,0,0,0,0,0
+Y,Snuffbox,ceipp,2,2,0,0,2
+Y,Snuffbox,fischer,13,97,97,6,0
+Y,Snuffbox,rongopy,0,0,0,0,0
+Y,Snuffbox,rrtop,0,0,0,0,0
+Z,Poike,barthel,0,0,0,0,0
+Z,Poike,ceipp,1,1,0,0,1
+Z,Poike,fischer,0,0,0,0,0
+Z,Poike,rongopy,0,0,0,0,0
+Z,Poike,rrtop,0,0,0,0,0

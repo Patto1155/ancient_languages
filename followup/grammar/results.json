@@ -1,0 +1,426 @@
+{
+ "all": {
+  "n": 1050,
+  "score": 0.788,
+  "rare_first": 0.6222,
+  "rare_token_first": 0.6131,
+  "ascending": 0.3646
+ },
+ "called": {
+  "n": 1029,
+  "score": 0.7939,
+  "rare_first": 0.6251,
+  "rare_token_first": 0.6159,
+  "ascending": 0.3623
+ },
+ "both_three": {
+  "n": 678,
+  "score": 0.8018,
+  "rare_first": 0.5988,
+  "rare_token_first": 0.587,
+  "ascending": 0.3954
+ },
+ "families": {
+  "A": {
+   "n": 213,
+   "score": 0.796,
+   "rare_first": 0.6246,
+   "rare_token_first": 0.6035,
+   "ascending": 0.3894
+  },
+  "B": {
+   "n": 152,
+   "score": 0.8026,
+   "rare_first": 0.625,
+   "rare_token_first": 0.6053,
+   "ascending": 0.3454
+  },
+  "C": {
+   "n": 96,
+   "score": 0.7179,
+   "rare_first": 0.5981,
+   "rare_token_first": 0.6293,
+   "ascending": 0.3464
+  },
+  "D": {
+   "n": 19,
+   "score": 0.8947,
+   "rare_first": 0.7368,
+   "rare_token_first": 0.6842,
+   "ascending": 0.2105
+  },
+  "E": {
+   "n": 86,
+   "score": 0.8364,
+   "rare_first": 0.5299,
+   "rare_token_first": 0.5183,
+   "ascending": 0.3887
+  },
+  "GK": {
+   "n": 78,
+   "score": 0.8705,
+   "rare_first": 0.6423,
+   "rare_token_first": 0.5974,
+   "ascending": 0.3769
+  },
+  "HPQ": {
+   "n": 322,
+   "score": 0.7596,
+   "rare_first": 0.6308,
+   "rare_token_first": 0.6229,
+   "ascending": 0.3736
+  },
+  "N": {
+   "n": 33,
+   "score": 0.7879,
+   "rare_first": 0.6667,
+   "rare_token_first": 0.6667,
+   "ascending": 0.3333
+  },
+  "R": {
+   "n": 51,
+   "score": 0.7745,
+   "rare_first": 0.6471,
+   "rare_token_first": 0.7059,
+   "ascending": 0.3137
+  }
+ },
+ "null": {
+  "reps": 999,
+  "mean": 0.5005171136017696,
+  "sd": 0.021600930702009854,
+  "ge": 0
+ },
+ "excluded": [
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   90
+  ],
+  [
+   2,
+   450
+  ],
+  [
+   3,
+   60
+  ],
+  [
+   3,
+   254
+  ],
+  [
+   4,
+   301
+  ],
+  [
+   4,
+   600
+  ],
+  [
+   4,
+   660
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   7,
+   208
+  ],
+  [
+   19,
+   69
+  ],
+  [
+   20,
+   440
+  ],
+  [
+   21,
+   48
+  ],
+  [
+   40,
+   300
+  ],
+  [
+   81,
+   200
+  ],
+  [
+   400,
+   700
+  ],
+  [
+   600,
+   700
+  ],
+  [
+   670,
+   700
+  ]
+ ],
+ "exceptions": [
+  {
+   "family": "HPQ",
+   "pair": [
+    76,
+    200
+   ],
+   "n": [
+    26,
+    23
+   ],
+   "bias": [
+    -0.929,
+    0.64
+   ],
+   "predicted": -1,
+   "score": 0.0,
+   "rare_first": 0.0,
+   "rare_token_first": 1.0,
+   "ascending": 1.0,
+   "example": [
+    "Qr7",
+    10,
+    "76t.200"
+   ]
+  },
+  {
+   "family": "C",
+   "pair": [
+    3,
+    305
+   ],
+   "n": [
+    59,
+    4
+   ],
+   "bias": [
+    -0.87,
+    0.667
+   ],
+   "predicted": -1,
+   "score": 0.0,
+   "rare_first": 0.0,
+   "rare_token_first": 0.0,
+   "ascending": 1.0,
+   "example": [
+    "Cb10",
+    17,
+    "3.305"
+   ]
+  },
+  {
+   "family": "C",
+   "pair": [
+    52,
+    66
+   ],
+   "n": [
+    26,
+    7
+   ],
+   "bias": [
+    -0.857,
+    0.556
+   ],
+   "predicted": -1,
+   "score": 0.0,
+   "rare_first": 0.0,
+   "rare_token_first": 0.0,
+   "ascending": 1.0,
+   "example": [
+    "Cb10",
+    13,
+    "052x.66"
+   ]
+  },
+  {
+   "family": "A",
+   "pair": [
+    27,
+    61
+   ],
+   "n": [
+    9,
+    14
+   ],
+   "bias": [
+    0.636,
+    -0.75
+   ],
+   "predicted": 1,
+   "score": 0.0,
+   "rare_first": 0.0,
+   "rare_token_first": 0.0,
+   "ascending": 0.0,
+   "example": [
+    "Ab8",
+    26,
+    "061ay.027"
+   ]
+  },
+  {
+   "family": "C",
+   "pair": [
+    40,
+    74
+   ],
+   "n": [
+    8,
+    41
+   ],
+   "bias": [
+    0.378,
+    -0.946
+   ],
+   "predicted": 1,
+   "score": 0.0,
+   "rare_first": 0.0,
+   "rare_token_first": 0.0,
+   "ascending": 0.0,
+   "example": [
+    "Ca7",
+    12,
+    "74f.40"
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "family": "HPQ",
+   "pair": [
+    9,
+    300
+   ],
+   "n": [
+    21,
+    20
+   ],
+   "bias": [
+    -0.848,
+    0.879
+   ],
+   "predicted": -1,
+   "score": 1.0,
+   "rare_first": 1.0,
+   "rare_token_first": 0.0,
+   "ascending": 0.0,
+   "example": [
+    "Pv2",
+    6,
+    "300.9"
+   ]
+  },
+  {
+   "family": "A",
+   "pair": [
+    74,
+    300
+   ],
+   "n": [
+    29,
+    18
+   ],
+   "bias": [
+    -0.823,
+    0.867
+   ],
+   "predicted": -1,
+   "score": 1.0,
+   "rare_first": 1.0,
+   "rare_token_first": 1.0,
+   "ascending": 0.0,
+   "example": [
+    "Ab1",
+    11,
+    "300.074fhx"
+   ]
+  },
+  {
+   "family": "HPQ",
+   "pair": [
+    76,
+    630
+   ],
+   "n": [
+    26,
+    4
+   ],
+   "bias": [
+    -0.929,
+    0.667
+   ],
+   "predicted": -1,
+   "score": 1.0,
+   "rare_first": 1.0,
+   "rare_token_first": 1.0,
+   "ascending": 0.0,
+   "example": [
+    "Hv10",
+    28,
+    "630c.76"
+   ]
+  },
+  {
+   "family": "HPQ",
+   "pair": [
+    52,
+    300
+   ],
+   "n": [
+    19,
+    20
+   ],
+   "bias": [
+    -0.714,
+    0.879
+   ],
+   "predicted": -1,
+   "score": 1.0,
+   "rare_first": 0.0,
+   "rare_token_first": 0.0,
+   "ascending": 0.0,
+   "example": [
+    "Qr2",
+    19,
+    "300.52h"
+   ]
+  },
+  {
+   "family": "HPQ",
+   "pair": [
+    74,
+    380
+   ],
+   "n": [
+    33,
+    13
+   ],
+   "bias": [
+    -0.843,
+    0.743
+   ],
+   "predicted": -1,
+   "score": 1.0,
+   "rare_first": 1.0,
+   "rare_token_first": 0.0,
+   "ascending": 0.0,
+   "example": [
+    "Qr8",
+    46,
+    "380.74"
+   ]
+  }
+ ]
+}

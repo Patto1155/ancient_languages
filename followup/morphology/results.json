@@ -1,0 +1,181 @@
+{
+  "train": {
+    "all": {
+      "baseline_stem_accuracy": 0.6818,
+      "model_stem_accuracy": 0.7245,
+      "total": 241,
+      "intervening": 83,
+      "baseline_correct": 158,
+      "model_correct": 175,
+      "stems": 159,
+      "tablets": 54
+    },
+    "by_ending": {
+      "DU": {
+        "baseline_stem_accuracy": 0.25,
+        "model_stem_accuracy": 0.75,
+        "total": 4,
+        "intervening": 3,
+        "baseline_correct": 1,
+        "model_correct": 3,
+        "stems": 4,
+        "tablets": 4
+      },
+      "PA": {
+        "baseline_stem_accuracy": 0.1667,
+        "model_stem_accuracy": 0.8333,
+        "total": 4,
+        "intervening": 3,
+        "baseline_correct": 1,
+        "model_correct": 3,
+        "stems": 3,
+        "tablets": 4
+      },
+      "RA₂": {
+        "baseline_stem_accuracy": 0.0,
+        "model_stem_accuracy": 1.0,
+        "total": 9,
+        "intervening": 9,
+        "baseline_correct": 0,
+        "model_correct": 9,
+        "stems": 3,
+        "tablets": 7
+      },
+      "SE": {
+        "baseline_stem_accuracy": 0.3333,
+        "model_stem_accuracy": 0.6667,
+        "total": 4,
+        "intervening": 3,
+        "baseline_correct": 1,
+        "model_correct": 3,
+        "stems": 3,
+        "tablets": 4
+      },
+      "TE": {
+        "baseline_stem_accuracy": 0.25,
+        "model_stem_accuracy": 0.75,
+        "total": 4,
+        "intervening": 3,
+        "baseline_correct": 1,
+        "model_correct": 3,
+        "stems": 4,
+        "tablets": 4
+      }
+    },
+    "examples": [
+      "HT4 DU-RI-TE 2",
+      "HT5 WI-DU 10",
+      "HT6a KA-PA DA-TA-RA",
+      "HT6b RA-TI-SE 1",
+      "HT8b KA-PA ¹⁄₂",
+      "HT11b RU-RA₂ *86-KA",
+      "HT12 QA-TI-DA-TE OLE+DI",
+      "HT14 A-PU₂-NA-DU GRA",
+      "HT16 KA-KU-PA DI-NA-U",
+      "HT18 PA-SE GRA+QE",
+      "HT18 SA-RA₂ GRA",
+      "HT21 PI-TA-KA-SE TE",
+      "HT26a *312-TE-TE TA-TI",
+      "HT27b PA-SE VIN+WA",
+      "HT28a SA-RA₂ OLE+DI",
+      "HT28b SA-RA₂ GRA",
+      "HT28b PU-RA₂ NI",
+      "HT30 SA-RA₂ CYP",
+      "HT32 SA-RA₂ *308",
+      "HT33 SA-RA₂ *401+*304",
+      "HT34 DA-JU-TE SI-*516",
+      "HT34 SA-RA₂ MI+JA+KA",
+      "HT38 DA-RO-PA *403-VS",
+      "HT42+59 SU-DU RE-TU",
+      "HT49a RA₂-DU TA-NA-TI"
+    ]
+  },
+  "test": {
+    "all": {
+      "baseline_stem_accuracy": 0.5693,
+      "model_stem_accuracy": 0.5665,
+      "total": 217,
+      "intervening": 91,
+      "baseline_correct": 126,
+      "model_correct": 124,
+      "stems": 178,
+      "tablets": 73
+    },
+    "by_ending": {
+      "DU": {
+        "baseline_stem_accuracy": 0.0,
+        "model_stem_accuracy": 1.0,
+        "total": 1,
+        "intervening": 1,
+        "baseline_correct": 0,
+        "model_correct": 1,
+        "stems": 1,
+        "tablets": 1
+      },
+      "PA": {
+        "baseline_stem_accuracy": 1.0,
+        "model_stem_accuracy": 0.0,
+        "total": 1,
+        "intervening": 0,
+        "baseline_correct": 1,
+        "model_correct": 0,
+        "stems": 1,
+        "tablets": 1
+      },
+      "RA₂": {
+        "baseline_stem_accuracy": 0.0,
+        "model_stem_accuracy": 1.0,
+        "total": 1,
+        "intervening": 1,
+        "baseline_correct": 0,
+        "model_correct": 1,
+        "stems": 1,
+        "tablets": 1
+      },
+      "SE": {
+        "baseline_stem_accuracy": 0.6667,
+        "model_stem_accuracy": 0.3333,
+        "total": 4,
+        "intervening": 1,
+        "baseline_correct": 3,
+        "model_correct": 1,
+        "stems": 3,
+        "tablets": 4
+      },
+      "TE": {
+        "baseline_stem_accuracy": 0.5227,
+        "model_stem_accuracy": 0.4773,
+        "total": 15,
+        "intervening": 7,
+        "baseline_correct": 8,
+        "model_correct": 7,
+        "stems": 11,
+        "tablets": 13
+      }
+    },
+    "examples": [
+      "HT85b RE-DI-SE 1",
+      "HT86a MI-NU-TE 20",
+      "HT87 MA-KA-RI-TE PI-TA-KE-SI",
+      "HT87 DI-KI-SE 1",
+      "HT89 A-SA-RA₂ *307",
+      "HT94b DE-ME-TE 1",
+      "HT95a MI-NU-TE 10",
+      "HT95b MI-NU-TE 10",
+      "HT96a A-AROM-TE SI-MI-TA",
+      "HT98b DA-RU-NE-TE ¹⁄₁₆",
+      "HT106 MI-NU-TE CYP",
+      "HT116a PI-*34-TE GRA",
+      "HT117a MA-KA-RI-TE KI-RO",
+      "HT117b DI-KI-SE 1",
+      "KH5 WI-NA-DU *301-NA",
+      "KH6 AU-RE-TE *306",
+      "KH7b U-TA-I-SE CYP+D",
+      "KH10 A-KI-PI-E-TE GRA",
+      "PE2 A-RI-PA ¹⁄₄",
+      "PK1 TA₂-TI-TE 1",
+      "PK1 MA-TI-ZA-I-TE 1",
+      "ARKH4a *47-TE 5"
+    ]
+  }
+}

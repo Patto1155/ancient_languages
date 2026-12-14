@@ -1,0 +1,5 @@
+# Decision rules before tabulation
+
+The staff I and Honolulu T lie outside the original 13 objects. We have seen excerpts and read about the 76 triads. This is a targeted follow-up, not a blind discovery. Train the last round's dot model on all 13 with previous exclusions. Test I and T separately, with and without 76, and compare descending ID and rare-first. Include only clear two-part dots. Check the overlap of CEIPP E and S with the pinned corpus.
+
+For 76 test a separate question. If a free 76 is written separately from its preceding host but has the same positional role as linked 76, deleting standalone 76 as an independent count should align the next marker. Compare the fraction of successive 76s three units apart before and after collapsing free 76 onto the preceding unit. Do not bridge line breaks, 999 or damage. Separate outcomes by whether the ending marker is free or attached. Check alternatives two and four and report counts. Test on both I and T. Compare a following-host explanation by attaching each free marker to the next unit instead. If too few clear cases, leave undecided.

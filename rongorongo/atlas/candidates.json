@@ -1,0 +1,38 @@
+[
+  {
+    "id":"RANGITOKI","name":"Raŋitoki bark-cloth fragment",
+    "url":"https://www.sav.sk/journals/uploads/11290926Asian%20and%20African%20Studies_2_2019_01_Schoch%20R.M.Melka.T.S_THERA%C5%8AITOKI%28RANGITOKI%29%20BARK-CLOTHPIECE%20A%20NEWLYRECOGNIZED%20RONGORONGOFRAGMENTFROMEASTER%20ISLAND%20.pdf#page=38",
+    "reference":"Schoch & Melka (2019), p. 414, figures 3a–b",
+    "note":"Photograph and tracing checked. The 1869 gift account comes through family testimony. Nine printed groups include one linked pair. V denotes a variant. The final alternatives describe one position. The discussion also considers 117 for the position labelled 7?.",
+    "sha256":"4fe88660ad204cf1d1ad77e24930590c332f0d8dc14f1f6216ce4dd79197d3a2",
+    "groups":[["50"],["95h"],["600"],["46","76"],["700"],["V76"],["7?"],["200"],["87/88?/127?"]]
+  },
+  {
+    "id":"LUTZ","name":"Lutz–Terasaki fragment",
+    "url":"https://www.sav.sk/journals/uploads/0528092807_Melka_FINAL.pdf",
+    "reference":"Melka & Schoch (2021), part I, figure 1",
+    "note":"One reported bird-like figure. The authors compare several forms, including a sign on Gv4. Identification as writing is provisional. No unique catalogue code assigned here.",
+    "groups":[["Unclassified bird-like figure"]]
+  },
+  {
+    "id":"KELL","name":"Kell Hand",
+    "url":"https://www.journals.uchicago.edu/doi/10.1086/729106",
+    "reference":"Schoch & Melka (2023), part II, pp. 277–298",
+    "note":"Wooden hand associated with the 1868 HMS Topaze visit. The study considers both tattoo patterns and possible glyphs. The boundary between them needs visual review.",
+    "groups":[]
+  },
+  {
+    "id":"TOPAZE","name":"Topaze stick fragment",
+    "url":"https://www.tandfonline.com/doi/full/10.1080/01611194.2024.2340478",
+    "reference":"Melka & Schoch, Cryptologia 49 (2025), issue 3",
+    "note":"The authors describe a second object collected during the 1868 visit, distinct from the Kell Hand. A complete sequence was unavailable for verification.",
+    "groups":[]
+  },
+  {
+    "id":"BOUCHER","name":"Boucher wooden pendant",
+    "url":"https://www.tandfonline.com/doi/full/10.1080/01611194.2026.2668384",
+    "reference":"Melka & Schoch (2026), Cryptologia 50, pp. 289–373",
+    "note":"Reported acquisition during the Margaret Rait visit in December 1843. That attribution is not a direct date for the inscription. A complete sequence was unavailable for verification.",
+    "groups":[]
+  }
+]

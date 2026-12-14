@@ -1,0 +1,34 @@
+{
+  "joined": {
+    "all": {
+      "types": 73,
+      "model": 0.7751,
+      "descending": 0.718,
+      "wins": 14,
+      "losses": 11
+    },
+    "never_seen": {
+      "types": 42,
+      "model": 0.7738,
+      "descending": 0.7857,
+      "wins": 7,
+      "losses": 8
+    }
+  },
+  "separate": {
+    "all": {
+      "types": 183,
+      "model": 0.4959,
+      "descending": 0.5159,
+      "wins": 39,
+      "losses": 40
+    },
+    "never_seen": {
+      "types": 159,
+      "model": 0.5204,
+      "descending": 0.5183,
+      "wins": 37,
+      "losses": 34
+    }
+  }
+}
