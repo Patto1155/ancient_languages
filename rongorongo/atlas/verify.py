@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     p.select_option('#ed','')
     assert p.evaluate('results.length')==73261
     p.locator('#extra summary').click()
-    assert p.locator('#registry article').count()==5
+    assert p.locator('#registry article').count()==6
     assert p.locator('#registry button').count()==11
     p.locator('#registry button').filter(has_text='V76').click()
     assert p.locator('#find').input_value()=='76'

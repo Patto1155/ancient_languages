@@ -34,5 +34,13 @@
     "reference":"Melka & Schoch (2026), Cryptologia 50, pp. 289–373",
     "note":"Reported acquisition during the Margaret Rait visit in December 1843. That attribution is not a direct date for the inscription. A complete sequence was unavailable for verification.",
     "groups":[]
+  },
+  {
+    "id":"HORLEY_A",
+    "name":"Mōai pa‘apa‘a figurine",
+    "url":"https://www.si.edu/object/siris_sil_1158019",
+    "reference":"Horley (2021), pp. 40–44; catalogue label #A",
+    "note":"Two large signs are reported on the back of the head. A source image and sign identifications remain to be checked. Horley’s object label is distinct from the A–Z atlas codes.",
+    "groups":[]
   }
 ]

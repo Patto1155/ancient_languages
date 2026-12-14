@@ -2,6 +2,12 @@
 
 Open [the local viewer](local/Atlas.html) in a modern browser. It is self-contained. The default search shows the Staff sequence 28 76 11 76. Click a card for nearby signs, then select a suggested match to inspect another edition. Clear filters to browse all objects. Use spaces for numeric sequences, e.g. 1 9 5. This search ignores joins. The visible punctuation in the transcription layers preserves them. Vector layers provide separate path records and do not imply boundaries.
 
+## Object catalogue
+
+Open [Catalogue.html](local/Catalogue.html) for the searchable table of all A–Z and supplementary objects. The table shows the matched visual when available, plus the holding, object details, provenance, edition coverage and source links. Photographs, tracings and publication references are labelled individually. The thumbnails are loaded from their original providers and can fail offline or if a provider rate-limits the request.
+
+Run `python3 catalogue.py` to build just the table from the checked-in records and coverage. The full atlas build also adds `object_catalogue` and `object_evidence` to SQLite and exports the same table beside the sign viewer. Supplementary rows and newly linked witnesses are outside the original sign counts. Échancrée’s 3D-based edition is linked for collation. Horley’s `#A` is recorded as a supplementary object. The Boucher pendant remains a published lead while its sequence awaits verification.
+
 ## What is counted
 
 The scope is the 26 lettered objects in the [CEIPP catalogue](https://kohaumotu.org/rongorongo_org/corpus/1.html). Catalogue membership does not settle authenticity. This is a census of source records, not a count of distinct ancient carvings or a determination of linguistic units. See [coverage](coverage.csv) for zeros as well as positive counts. The [manifest](sources.json) records URLs and SHA-256 digests.
@@ -36,7 +42,7 @@ The local directory is excluded from git. Do not republish third-party content w
 
 ## Beyond A–Z and independent recount
 
-Open **Beyond A–Z** in the [viewer](local/Atlas.html). The [supplement](candidates.json) records five published candidates under local names. They share authorship across studies and have no implied consensus status. SQLite keeps them in candidates and candidate_marks, outside the main corpus. Three are catalogue leads without independently verified sequences. For Lutz–Terasaki the paper reports a single figure whose code is unresolved. For Raŋitoki the 2019 photograph and tracing (figures 3a–b) support recording nine groups with ten proposed components, including variants and unresolved readings. No image is redistributed. The study's oral provenance is not a direct dating of the marks. The authors also discuss K-T 2149 and Gauguin's painting in notes 105–106 as imitative material, excluded here.
+Open **Beyond A–Z** in the [viewer](local/Atlas.html). The [supplement](candidates.json) records six supplementary records under local names. They share authorship across studies and have no implied consensus status. SQLite keeps them in candidates and candidate_marks, outside the main corpus. Four have no imported sign sequence. For Lutz–Terasaki the paper reports a single figure whose code is unresolved. For Raŋitoki the 2019 photograph and tracing (figures 3a–b) support recording nine groups with ten proposed components, including variants and unresolved readings. No image is redistributed. The study's oral provenance is not a direct dating of the marks. The authors also discuss K-T 2149 and Gauguin's painting in notes 105–106 as imitative material, excluded here.
 
 Run `python3 candidate_check.py` to reproduce the reported 46.76 parallel. The only clear CEIPP linked pair is on Staff Ia1, starting at component 107. Raŋitoki has 600–46.76–700, whereas the Staff has 600V–46.76–089. The shared preceding code requires ignoring the variant. The next sign differs. This is a check on an observation in the paper, not authentication or a translation.
 
