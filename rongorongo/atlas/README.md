@@ -41,3 +41,7 @@ Open **Beyond A–Z** in the [viewer](local/Atlas.html). The [supplement](candid
 Run `python3 candidate_check.py` to reproduce the reported 46.76 parallel. The only clear CEIPP linked pair is on Staff Ia1, starting at component 107. Raŋitoki has 600–46.76–700, whereas the Staff has 600V–46.76–089. The shared preceding code requires ignoring the variant. The next sign differs. This is a check on an observation in the paper, not authentication or a translation.
 
 Run `python3 audit_counts.py` for the [independent source-order audit](audit_counts.json). The five primary layers contain 73,261 stored slots, 73,259 with nonempty labels. Empty slots in rongopy Ra6 and Sa3 retain their addresses and are labelled empty. Use the nonempty_marks view to omit these. This still includes gaps, placeholders and duplicate witnesses. Sa3's 59f4 and Pv1's ??200 remain flagged without numeric resolution. The API has 47 empty lines and the Barthel pages include 10 empty SVG sections. Do not sort by horizontal position or infer missing signs from gaps in native SVG IDs.
+
+## Development environment
+
+From the repository root, install `python -m pip install -r requirements-dev.txt` and `python -m playwright install chromium` in a virtual environment for the optional browser check. The build, export and independent count audit use the standard library. The next acquisition round is described in [NEXT.md](../NEXT.md).
