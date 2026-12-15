@@ -2,6 +2,8 @@
 
 | Lead | Evidence and next decision |
 |---|---|
+| [Gv06 and Staff](synthesis/README.md) | Test the 76 grouping and sign-order rules against [direct pixel masks](atlas/pixels/README.md). Keep Gv06/8 unknown. |
+| [Tahua](tahua/README.md) | Check the proposed losses against an earlier transcription. Only four of twelve coincide with surviving whitespace. |
 | [Mamari](mamari/README.md) | Ca8 explains three of four discrepant 40s. Collate the remaining difference against photographs before assigning night names. |
 | [Seven witnesses](../followup/LEADS.md) | Align joins and 400/600 alternatives by edition. Hold the whole passage out together. Keep Nb3 tentative. |
 | [Staff and Honolulu](../followup/staff/README.md) | Check the three 28.76 continuations on original surfaces. Retain both boundaries and report results excluding 76. |
