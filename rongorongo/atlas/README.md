@@ -1,5 +1,7 @@
 # Rongorongo sign atlas
 
+[Surface audit and blind review](surface/README.md) · [Local tracing editor](local/Blind.html) · [Priority queue](surface/local/queue.csv)
+
 Open [the local viewer](local/Atlas.html) in a modern browser. It is self-contained. The default search shows the Staff sequence 28 76 11 76. Click a card for nearby signs, then select a suggested match to inspect another edition. Clear filters to browse all objects. Use spaces for numeric sequences, e.g. 1 9 5. This search ignores joins. The visible punctuation in the transcription layers preserves them. Vector layers provide separate path records and do not imply boundaries.
 
 ## Object catalogue
