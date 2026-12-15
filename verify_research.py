@@ -20,6 +20,7 @@ def main():
         digest, path = line.split()
         expected[path] = digest
 
+    run('rongorongo/mamari/compare.py')
     run('lead_evidence_audit.py')
     run('linear_a/restoration/experiment.py')
     run('followup/check.py')
