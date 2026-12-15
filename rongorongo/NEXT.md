@@ -1,4 +1,15 @@
-# Next session — expand the Rongorongo catalogue
+# Rongorongo research leads
+
+| Lead | Evidence and next decision |
+|---|---|
+| [Mamari](mamari/README.md) | Ca8 explains three of four discrepant 40s. Collate the remaining difference against photographs before assigning night names. |
+| [Seven witnesses](../followup/LEADS.md) | Align joins and 400/600 alternatives by edition. Hold the whole passage out together. Keep Nb3 tentative. |
+| [Staff and Honolulu](../followup/staff/README.md) | Check the three 28.76 continuations on original surfaces. Retain both boundaries and report results excluding 76. |
+| [Raŋitoki](atlas/README.md) | Verify 46.76 against the original. The Staff continuation differs. Keep separate from training. |
+| [Échancrée](atlas/objects.json) | Collate 3D observations at Da1.7, Da3.2 and Db6.14 before extending the edition. |
+| [200](../followup/LEADS.md) | Reordering does not rescue the test. Reopen only with new evidence. |
+
+## Catalogue expansion
 
 The next session is for collecting evidence. The A–Z baseline and supplementary objects remain separate. Start with [coverage](atlas/coverage.csv), the [candidate register](atlas/candidates.json), [source manifest](atlas/sources.json) and [independent recount](atlas/audit_counts.json).
 
