@@ -1,5 +1,7 @@
 # Ten investigations from checkpoint 22bddf1
 
+The [Rongorongo lead follow-up](LEADS.md) compares the two delimiter encodings and records the Ma2 passage witness with its edition history.
+
 The aim is to predict structure before assigning sounds or meanings. These are exploratory results new to this checkout. No priority claim, decipherment or fresh reading of an artifact is implied. I reran the lead audit, inspected the earlier results and searched for contrary examples. The original snapshots remain intact.
 
 ## Results

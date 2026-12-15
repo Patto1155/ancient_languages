@@ -1,0 +1,31 @@
+{
+  "Ma2": {
+    "object": "M, Large Vienna",
+    "in_pinned_13_object_snapshot": false,
+    "assessment": "Published witness to the same passage family",
+    "witnesses": [
+      {
+        "edition": "Barthel and Fischer tracings, as discussed by Horley and Fedorova",
+        "reported_prefix_sign": 99,
+        "source": "https://www.academia.edu/43898397/The_replicas_of_rongorongo_objects_in_the_mus%C3%A9e_du_quai_Branly_Paris_"
+      },
+      {
+        "edition": "Garshin's transcription mirror, Ma2",
+        "raw_extract": "004?.000!-522?-700.600V?-059f?",
+        "source": "https://www.garshin.ru/linguistics/scripts/rongo/corpus/m_great_vienna.htm#ma02"
+      },
+      {
+        "edition": "Horley and Fedorova (2015), photographic reassessment and Fig. 5 tracing",
+        "reported_sequence": "4-522-700.600-59f",
+        "source": "https://www.researchgate.net/figure/The-inscription-of-Large-Vienna-tablet-traced-after-modern-photographs-and-images-of_fig2_283196832",
+        "note": "The authors report that high-resolution photos of the tablet resolve the earlier 99 as left-facing 522. Their tracing uses both photographs and the historical plaster cast. The cast and the original are witnesses to one object."
+      }
+    ]
+  },
+  "Nb3": {
+    "object": "N, Small Vienna",
+    "in_pinned_13_object_snapshot": true,
+    "assessment": "Published tentative parallel based on the surviving continuation; excluded from the seven witnesses",
+    "source": "https://www.academia.edu/43898397/The_replicas_of_rongorongo_objects_in_the_mus%C3%A9e_du_quai_Branly_Paris_"
+  }
+}
