@@ -3,6 +3,7 @@ from pathlib import Path
 import collections, csv, hashlib, html, json, re, sqlite3, string
 import xml.etree.ElementTree as ET
 
+from status import classify
 from catalogue import install as install_catalogue
 
 ROOT = Path(__file__).resolve().parent
@@ -45,9 +46,7 @@ def line(edition,item,label,src,original=None):
 def mark(key,seq,unit,part,raw,joiner='',drawing=None,extra=None):
     num=re.match(r'^(\d+)',raw)
     code=int(num[1]) if num else None
-    state=('gap' if raw.startswith('(') else 'unknown' if code in (None,0)
-           else 'divider' if code==999 and key.startswith('ceipp/I') else
-           'flagged' if '?' in raw or '!' in raw else 'numbered')
+    state=classify(key, raw, code, extra)
     if raw=='':
         state='empty'
     if key.startswith('rongopy/') and raw in ('??200','59f4'):

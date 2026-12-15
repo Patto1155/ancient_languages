@@ -146,6 +146,10 @@ def audit(db, edition):
                             'WHERE line=? ORDER BY seq', (key,))
         for seq, (row, saved) in enumerate(zip(rows, stored, strict=True), 1):
             meta = json.loads(saved[-1]) if saved[-1] else None
+            if edition == 'rrtop' and 'uncertain' in meta['modifiers']:
+                state = db.execute('SELECT status FROM marks WHERE line=? AND seq=?',
+                                   (key, seq)).fetchone()[0]
+                assert state in ('flagged', 'unknown'), (key, seq, state)
             if (seq, *row) != (*saved[:-1], meta):
                 raise ValueError(f'mismatch at {key} seq {seq}')
     assert not remaining, remaining
@@ -158,6 +162,8 @@ def audit(db, edition):
 if __name__ == '__main__':
     db = sqlite3.connect((LOCAL / 'atlas.sqlite').as_uri() + '?mode=ro', uri=True)
     assert not db.execute('PRAGMA foreign_key_check').fetchall()
+    assert not db.execute('SELECT 1 FROM anchors a JOIN marks m ON m.id=a.target '
+                          "WHERE m.status != 'numbered' LIMIT 1").fetchone()
     report = {ed: audit(db, ed) for ed in ('ceipp', 'rongopy', 'rrtop', 'barthel', 'fischer')}
     assert sum(d['components'] for d in report.values()) == db.execute('SELECT count(*) FROM marks').fetchone()[0]
     report['sqlite_comparison'] = 'All ordered slots, raw components, joins, drawings and metadata match. No duplicate unit IDs.'
