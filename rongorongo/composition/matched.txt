@@ -1,0 +1,22 @@
+barthel
+16 [1.284 0.955 0.877 0.839] [ 3 13 10 12]
+14 [1.259 0.913 0.858 0.797] [ 2 14 12 13]
+13 [1.218 0.924 0.998 0.876] [ 4 11  7 10]
+{'left': 'ceipp/Ia01/0139', 'right': 'ceipp/Ia01/0140', 'path1': 'barthel/Ia11/0145', 'path2': 'barthel/Ia11/0146', 'a': '11', 'b': '76', 'joined': '0', 'sequence': '0.5374452263975568', 'close': '0', 'relaxed': '0'}
+{'left': 'ceipp/Ia04/0128', 'right': 'ceipp/Ia04/0129', 'path1': 'barthel/Ia08/0129', 'path2': 'barthel/Ia08/0130', 'a': '11', 'b': '76', 'joined': '1', 'sequence': '0.5094138198757764', 'close': '32', 'relaxed': '132'}
+{'left': 'ceipp/Ia14/0081', 'right': 'ceipp/Ia14/0082', 'path1': 'barthel/Ia12/0083', 'path2': 'barthel/Ia12/0084', 'a': '11', 'b': '76', 'joined': '0', 'sequence': '0.5280285929270128', 'close': '0', 'relaxed': '0'}
+530 Counter({('0', False): 13})
+532 Counter({('0', False): 17})
+90 Counter({('0', False): 69, ('1', True): 1, ('0', True): 1})
+76 Counter({('1', True): 368, ('0', False): 48, ('1', False): 9, ('0', True): 1})
+fischer
+16 [1.041 0.95  0.783 0.827] [ 6 16 16 12]
+14 [1.068 0.914 0.75  0.874] [ 5 11 14 13]
+13 [1.082 0.961 0.8   0.859] [ 4 11 12  9]
+{'left': 'ceipp/Ia01/0139', 'right': 'ceipp/Ia01/0140', 'path1': 'fischer/Ia11/0146', 'path2': 'fischer/Ia11/0147', 'a': '11', 'b': '76', 'joined': '0', 'sequence': '0.5374452263975568', 'close': '0', 'relaxed': '0'}
+{'left': 'ceipp/Ia04/0128', 'right': 'ceipp/Ia04/0129', 'path1': 'fischer/Ia08/0132', 'path2': 'fischer/Ia08/0133', 'a': '11', 'b': '76', 'joined': '1', 'sequence': '0.5094138198757764', 'close': '47', 'relaxed': '180'}
+{'left': 'ceipp/Ia14/0081', 'right': 'ceipp/Ia14/0082', 'path1': 'fischer/Ia12/0084', 'path2': 'fischer/Ia12/0085', 'a': '11', 'b': '76', 'joined': '0', 'sequence': '0.5280285929270128', 'close': '0', 'relaxed': '0'}
+530 Counter({('0', False): 11, ('0', True): 2})
+532 Counter({('0', False): 17})
+90 Counter({('0', False): 70, ('1', True): 1})
+76 Counter({('1', True): 369, ('0', False): 46, ('1', False): 6, ('0', True): 2})

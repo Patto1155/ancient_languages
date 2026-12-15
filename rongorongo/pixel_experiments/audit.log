@@ -1,0 +1,24 @@
+barthel full prior-only fusion, prior stripped fusion, agree n correct 278 276 32 28
+C 344 207 31 194
+D 70 29 1 32
+T 93 51 2 42
+[('barthel/Ca01/0002', 9, 87, 600, 9), ('barthel/Ca01/0006', 37, 3, 144, 37)]
+[('barthel/Ca01/0009', 45, 45, 10, 1), ('barthel/Ca01/0014', 290, 290, 700, 200)]
+barthel loss prior-only fusion, prior stripped fusion, agree n correct 246 246 33 26
+C 344 186 31 177
+D 70 25 1 24
+T 93 41 2 42
+[('barthel/Ca01/0016', 1, 16, 290, 1), ('barthel/Ca05/0016', 1, 16, 10, 1)]
+[('barthel/Ca01/0009', 45, 45, 10, 1), ('barthel/Ca01/0039', 50, 50, 220, 700)]
+fischer full prior-only fusion, prior stripped fusion, agree n correct 240 239 22 19
+C 342 172 28 159
+D 70 28 1 27
+T 95 51 2 45
+[('fischer/Ca01/0003', 755, 301, 92, 755), ('fischer/Ca05/0029', 700, 5, 700, 700)]
+[('fischer/Ca01/0016', 1, 1, 290, 4), ('fischer/Ca01/0019', 385, 385, 380, 430)]
+fischer loss prior-only fusion, prior stripped fusion, agree n correct 223 216 26 21
+C 342 156 28 141
+D 70 24 1 23
+T 95 42 2 37
+[('fischer/Ca01/0003', 755, 34, 92, 755), ('fischer/Ca05/0012', 22, 32, 22, 22)]
+[('fischer/Ca01/0016', 1, 1, 290, 4), ('fischer/Ca01/0026', 11, 11, 9, 1)]

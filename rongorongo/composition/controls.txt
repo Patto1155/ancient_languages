@@ -1,0 +1,16 @@
+barthel 0 base True 12 6 10 44
+barthel 0 base False 57 1 4 1496
+barthel 0 partial True 12 8 12 3
+barthel 0 partial False 57 0 3 2115
+barthel 1 base True 12 9 10 44
+barthel 1 base False 57 0 6 1521
+barthel 1 partial True 12 8 12 3
+barthel 1 partial False 57 1 5 2018
+fischer 0 base True 12 9 10 33
+fischer 0 base False 57 0 3 1255
+fischer 0 partial True 12 10 11 15
+fischer 0 partial False 57 0 1 1673
+fischer 1 base True 12 7 10 222
+fischer 1 base False 57 0 3 1255
+fischer 1 partial True 12 9 10 307
+fischer 1 partial False 57 0 3 1673

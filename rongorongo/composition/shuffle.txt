@@ -1,0 +1,15 @@
+barthel 10001 136 67 66.2821 [61. 72.] 0.4634
+barthel 10001 23 21 19.1706 [17. 21.] 0.1323
+barthel 10001 113 46 47.1115 [42. 52.] 0.7445
+{'left': 'ceipp/Ia10/0020', 'right': 'ceipp/Ia10/0021', 'path1': 'barthel/Ia02/0020', 'path2': 'barthel/Ia02/0021', 'a': '5', 'b': '76', 'joined': '1', 'sequence': '0.48662079510703365', 'close': '37', 'relaxed': '143'}
+{'left': 'ceipp/Ia10/0040', 'right': 'ceipp/Ia10/0041', 'path1': 'barthel/Ia02/0040', 'path2': 'barthel/Ia02/0041', 'a': '1', 'b': '76', 'joined': '1', 'sequence': '0.5933205057724025', 'close': '50', 'relaxed': '173'}
+{'left': 'ceipp/Ia10/0106', 'right': 'ceipp/Ia10/0107', 'path1': 'barthel/Ia02/0108', 'path2': 'barthel/Ia02/0109', 'a': '1', 'b': '76', 'joined': '0', 'sequence': '0.5933205057724025', 'close': '0', 'relaxed': '0'}
+{'left': 'ceipp/Ia10/0125', 'right': 'ceipp/Ia10/0126', 'path1': 'barthel/Ia02/0127', 'path2': 'barthel/Ia02/0128', 'a': '5', 'b': '76', 'joined': '0', 'sequence': '0.48662079510703365', 'close': '0', 'relaxed': '0'}
+fischer 10001 136 67 66.6293 [62. 71.] 0.5204
+fischer 10001 23 20 19.7003 [18. 21.] 0.6128
+fischer 10001 113 47 46.929 [43. 51.] 0.5751
+{'left': 'ceipp/Ia10/0020', 'right': 'ceipp/Ia10/0021', 'path1': 'fischer/Ia02/0020', 'path2': 'fischer/Ia02/0021', 'a': '5', 'b': '76', 'joined': '1', 'sequence': '0.48662079510703365', 'close': '24', 'relaxed': '108'}
+{'left': 'ceipp/Ia10/0040', 'right': 'ceipp/Ia10/0041', 'path1': 'fischer/Ia02/0040', 'path2': 'fischer/Ia02/0041', 'a': '1', 'b': '76', 'joined': '1', 'sequence': '0.5933205057724025', 'close': '62', 'relaxed': '250'}
+{'left': 'ceipp/Ia10/0106', 'right': 'ceipp/Ia10/0107', 'path1': 'fischer/Ia02/0108', 'path2': 'fischer/Ia02/0109', 'a': '1', 'b': '76', 'joined': '0', 'sequence': '0.5933205057724025', 'close': '0', 'relaxed': '0'}
+{'left': 'ceipp/Ia10/0125', 'right': 'ceipp/Ia10/0126', 'path1': 'fischer/Ia02/0127', 'path2': 'fischer/Ia02/0128', 'a': '5', 'b': '76', 'joined': '0', 'sequence': '0.48662079510703365', 'close': '0', 'relaxed': '0'}
+singleton eligible 141

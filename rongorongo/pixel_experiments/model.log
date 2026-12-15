@@ -1,0 +1,26 @@
+barthel 1943 1654 9778 7652 482 Counter({'I': 1365, 'O': 102, 'S': 55, 'L': 44, 'F': 24, 'U': 24, 'V': 22, 'X': 16, 'J': 2})
+reachable 6475
+mode,clusters (7652, 85, np.float64(1.11), np.float64(0.21)) (7652, 1468, np.float64(19.18), np.float64(4.37))
+16 11 [(1, 373), (4, 99), (22, 50), (11, 40)] ['barthel/Br01/0002:001', 'barthel/Br01/0005:004']
+66 200 [(200, 123), (280, 48), (300, 26), (290, 18)] ['barthel/Br01/0004:394s', 'barthel/Br01/0007:595']
+121 430 [(7, 46), (380, 19), (755, 13), (84, 11)] ['barthel/Br02/0020:300', 'barthel/Br05/0006:079']
+100 607 [(200, 37), (300, 22), (220, 8), (208, 7)] ['barthel/Br02/0028:200', 'barthel/Br02/0044:208']
+93 2 [(2, 112), (21, 23), (40, 14), (20, 13)] ['barthel/Br08/0041:044', 'barthel/Bv04/0045:032']
+grammar (7652, 192, np.float64(2.51), np.float64(0.38))
+full pixel,sk,blend,accepted (7652, 3054, np.float64(39.91), np.float64(11.37)) (7652, 2640, np.float64(34.5), np.float64(9.15)) (7652, 3444, np.float64(45.01), np.float64(13.43)) (2511, 1789, np.float64(71.25), np.float64(49.63))
+joint (7652, 2821, np.float64(36.87), np.float64(8.8)) fix/hurt 179 412
+loss pixel,sk,blend,accepted (7652, 2780, np.float64(36.33), np.float64(9.62)) (7652, 922, np.float64(12.05), np.float64(3.43)) (7652, 3021, np.float64(39.48), np.float64(10.66)) (861, 739, np.float64(85.83), np.float64(65.28))
+joint (7652, 2435, np.float64(31.82), np.float64(6.6)) fix/hurt 174 519
+fischer 2188 1815 9898 7618 480 Counter({'I': 1370, 'O': 191, 'Y': 65, 'S': 57, 'L': 44, 'F': 24, 'U': 24, 'V': 22, 'X': 16, 'J': 2})
+reachable 6580
+mode,clusters (7618, 86, np.float64(1.13), np.float64(0.21)) (7618, 1579, np.float64(20.73), np.float64(4.94))
+15 11 [(1, 300), (11, 31), (4, 22), (22, 16)] ['fischer/Br01/0008:001', 'fischer/Br04/0002:020']
+86 1 [(4, 50), (5, 42), (1, 38), (66, 23)] ['fischer/Br01/0005:004', 'fischer/Br01/0011:004']
+51 670 [(670, 42), (7, 17), (280, 16), (244, 11)] ['fischer/Br01/0010:301s', 'fischer/Br01/0033:600']
+122 71 [(2, 35), (6, 18), (430, 17), (53, 16)] ['fischer/Br01/0034:050', 'fischer/Br02/0033:095x']
+103 1 [(3, 99), (1, 18), (77, 16), (4, 14)] ['fischer/Br01/0003:050', 'fischer/Br01/0019:050']
+grammar (7618, 235, np.float64(3.08), np.float64(0.43))
+full pixel,sk,blend,accepted (7618, 2849, np.float64(37.4), np.float64(9.89)) (7618, 2741, np.float64(35.98), np.float64(9.11)) (7618, 3278, np.float64(43.03), np.float64(12.07)) (2610, 1685, np.float64(64.56), np.float64(33.73))
+joint (7618, 2649, np.float64(34.77), np.float64(7.38)) fix/hurt 191 391
+loss pixel,sk,blend,accepted (7618, 2756, np.float64(36.18), np.float64(8.49)) (7618, 967, np.float64(12.69), np.float64(3.12)) (7618, 3024, np.float64(39.7), np.float64(9.71)) (1184, 1023, np.float64(86.4), np.float64(61.36))
+joint (7618, 2513, np.float64(32.99), np.float64(6.44)) fix/hurt 196 439

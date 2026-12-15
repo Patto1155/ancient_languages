@@ -1,0 +1,26 @@
+barthel 8278 7425 775 507 156 Counter({'H': 1521, 'P': 1485, 'B': 1261, 'E': 826, 'Q': 758, 'G': 692, 'R': 430, 'K': 219, 'N': 212, 'M': 21})
+reachable 486
+mode,clusters (507, 29, np.float64(5.72), np.float64(0.64)) (507, 182, np.float64(35.9), np.float64(15.94))
+118 680 [(680, 3), (670, 2), (664, 2), (8, 1)] ['barthel/Ca12/0014:008', 'barthel/Ca12/0023:481']
+88 76 [(76, 13), (8, 1), (9, 1), (52, 1)] ['barthel/Ca12/0011:008', 'barthel/Cb01/0023:009']
+65 3 [(3, 4), (2, 3), (37, 2), (78, 2)] ['barthel/Ca01/0006:037', 'barthel/Ca01/0008:037']
+67 5 [(760, 2), (38, 1), (214, 1), (383, 1)] ['barthel/Ca05/0023:038', 'barthel/Ca05/0027:214']
+109 7 [(7, 2), (730, 1), (36, 1), (385, 1)] ['barthel/Ca05/0011:730', 'barthel/Ca05/0017:036']
+grammar (507, 34, np.float64(6.71), np.float64(2.1))
+full pixel,sk,blend,accepted (507, 287, np.float64(56.61), np.float64(35.45)) (507, 238, np.float64(46.94), np.float64(30.69)) (507, 300, np.float64(59.17), np.float64(38.65)) (221, 177, np.float64(80.09), np.float64(65.54))
+joint (507, 268, np.float64(52.86), np.float64(31.45)) fix/hurt 19 38
+loss pixel,sk,blend,accepted (507, 252, np.float64(49.7), np.float64(31.98)) (507, 94, np.float64(18.54), np.float64(11.55)) (507, 257, np.float64(50.69), np.float64(34.8)) (96, 82, np.float64(85.42), np.float64(74.84))
+joint (507, 243, np.float64(47.93), np.float64(25.85)) fix/hurt 28 37
+fischer 8352 7425 818 507 157 Counter({'H': 1520, 'P': 1484, 'B': 1261, 'E': 827, 'Q': 760, 'G': 694, 'R': 432, 'K': 215, 'N': 211, 'M': 21})
+reachable 486
+mode,clusters (507, 28, np.float64(5.52), np.float64(0.64)) (507, 151, np.float64(29.78), np.float64(14.62))
+57 209 [(76, 5), (522, 4), (670, 2), (755, 1)] ['fischer/Ca01/0003:755', 'fischer/Ca05/0035:009']
+87 59 [(86, 3), (81, 2), (67, 2), (74, 1)] ['fischer/Ca01/0024:074f', 'fischer/Ca05/0037:081']
+37 670 [(76, 5), (763, 1), (8, 1), (481, 1)] ['fischer/Ca11/0034:763', 'fischer/Ca12/0014:008']
+123 430 [(430, 5), (2, 3), (53, 2), (630, 1)] ['fischer/Ca11/0011:002', 'fischer/Ca11/0026:002']
+115 670 [(670, 2), (290, 1), (38, 1), (683, 1)] ['fischer/Ca01/0014:290', 'fischer/Ca05/0023:038']
+grammar (507, 31, np.float64(6.11), np.float64(2.03))
+full pixel,sk,blend,accepted (507, 251, np.float64(49.51), np.float64(30.11)) (507, 212, np.float64(41.81), np.float64(23.37)) (507, 278, np.float64(54.83), np.float64(34.61)) (170, 132, np.float64(77.65), np.float64(64.08))
+joint (507, 231, np.float64(45.56), np.float64(24.85)) fix/hurt 19 39
+loss pixel,sk,blend,accepted (507, 222, np.float64(43.79), np.float64(25.4)) (507, 81, np.float64(15.98), np.float64(8.49)) (507, 228, np.float64(44.97), np.float64(25.15)) (82, 66, np.float64(80.49), np.float64(58.93))
+joint (507, 201, np.float64(39.64), np.float64(18.64)) fix/hurt 22 43

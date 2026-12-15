@@ -1,0 +1,8 @@
+local/
+lib/
+private/
+transfer/
+*.npz
+*.npy
+*.csv
+__pycache__/

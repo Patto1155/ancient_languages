@@ -5,6 +5,7 @@ import xml.etree.ElementTree as ET
 
 from status import classify
 from catalogue import install as install_catalogue
+from enrich import install as install_enrichment
 
 ROOT = Path(__file__).resolve().parent
 L = ROOT/'local'
@@ -163,6 +164,7 @@ for c in json.loads((ROOT/'candidates.json').read_text()):
         db.executemany('INSERT INTO candidate_marks VALUES (?,?,?,?)',
                        [(c['id'],i,j,raw) for j,raw in enumerate(group,1)])
 install_catalogue(db)
+install_enrichment(db, api)
 assert db.execute('SELECT count(*) FROM nonempty_marks').fetchone()[0]==73259
 db.commit()
 for row in db.execute('SELECT edition,count(distinct lines.id),count(*),count(drawing),sum(status="unknown") FROM lines JOIN marks ON line=lines.id GROUP BY edition'):

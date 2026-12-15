@@ -1,0 +1,16 @@
+barthel full slice(0, 4, None) 290
+barthel full slice(37, None, None) 284
+barthel full slice(None, None, None) 300
+barthel loss slice(0, 4, None) 250
+barthel loss slice(37, None, None) 248
+barthel loss slice(None, None, None) 257
+fischer full slice(0, 4, None) 273
+fischer full slice(37, None, None) 254
+fischer full slice(None, None, None) 278
+fischer loss slice(0, 4, None) 221
+fischer loss slice(37, None, None) 220
+fischer loss slice(None, None, None) 228
+barthel 5 [  0   2   3   2 213]
+barthel 8 [ 15   1   0   7 499]
+fischer 5 [  0   6   6   1 300]
+fischer 8 [ 10   5   1   5 544]
