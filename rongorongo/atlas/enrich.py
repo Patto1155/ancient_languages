@@ -5,6 +5,7 @@ Preserves all raw transcription tables unmodified and adds read-only analytical 
 - parallel_edges, parallel_families (cross-object shared 4-gram leakage clusters on CEIPP)
 - rrtop_shifted_edges view (non-destructive +1 join-edge displacement from synthesis/joins)
 - edition_consensus view (CEIPP marks joined to anchored Barthel, Fischer, rongopy, and rrtop codes)
+- grapheme_map (optional; loaded from rongorongo/taxonomy/grapheme_map.json when present)
 """
 from __future__ import annotations
 
@@ -12,6 +13,9 @@ import collections
 import json
 import re
 import sqlite3
+from pathlib import Path
+
+GRAPHEME_MAP = Path(__file__).resolve().parent.parent / 'taxonomy' / 'grapheme_map.json'
 
 
 def _base_int(code: str | None) -> int | None:
@@ -270,7 +274,50 @@ def install_views(db: sqlite3.Connection) -> None:
     """)
 
 
+def install_grapheme_map(db: sqlite3.Connection, doc: dict | None = None) -> int:
+    """Load the audited allograph-reduction layer as an additive table (raw marks untouched).
+
+    One ``published_horley`` row per Barthel base code, plus one ``empirical_parallel`` row per
+    code side of each Tier-2 substitution rule. ``canonical`` is the Tier 1+2 grapheme sequence
+    (HPQ-only rules excluded). Returns the number of rows (0 when no map is available)."""
+    db.executescript("""
+    DROP TABLE IF EXISTS grapheme_map;
+    CREATE TABLE grapheme_map(
+        code INTEGER NOT NULL,
+        tier TEXT NOT NULL,
+        op TEXT NOT NULL,
+        graphemes TEXT,
+        canonical TEXT,
+        partner_code INTEGER,
+        support INTEGER,
+        object_pairs TEXT,
+        hpq_only INTEGER,
+        provenance TEXT,
+        map_version TEXT
+    );
+    CREATE INDEX by_grapheme_code ON grapheme_map(code, tier);
+    """)
+    if doc is None:
+        if not GRAPHEME_MAP.exists():
+            return 0
+        doc = json.loads(GRAPHEME_MAP.read_text(encoding='utf-8'))
+    canon = doc.get('tier2_canonical', {})
+    version = doc.get('version')
+    rows = []
+    for r in doc.get('tier1', []):
+        gs = r['graphemes']
+        rows.append((r['code'], r['tier'], r['op'], ' '.join(gs), ' '.join(canon.get(g, g) for g in gs),
+                     None, None, None, None, r['provenance'], version))
+    for r in doc.get('tier2', []):
+        for code, partner in ((r['code_a'], r['code_b']), (r['code_b'], r['code_a'])):
+            rows.append((code, r['tier'], r['status'], None, None, partner, r['count'],
+                         ','.join(r['object_pairs']), int(r['hpq_only']), r['provenance'], version))
+    db.executemany('INSERT INTO grapheme_map VALUES (?,?,?,?,?,?,?,?,?,?,?)', rows)
+    return len(rows)
+
+
 def install(db: sqlite3.Connection, api: dict | None = None) -> None:
     install_catalog(db, api)
     install_parallel_families(db)
     install_views(db)
+    install_grapheme_map(db)

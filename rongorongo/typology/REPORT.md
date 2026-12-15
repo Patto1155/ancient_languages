@@ -37,8 +37,16 @@ Rapa Nui has strictly open `(C)V` syllables (no consonant clusters, no codas) ov
 | 4. Rapa Nui words | 7,005 | 956 | 7.791 | 3.512 | 0.451 | 55.9% | 1.042 | 0.813 | 1.51% | 0.71% |
 | 5. Control A: Shuffled CEIPP (20×) | 13,662 | 629 | 7.230 | 5.353 | 0.740 | 65.4% | 1.517 | 0.634 | 1.40% | 0.01% |
 | 6. Control B: Shuffled Rapa Nui CV (20×) | 13,336 | 49 | 5.012 | 4.884 | 0.974 | 100.0% | 1.156 | 0.293 | 4.11% | 0.16% |
+| 7. CEIPP `grapheme_map` Tier 1 merge-only | 13,662 | 499 | 6.748 | 4.956 | 0.734 | 75.0% | 1.637 | 0.656 | 3.78% | 1.59% |
+| 8. CEIPP `grapheme_map` Tier 1 (merges + splits) | 15,512 | 181 | 5.984 | 4.982 | 0.832 | 86.0% | 1.928 | 0.502 | 4.18% | 1.59% |
+| 9. CEIPP `grapheme_map` Tier 1+2 | 15,512 | 180 | 5.975 | 4.982 | 0.834 | 86.4% | 1.936 | 0.501 | 4.19% | 1.59% |
+| 10. Control C: Shuffled Tier 1 (20×) | 15,512 | 181 | 5.984 | 5.455 | 0.912 | 86.0% | 1.928 | 0.455 | 2.42% | 0.06% |
+
+Streams 7–10 use the audited [`grapheme_map.json`](../taxonomy/REPORT.md), built from rongopy's Horley encoding plus empirical parallels. Unlike stream 2's illustrative `horley_map.json`, this is a published encoding, but it includes compound decomposition (321 codes split, +1,850 tokens). Use stream 7 for allograph merging alone.
 
 ## Honest Interpretation
+
+0. **The grapheme-map update partly tests hypothesis (b) below.** Under Tier 1, CEIPP moves toward the Rapa Nui syllable stream: types 629→181, H2/H1 0.669→0.832 and Heaps β 0.692→0.502. Its sequential structure persists against a matched shuffle (H2|1 4.982 vs 5.455; ABAB 1.59% vs 0.06%). Most of the shift comes from splitting compounds into components; merge-only gives 629→499 and H2/H1 0.734. 181 types remain about 3.5× a CV syllabary's 49, so this is not evidence of a syllabic reading.
 
 1. **Rongorongo has strong non-random sequential structure:** Relative to its length- and vocabulary-matched shuffled control (Control A), CEIPP shows lower conditional entropy (`H2|1 = 4.840` vs `5.353` bits; `H2/H1 = 0.669` vs `0.740`), 2.5× higher adjacent reduplication (`3.51%` vs `1.40%`), and ~150× higher alternating `ABAB` patterning (`1.47%` vs `0.01%`).
 2. **Intermediate between a pure CV syllabary and word-level Rapa Nui:** At nearly identical corpus length (`13,662` vs `13,336` tokens), raw CEIPP sits between Rapa Nui CV syllables (`H1 = 5.012`, `49` types, `Heaps β = 0.391`, `H2/H1 = 0.873`) and Rapa Nui words (`H1 = 7.791`, `956` types, `Heaps β = 0.813`, `H2/H1 = 0.451`).

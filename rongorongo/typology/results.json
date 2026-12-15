@@ -7,6 +7,7 @@
       "split_hits": 2,
       "merge_hits": 189
     },
+    "grapheme_map_version": "1.0.0",
     "rapanui_corpus": {
       "source_line_counts": {
         "rapanui_chants.txt": 85,
@@ -97,6 +98,54 @@
       "heaps_beta": 0.29278983209762593,
       "adj_redup_rate": 0.04111677115987461,
       "abab_rate": 0.0016238800827015852
+    },
+    "7. CEIPP grapheme_map Tier 1 merge-only": {
+      "tokens": 13662,
+      "types": 499,
+      "h1_bits": 6.747560773662139,
+      "h2_cond_bits": 4.955777295728738,
+      "h2_h1_ratio": 0.734454636566254,
+      "top52_coverage": 0.7503293807641633,
+      "zipf_alpha": 1.6371207651939235,
+      "heaps_beta": 0.6563365625206425,
+      "adj_redup_rate": 0.03780916087573788,
+      "abab_rate": 0.01589032559588721
+    },
+    "8. CEIPP grapheme_map Tier 1": {
+      "tokens": 15512,
+      "types": 181,
+      "h1_bits": 5.984170367642893,
+      "h2_cond_bits": 4.981558665756609,
+      "h2_h1_ratio": 0.832456023092604,
+      "top52_coverage": 0.859850438370294,
+      "zipf_alpha": 1.928252455310801,
+      "heaps_beta": 0.5023736570332211,
+      "adj_redup_rate": 0.04175146064465306,
+      "abab_rate": 0.015933542148985427
+    },
+    "9. CEIPP grapheme_map Tier 1+2": {
+      "tokens": 15512,
+      "types": 180,
+      "h1_bits": 5.974892399620394,
+      "h2_cond_bits": 4.981709241761146,
+      "h2_h1_ratio": 0.8337738838740679,
+      "top52_coverage": 0.8636539453326457,
+      "zipf_alpha": 1.9357162012165037,
+      "heaps_beta": 0.5011343985438688,
+      "adj_redup_rate": 0.04188275454605134,
+      "abab_rate": 0.015933542148985427
+    },
+    "10. Control C: Shuffled Tier 1 (20x)": {
+      "tokens": 15512.0,
+      "types": 181.0,
+      "h1_bits": 5.984170367642893,
+      "h2_cond_bits": 5.455045650215854,
+      "h2_h1_ratio": 0.9115792691518146,
+      "top52_coverage": 0.859850438370294,
+      "zipf_alpha": 1.9282524553108007,
+      "heaps_beta": 0.45498355654493994,
+      "adj_redup_rate": 0.02423357185058754,
+      "abab_rate": 0.0005787825139588724
     }
   }
 }

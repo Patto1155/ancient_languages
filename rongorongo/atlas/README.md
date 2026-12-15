@@ -39,8 +39,11 @@ From this directory run Python 3.10+ with the standard library.
 
     python3 fetch.py
     python3 build.py
+    python3 align_editions.py   # additive tiered_anchors + discrepancy_queue (ALIGNMENT_REPORT.md)
     python3 export.py
     python3 verify.py
+
+If rongorongo.top is unreachable (it refused connections on 2026-12-15), run `python3 rebuild_rrtop.py` first. It rebuilds `local/corpus.json` from the pinned public database dump of the platform's source repository (lxgf/rongorongo). `fetch.py` then accepts it only if its canonical content hash equals `api-content.sha256`; that hash matched exactly on 2026-12-15.
 
 The last command requires Playwright and Chromium. It tests search, paging, edition navigation, missing data and SVG geometry. Use the provided local research copy where available. Initial Kohaumotu retrieval encountered expired TLS certificates. Fingerprints lock the retrieved bytes, not their initial authenticity. The fetcher accepts an updated API generation timestamp only if the remaining canonical content matches. Do not update the manifest in place for a different edition.
 

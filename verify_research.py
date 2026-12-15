@@ -21,6 +21,7 @@ def main():
         expected[path] = digest
 
     run('rongorongo/atlas/check_registry.py')
+    run('rongorongo/rapanui/check_lexicon.py')
     leads = json.loads(run('followup/lead_checks.py'))
     assert leads['changed_clear_occurrences'] == 11
     assert {r['line'] for r in leads['suffix_scan']} == {'Ra5', 'Ev6', 'Hv12', 'Bv12', 'Gr2', 'Kr3'}

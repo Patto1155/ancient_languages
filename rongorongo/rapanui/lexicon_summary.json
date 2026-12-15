@@ -1,0 +1,740 @@
+{
+ "counts": {
+  "abvd_rapanui_language_ids": [
+   "264"
+  ],
+  "abvd_rapanui_form_rows": 445,
+  "abvd_rapanui_word_tokens_after_splitting": 450,
+  "walworth_rapanui_form_rows": 252,
+  "kieviet_gll_commands": 1891,
+  "kieviet_examples_parsed": 1889,
+  "kieviet_examples_per_file": {
+   "02phonology.tex": 24,
+   "03nounsverbs.tex": 185,
+   "04closedwordclasses.tex": 330,
+   "05nounphrase.tex": 186,
+   "06possession.tex": 117,
+   "07verbphrase.tex": 194,
+   "08verbalclause.tex": 267,
+   "09nonverbalclauses.tex": 110,
+   "10mood.tex": 171,
+   "11combiningclauses.tex": 275,
+   "appendixA.tex": 30
+  },
+  "kieviet_alignment": {
+   "aligned_examples": 1713,
+   "unaligned_examples": 176,
+   "tokens": 18901
+  },
+  "distinct_headwords_by_source": {
+   "kieviet": 1158,
+   "abvd": 336,
+   "walworth": 229
+  },
+  "distinct_headwords_by_source_combination": {
+   "kieviet": 984,
+   "abvd": 84,
+   "abvd+walworth": 79,
+   "abvd+kieviet+walworth": 148,
+   "walworth": 1,
+   "kieviet+walworth": 1,
+   "abvd+kieviet": 25
+  },
+  "deduplicated_headwords_total": 1322,
+  "headwords_with_nonnative_letters": 72,
+  "entries_with_pos_hint": 314,
+  "pos_hint_counts": {
+   "determiner (proper article)": 1,
+   "proper name?": 241,
+   "particle": 6,
+   "TAM particle": 8,
+   "pronoun": 11,
+   "demonstrative/deictic": 7,
+   "preposition/case": 10,
+   "number marker": 5,
+   "demonstrative": 4,
+   "negator": 3,
+   "possessive": 16,
+   "determiner": 1,
+   "predicate particle": 1
+  },
+  "reduplication": {
+   "none": 1105,
+   "partial": 90,
+   "full": 127
+  },
+  "kieviet_red_gloss_entries": 67,
+  "syllable_count_distribution": {
+   "1": 45,
+   "2": 492,
+   "3": 446,
+   "4": 280,
+   "5": 45,
+   "6": 14
+  }
+ },
+ "chant_corpus": {
+  "deduplicated_lines": 576,
+  "cv_tokens": 13336
+ },
+ "particles": {
+  "list": [
+   "te",
+   "he",
+   "e",
+   "i",
+   "ki",
+   "o",
+   "a",
+   "ko",
+   "mai",
+   "atu",
+   "ka",
+   "ku",
+   "ʔi",
+   "ʔo",
+   "ʔa",
+   "mo",
+   "me",
+   "ena",
+   "ana",
+   "era",
+   "nei",
+   "ai",
+   "hai",
+   "pe",
+   "ʔe",
+   "ra",
+   "ia",
+   "ʔana",
+   "na",
+   "ro"
+  ],
+  "note": "Counts of whole normalized word tokens (analyze.py normalization: macrons dropped, glottal = ʔ). Chants are written without glottal marks, so ʔ-items (ʔi, ʔo, ʔa, ʔe, ʔana) only occur in Kieviet; see collapsed_ignoring_glottal for merged counts. Kieviet counts are over example vernacular lines only (not running grammar prose).",
+  "table": [
+   {
+    "particle": "te",
+    "chants": 550,
+    "kieviet": 1917,
+    "combined": 2467
+   },
+   {
+    "particle": "he",
+    "chants": 136,
+    "kieviet": 1278,
+    "combined": 1414
+   },
+   {
+    "particle": "e",
+    "chants": 528,
+    "kieviet": 913,
+    "combined": 1441
+   },
+   {
+    "particle": "i",
+    "chants": 233,
+    "kieviet": 933,
+    "combined": 1166
+   },
+   {
+    "particle": "ki",
+    "chants": 116,
+    "kieviet": 655,
+    "combined": 771
+   },
+   {
+    "particle": "o",
+    "chants": 195,
+    "kieviet": 500,
+    "combined": 695
+   },
+   {
+    "particle": "a",
+    "chants": 272,
+    "kieviet": 594,
+    "combined": 866
+   },
+   {
+    "particle": "ko",
+    "chants": 167,
+    "kieviet": 562,
+    "combined": 729
+   },
+   {
+    "particle": "mai",
+    "chants": 92,
+    "kieviet": 487,
+    "combined": 579
+   },
+   {
+    "particle": "atu",
+    "chants": 8,
+    "kieviet": 195,
+    "combined": 203
+   },
+   {
+    "particle": "ka",
+    "chants": 198,
+    "kieviet": 301,
+    "combined": 499
+   },
+   {
+    "particle": "ku",
+    "chants": 19,
+    "kieviet": 52,
+    "combined": 71
+   },
+   {
+    "particle": "ʔi",
+    "chants": 0,
+    "kieviet": 445,
+    "combined": 445
+   },
+   {
+    "particle": "ʔo",
+    "chants": 0,
+    "kieviet": 124,
+    "combined": 124
+   },
+   {
+    "particle": "ʔa",
+    "chants": 0,
+    "kieviet": 424,
+    "combined": 424
+   },
+   {
+    "particle": "mo",
+    "chants": 68,
+    "kieviet": 303,
+    "combined": 371
+   },
+   {
+    "particle": "me",
+    "chants": 2,
+    "kieviet": 1,
+    "combined": 3
+   },
+   {
+    "particle": "ena",
+    "chants": 17,
+    "kieviet": 101,
+    "combined": 118
+   },
+   {
+    "particle": "ana",
+    "chants": 49,
+    "kieviet": 52,
+    "combined": 101
+   },
+   {
+    "particle": "era",
+    "chants": 33,
+    "kieviet": 706,
+    "combined": 739
+   },
+   {
+    "particle": "nei",
+    "chants": 39,
+    "kieviet": 336,
+    "combined": 375
+   },
+   {
+    "particle": "ai",
+    "chants": 35,
+    "kieviet": 246,
+    "combined": 281
+   },
+   {
+    "particle": "hai",
+    "chants": 7,
+    "kieviet": 73,
+    "combined": 80
+   },
+   {
+    "particle": "pe",
+    "chants": 3,
+    "kieviet": 87,
+    "combined": 90
+   },
+   {
+    "particle": "ʔe",
+    "chants": 0,
+    "kieviet": 85,
+    "combined": 85
+   },
+   {
+    "particle": "ra",
+    "chants": 21,
+    "kieviet": 74,
+    "combined": 95
+   },
+   {
+    "particle": "ia",
+    "chants": 25,
+    "kieviet": 121,
+    "combined": 146
+   },
+   {
+    "particle": "ʔana",
+    "chants": 0,
+    "kieviet": 136,
+    "combined": 136
+   },
+   {
+    "particle": "na",
+    "chants": 8,
+    "kieviet": 13,
+    "combined": 21
+   },
+   {
+    "particle": "ro",
+    "chants": 15,
+    "kieviet": 204,
+    "combined": 219
+   }
+  ],
+  "top10_by_combined": [
+   [
+    "te",
+    2467
+   ],
+   [
+    "e",
+    1441
+   ],
+   [
+    "he",
+    1414
+   ],
+   [
+    "i",
+    1166
+   ],
+   [
+    "a",
+    866
+   ],
+   [
+    "ki",
+    771
+   ],
+   [
+    "era",
+    739
+   ],
+   [
+    "ko",
+    729
+   ],
+   [
+    "o",
+    695
+   ],
+   [
+    "mai",
+    579
+   ]
+  ],
+  "collapsed_ignoring_glottal": {
+   "te": 2468,
+   "he": 1416,
+   "e": 1526,
+   "i": 1612,
+   "ki": 771,
+   "o": 819,
+   "a": 1290,
+   "ko": 729,
+   "mai": 579,
+   "atu": 203,
+   "ka": 499,
+   "ku": 71,
+   "mo": 371,
+   "me": 3,
+   "ena": 118,
+   "ana": 237,
+   "era": 739,
+   "nei": 375,
+   "ai": 367,
+   "hai": 83,
+   "pe": 90
+  }
+ },
+ "syllables": {
+  "lexicon_within_word": {
+   "syllable_tokens": 3570,
+   "syllable_types": 55,
+   "bigram_tokens": 2320,
+   "bigram_types": 1029,
+   "H1_bits": 5.4337,
+   "H2_given_1_bits": 4.2484,
+   "top20": [
+    [
+     "a",
+     195
+    ],
+    [
+     "ʔa",
+     182
+    ],
+    [
+     "ta",
+     160
+    ],
+    [
+     "ma",
+     151
+    ],
+    [
+     "ra",
+     148
+    ],
+    [
+     "ha",
+     134
+    ],
+    [
+     "u",
+     133
+    ],
+    [
+     "i",
+     116
+    ],
+    [
+     "ka",
+     110
+    ],
+    [
+     "ro",
+     98
+    ],
+    [
+     "ri",
+     97
+    ],
+    [
+     "re",
+     91
+    ],
+    [
+     "o",
+     83
+    ],
+    [
+     "ŋa",
+     83
+    ],
+    [
+     "tu",
+     83
+    ],
+    [
+     "pa",
+     83
+    ],
+    [
+     "va",
+     80
+    ],
+    [
+     "hi",
+     77
+    ],
+    [
+     "ko",
+     72
+    ],
+    [
+     "ti",
+     71
+    ]
+   ]
+  },
+  "lexicon_within_word_glottal_collapsed": {
+   "syllable_tokens": 3570,
+   "syllable_types": 50,
+   "bigram_tokens": 2320,
+   "bigram_types": 880,
+   "H1_bits": 5.182,
+   "H2_given_1_bits": 4.1698,
+   "top20": [
+    [
+     "a",
+     377
+    ],
+    [
+     "u",
+     184
+    ],
+    [
+     "i",
+     164
+    ],
+    [
+     "ta",
+     160
+    ],
+    [
+     "ma",
+     151
+    ],
+    [
+     "ra",
+     148
+    ],
+    [
+     "o",
+     144
+    ],
+    [
+     "ha",
+     134
+    ],
+    [
+     "ka",
+     110
+    ],
+    [
+     "ro",
+     98
+    ],
+    [
+     "ri",
+     97
+    ],
+    [
+     "e",
+     95
+    ],
+    [
+     "re",
+     91
+    ],
+    [
+     "ŋa",
+     83
+    ],
+    [
+     "tu",
+     83
+    ],
+    [
+     "pa",
+     83
+    ],
+    [
+     "va",
+     80
+    ],
+    [
+     "hi",
+     77
+    ],
+    [
+     "ko",
+     72
+    ],
+    [
+     "ti",
+     71
+    ]
+   ]
+  },
+  "chants_within_word": {
+   "syllable_tokens": 13336,
+   "syllable_types": 49,
+   "bigram_tokens": 6331,
+   "bigram_types": 748,
+   "H1_bits": 5.0119,
+   "H2_given_1_bits": 3.633,
+   "top20": [
+    [
+     "a",
+     1421
+    ],
+    [
+     "i",
+     945
+    ],
+    [
+     "e",
+     893
+    ],
+    [
+     "te",
+     646
+    ],
+    [
+     "u",
+     607
+    ],
+    [
+     "ka",
+     606
+    ],
+    [
+     "ta",
+     541
+    ],
+    [
+     "ma",
+     492
+    ],
+    [
+     "o",
+     480
+    ],
+    [
+     "ko",
+     442
+    ],
+    [
+     "ha",
+     376
+    ],
+    [
+     "ra",
+     363
+    ],
+    [
+     "ki",
+     342
+    ],
+    [
+     "re",
+     341
+    ],
+    [
+     "ŋa",
+     322
+    ],
+    [
+     "ro",
+     306
+    ],
+    [
+     "va",
+     289
+    ],
+    [
+     "tu",
+     268
+    ],
+    [
+     "ri",
+     259
+    ],
+    [
+     "he",
+     242
+    ]
+   ]
+  },
+  "chants_line_continuous_as_in_analyze": {
+   "syllable_tokens": 13336,
+   "syllable_types": 49,
+   "bigram_tokens": 12760,
+   "bigram_types": 1254,
+   "H1_bits": 5.0119,
+   "H2_given_1_bits": 4.3762,
+   "top20": [
+    [
+     "a",
+     1421
+    ],
+    [
+     "i",
+     945
+    ],
+    [
+     "e",
+     893
+    ],
+    [
+     "te",
+     646
+    ],
+    [
+     "u",
+     607
+    ],
+    [
+     "ka",
+     606
+    ],
+    [
+     "ta",
+     541
+    ],
+    [
+     "ma",
+     492
+    ],
+    [
+     "o",
+     480
+    ],
+    [
+     "ko",
+     442
+    ],
+    [
+     "ha",
+     376
+    ],
+    [
+     "ra",
+     363
+    ],
+    [
+     "ki",
+     342
+    ],
+    [
+     "re",
+     341
+    ],
+    [
+     "ŋa",
+     322
+    ],
+    [
+     "ro",
+     306
+    ],
+    [
+     "va",
+     289
+    ],
+    [
+     "tu",
+     268
+    ],
+    [
+     "ri",
+     259
+    ],
+    [
+     "he",
+     242
+    ]
+   ]
+  },
+  "inventory_overlap": {
+   "lexicon_types": 55,
+   "chant_types": 49,
+   "shared": 49,
+   "lexicon_only": [
+    "vu",
+    "ʔa",
+    "ʔe",
+    "ʔi",
+    "ʔo",
+    "ʔu"
+   ],
+   "chant_only": [],
+   "jaccard": 0.8909
+  },
+  "note": "Chant orthography has no glottal marks, so lexicon_within_word_glottal_collapsed (ʔ removed) is the fairer comparison. Lexicon stats exclude headwords with non-native letters (loan spellings). Lexicon bigrams are within headwords. chants_within_word is the comparable figure; chants_line_continuous crosses word boundaries as typology/analyze.py does. Lexicon is type-level (each headword once); chants are token-level."
+ }
+}

@@ -6,6 +6,7 @@ Examples:
     python3 rongorongo/atlas/cli.py concordance 76 --limit 15
     python3 rongorongo/atlas/cli.py editions ceipp/Ia01/0139
     python3 rongorongo/atlas/cli.py taxonomy 600
+    python3 rongorongo/atlas/cli.py discrepancies --item I --limit 20
     python3 rongorongo/atlas/cli.py line ceipp/Ca08
 """
 from __future__ import annotations
@@ -39,7 +40,8 @@ def cmd_stats(con: sqlite3.Connection, args: argparse.Namespace) -> None:
         print(f"  {r['edition']:<10} lines={r['lines']:<4} marks={r['marks']:<6} "
               f"numbered={r['numbered']:<6} flagged={r['flagged']:<4} unknown={r['unknown']:<4} drawings={r['drawings']}")
     print('\n=== Enriched Tables ===')
-    for tbl in ('glyph_catalog', 'rendering_catalog', 'ligature_catalog', 'parallel_families', 'parallel_edges'):
+    for tbl in ('glyph_catalog', 'rendering_catalog', 'ligature_catalog', 'parallel_families', 'parallel_edges',
+                'grapheme_map', 'tiered_anchors', 'discrepancy_queue'):
         try:
             n = con.execute(f'SELECT COUNT(*) FROM {tbl}').fetchone()[0]
             print(f'  {tbl:<20} {n} rows')
@@ -106,6 +108,23 @@ def cmd_editions(con: sqlite3.Connection, args: argparse.Namespace) -> None:
             print(f"    {a['edition']:<10} -> {a['target']} (windows={a['windows']})")
 
 
+def print_grapheme_map(con: sqlite3.Connection, code: int) -> None:
+    if not con.execute("SELECT 1 FROM sqlite_master WHERE name='grapheme_map'").fetchone():
+        print('  grapheme_map: not installed (run rongorongo/taxonomy/build_graphemes.py, then build.py)')
+        return
+    rows = con.execute('SELECT * FROM grapheme_map WHERE code = ? ORDER BY tier DESC, partner_code', (code,)).fetchall()
+    if not rows:
+        print('  grapheme_map: no rule (raw Barthel code kept)')
+        return
+    for r in rows:
+        if r['tier'] == 'published_horley':
+            print(f"  grapheme_map tier1 [{r['op']}]: {code} -> {r['graphemes']}  (tier1+2: {r['canonical']}; v{r['map_version']})")
+            print(f"    provenance: {r['provenance']}")
+        else:
+            flag = ' hpq_only' if r['hpq_only'] else ''
+            print(f"  grapheme_map tier2 [{r['op']}{flag}]: {code} ~ {r['partner_code']} x{r['support']} ({r['object_pairs']})")
+
+
 def cmd_taxonomy(con: sqlite3.Connection, args: argparse.Namespace) -> None:
     rows = con.execute(
         'SELECT * FROM glyph_catalog WHERE base_code = ? OR code = ? ORDER BY code',
@@ -113,6 +132,7 @@ def cmd_taxonomy(con: sqlite3.Connection, args: argparse.Namespace) -> None:
     ).fetchall()
     if not rows:
         print(f'No glyph_catalog entries for {args.code}.')
+        print_grapheme_map(con, args.code)
         return
     for r in rows:
         print(f"code={r['code']} occ={r['occurrences_count']} renderings={r['renderings_count']}")
@@ -122,6 +142,29 @@ def cmd_taxonomy(con: sqlite3.Connection, args: argparse.Namespace) -> None:
     rends = con.execute('SELECT code, occurrences_count FROM rendering_catalog WHERE glyph = ? ORDER BY code', (rows[0]['code'],)).fetchall()
     if rends:
         print('  renderings:', ', '.join(f"{x['code']}({x['occurrences_count']})" for x in rends[:20]))
+    print_grapheme_map(con, args.code)
+
+
+def cmd_discrepancies(con: sqlite3.Connection, args: argparse.Namespace) -> None:
+    if not con.execute("SELECT 1 FROM sqlite_master WHERE name='discrepancy_queue'").fetchone():
+        raise SystemExit('discrepancy_queue missing: run python3 rongorongo/atlas/align_editions.py')
+    where, params = [], []
+    if args.item:
+        where.append('item = ?'); params.append(args.item)
+    if args.kind:
+        where.append('kind = ?'); params.append(args.kind)
+    if args.edition:
+        where.append('edition = ?'); params.append(args.edition)
+    sql = 'SELECT * FROM discrepancy_queue' + (' WHERE ' + ' AND '.join(where) if where else '')
+    total = con.execute(f'SELECT count(*) FROM ({sql})', params).fetchone()[0]
+    rows = con.execute(sql + ' ORDER BY item, line, seq, edition LIMIT ?', params + [args.limit]).fetchall()
+    print(f'{total} queue entries' + (f' (showing {len(rows)})' if len(rows) < total else ''))
+    for r in rows:
+        ctx = f"{r['context_before'] or ''} [{r['ceipp_raw']}] {r['context_after'] or ''}".strip()
+        if r['kind'] == 'disputed':
+            print(f"disputed  {r['ceipp_id']:<18} {r['edition']:<8} {r['ceipp_raw']} vs {r['target_raw']} ({r['target_id']}, id={r['score']})  {ctx}")
+        else:
+            print(f"unmatched {r['ceipp_id']:<18} {'':<8} {ctx}")
 
 
 def cmd_line(con: sqlite3.Connection, args: argparse.Namespace) -> None:
@@ -157,6 +200,12 @@ def main(argv: list[str] | None = None) -> None:
     pt = sub.add_parser('taxonomy', help='Show glyph catalog, pictographic gloss, and renderings')
     pt.add_argument('code', type=int)
 
+    pd = sub.add_parser('discrepancies', help='List disputed and still-unmatched CEIPP marks (tiered aligner)')
+    pd.add_argument('--item', help='Object letter, e.g. I')
+    pd.add_argument('--kind', choices=['disputed', 'unmatched'])
+    pd.add_argument('--edition', choices=['barthel', 'fischer', 'rrtop', 'rongopy'])
+    pd.add_argument('--limit', type=int, default=50)
+
     pl = sub.add_parser('line', help='Print reconstructed line text from marks')
     pl.add_argument('line_id')
 
@@ -170,6 +219,7 @@ def main(argv: list[str] | None = None) -> None:
             'editions': cmd_editions,
             'taxonomy': cmd_taxonomy,
             'line': cmd_line,
+            'discrepancies': cmd_discrepancies,
         }[args.cmd](con, args)
     finally:
         con.close()

@@ -37,6 +37,7 @@ RR_DIR = BASE_DIR.parent
 ATLAS_PATH = RR_DIR / "atlas" / "local" / "atlas.sqlite"
 RAPANUI_LOCAL = RR_DIR / "rapanui" / "local"
 HORLEY_MAP_PATH = RAPANUI_LOCAL / "horley_map.json"
+GRAPHEME_MAP_PATH = RR_DIR / "taxonomy" / "grapheme_map.json"
 WALWORTH_PATH = RAPANUI_LOCAL / "walworth_forms.csv"
 CHANTS_PATH = RAPANUI_LOCAL / "rapanui_chants.txt"
 RONGOPY_DIR = RAPANUI_LOCAL / "rongopy_rapanui"
@@ -79,6 +80,28 @@ def load_ceipp_lines() -> list[list[str]]:
     if cur_seq:
         lines.append(cur_seq)
     return lines
+
+
+def apply_grapheme_map(lines: list[list[str]], gmap: dict, splits: bool = True, tier2: str | None = None) -> list[list[str]]:
+    """Map CEIPP code lines through taxonomy/grapheme_map.json (Tier 1, optional Tier-2 canonical table).
+
+    ``splits=False`` keeps compound codes unreduced (merge-only); ``tier2`` names the canonical
+    mapping key (``tier2_canonical`` or ``tier2_canonical_with_hpq_only``)."""
+    rules = {int(r["code"]): r for r in gmap["tier1"]}
+    canon = gmap.get(tier2, {}) if tier2 else {}
+    out = []
+    for line in lines:
+        mapped = []
+        for tok in line:
+            code = int(tok)
+            rule = rules.get(code)
+            if rule is None or (rule["op"] == "split" and not splits):
+                gs = [f"b{code}"]
+            else:
+                gs = rule["graphemes"]
+            mapped.extend(canon.get(g, g) for g in gs)
+        out.append(mapped)
+    return out
 
 
 def apply_horley_map(lines: list[list[str]], horley_map: dict) -> tuple[list[list[str]], dict]:
@@ -351,12 +374,24 @@ def main() -> int:
         ("5. Control A: Shuffled CEIPP (20x)", compute_shuffled_control(ceipp_lines, seed=42, n_shuffles=20)),
         ("6. Control B: Shuffled Rapa Nui CV (20x)", compute_shuffled_control(rn_cv_lines, seed=42, n_shuffles=20)),
     ]
+    gmap = json.loads(GRAPHEME_MAP_PATH.read_text(encoding="utf-8")) if GRAPHEME_MAP_PATH.exists() else None
+    if gmap:
+        t1m = apply_grapheme_map(ceipp_lines, gmap, splits=False)
+        t1 = apply_grapheme_map(ceipp_lines, gmap)
+        t12 = apply_grapheme_map(ceipp_lines, gmap, tier2="tier2_canonical")
+        streams += [
+            ("7. CEIPP grapheme_map Tier 1 merge-only", compute_metrics(t1m)),
+            ("8. CEIPP grapheme_map Tier 1", compute_metrics(t1)),
+            ("9. CEIPP grapheme_map Tier 1+2", compute_metrics(t12)),
+            ("10. Control C: Shuffled Tier 1 (20x)", compute_shuffled_control(t1, seed=42, n_shuffles=20)),
+        ]
 
     output = {
         "meta": {
             "ceipp_lines": len(ceipp_lines),
             "horley_map_status": horley_map.get("_meta", {}).get("STATUS", "unknown"),
             "horley_op_hits": horley_stats,
+            "grapheme_map_version": gmap.get("version") if gmap else None,
             "rapanui_corpus": rn_meta,
             "walworth_rapanui": walworth_stats,
             "shuffle_seed": 42,
@@ -368,14 +403,14 @@ def main() -> int:
 
     # Print formatted table
     header = (
-        f"{'Stream':40s} {'Tokens':>6s} {'Types':>5s} {'H1':>6s} {'H2|1':>6s} "
+        f"{'Stream':42s} {'Tokens':>6s} {'Types':>5s} {'H1':>6s} {'H2|1':>6s} "
         f"{'H2/H1':>6s} {'Top52':>6s} {'Zipf':>6s} {'Heaps':>6s} {'Redup':>7s} {'ABAB':>7s}"
     )
     print(header)
     print("-" * len(header))
     for name, m in streams:
         print(
-            f"{name:40s} {int(round(m['tokens'])):6d} {int(round(m['types'])):5d} "
+            f"{name:42s} {int(round(m['tokens'])):6d} {int(round(m['types'])):5d} "
             f"{m['h1_bits']:6.3f} {m['h2_cond_bits']:6.3f} {m['h2_h1_ratio']:6.3f} "
             f"{m['top52_coverage']*100:5.1f}% {m['zipf_alpha']:6.3f} {m['heaps_beta']:6.3f} "
             f"{m['adj_redup_rate']*100:6.2f}% {m['abab_rate']*100:6.2f}%"
