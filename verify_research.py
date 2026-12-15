@@ -20,6 +20,11 @@ def main():
         digest, path = line.split()
         expected[path] = digest
 
+    run('rongorongo/atlas/check_registry.py')
+    leads = json.loads(run('followup/lead_checks.py'))
+    assert leads['changed_clear_occurrences'] == 11
+    assert {r['line'] for r in leads['suffix_scan']} == {'Ra5', 'Ev6', 'Hv12', 'Bv12', 'Gr2', 'Kr3'}
+    assert len(leads['prefix_scan']) == 7
     run('rongorongo/mamari/compare.py')
     run('lead_evidence_audit.py')
     run('linear_a/restoration/experiment.py')

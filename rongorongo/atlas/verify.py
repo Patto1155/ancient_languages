@@ -1,7 +1,9 @@
 """Local viewer regression checks. Run with Playwright and installed Chromium."""
+import json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
+records = json.loads(Path(__file__).with_name('candidates.json').read_text())
 with sync_playwright() as pw:
     browser=pw.chromium.launch()
     p=browser.new_page()
@@ -22,8 +24,8 @@ with sync_playwright() as pw:
     p.select_option('#ed','')
     assert p.evaluate('results.length')==73261
     p.locator('#extra summary').click()
-    assert p.locator('#registry article').count()==6
-    assert p.locator('#registry button').count()==11
+    assert p.locator('#registry article').count()==len(records)
+    assert p.locator('#registry button').count()==sum(len(g) for r in records for g in r["groups"])
     p.locator('#registry button').filter(has_text='V76').click()
     assert p.locator('#find').input_value()=='76'
     p.locator('#clear').click()

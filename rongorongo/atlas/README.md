@@ -17,6 +17,12 @@ The scope is the 26 lettered objects in the [CEIPP catalogue](https://kohaumotu.
 * The repository's [rongopy](../provenance.json) snapshot contributes 12,001 slots, including two empty fields preserved for lossless indexing. Its 146 parallel exemplars are a separate table. [Rongorongo.top](https://rongorongo.top/api/v1) contributes 14,977 component slots from 11,003 occurrences. Its original records retain modifiers, SVG references and photo URLs. The sources overlap extensively and share editorial ancestry.
 * No verified photo-level bounding boxes are asserted. Additional material such as [INSCRIBE 3D models](https://www.inscribercproject.com/Rongorongo.php), alternate scholarly readings, and unpublished or uncatalogued marks needs separate collation. Keep these distinct from digital tracings.
 
+## Uncertainty and regression checks
+
+Rongorongo.top stores uncertainty on the occurrence. Each numbered component of such an occurrence is flagged, including members of a ligature. Zero and unidentified marks remain unknown. On the pinned release this flags 707 previously numbered slots and reduces the CEIPP-to-Rongorongo.top matches from 12,242 to 12,093. Excluding a mark also breaks overlapping five-component windows. The vector match counts are unchanged.
+
+Run `python3 check_registry.py` for the offline catalogue and classification checks. After a full rebuild run `python3 audit_counts.py`, `python3 candidate_check.py` and `python3 ../mamari/compare.py --atlas`. Rebuild the viewer with `python3 export.py` to refresh the Staff crosswalk.
+
 ## Database
 
 [SQLite](local/atlas.sqlite) stores sources, items, lines, marks, exemplars and anchors. Each address uses edition, native line label and a one-based sequential component index within that source line. Each vector path also retains its native ID in marks.metadata. For vectors, unit is the source ID number, which may skip positions. For transcripts it is the one-based hyphen unit or API occurrence position. Components retain the preceding delimiter. Never align on the index alone. IDs are relative to the pinned source version.
