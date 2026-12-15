@@ -87,24 +87,24 @@ halves; *partial* = 3+ syllables with identical first two syllables (formal only
 |---|---:|---:|
 | ABVD Rapa Nui (language ID 264, `rapa1244`) | 445 form rows (450 words after splitting) | 336 |
 | Walworth `Rapanui` | 252 form rows | 229 |
-| Kieviet glossed examples | 1889 parsed of 1891 `\gll`/`\glll` commands (1713 word-aligned, 176 not) | 1156 |
-| **Deduplicated total** | | **1320** |
+| Kieviet glossed examples | 1889 parsed of 1891 `\gll`/`\glll` commands (1713 word-aligned, 176 not) | 1158 |
+| **Deduplicated total** | | **1322** |
 
-Headwords by source combination: {"kieviet": 982, "abvd": 84, "abvd+walworth": 79, "abvd+kieviet+walworth": 148, "walworth": 1, "kieviet+walworth": 1, "abvd+kieviet": 25}.
+Headwords by source combination: {"kieviet": 984, "abvd": 84, "abvd+walworth": 79, "abvd+kieviet+walworth": 148, "walworth": 1, "kieviet+walworth": 1, "abvd+kieviet": 25}.
 72 headwords contain non-native letters (loan spellings; excluded from syllable statistics).
-Reduplication: 127 full, 90 partial, 1103 none
+Reduplication: 127 full, 90 partial, 1105 none
 (67 headwords carry Kieviet's RED gloss). `pos_hint` is set for 314 entries
-(grammatical-gloss tokens only; 242 of these are the weak "proper name?" guess from capitalization).
+(grammatical-gloss tokens only; 241 of these are the weak "proper name?" guess from capitalization).
 
 Particle/marker frequencies (list in `lexicon_summary.json`, `particles.list`) over chants + Kieviet example lines; top 10 by combined count:
-te 2468, e 1441, he 1416, i 1166, a 866, ki 771, era 739, ko 730, o 695, mai 579.
+te 2467, e 1441, he 1414, i 1166, a 866, ki 771, era 739, ko 729, o 695, mai 579.
 
 Syllable statistics (bits; lexicon is type-level, chants token-level; bigrams within words):
 
 | Corpus | CV types | Tokens | H1 | H(2\|1) |
 |---|---:|---:|---:|---:|
-| Lexicon (ʔ kept) | 55 | 3570 | 5.4328 | 4.2489 |
-| Lexicon (ʔ collapsed) | 50 | 3570 | 5.1817 | 4.1704 |
+| Lexicon (ʔ kept) | 55 | 3570 | 5.4337 | 4.2484 |
+| Lexicon (ʔ collapsed) | 50 | 3570 | 5.182 | 4.1698 |
 | Chants (within word) | 49 | 13336 | 5.0119 | 3.633 |
 | Chants (line-continuous, as `analyze.py`) | 49 | 13336 | 5.0119 | 4.3762 |
 

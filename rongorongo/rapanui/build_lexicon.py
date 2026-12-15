@@ -229,7 +229,11 @@ def read_kieviet(kdir: Path) -> tuple[list[dict], dict]:
 # ----------------------------------------------------------------------------- lexicon assembly
 
 def clean_headword(tok: str) -> str:
-    tok = tok.strip(".,;:!?¿¡…\"“”()[]‘’-–—")
+    tok = tok.strip(".,;:!?¿¡…\"“”()[]-–—")
+    # Rapa Nui syllables are open, so a trailing quote-like mark is punctuation, never a glottal.
+    tok = tok.rstrip("‘’'`ʼ")
+    # Unify every supported glottal spelling before validation, so "’a", "'a", "ʔa", "ʼa" agree.
+    tok = GLOTTAL_RE.sub("ʻ", tok).strip("-–—")
     return tok if WORD_OK_RE.match(tok) else ""   # drops IPA, digits, underscores, mixed junk
 
 

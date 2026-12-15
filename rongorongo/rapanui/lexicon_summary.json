@@ -27,12 +27,12 @@
    "tokens": 18901
   },
   "distinct_headwords_by_source": {
-   "kieviet": 1156,
+   "kieviet": 1158,
    "abvd": 336,
    "walworth": 229
   },
   "distinct_headwords_by_source_combination": {
-   "kieviet": 982,
+   "kieviet": 984,
    "abvd": 84,
    "abvd+walworth": 79,
    "abvd+kieviet+walworth": 148,
@@ -40,12 +40,12 @@
    "kieviet+walworth": 1,
    "abvd+kieviet": 25
   },
-  "deduplicated_headwords_total": 1320,
+  "deduplicated_headwords_total": 1322,
   "headwords_with_nonnative_letters": 72,
   "entries_with_pos_hint": 314,
   "pos_hint_counts": {
    "determiner (proper article)": 1,
-   "proper name?": 242,
+   "proper name?": 241,
    "particle": 6,
    "TAM particle": 8,
    "pronoun": 11,
@@ -55,18 +55,19 @@
    "demonstrative": 4,
    "negator": 3,
    "possessive": 16,
-   "determiner": 1
+   "determiner": 1,
+   "predicate particle": 1
   },
   "reduplication": {
-   "none": 1103,
+   "none": 1105,
    "partial": 90,
    "full": 127
   },
   "kieviet_red_gloss_entries": 67,
   "syllable_count_distribution": {
-   "1": 42,
+   "1": 45,
    "2": 492,
-   "3": 447,
+   "3": 446,
    "4": 280,
    "5": 45,
    "6": 14
@@ -114,14 +115,14 @@
    {
     "particle": "te",
     "chants": 550,
-    "kieviet": 1918,
-    "combined": 2468
+    "kieviet": 1917,
+    "combined": 2467
    },
    {
     "particle": "he",
     "chants": 136,
-    "kieviet": 1280,
-    "combined": 1416
+    "kieviet": 1278,
+    "combined": 1414
    },
    {
     "particle": "e",
@@ -156,8 +157,8 @@
    {
     "particle": "ko",
     "chants": 167,
-    "kieviet": 563,
-    "combined": 730
+    "kieviet": 562,
+    "combined": 729
    },
    {
     "particle": "mai",
@@ -174,8 +175,8 @@
    {
     "particle": "ka",
     "chants": 198,
-    "kieviet": 303,
-    "combined": 501
+    "kieviet": 301,
+    "combined": 499
    },
    {
     "particle": "ku",
@@ -186,8 +187,8 @@
    {
     "particle": "ʔi",
     "chants": 0,
-    "kieviet": 446,
-    "combined": 446
+    "kieviet": 445,
+    "combined": 445
    },
    {
     "particle": "ʔo",
@@ -295,7 +296,7 @@
   "top10_by_combined": [
    [
     "te",
-    2468
+    2467
    ],
    [
     "e",
@@ -303,7 +304,7 @@
    ],
    [
     "he",
-    1416
+    1414
    ],
    [
     "i",
@@ -323,7 +324,7 @@
    ],
    [
     "ko",
-    730
+    729
    ],
    [
     "o",
@@ -342,10 +343,10 @@
    "ki": 771,
    "o": 819,
    "a": 1290,
-   "ko": 730,
+   "ko": 729,
    "mai": 579,
    "atu": 203,
-   "ka": 501,
+   "ka": 499,
    "ku": 71,
    "mo": 371,
    "me": 3,
@@ -362,10 +363,10 @@
   "lexicon_within_word": {
    "syllable_tokens": 3570,
    "syllable_types": 55,
-   "bigram_tokens": 2322,
+   "bigram_tokens": 2320,
    "bigram_types": 1029,
-   "H1_bits": 5.4328,
-   "H2_given_1_bits": 4.2489,
+   "H1_bits": 5.4337,
+   "H2_given_1_bits": 4.2484,
    "top20": [
     [
      "a",
@@ -385,7 +386,7 @@
     ],
     [
      "ra",
-     149
+     148
     ],
     [
      "ha",
@@ -433,7 +434,7 @@
     ],
     [
      "va",
-     82
+     80
     ],
     [
      "hi",
@@ -452,10 +453,10 @@
   "lexicon_within_word_glottal_collapsed": {
    "syllable_tokens": 3570,
    "syllable_types": 50,
-   "bigram_tokens": 2322,
+   "bigram_tokens": 2320,
    "bigram_types": 880,
-   "H1_bits": 5.1817,
-   "H2_given_1_bits": 4.1704,
+   "H1_bits": 5.182,
+   "H2_given_1_bits": 4.1698,
    "top20": [
     [
      "a",
@@ -467,7 +468,7 @@
     ],
     [
      "i",
-     163
+     164
     ],
     [
      "ta",
@@ -479,7 +480,7 @@
     ],
     [
      "ra",
-     149
+     148
     ],
     [
      "o",
@@ -523,7 +524,7 @@
     ],
     [
      "va",
-     82
+     80
     ],
     [
      "hi",

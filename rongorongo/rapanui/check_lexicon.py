@@ -113,8 +113,20 @@ def test_entropy() -> None:
     check(st["H2_given_1_bits"] < 1e-9, "deterministic bigrams give H2|1 = 0")
 
 
+def test_glottal_cleanup() -> None:
+    forms = ["’a", "'a", "ʔa", "ʼa", "‘a", "ꞌa"]
+    cleaned = {bl.clean_headword(f) for f in forms}
+    check(cleaned == {"ʻa"}, f"glottal variants unify before validation: {cleaned}")
+    check(bl.clean_headword("“ana”") == "ana", "quotes around a word are stripped")
+    check(bl.clean_headword("ana’") == "ana", "trailing quote is punctuation, not a glottal")
+    lex = bl.Lexicon()
+    for f in forms:
+        lex.add(f, "test")
+    check(len(lex.entries) == 1, f"glottal variants dedupe to one headword: {list(lex.entries)}")
+
+
 def main() -> int:
-    for t in (test_parser, test_glll, test_normalization, test_reduplication,
+    for t in (test_glottal_cleanup, test_parser, test_glll, test_normalization, test_reduplication,
               test_abvd_filter, test_lexicon_dedup, test_entropy):
         try:
             t()
