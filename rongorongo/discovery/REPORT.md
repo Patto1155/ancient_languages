@@ -1,6 +1,8 @@
 # Rongorongo Structural-Decipherment Discovery Round
 
-Three falsifiable, zero-overclaim structural tests on the Tier-1 Horley grapheme reduction (`181` types, `15,512` CEIPP unflagged numbered tokens), the Rapa Nui reference corpus (`1,889` Kieviet grammar examples + chants), and the `31,270`-glyph Barthel/Fischer pixel feature bank. All results are deterministic (`seed = 42`), leak-free where cross-object splits apply (`cluster_01` = `{A,B,E,G,H,K,P,Q,R}` vs. the 17 isolated objects), and machine-readable in [`results.json`](results.json).
+> [Surface re-evaluation](../atlas/surface/README.md) found no independently validated dispute winners. The visual scores measure agreement with editorial drawings. The data support differences in sign use, while grammar and logographic readings remain hypotheses.
+
+Three structural tests on the Tier-1 Horley grapheme reduction (`181` types, `15,512` CEIPP unflagged numbered tokens), the Rapa Nui reference corpus (`1,889` Kieviet grammar examples + chants), and the `31,270`-glyph Barthel/Fischer pixel feature bank. All results are deterministic (`seed = 42`), leak-free where cross-object splits apply (`cluster_01` = `{A,B,E,G,H,K,P,Q,R}` vs. the 17 isolated objects), and machine-readable in [`results.json`](results.json).
 
 ---
 
@@ -8,10 +10,10 @@ Three falsifiable, zero-overclaim structural tests on the Tier-1 Horley grapheme
 
 | Experiment | Main Hypothesis Tested | Outcome | Headline Evidence |
 |---|---|---|---|
-| **1. Core vs. Tail** (`core_vs_tail.py`) | Are the 129 Tail graphemes unmerged allographs of a 52-sign syllabary, or specialized/logographic signs? | **Strongly favors specialized/logographic Tail (mixed inventory)** | Tail signs are **2.0× more likely to stand alone** (`62.9%` vs. `45.9%` non-split, `p = 1.6e-40`), **more object-localized** than frequency-matched Core (`ΔH = -0.121` vs. `-0.060`, `p = 0.0034`), **visually further from Core** even after sample-size `k`-matching (`p = 1.0e-08`) with **18% larger area** (`p = 0.008`), and sit in **narrower/less Core-like contexts** than random draws (`p = 0.0046`). |
-| **2A. Blind Segmentation** (`segmentation_and_particles.py`) | Do blind PMI / Harris entropy transitions predict CEIPP physical ligatures (`.`/`:`) vs. unit splits (`-`) on held-out objects? | **Modest positive (asymmetric: `H_left` & PMI, not `H_right`)** | Trained on `cluster_01`, evaluated on 17 isolated objects (inter-mark Tier-1): **`-H_left` hits `ROC-AUC = 0.6288`, `F1 = 0.5298`** (`0.6180` excl. Staff `I`); **`PMI` hits `PR-AUC = 0.3904`** (vs. `0.2784` base rate, `0.3114` unigram baseline, `0.496` shuffled). `-H_right` is `< 0.50` (`0.4634`): ligatures are driven by a restricted attaching second sign, not a deterministic first sign. |
+| **1. Core vs. Tail** (`core_vs_tail.py`) | Are the 129 Tail graphemes unmerged allographs of a 52-sign syllabary, or specialized/logographic signs? | **Tail usage differs, linguistic role unconfirmed** | Tail signs are **2.0× more likely to stand alone** (`62.9%` vs. `45.9%` non-split, `p = 1.6e-40`), **more object-localized** than frequency-matched Core (`ΔH = -0.121` vs. `-0.060`, `p = 0.0034`), **visually further from Core** even after sample-size `k`-matching (`p = 1.0e-08`) with **18% larger area** (`p = 0.008`), and sit in **narrower/less Core-like contexts** than random draws (`p = 0.0046`). |
+| **2A. Blind Segmentation** (`segmentation_and_particles.py`) | Do blind PMI / Harris entropy transitions predict CEIPP join annotations (`.`/`:`) vs. unit splits (`-`) on held-out objects? | **Modest positive (asymmetric: `H_left` & PMI, not `H_right`)** | Trained on `cluster_01`, evaluated on 17 isolated objects (inter-mark Tier-1): **`-H_left` hits `ROC-AUC = 0.6288`, `F1 = 0.5298`** (`0.6180` excl. Staff `I`); **`PMI` hits `PR-AUC = 0.3950`** (vs. `0.2784` base rate, `0.3139` unigram baseline, `0.496` shuffled ROC-AUC). `-H_right` is `< 0.50` (`0.4634`): ligatures are driven by a restricted attaching second sign, not a deterministic first sign. |
 | **2B. Proclitic / Enclitic Signatures** (`segmentation_and_particles.py`) | Do Rongorongo graphemes show replicable directional branching asymmetry matching Rapa Nui particles? | **Strong, cross-object-replicable asymmetry** | Across the top 30 Tier-1 graphemes, `H_right - H_left` replicates between `cluster_01` and isolated objects at **`r = 0.545` (`p = 0.0018`)** and **`r = 0.712` (`p = 1.0e-05`) excluding Staff `I`**. Strong proclitic (`H_right >> H_left`, like Rapa Nui `te`/`he`) candidates: `h532` (`+2.02`), `h63` (`+0.83`), `h6` (`+0.78`), `h10` (`+0.68`). Strong pre-restricted/enclitic (`H_left >> H_right`, like Rapa Nui `i`/`o`/`ki`) candidates: `h381` (`-1.47`), `h90` (`-1.14`), `h4` (`-0.93`), `h200` (`-0.75`). |
-| **3. Blind Visual Adjudication** (`adjudicate_disputes.py`) | On the 118 Barthel/Fischer disputed slots in `discrepancy_queue`, do leave-one-object-out pixel prototypes favor CEIPP or the competing edition? | **84.3% favor competing edition; `2/114` is a CEIPP-only coding anomaly** | Positive control on 487 undisputed `exact_5gram` anchors: **`92.2%` accuracy**. On 108 testable disputes, LOO prototypes favor Barthel/Fischer **`91/108` (`84.3%`)** vs. CEIPP `17/108` (`15.7%`; kNN-5: `78.7%` target; B/F agree `78.0%`). Code `114` occurs **only 3 times in the entire 5-edition atlas—all 3 in CEIPP on `Aa01`** where all four other editions read `2`. |
+| **3. Blind Visual Adjudication** (`adjudicate_disputes.py`) | On the 118 Barthel/Fischer dispute rows (78 distinct slots) in `discrepancy_queue`, do leave-one-object-out pixel prototypes favor CEIPP or the competing edition? | **84.3% favor competing edition; `2/114` is a CEIPP-only coding anomaly** | Positive control on 487 undisputed `exact_5gram` anchors: **`92.2%` accuracy**. On 108 testable disputes, LOO prototypes favor Barthel/Fischer **`91/108` (`84.3%`)** vs. CEIPP `17/108` (`15.7%`; kNN-5: `78.7%` target; B/F agree `78.0%`). Code `114` occurs **only 3 times in the entire 5-edition atlas—all 3 in CEIPP on `Aa01`** where all four other editions read `2`. |
 
 ---
 
@@ -92,24 +94,26 @@ Transition models (`PMI`, Harris `H_right`, Harris `H_left`) were trained **stri
 
 | Evaluation Stream | Feature | Holdout ROC-AUC | Holdout PR-AUC | Holdout F1 (@train thr) | Shuffled Ctrl AUC |
 |---|---|---:|---:|---:|---:|
-| **Tier-1 inter-mark (all 17 isolated)** | **`-H_left(b)`** | **0.6288** | 0.3165 | **0.5298** | 0.4892 |
-| *(primary, zero Horley-split circularity)* | **`pmi_smoothed`** | **0.5725** | **0.3904** | 0.4279 | 0.4959 |
-| | `combined_pmi_harris` | 0.5740 | 0.3486 | 0.3372 | 0.4861 |
-| | `-H_right(a)` | 0.4634 | 0.2717 | 0.4242 | 0.4851 |
-| | `unigram_freq_baseline` | 0.5437 | 0.3114 | 0.4088 | 0.5112 |
-| **Tier-1 inter-mark (isolated excl. `I`)** | **`-H_left(b)`** | **0.6180** | 0.2963 | **0.4513** | 0.4891 |
-| | **`pmi_smoothed`** | **0.5823** | **0.4004** | 0.3857 | 0.4955 |
-| | `combined_pmi_harris` | **0.5920** | 0.3523 | 0.3871 | 0.4915 |
-| | `unigram_freq_baseline` | 0.5826 | 0.3263 | 0.4005 | 0.5038 |
-| **Tier-1 all (incl. Horley splits)** | `-H_left(b)` | 0.6390 | 0.4099 | 0.6197 | 0.5001 |
-| | `pmi_smoothed` | 0.6336 | 0.5434 | 0.4532 | 0.5103 |
-| **Raw Barthel inter-mark (robustness)** | `pmi_raw` / `pmi_smoothed` | 0.5751 / 0.5522 | 0.3884 / **0.4089** | 0.3797 / 0.3157 | 0.4858 |
-| | `-H_left(b)` | 0.3984 | 0.2178 | 0.4510 | 0.4974 |
+| **Tier-1 inter-mark (all 17 isolated)** | **`-H_left(b)`** | **0.6288** | 0.3480 | **0.5298** | 0.4892 |
+| *(primary, zero Horley-split circularity)* | **`pmi_smoothed`** | **0.5725** | **0.3950** | 0.4279 | 0.4959 |
+| | `combined_pmi_harris` | 0.5740 | 0.3565 | 0.3372 | 0.4861 |
+| | `-H_right(a)` | 0.4634 | 0.2716 | 0.4242 | 0.4851 |
+| | `unigram_freq_baseline` | 0.5437 | 0.3139 | 0.4088 | 0.5112 |
+| **Tier-1 inter-mark (isolated excl. `I`)** | **`-H_left(b)`** | **0.6180** | 0.3031 | **0.4513** | 0.4891 |
+| | **`pmi_smoothed`** | **0.5823** | **0.4052** | 0.3857 | 0.4955 |
+| | `combined_pmi_harris` | **0.5920** | 0.3625 | 0.3871 | 0.4915 |
+| | `unigram_freq_baseline` | 0.5826 | 0.3264 | 0.4005 | 0.5038 |
+| **Tier-1 all (incl. Horley splits)** | `-H_left(b)` | 0.6390 | 0.4308 | 0.6197 | 0.5001 |
+| | `pmi_smoothed` | 0.6336 | 0.5456 | 0.4532 | 0.5103 |
+| **Raw Barthel inter-mark (robustness)** | `pmi_raw` / `pmi_smoothed` | 0.5751 / 0.5522 | 0.3809 / **0.4101** | 0.3797 / 0.3157 | 0.4858 |
+| | `-H_left(b)` | 0.3984 | 0.2417 | 0.4510 | 0.4974 |
+
+Average precision (PR-AUC here) groups tied predictions at each distinct threshold. The shuffled column reports ROC-AUC.
 
 **Findings & Caveats:**
-1. Blind PMI generalizes across completely isolated tablets (`PR-AUC = 0.390–0.409` vs. `0.278` base rate and `0.311–0.326` unigram baseline), confirming that CEIPP physical ligatures carry real statistical cohesion beyond frequency.
+1. Blind PMI generalizes across completely isolated tablets (`PR-AUC = 0.395–0.410` vs. `0.278` base rate and `0.314–0.326` unigram baseline), confirming that CEIPP join annotations carry real statistical cohesion beyond frequency.
 2. In Tier-1 space, **`-H_left(b)` is strongly predictive (`AUC = 0.629`, `F1 = 0.530`; `0.618` excl. `I`) while `-H_right(a)` is anti-predictive (`0.463`)**, indicating that ligature attachment is driven by restricted second-position signs rather than deterministic first-position signs. (Note: in raw unreduced Barthel codes, `-H_left` flips below `0.50` because unmerged compound codes fragment left contexts.)
-3. Overall AUC (`0.57–0.63`) is modest: physical ligatures are **partially correlated** with statistical cohesion, NOT 1-to-1 with word boundaries.
+3. Overall AUC (`0.57–0.63`) is modest: edition joins are **partially correlated** with statistical cohesion, NOT 1-to-1 with word boundaries.
 
 ### 2.2 Rapa Nui Particle Signatures (`1,889` Kieviet Examples + Chants)
 
@@ -180,16 +184,16 @@ Selected strongest proclitic (`+`), enclitic/pre-restricted (`-`), and highlight
 | **`300 / 330`** | 6 / 4 (2 slots) | 4 / 4 | 1 vs. 3 | 0 vs. 4 | −0.0559 | 0.911–0.923 | **Favors `300`** (`Pv10/0007, 0008`), high pair similarity |
 | **`61 / 63`** | 5 / 4 (2 slots) | 4 / 4 | 0 vs. 4 | 1 vs. 3 | −0.0310 | 0.799–0.806 | `Va01/0024` tie; `Va01/0025` favors `63` |
 
-**Diagnosis of `2 / 114`:** Code **`114` occurs ONLY 3 times in the entire 5-edition atlas—all 3 in CEIPP on Tahua line `Aa01`** (`ceipp/Aa01/0067, 0094, 0103`), and **0 times** in Barthel, Fischer, `rongopy`, or `rrtop`, all four of which read `2` (`002b`/`002`). The blind LOO cosine of those 3 tracings to other-object `2` is `0.531–0.818` (Barthel) and `0.602–0.709` (Fischer). Thus `2/114` is **not** a visual ambiguity between two established Barthel codes—it is a **systematic one-way CEIPP-only coding anomaly** on `Aa01` (likely a CEIPP-specific code for a variant of `2`).
+**Diagnosis of `2 / 114`:** Code **`114` occurs ONLY 3 times in the entire 5-edition atlas—all 3 in CEIPP on Tahua line `Aa01`** (`ceipp/Aa01/0067, 0094, 0103`), and **0 times** in Barthel, Fischer, `rongopy`, or `rrtop`, all four of which read `2` (`002b`/`002`). The blind LOO cosine of those 3 tracings to other-object `2` is `0.531–0.818` (Barthel) and `0.602–0.709` (Fischer). The coding difference is systematic. Whether the wood supports a distinct variant remains open.
 
-**Critical Caveat (Tracing-Prior Bias):** Because `pixels/features.npy` is rendered from Barthel and Fischer's own line tracings rather than raw tablet photographs, the `84.3%` target-favoring rate partly reflects **draftsman confirmation bias** (an editor who reads a damaged glyph as `200` tends to draw it like `200`). Blind pixel adjudication is therefore definitive for **triaging** disputes (separating coding anomalies like `2/114` and clean mismatches like `200/600` from genuine visual near-ties like `1/11` and `255/760`), but final settlement of substantive disputes still requires original surface photographs.
+**Critical Caveat (Tracing-Prior Bias):** Because `pixels/features.npy` is rendered from Barthel and Fischer's own line tracings rather than raw tablet photographs, the `84.3%` target-favoring rate partly reflects **draftsman confirmation bias** (an editor who reads a damaged glyph as `200` tends to draw it like `200`). Treat these scores only as priorities for review (separating coding anomalies like `2/114` and clean mismatches like `200/600` from genuine visual near-ties like `1/11` and `255/760`), but final settlement of substantive disputes still requires original surface photographs.
 
 ---
 
 ## Reproduction
 
 ```bash
-cd /home/patrick/ancient_languages
+python3 rongorongo/discovery/test_precision.py
 bash rongorongo/discovery/run.sh
 python3 verify_research.py
 ```

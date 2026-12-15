@@ -1,0 +1,99 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind review · Rongorongo</title>
+<style>
+*{box-sizing:border-box}body{background:#13191c;color:#eee;font:16px/1.5 system-ui;margin:3vh auto;width:min(94%,1250px)}
+header,nav,footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+h1{font:normal 30px Georgia;margin:0 auto 0 0}
+button,select{border:1px solid #536267;border-radius:7px;background:#222d32;color:inherit;padding:10px 14px;font:inherit;cursor:pointer}
+button[aria-pressed=true],button:hover{border-color:currentColor;background:#38464c}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+figure{margin:0;min-width:0}figcaption,small,p{color:#bfcbcc}figcaption{margin-bottom:8px}
+.stage{display:grid;place-items:center;background:#080b0d;height:48vh;border-radius:9px;overflow:hidden}
+canvas,img{image-rendering:pixelated;max-height:100%;max-width:100%;object-fit:contain}
+canvas{touch-action:none;cursor:crosshair}footer{margin-top:16px}#save{background:#bce5d9;color:#122527;margin-left:auto}
+@media(max-width:700px){section{grid-template-columns:1fr}.stage{height:29vh}}
+</style>
+<header><h1>Surface review</h1><span id="count"></span><button id="download">Export reviewed masks</button></header>
+<p>Exploratory crops include enhanced reproductions. Inspect the source first. Mark only visible features. Skip a crop if the surface cannot be assessed.</p>
+<nav id="tools">
+<button style="color:#51eaaa">Groove</button><button style="color:#ffce43">Uncertain</button>
+<button style="color:#ff7575">Damage</button><button>Erase</button>
+<label>Brush <input id="size" type="range" min="1" max="17" step="2" value="3"></label>
+<button id="undo">Undo</button><button id="clear">Clear</button>
+<label><input type="checkbox" id="overlay" checked> Show marks</label></nav>
+<section>
+<figure><figcaption>Source · grayscale</figcaption><div class="stage"><img id="raw" alt="Unlabelled source crop"></div></figure>
+<figure><figcaption>Review · yellow starts as a filter suggestion</figcaption><div class="stage"><canvas></canvas></div></figure>
+</section>
+<footer><button id="back">Previous</button><button id="skip">Skip</button>
+<small id="msg">Export before closing. Changes stay in this tab.</small><button id="save">Keep review & next →</button></footer>
+<script>
+const cards=__CARDS__;
+const el=id=>document.getElementById(id), raw=el('raw'), c=document.querySelector('canvas'), ctx=c.getContext('2d');
+const colors=[[0,0,0],[30,255,155],[255,205,25],[255,50,68]], saved=new Map();
+let index=0, labels, brush=1, historyStack=[], last, dirty=false, ready=false;
+const tools=[...document.querySelectorAll('#tools button')].slice(0,4);
+tools.forEach((b,i)=>b.onclick=()=>{
+ brush=(i+1)%4;tools.forEach(t=>t.setAttribute('aria-pressed',t===b));
+});
+tools[0].click();
+function fit(){
+ const stage=c.parentElement, scale=Math.min(stage.clientWidth/c.width,stage.clientHeight/c.height);
+ for(const node of [raw,c]){
+  node.style.width=scale*c.width+'px';node.style.height=scale*c.height+'px';
+ }
+}
+window.onresize=fit;
+function paint(){
+ if(!ready)return;
+ ctx.drawImage(raw,0,0);
+ if(!el('overlay').checked)return;
+ const frame=ctx.getImageData(0,0,c.width,c.height), a=frame.data;
+ labels.forEach((v,i)=>{if(v)for(let j=0;j<3;j++)a[4*i+j]=a[4*i+j]*.32+colors[v][j]*.68});
+ ctx.putImageData(frame,0,0);
+}
+function load(i){
+ if(dirty&&!confirm('Discard unsaved brush changes?'))return;
+ ready=false;last=null;dirty=false;historyStack=[];index=(i+cards.length)%cards.length;
+ const card=cards[index];
+ el('count').textContent=(index+1)+' / '+cards.length+' · '+saved.size+' kept';
+ raw.onload=()=>{
+  c.width=raw.naturalWidth;c.height=raw.naturalHeight;
+  labels=saved.get(card.id)?.slice()??Uint8Array.from(atob(card.draft),v=>v.charCodeAt(0)?2:0);
+  ready=true;fit();paint();
+ };
+ raw.src='data:image/png;base64,'+card.image;
+}
+function snapshot(){historyStack.push(labels.slice());if(historyStack.length>30)historyStack.shift();dirty=true}
+function stroke(e){
+ const rect=c.getBoundingClientRect(), x=(e.clientX-rect.left)*c.width/rect.width,y=(e.clientY-rect.top)*c.height/rect.height;
+ const [a,b]=last||[x,y], n=Math.max(1,Math.ceil(Math.hypot(x-a,y-b))),r=(+el('size').value-1)/2;
+ for(let i=1;i<=n;i++){
+  const u=Math.floor(a+(x-a)*i/n),v=Math.floor(b+(y-b)*i/n);
+  for(let j=-r;j<=r;j++)for(let k=-r;k<=r;k++){
+   if(j*j+k*k<=r*r&&u+j>=0&&u+j<c.width&&v+k>=0&&v+k<c.height)labels[(v+k)*c.width+u+j]=brush;
+  }
+ }
+ last=[x,y];paint();
+}
+c.onpointerdown=e=>{if(!ready||!el('overlay').checked)return;c.setPointerCapture(e.pointerId);snapshot();stroke(e)};
+c.onpointermove=e=>{if(last)stroke(e)};
+c.onlostpointercapture=()=>last=null;
+el('overlay').onchange=paint;
+el('undo').onclick=()=>{if(historyStack.length){labels=historyStack.pop();paint()}};
+el('clear').onclick=()=>{if(ready){snapshot();labels.fill(0);paint()}};
+el('back').onclick=()=>load(index-1);el('skip').onclick=()=>load(index+1);
+el('save').onclick=()=>{if(ready){exported='';saved.set(cards[index].id,labels.slice());dirty=false;load(index+1)}};
+let exported='';
+el('download').onclick=()=>{
+ if(!saved.size){el('msg').textContent='Keep at least one review first.';return}
+ const data=JSON.stringify([...saved].map(([id,a])=>({id,labels:btoa(Array.from(a,v=>String.fromCharCode(v)).join(''))})));
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+ link.download='reviews.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);exported=data;
+ el('msg').textContent=saved.size+' reviews exported. Import the JSON to persist them.';
+};
+window.onbeforeunload=e=>{if(dirty||(saved.size&&!exported)){e.preventDefault();e.returnValue=''}};
+load(0);
+</script>

@@ -223,10 +223,12 @@ def avg_precision(y_true: np.ndarray, y_score: np.ndarray) -> float:
     n_pos = int(y_true.sum())
     if n_pos == 0:
         return 0.0
-    tp = np.cumsum(y_sorted)
-    ranks = np.arange(1, len(y_sorted) + 1)
-    prec = tp / ranks
-    return float(np.sum(prec[y_sorted == 1]) / n_pos)
+    # A threshold admits all tied predictions at once, regardless of line order.
+    scores = y_score[order]
+    ends = np.flatnonzero(np.r_[scores[1:] != scores[:-1], True])
+    tp = np.cumsum(y_sorted)[ends]
+    precision = tp / (ends + 1)
+    return float(np.dot(precision, np.diff(tp, prepend=0)) / n_pos)
 
 
 def best_f1_threshold(y_true: np.ndarray, y_score: np.ndarray) -> tuple[float, float]:
