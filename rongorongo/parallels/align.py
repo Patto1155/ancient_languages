@@ -253,6 +253,18 @@ def main() -> None:
         'total_flanked_indels': sum(indels.values()),
         'top_substitutions': top_subs,
         'top_optional_signs': top_indels,
+        # Every flanked substitution pair (consumed by rongorongo/taxonomy/build_graphemes.py).
+        'all_substitutions': [
+            {
+                'code_a': x,
+                'code_b': y,
+                'count': cnt,
+                'object_pairs': sorted(f'{a}-{b}' for a, b in sub_obj_pairs[(x, y)]),
+                'barthel_visual_cosine': (lambda s: round(s, 4) if s is not None else None)(
+                    cosine(protos.get(x), protos.get(y))),
+            }
+            for (x, y), cnt in sorted(subs.items(), key=lambda kv: (-kv[1], kv[0]))
+        ],
         'top_alignments': sorted(alignments, key=lambda r: (-r['score'], r['line_a'], r['line_b']))[:20],
     }
 
