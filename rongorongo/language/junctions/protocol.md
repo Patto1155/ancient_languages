@@ -11,3 +11,7 @@ In an exploratory count outside Staff, 73 often takes 6/64 while 4 has diverse c
 ## Published hand construction transfer
 
 After seeing the six 522–700–(600/400)–59 passages and consulting the Oxford lunar-calendar chapter (chapter 10, group 1), test literal adjacency to {30,59,56} after {6,132}. Does 64 behave similarly? No remapping of 55 or variant 30. Exclude the entire shared family, C and I for primary scores. Exposure in the literature is possible. Use complete CEIPP units within readable runs only. Count target right units by first component and sources by final component. Primary contrast against all other terminal signs, fixed run margins with hypergeometric upper tails for the two source classes, Bonferroni x2. Report component adjacency, reverse direction, deduplication, singletons and pooled data descriptively. Do not infer equivalence from similar rates. A shortfall of informative isolated events is itself a limit.
+
+## Supplemental masked reader
+
+Full G recto and D side b natural images obtained after initial scoring, using curl and pinned source bytes. G shows strong ink-like enhancement. Treat the rendering only as editorial evidence. Same rubric on six isolated windows including Da04 as a repeated calibration. One additional masked reader. No replacement of earlier calls. The Vienna side a image downloaded from Commons (SHA256 73afd9072797602dd040691cbae45a5956293c2fd97d42cf1d462f6f0fd17c93) is too noisy for secure registration.
