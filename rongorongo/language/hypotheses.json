@@ -8,11 +8,28 @@
     "against": "exceptions and editorial splitting",
     "prediction": "majority for each, minority reversed",
     "results": "Fischer 68/73 and 31/33 vs 3/16",
-    "validation": "related tracings only",
+    "validation": "Tracing observation. Only Da04 fully resolved by both masked readers among five exceptional sites. Overlap does not imply physical contact.",
     "dependencies": [],
     "confidence": "established observation in tracings",
-    "next": "blind photo junction review",
+    "next": "Check the Db03 junction on depth data and independently register Sa06",
     "reject": "minority overlap for either on new independent tracings"
+  },
+  {
+    "id": "G4",
+    "description": "6 and 64 occupy the same local slot after 4 in a repeated formula",
+    "assumptions": "Matching passages share structure, variation can be editorial",
+    "reading": "candidate local spelling alternation",
+    "support": "G/K matches 59 4 X 132 56 7 in all five layers. Masked supplemental G reading gives fingers",
+    "against": "H/P switch disputed. Shape classifier changes with crop. No physical K check",
+    "prediction": "Additional parallel passages permit either tip without changing the frame",
+    "results": "1 CEIPP switch among 36 two-sided component comparisons involving 6 or 64 vs 26 unchanged and 9 other changes",
+    "validation": "one related passage across editions, no blind occurrence",
+    "dependencies": [
+      "G2"
+    ],
+    "confidence": "established positional correspondence, interpretation unresolved",
+    "next": "independent Pr04/0086 reading versus Hr05/0019",
+    "reject": "reject this spelling argument if G and K tips are identical on verified surfaces"
   },
   {
     "id": "G2",
@@ -20,7 +37,7 @@
     "assumptions": "CEIPP dot join",
     "reading": "4 favors 64 and 73 favors 6",
     "support": "107/114 modal",
-    "against": "D has both exceptions in 3D edition",
+    "against": "D exceptions survive in the published 3D transcription. Masked Da04 fork and Gr02 curved fingers challenge categorical selection.",
     "prediction": "association within objects",
     "results": "conditional upper tail 4.43e-10 overall vs .183 isolated",
     "validation": "exploratory, repeated formulas",
@@ -28,7 +45,7 @@
       "G1"
     ],
     "confidence": "candidate structural constraint",
-    "next": "matched photo review of seven exceptions",
+    "next": "Blind Pr04/0086 and Hr05/0019 comparison with nearby controls",
     "reject": "no preference in independent mixed-base sample with adequate precision"
   },
   {
@@ -45,6 +62,23 @@
     "confidence": "established benchmark observation",
     "next": "joint segmentation on unseen chants",
     "reject": "no gain under mixed test"
+  },
+  {
+    "id": "G5",
+    "description": "73 selects arm continuations more often than 4 in complete joined units",
+    "assumptions": "CEIPP unit-initial base",
+    "reading": "attachment preference",
+    "support": "39/43 vs 66/158 outside Staff",
+    "against": "only two informative isolated objects after deduplication",
+    "prediction": "higher proportion after 73 within objects",
+    "results": "8/10 p=.055, distinct 9/10 p=.011, isolated 1/2 p=.75",
+    "validation": "exposed and family dependent",
+    "dependencies": [
+      "G2"
+    ],
+    "confidence": "candidate constraint",
+    "next": "test new mixed-base inscriptions",
+    "reject": "reject transfer if adequately powered new mixed-base objects favor 4"
   },
   {
     "id": "G3",
@@ -124,5 +158,35 @@
     "confidence": "failed for this estimator",
     "next": "evaluate more strongly pooled model on fresh texts",
     "reject": "neither direction beats baseline"
+  },
+  {
+    "id": "G6",
+    "description": "451 can replace 4.64 in Hr06 vs Pr05",
+    "assumptions": "short exact flanks identify corresponding positions",
+    "reading": "substitution",
+    "support": "two complete adjacent units on each side match",
+    "against": "451 already occurs in both earlier slots and rrtop records both later 4.64 forms",
+    "prediction": "longer contexts align the same centers",
+    "results": "one apparent substitution among 17 directed strict matches, lost in extended alignment",
+    "validation": "retrospective",
+    "dependencies": [],
+    "confidence": "rejected for this alignment",
+    "next": "require nonrepeating outer anchors for new proposals",
+    "reject": "different repetition indices defeat this comparison"
+  },
+  {
+    "id": "M1",
+    "description": "Literal hand adjacency to 30,59,56 transfers outside known formulae",
+    "assumptions": "complete CEIPP boundaries, 6 or 132 as hand",
+    "reading": "candidate hand construction",
+    "support": "3 pooled terminal 132 hits",
+    "against": "all B/G/K in one shared formula, no isolated 132",
+    "prediction": "excess of adjacent targets in isolated runs excluding C and I",
+    "results": "0/32 vs .29 expected and fork 0/19 vs 0 expected, both adjusted p=1",
+    "validation": "no power for 132",
+    "dependencies": [],
+    "confidence": "unresolved",
+    "next": "seek a new nonparallel 132 occurrence with following unit",
+    "reject": "reject enrichment only with sufficient informative isolated runs"
   }
 ]

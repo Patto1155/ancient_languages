@@ -2,6 +2,8 @@
 
 Research handover, 17 December 2026. This supersedes the interpretation in PR #13 at f90611e. The original report remains in Git history. See the [prediction log](DESIGN.md), [ranked register](hypotheses.json) and [synthetic controls](BENCHMARK.md).
 
+[Follow-up on masked readings and parallel substitutions](junctions/README.md) updates the next experiments below.
+
 ## Main finding
 
 A proposed grammatical prefix often starts **inside one drawn or catalogued group**. In 225 non-Staff occurrences of the eligible A B [X] C frames, 86 A–B edges are internal to one expanded code and 96 connect components of the same CEIPP unit. Only 43 cross a unit boundary. A particle could be attached in writing. These observations remove the basis for reading the two components as independent words purely from positional asymmetry.
