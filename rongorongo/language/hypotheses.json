@@ -20,15 +20,15 @@
     "assumptions": "Matching passages share structure, variation can be editorial",
     "reading": "candidate local spelling alternation",
     "support": "G/K matches 59 4 X 132 56 7 in all five layers. Masked supplemental G reading gives fingers",
-    "against": "H/P switch disputed. Shape classifier changes with crop. No physical K check",
+    "against": "H/P switch disputed. Shape classifier changes with crop. No physical K check P print looks fork-like but control fails. H neighboring signs also trigger split detector.",
     "prediction": "Additional parallel passages permit either tip without changing the frame",
     "results": "1 CEIPP switch among 36 two-sided component comparisons involving 6 or 64 vs 26 unchanged and 9 other changes",
-    "validation": "one related passage across editions, no blind occurrence",
+    "validation": "one related passage across editions, no blind occurrence; independent print inspection abstained on both H/P terminals",
     "dependencies": [
       "G2"
     ],
     "confidence": "established positional correspondence, interpretation unresolved",
-    "next": "independent Pr04/0086 reading versus Hr05/0019",
+    "next": "Raking-light or depth imaging of P84\u201394 and H17\u201327 with nearby controls",
     "reject": "reject this spelling argument if G and K tips are identical on verified surfaces"
   },
   {
@@ -45,7 +45,7 @@
       "G1"
     ],
     "confidence": "candidate structural constraint",
-    "next": "Blind Pr04/0086 and Hr05/0019 comparison with nearby controls",
+    "next": "Blind direct relief readings of Pr04/86 and Hr05/19 with controls after inconclusive print audit",
     "reject": "no preference in independent mixed-base sample with adequate precision"
   },
   {
@@ -188,5 +188,22 @@
     "confidence": "unresolved",
     "next": "seek a new nonparallel 132 occurrence with following unit",
     "reject": "reject enrichment only with sufficient informative isolated runs"
+  },
+  {
+    "id": "G7",
+    "description": "H/P preserve the same fork in the first blade group",
+    "assumptions": "Print contours reflect incisions and permit tip discrimination",
+    "reading": "Hr05/19 and Pr04/86 both 64 vs P86 as 6",
+    "support": "CEIPP and rongopy agree, P plate has a fork-like split",
+    "against": "Three layers give 6 on P. Printed controls fail resolution or specificity.",
+    "prediction": "Both first tips and second controls show angular forks on relief",
+    "results": "P86 split in 7/8 settings vs P93 4/8. H19 3/8 vs H26 4/8 and neighboring H24 7/8. Settings are dependent.",
+    "validation": "Print examination only, no blind relief evidence",
+    "dependencies": [
+      "G4"
+    ],
+    "confidence": "unresolved competing reading",
+    "next": "Capture Pr04/84\u201394 with opposing illumination",
+    "reject": "Unambiguous curved fingers at either first tip with resolved fork control"
   }
 ]

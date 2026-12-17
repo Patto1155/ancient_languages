@@ -53,6 +53,8 @@ The conditional null reassigns target indicators among transition positions with
 
 ## Next decision
 
+[Surface follow-up](surface/README.md) located both groups in print. Neither disputed terminal passed the controls. Direct relief evidence is still needed.
+
 Prioritize a calibrated, independently registered image of Pr04 component 86 alongside Hr05 component 19, masking the surroundings for classification. Include the nearby second 4.64 as an internal control. Freeze tip predictions before opening the images. If P shows the fork, the strongest long-context alternation disappears. If it shows fingers, a second passage supports testing local interchangeability. Neither outcome supplies a sound or translation.
 
 ## Reproduction
