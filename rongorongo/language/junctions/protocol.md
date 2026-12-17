@@ -15,3 +15,7 @@ After seeing the six 522–700–(600/400)–59 passages and consulting the Oxfo
 ## Supplemental masked reader
 
 Full G recto and D side b natural images obtained after initial scoring, using curl and pinned source bytes. G shows strong ink-like enhancement. Treat the rendering only as editorial evidence. Same rubric on six isolated windows including Da04 as a repeated calibration. One additional masked reader. No replacement of earlier calls. The Vienna side a image downloaded from Commons (SHA256 73afd9072797602dd040691cbae45a5956293c2fd97d42cf1d462f6f0fd17c93) is too noisy for secure registration.
+
+## Exploratory graphic challenge after inspecting G/K and H/P
+
+The CEIPP analysis found one raw 6/64 switch in matching two-component flanks, G/K. Three related layers add H/P, where CEIPP instead repeats 64. The investigator saw the Barthel tracings. Freeze a reproducible check on whether the linked vector shapes themselves distinguish those four tips. Use the upper third of each normalized component mask, cosine to mean class shapes, fit only on isolated objects excluding Staff. Score all other objects in the shared cluster as controls. Check whole-mask sensitivity. No claim of new surface validation. Count all alternatives to either tip at the same flank threshold before inferring any special status.
