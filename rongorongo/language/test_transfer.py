@@ -46,3 +46,26 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(result['n'],{'C':0,'D':1})
         self.assertGreater(result['left']['mean'],0)
         self.assertEqual(result['right']['mean'],0)
+
+    def test_two_implementations_of_frame_filter(self):
+        from order_null import blocks,count
+        from ablation import variants
+        data = list(variants())
+        for name,n in zip(('tier','raw'),count(list(blocks()))):
+            lines = [dict(item=t,t1=v[name]) for t,v,_ in data]
+            self.assertEqual(len(phrase.filter_eligible(phrase.extract_frames(lines,'ABXC'))),n)
+
+    def test_tracing_inventory(self):
+        import csv
+        with sqlite3.connect(f'file:{ATLAS_DB}?mode=ro',uri=True) as db:
+            marks = {i:(s,str(k) if k is not None else '',raw)
+                     for i,s,k,raw in db.execute('select id,status,code,raw from marks where drawing is not null')}
+        with (ATLAS_DB.parent/'pixels/index.csv').open() as f:
+            self.assertEqual(marks,{r['id']:(r['status'],r['code'],r['raw']) for r in csv.DictReader(f)})
+
+    def test_boundary_oracle(self):
+        import boundaries as b
+        ref,tests = b.load_splits()
+        result = b.experiment(tests['kieviet_held_chapters'],b.profiles(ref)[1],b.stages()['word_cipher'],11)
+        self.assertEqual(result['oracle'],result['single'])
+        self.assertEqual(result['oracle']['token_f1'],1)

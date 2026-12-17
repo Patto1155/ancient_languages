@@ -15,9 +15,8 @@ Tests three concrete linguistic predictions:
   1. Tail enrichment in [X] vs. corpus baseline (Fisher exact test, token-level and
      per-frame BH-FDR).
   2. Proclitic / enclitic branching asymmetry (`H_right - H_left`):
-     left framers A > baseline, right framers B (or C) < baseline, and paired
-     `asym(A) - asym(B) > 0` across frames (Mann-Whitney U & Wilcoxon signed-rank).
-  3. Leak-free holdout prediction: discover frames strictly on `cluster_01`
+     left framers A > baseline, right framers B (or C) < baseline, using distinct signs vs complement.
+  3. Retrospective holdout prediction: discover frames strictly on `cluster_01`
      ({A,B,E,G,H,K,P,Q,R}) and evaluate on the 17 isolated objects (and 16 excl. I):
        - Exact filler prediction (Top-1, Top-5, cross-entropy vs. unigram baseline)
        - Structural class prediction (`Tail` vs. `Core` ROC-AUC & train/holdout correlation)
@@ -100,19 +99,22 @@ def load_corpus():
     finally:
         con.close()
 
-    by_line: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    run = 0
+    by_line: dict[tuple[str, str, int], list[str]] = collections.defaultdict(list)
     all_counts = collections.Counter()
     for item, label, code, status in rows:
         if status == "numbered" and code not in (None, 0, 999):
             t1s = code_to_t1.get(int(code), [f"b{int(code)}"])
-            by_line[(item, label)].extend(t1s)
+            by_line[(item, label, run)].extend(t1s)
             all_counts.update(t1s)
+        else:
+            run += 1
 
     core52 = {g for g, _ in all_counts.most_common(52)}
     lines = [
-        {"item": item, "label": label, "t1": by_line[(item, label)]}
-        for (item, label) in sorted(by_line.keys())
-        if by_line[(item, label)]
+        {"item": item, "label": label, "t1": by_line[(item, label, run)]}
+        for (item, label, run) in sorted(by_line.keys())
+        if by_line[(item, label, run)]
     ]
     return lines, core52, c01
 
@@ -294,31 +296,17 @@ def analyze_pattern(lines: list[dict], core52: set[str], asym_map: dict[str, dic
         unique_left_types.add(ls)
         unique_right_types.add(rs)
 
-    if len(frame_left_asyms) >= 5:
-        _, p_left_vs_base_type = stats.mannwhitneyu(
-            [asym_map[g]["asym"] for g in unique_left_types],
-            corpus_type_asyms,
-            alternative="greater",
-        )
-        _, p_right_vs_base_type = stats.mannwhitneyu(
-            [asym_map[g]["asym"] for g in unique_right_types],
-            corpus_type_asyms,
-            alternative="less",
-        )
-        _, p_left_vs_base_frame = stats.mannwhitneyu(
-            frame_left_asyms, corpus_type_asyms, alternative="greater"
-        )
-        _, p_right_vs_base_frame = stats.mannwhitneyu(
-            frame_right_asyms, corpus_type_asyms, alternative="less"
-        )
-        diffs = np.array(frame_left_asyms) - np.array(frame_right_asyms)
-        nz = diffs[np.abs(diffs) > 1e-12]
-        _, p_paired = stats.wilcoxon(nz, alternative="greater") if len(nz) >= 5 else (0.0, 1.0)
-        frac_left_gt_right = float(np.mean(diffs > 0))
-    else:
-        p_left_vs_base_type = p_right_vs_base_type = 1.0
-        p_left_vs_base_frame = p_right_vs_base_frame = p_paired = 1.0
-        frac_left_gt_right = 0.0
+    # Disjoint signs, restricted to the same minimum frequency on both sides.
+    def compare(selected, alternative):
+        groups = [[v["asym"] for g, v in asym_map.items()
+                   if v["count"] >= 10 and (g in selected) == inside]
+                  for inside in (True, False)]
+        return stats.mannwhitneyu(*groups, alternative=alternative).pvalue if all(groups) else 1.
+
+    p_left_vs_base_type = compare(unique_left_types, "greater")
+    p_right_vs_base_type = compare(unique_right_types, "less")
+    diffs = np.array(frame_left_asyms) - np.array(frame_right_asyms)
+    frac_left_gt_right = float(np.mean(diffs > 0)) if len(diffs) else 0.
 
     # Top Tail-enriched and Core-enriched frames
     tail_enriched = sorted(
@@ -380,9 +368,6 @@ def analyze_pattern(lines: list[dict], core52: set[str], asym_map: dict[str, dic
             "token_weighted_right_asym": round(float(np.mean(right_tok_asyms)), 4) if right_tok_asyms else 0.0,
             "mw_p_unique_left_gt_base": float(f"{p_left_vs_base_type:.4e}"),
             "mw_p_unique_right_lt_base": float(f"{p_right_vs_base_type:.4e}"),
-            "mw_p_frame_left_gt_base": float(f"{p_left_vs_base_frame:.4e}"),
-            "mw_p_frame_right_lt_base": float(f"{p_right_vs_base_frame:.4e}"),
-            "paired_wilcoxon_p_left_gt_right": float(f"{p_paired:.4e}"),
             "frac_frames_left_gt_right": round(frac_left_gt_right, 4),
         },
         "top_frames_by_freq": per_frame_rows[:20],
@@ -403,7 +388,7 @@ def holdout_prediction_test(
     train_uni = collections.Counter(g for ln in train_lines for g in ln["t1"])
     train_total = sum(train_uni.values())
     train_vocab = list(train_uni.keys())
-    V = max(1, len(train_vocab))
+    V = len(train_vocab) + 1  # one shared unknown bucket
     train_top1 = train_uni.most_common(1)[0][0]
     train_top5 = {g for g, _ in train_uni.most_common(5)}
     train_tail_base = sum(c for g, c in train_uni.items() if g not in core52) / max(1, train_total)
@@ -552,11 +537,12 @@ def main() -> None:
     res_incl_axb = analyze_pattern(lines, core52, asym_incl_i, "AXB")
     res_incl_abxc = analyze_pattern(lines, core52, asym_incl_i, "ABXC")
 
-    # Leak-free holdout tests: cluster_01 -> isolated (all 17, and 16 excl. I)
+    # Retrospective holdout tests: cluster_01 -> isolated (all 17, and 16 excl. I)
     train_c01 = [ln for ln in lines if ln["item"] in c01]
     eval_iso_all = [ln for ln in lines if ln["item"] not in c01]
     eval_iso_noi = [ln for ln in lines if ln["item"] not in c01 and ln["item"] != "I"]
 
+    core52 = {g for g, _ in collections.Counter(g for ln in train_c01 for g in ln["t1"]).most_common(52)}
     ho_axb_all = holdout_prediction_test(train_c01, eval_iso_all, core52, "AXB", "isolated_all_17")
     ho_axb_noi = holdout_prediction_test(train_c01, eval_iso_noi, core52, "AXB", "isolated_excl_I_16")
     ho_abxc_all = holdout_prediction_test(train_c01, eval_iso_all, core52, "ABXC", "isolated_all_17")
@@ -570,8 +556,8 @@ def main() -> None:
                 "min_distinct_tablets": MIN_TABLETS,
                 "min_tablets_outside_HPQ": MIN_NON_HPQ,
             },
-            "n_lines_all": len(lines),
-            "n_lines_excl_I": len(lines_excl_i),
+            "n_runs_all": len(lines),
+            "n_runs_excl_I": len(lines_excl_i),
         },
         "whole_corpus_excl_I": {
             "AXB": res_excl_axb,
@@ -581,7 +567,7 @@ def main() -> None:
             "AXB": res_incl_axb,
             "ABXC": res_incl_abxc,
         },
-        "leak_free_holdout_cluster01_to_isolated": {
+        "retrospective_holdout_cluster01_to_isolated": {
             "AXB_isolated_all": ho_axb_all,
             "AXB_isolated_excl_I": ho_axb_noi,
             "ABXC_isolated_all": ho_abxc_all,
@@ -604,11 +590,9 @@ def main() -> None:
         print(
             f"  [{tag:12s}] elig={res['n_eligible_frames']:3d} slots={res['eligible_slot_tokens']:4d} | "
             f"Tail: {te['slot_filler_tail_rate']:.4f} vs {te['corpus_baseline_tail_rate']:.4f} (OR={te['odds_ratio_vs_rest']:.3f}, p={te['fisher_p']}) | "
-            f"Asym L={fa['frame_left_mean_asym']:+.3f} (p={fa['mw_p_frame_left_gt_base']}) R={fa['frame_right_mean_asym']:+.3f} (p={fa['mw_p_frame_right_lt_base']}) "
-            f"paired L>R={fa['frac_frames_left_gt_right']:.2f} (p={fa['paired_wilcoxon_p_left_gt_right']})"
         )
-    print("\nLeak-free holdout (cluster_01 -> isolated):")
-    for tag, ho in out["leak_free_holdout_cluster01_to_isolated"].items():
+    print("\nRetrospective holdout (cluster_01 -> isolated):")
+    for tag, ho in out["retrospective_holdout_cluster01_to_isolated"].items():
         if ho.get("n_eval_hits", 0) == 0:
             print(f"  [{tag}] 0 hits")
             continue

@@ -136,11 +136,14 @@ def load_rongorongo_tier1() -> tuple[list[tuple[str, list[str]]], set[str]]:
     finally:
         con.close()
 
-    by_line: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    run = 0
+    by_line: dict[tuple[str, str, int], list[str]] = collections.defaultdict(list)
     for item, line_id, code, status in rows:
         if status == "numbered" and code not in (None, 0, 999):
-            by_line[(item, line_id)].extend(code_to_t1.get(int(code), [f"b{int(code)}"]))
-    return [(item, seq) for (item, _), seq in sorted(by_line.items()) if seq], c01
+            by_line[(item, line_id, run)].extend(code_to_t1.get(int(code), [f"b{int(code)}"]))
+        else:
+            run += 1
+    return [(item, seq) for (item, _, _), seq in sorted(by_line.items()) if seq], c01
 
 
 # -------------------- Part A: PMI & Branching-Entropy Chunking --------------------

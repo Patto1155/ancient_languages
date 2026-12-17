@@ -1,4 +1,128 @@
 [
-{"id":"P1","description":"Productive independent h200 h6 and h4 h6 prefixes","assumptions":"Tier 1 order reflects independent signs","reading":"prefix before variable content","support":"29 eligible ABXC frames overall","against":"forward edges concentrate inside codes or joined units","prediction":"forward majority across units","results":"0/3 and 0/4 informative isolated objects, adjusted p=1 each","validation":"exposed","dependencies":[],"confidence":"failed directional prediction","next":"test exact joined pairs","reject":"no forward majority in either lead"},
-{"id":"T1","description":"Single neighbor predicts novel triple center","assumptions":"raw signs, fixed smoothing 10","reading":"local transition","support":"prior top one frame result","against":"negative mean gain on both sides","prediction":"positive log gain on most objects","results":"0/12 left and 1/12 right wins vs unigram, adjusted p=1","validation":"retrospective","dependencies":[],"confidence":"failed for this estimator","next":"evaluate more strongly pooled model on fresh texts","reject":"neither direction beats baseline"}
+  {
+    "id": "G1",
+    "description": "Forward 4.64 and 73.6 favor horizontal overlap",
+    "assumptions": "Adjacent numbered paths, non-Staff",
+    "reading": "candidate graphic groups",
+    "support": "Barthel 71/74 and 33/33 vs 4/16 reversed",
+    "against": "exceptions and editorial splitting",
+    "prediction": "majority for each, minority reversed",
+    "results": "Fischer 68/73 and 31/33 vs 3/16",
+    "validation": "related tracings only",
+    "dependencies": [],
+    "confidence": "established observation in tracings",
+    "next": "blind photo junction review",
+    "reject": "minority overlap for either on new independent tracings"
+  },
+  {
+    "id": "G2",
+    "description": "Base constrains attachment choice",
+    "assumptions": "CEIPP dot join",
+    "reading": "4 favors 64 and 73 favors 6",
+    "support": "107/114 modal",
+    "against": "D has both exceptions in 3D edition",
+    "prediction": "association within objects",
+    "results": "conditional upper tail 4.43e-10 overall vs .183 isolated",
+    "validation": "exploratory, repeated formulas",
+    "dependencies": [
+      "G1"
+    ],
+    "confidence": "candidate structural constraint",
+    "next": "matched photo review of seven exceptions",
+    "reject": "no preference in independent mixed-base sample with adequate precision"
+  },
+  {
+    "id": "B1",
+    "description": "Supplied word boundaries improve mixed recovery",
+    "assumptions": "synthetic Rapa Nui, fixed matcher",
+    "reading": "nine function forms",
+    "support": "gain on both splits",
+    "against": "clean word cipher needs no segmentation",
+    "prediction": "gold beats PMI",
+    "results": "exact F1 .644 vs .164 and .323 vs .005",
+    "validation": "synthetic only",
+    "dependencies": [],
+    "confidence": "established benchmark observation",
+    "next": "joint segmentation on unseen chants",
+    "reject": "no gain under mixed test"
+  },
+  {
+    "id": "G3",
+    "description": "Joined forms select different flanks",
+    "assumptions": "within-object exchangeability",
+    "reading": "distinct construction slots",
+    "support": "small positive gains",
+    "against": "zero gain isolated only",
+    "prediction": "predict from either neighbor",
+    "results": "adjusted .105 left and .492 right vs label shuffles",
+    "validation": "exposed",
+    "dependencies": [
+      "G2"
+    ],
+    "confidence": "unresolved",
+    "next": "masked parallel substitution test",
+    "reject": "equivalence within a predeclared useful margin on adequately powered new data"
+  },
+  {
+    "id": "Q1",
+    "description": "Top 30 one-to-one particle alignment",
+    "assumptions": "Tier 1, normalized reference",
+    "reading": "frequent word signs",
+    "support": "cipher recovers 30/30, excluding Staff improves comparison",
+    "against": "permuted matrix beats pooled score",
+    "prediction": "beat permuted reference",
+    "results": "pinned .230 vs .345 over random",
+    "validation": "exposed, one control draw",
+    "dependencies": [],
+    "confidence": "failed pooled test",
+    "next": "repeat with historical genre controls",
+    "reject": "pooled gain below permuted reference"
+  },
+  {
+    "id": "F1",
+    "description": "Excess ABXC frames beyond unit inventory",
+    "assumptions": "run-local random order",
+    "reading": "productive four-sign construction",
+    "support": "29 eligible Tier frames",
+    "against": "null interval 19 to 33",
+    "prediction": "upper tail after three comparisons",
+    "results": "adjusted .627 Tier, .384 raw, 1 units",
+    "validation": "exploratory",
+    "dependencies": [
+      "P1"
+    ],
+    "confidence": "failed count test",
+    "next": "test specific masked substitutions",
+    "reject": "adjusted p above .05 for count test"
+  },
+  {
+    "id": "P1",
+    "description": "Productive independent h200 h6 and h4 h6 prefixes",
+    "assumptions": "Tier 1 order reflects independent signs",
+    "reading": "prefix before variable content",
+    "support": "29 eligible ABXC frames overall",
+    "against": "forward edges concentrate inside codes or joined units",
+    "prediction": "forward majority across units",
+    "results": "0/3 and 0/4 informative isolated objects, adjusted p=1 each",
+    "validation": "exposed",
+    "dependencies": [],
+    "confidence": "failed directional prediction",
+    "next": "test exact joined pairs",
+    "reject": "no forward majority in either lead"
+  },
+  {
+    "id": "T1",
+    "description": "Single neighbor predicts novel triple center",
+    "assumptions": "raw signs, fixed smoothing 10",
+    "reading": "local transition",
+    "support": "prior top one frame result",
+    "against": "negative mean gain on both sides",
+    "prediction": "positive log gain on most objects",
+    "results": "0/12 left and 1/12 right wins vs unigram, adjusted p=1",
+    "validation": "retrospective",
+    "dependencies": [],
+    "confidence": "failed for this estimator",
+    "next": "evaluate more strongly pooled model on fresh texts",
+    "reject": "neither direction beats baseline"
+  }
 ]

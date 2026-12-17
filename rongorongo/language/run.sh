@@ -78,7 +78,7 @@ ex3_compact = {
     "meta": ex3["meta"],
     "whole_corpus_excl_I": {k: trim_ex3_block(v) for k, v in ex3["whole_corpus_excl_I"].items()},
     "whole_corpus_incl_I": {k: trim_ex3_block(v) for k, v in ex3["whole_corpus_incl_I"].items()},
-    "leak_free_holdout_cluster01_to_isolated": ex3["leak_free_holdout_cluster01_to_isolated"],
+    "retrospective_holdout_cluster01_to_isolated": ex3["retrospective_holdout_cluster01_to_isolated"],
 }
 
 combined = {

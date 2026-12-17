@@ -104,6 +104,8 @@ def load_corpus():
     by_line_t1: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
     t1_counts: collections.Counter[str] = collections.Counter()
 
+    runs = collections.defaultdict(dict)
+    run = 0
     for item, label, seq, code, status in rows:
         if status == "numbered" and code not in (None, 0, 999):
             c = int(code)
@@ -111,6 +113,9 @@ def load_corpus():
             by_line_codes[(item, label)].append(c)
             by_line_t1[(item, label)].extend(t1s)
             t1_counts.update(t1s)
+            runs[item, label].setdefault(run, []).extend(t1s)
+        else:
+            run += 1
 
     core52 = {g for g, _ in t1_counts.most_common(52)}
 
@@ -124,6 +129,7 @@ def load_corpus():
                 "label": label,
                 "side": side,
                 "codes": by_line_codes[(item, label)],
+                "runs": list(runs[item, label].values()),
                 "t1": by_line_t1[(item, label)],
             }
         )
@@ -170,12 +176,12 @@ def compute_line_profile(line: dict, motif_rate: float, core52: set[str]) -> dic
     c040 = sum(1 for c in codes if c == 40)
     c200 = sum(1 for g in t1 if g == "h200")
     c600 = sum(1 for g in t1 if g == "h600")
-    abab = sum(
-        1
-        for i in range(nt - 3)
-        if t1[i] == t1[i + 2] and t1[i + 1] == t1[i + 3] and t1[i] != t1[i + 1]
-    )
-    redup = sum(1 for a, b in zip(t1, t1[1:]) if a == b)
+    runs = line["runs"]
+    abab = sum(a == c and b == d and a != b for r in runs
+               for a,b,c,d in zip(r,r[1:],r[2:],r[3:]))
+    redup = sum(a == b for r in runs for a,b in zip(r,r[1:]))
+    opp3 = sum(max(0,len(r)-3) for r in runs)
+    opp1 = sum(len(r)-1 for r in runs)
     tail = sum(1 for g in t1 if g not in core52)
     ttr = len(set(t1)) / max(1, nt)
 
@@ -189,7 +195,7 @@ def compute_line_profile(line: dict, motif_rate: float, core52: set[str]) -> dic
         "c_040": c040,
         "c_h200": c200,
         "c_h600": c600,
-        "c_abab": abab,
+        "c_abab": abab, "opp3": opp3, "opp1": opp1,
         "c_redup": redup,
         "c_tail": tail,
         "h76_rate": c76 / max(1, nt),
@@ -197,11 +203,11 @@ def compute_line_profile(line: dict, motif_rate: float, core52: set[str]) -> dic
         "h200_h600_rate": (c200 + c600) / max(1, nt),
         "h200_rate": c200 / max(1, nt),
         "h600_rate": c600 / max(1, nt),
-        "abab_rate": abab / max(1, nt - 3) if nt >= 4 else 0.0,
-        "redup_rate": redup / max(1, nt - 1) if nt >= 2 else 0.0,
+        "abab_rate": abab / max(1, opp3) if nt >= 4 else 0.0,
+        "redup_rate": redup / max(1, opp1) if nt >= 2 else 0.0,
         "tail_rate": tail / max(1, nt),
         "ttr": ttr,
-        "mattr20": mattr(t1, 20),
+        "mattr20": sum(len(r)*mattr(r) for r in runs)/nt,
         "motif_rate": motif_rate,
     }
 
@@ -216,9 +222,9 @@ def compute_tablet_profile(item: str, lines: list[dict], line_profs: list[dict],
     c200 = sum(p["c_h200"] for p in line_profs)
     c600 = sum(p["c_h600"] for p in line_profs)
     abab = sum(p["c_abab"] for p in line_profs)
-    abab_opp = sum(max(0, p["n_t1"] - 3) for p in line_profs)
+    abab_opp = sum(p["opp3"] for p in line_profs)
     redup = sum(p["c_redup"] for p in line_profs)
-    redup_opp = sum(max(0, p["n_t1"] - 1) for p in line_profs)
+    redup_opp = sum(p["opp1"] for p in line_profs)
     tail = sum(p["c_tail"] for p in line_profs)
     motif_cov = sum(p["motif_rate"] * p["n_t1"] for p in line_profs) / max(1, nt)
     mean_line_ttr = float(np.mean([p["ttr"] for p in line_profs]))
@@ -241,7 +247,7 @@ def compute_tablet_profile(item: str, lines: list[dict], line_profs: list[dict],
         "tail_rate": tail / max(1, nt),
         "ttr": len(set(all_t1)) / max(1, nt),
         "mean_line_ttr": mean_line_ttr,
-        "mattr20": mattr(all_t1, 20),
+        "mattr20": sum(p["mattr20"]*p["n_t1"] for p in line_profs)/nt,
         "motif_rate": motif_cov,
     }
 
@@ -474,9 +480,9 @@ def analyze_recto_verso(tablet_line_profs: dict[str, list[dict]]) -> dict:
         for fname, ckey, dkey in test_feats:
             def denom(ps):
                 if dkey == "abab_opp":
-                    return sum(max(0, p["n_t1"] - 3) for p in ps)
+                    return sum(p["opp3"] for p in ps)
                 if dkey == "redup_opp":
-                    return sum(max(0, p["n_t1"] - 1) for p in ps)
+                    return sum(p["opp1"] for p in ps)
                 return sum(p[dkey] for p in ps)
 
             rc = sum(p[ckey] for p in r_ps)
@@ -573,7 +579,8 @@ def main() -> None:
 
     for it in eligible_items:
         lns = by_tablet[it]
-        m_rates = repeating_3gram_coverage([ln["t1"] for ln in lns])
+        rates = iter(repeating_3gram_coverage([r for ln in lns for r in ln["runs"]]))
+        m_rates = [sum(len(r)*next(rates) for r in ln["runs"])/len(ln["t1"]) for ln in lns]
         lprofs = [compute_line_profile(ln, mr, core52) for ln, mr in zip(lns, m_rates)]
         tablet_line_profs[it] = lprofs
         all_line_profs.extend(lprofs)
