@@ -235,5 +235,20 @@
     "confidence": "observed",
     "next": "test covariation outside G/K",
     "reject": "new extended or missing slots"
+  },
+  {
+    "id": "C2",
+    "description": "G/K coordinated 600 versus 400",
+    "assumptions": "edition codes preserve distinctions",
+    "reading": "possible copied variant",
+    "support": "three coordinated positions across five editions",
+    "against": "only N and O outside family after X 4, neither 405 nor 605",
+    "prediction": "prefix tracks slot",
+    "results": "two matches in 27 forward starts, no reverse among three",
+    "validation": "no transfer",
+    "dependencies": [],
+    "confidence": "unresolved",
+    "next": "inspect all three physical positions together",
+    "reject": "mismatched verified prefix and slot"
   }
 ]
