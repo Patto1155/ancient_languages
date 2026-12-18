@@ -1,0 +1,4455 @@
+{
+ "banks": {
+  "metric_net_transfer_v1_barthel.pt": {
+   "checkpoint": "14c9060845b61604faa950dfd22c83560b51be04ce5305068f9a6876532e61da",
+   "fields": [
+    "classes",
+    "emb_dim",
+    "state_dict"
+   ],
+   "classes_match": true,
+   "train": "679bca4e4828e940dc49aef097586716452dda5c97dfcac94ca87da876250249",
+   "test": "e57511d852642a77d069f337c4612f2feadf391f64664d73a51520543d0d767f",
+   "items": [
+    "B",
+    "E",
+    "G",
+    "H",
+    "K",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R"
+   ],
+   "n": 7425,
+   "test_n": 507,
+   "exact_test_overlap": 0
+  },
+  "metric_net_family_holdout_barthel.pt": {
+   "checkpoint": "dcdfe09c523acc4794c9bec23f2e67fee80e65d65d3328db2c78c8135b9f814c",
+   "fields": [
+    "classes",
+    "emb_dim",
+    "state_dict"
+   ],
+   "classes_match": true,
+   "train": "52e6c94ba705276f721ff659191b0fbde6e692cd0fedbbbd5181cf977ba5662e",
+   "test": "fe7ed6bdb9d94df6b744f49bc706db6dea8d4c8a363a1843b1f5835421765c4d",
+   "items": [
+    "A",
+    "B",
+    "E",
+    "G",
+    "H",
+    "K",
+    "P",
+    "Q",
+    "R"
+   ],
+   "n": 8993,
+   "test_n": 4868,
+   "exact_test_overlap": 0
+  },
+  "metric_net_no_keiti_barthel.pt": {
+   "checkpoint": "df8b42aea04f3a1921cda8c400f8f4d476bef0a5fcc6eec9398026f23ca9886d",
+   "fields": [
+    "classes",
+    "emb_dim",
+    "state_dict"
+   ],
+   "classes_match": true,
+   "train": "b1f9d979706fa1d15d1c475f2d36f7dedabd1a39caea87156206b0bc5613d518",
+   "test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "items": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "X"
+   ],
+   "n": 13035,
+   "test_n": 0,
+   "exact_test_overlap": 0
+  },
+  "metric_net_transfer_v1_fischer.pt": {
+   "checkpoint": "57293c60547481fad363bfa0c69523abf02b9ea9fbb943a9a78edf4c7c3d7a13",
+   "fields": [
+    "classes",
+    "emb_dim",
+    "state_dict"
+   ],
+   "classes_match": true,
+   "train": "ed989dd86c9894d4fe043ebf993b1ad6c2d6fb7d3485c35f221e017dc23572f8",
+   "test": "d2750be90e50dfc8c8b2b73a20c547625f0e807192652484536b2260a77eba35",
+   "items": [
+    "B",
+    "E",
+    "G",
+    "H",
+    "K",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R"
+   ],
+   "n": 7425,
+   "test_n": 507,
+   "exact_test_overlap": 0
+  },
+  "metric_net_family_holdout_fischer.pt": {
+   "checkpoint": "d0e0baa88db25aa06a3997be17804111640fbbfb7233af6dd9f6211ab159cc40",
+   "fields": [
+    "classes",
+    "emb_dim",
+    "state_dict"
+   ],
+   "classes_match": true,
+   "train": "498da001e9302b686ff88f4febbb327046f7830a65b0e4f0351d9c30f1f2197a",
+   "test": "6c44a05290c587be8427ecd9d63f70024c5b2c1401567528759107ead0f4a177",
+   "items": [
+    "A",
+    "B",
+    "E",
+    "G",
+    "H",
+    "K",
+    "P",
+    "Q",
+    "R"
+   ],
+   "n": 8997,
+   "test_n": 5060,
+   "exact_test_overlap": 0
+  }
+ },
+ "records": {
+  "ceipp/Ev02/0035": {
+   "line": "ceipp/Ev02",
+   "code": 44,
+   "box": [
+    373,
+    519,
+    486,
+    583
+   ],
+   "support": 0,
+   "ridge": "675bb52addd6e1cb0fdfd300d363eb572e8e755e04043ec922c25666ef1919f4",
+   "raw": "b2f0ccdd3b3334df80af75e41ab8c9fc53c2b9f62af3bedc14b2395f2b247c4b"
+  },
+  "ceipp/Ev01/0006": {
+   "line": "ceipp/Ev01",
+   "code": 2,
+   "box": [
+    957,
+    598,
+    989,
+    637
+   ],
+   "support": 8,
+   "ridge": "64e94244727a8b3590cd33467605b11d8cba8e94152aff72a356061928378898",
+   "raw": "7629e465c8c1aa0df11a5a0bfa1eefe16127c219b2ff6007c4823016a55ffa16",
+   "hog": {
+    "best": "ceipp/Ev07/0019",
+    "pred": 509,
+    "rank": 10,
+    "class_rank": 9,
+    "score": 0.703777,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0014",
+    "pred": 1,
+    "rank": 18,
+    "class_rank": 11,
+    "score": 0.668787,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev05/0034": {
+   "line": "ceipp/Ev05",
+   "code": 631,
+   "box": [
+    1159,
+    305,
+    1201,
+    378
+   ],
+   "support": 0,
+   "ridge": "ea3c325f0786dc5de86c6cb1528a7a9050ce017d14a11e83b23ee0d0268db043",
+   "raw": "0250f957877cb13ffbb5c02688bf1d1e85d32249429f03c6db79821cf278e698"
+  },
+  "ceipp/Ev01/0018": {
+   "line": "ceipp/Ev01",
+   "code": 1,
+   "box": [
+    1481,
+    576,
+    1503,
+    613
+   ],
+   "support": 18,
+   "ridge": "b1d348e5ca322daf8f6fa76322c50ae6bb8b0acaba8449e165415ea6857ed4e9",
+   "raw": "6eec50bd8ff4bbb4de1ae4c4584ac515320fd558dc980316748f9437465226e3",
+   "hog": {
+    "best": "ceipp/Ev04/0044",
+    "pred": 522,
+    "rank": 10,
+    "class_rank": 9,
+    "score": 0.659187,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0046",
+    "pred": 684,
+    "rank": 7,
+    "class_rank": 7,
+    "score": 0.414842,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev07/0038": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    1403,
+    162,
+    1464,
+    231
+   ],
+   "support": 0,
+   "ridge": "e80aa7d5b9b4fe8158ae3ac829f7a4a9b68093a18e70a8f8520e04bcf64400e2",
+   "raw": "6a7eaec6bb3ad085576696ae6529379ecdea8de64e5fb4424615a67b007acac8"
+  },
+  "ceipp/Ev05/0040": {
+   "line": "ceipp/Ev05",
+   "code": 774,
+   "box": [
+    1363,
+    308,
+    1437,
+    388
+   ],
+   "support": 0,
+   "ridge": "5f05199d9eaa274491530b9bf0f19d4257f58e8a09df564a33234e89027eca9a",
+   "raw": "a5bb4c8ffd03b59bc44e0b797199026b2c4ffbfc6259fa7ddf11cb84edb06243"
+  },
+  "ceipp/Ev01/0020": {
+   "line": "ceipp/Ev01",
+   "code": 56,
+   "box": [
+    1590,
+    576,
+    1635,
+    637
+   ],
+   "support": 1,
+   "ridge": "8c24429e1b52ebe2258e1addd155558cf76c2f56e288341c831a460c432ea1ba",
+   "raw": "cd66cff154c6947e2c8a045832c9eef693366a77b00a480bdf694225d1b3dd45",
+   "hog": {
+    "best": "ceipp/Ev06/0022",
+    "pred": 30,
+    "rank": 40,
+    "class_rank": 30,
+    "score": 0.50489,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0053",
+    "pred": 1,
+    "rank": 54,
+    "class_rank": 41,
+    "score": 0.557784,
+    "ties": 1
+   },
+   "freq": 64
+  },
+  "ceipp/Ev08/0026": {
+   "line": "ceipp/Ev08",
+   "code": 522,
+   "box": [
+    1055,
+    80,
+    1111,
+    148
+   ],
+   "support": 4,
+   "ridge": "7143d7be741a21e9be94c740c383230d112098e0807282c6c4e98144ba0d15b6",
+   "raw": "a8774124904d1462c86fe830881070a1cb5c0af9be85093e4e973c91ac92ff6b",
+   "hog": {
+    "best": "ceipp/Ev01/0024",
+    "pred": 5,
+    "rank": 14,
+    "class_rank": 13,
+    "score": 0.698071,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0004",
+    "pred": 522,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.463418,
+    "ties": 1
+   },
+   "freq": 7
+  },
+  "ceipp/Ev07/0029": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    1096,
+    166,
+    1129,
+    218
+   ],
+   "support": 0,
+   "ridge": "1207f28dda70eb2fbca33ba6b975be79ee6e61010ec7151fd9eae4598232b819",
+   "raw": "3259c06df7d3e0f1c7c8ea07399232c471356b4a4b893afad2e68dbaf864c01e"
+  },
+  "ceipp/Ev07/0039": {
+   "line": "ceipp/Ev07",
+   "code": 22,
+   "box": [
+    1462,
+    160,
+    1498,
+    234
+   ],
+   "support": 10,
+   "ridge": "0ff97459cc075698ded7b0ae3ce0e09473f0536c1a2eaae177cd1c41c2d85ea1",
+   "raw": "59e954f3ed01d2ec974dfb98966ca51f27c4f4ed43f26b46798e8eeba2164596",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 8,
+    "class_rank": 7,
+    "score": 0.691009,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0040",
+    "pred": 1,
+    "rank": 63,
+    "class_rank": 42,
+    "score": 0.51043,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev08/0032": {
+   "line": "ceipp/Ev08",
+   "code": 755,
+   "box": [
+    904,
+    64,
+    947,
+    130
+   ],
+   "support": 1,
+   "ridge": "6e85930526c71c5ef10ec6d1700c30f4a4289d4c105650fceb211106cb04ca8b",
+   "raw": "c7d03f3489f85a420591de4b205e6463340efda97defa156750e217843552db4",
+   "hog": {
+    "best": "ceipp/Ev07/0014",
+    "pred": 35,
+    "rank": 18,
+    "class_rank": 17,
+    "score": 0.668664,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0014",
+    "pred": 1,
+    "rank": 103,
+    "class_rank": 60,
+    "score": 0.414397,
+    "ties": 1
+   },
+   "freq": 56
+  },
+  "ceipp/Ev07/0053": {
+   "line": "ceipp/Ev07",
+   "code": 1,
+   "box": [
+    1951,
+    208,
+    1973,
+    252
+   ],
+   "support": 16,
+   "ridge": "f20cda1f728ace26cd8784cf1697e4792df3d3c02ed3d28a197380e72996fc44",
+   "raw": "ed6397b5936f5880cad39e36cf86df981190181a5200e04bfd44193eb90349cf",
+   "hog": {
+    "best": "ceipp/Ev01/0025",
+    "pred": 22,
+    "rank": 9,
+    "class_rank": 6,
+    "score": 0.74141,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0020",
+    "pred": 56,
+    "rank": 9,
+    "class_rank": 8,
+    "score": 0.557784,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev04/0044": {
+   "line": "ceipp/Ev04",
+   "code": 522,
+   "box": [
+    468,
+    365,
+    514,
+    438
+   ],
+   "support": 3,
+   "ridge": "7124c6831dde173f490f8e4f23bdcade008f41e24daf83ac98aa859fc24470d1",
+   "raw": "28517ee2cbfe23365429d6b9fd7af337af218a9475f0acc8986de4fd3d544f87",
+   "hog": {
+    "best": "ceipp/Ev07/0022",
+    "pred": 9,
+    "rank": 17,
+    "class_rank": 15,
+    "score": 0.75939,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0022",
+    "pred": 9,
+    "rank": 17,
+    "class_rank": 14,
+    "score": 0.516435,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev05/0005": {
+   "line": "ceipp/Ev05",
+   "code": 205,
+   "box": [
+    209,
+    277,
+    234,
+    343
+   ],
+   "support": 0,
+   "ridge": "79394ad001f330510e0a10ae1a11147f57b2b758082fcf3c86d650562755166d",
+   "raw": "c6679e937f775777a4fd4291e46cbbc53899ee2d6e2be68510af9b6f108aba6e"
+  },
+  "ceipp/Ev03/0059": {
+   "line": "ceipp/Ev03",
+   "code": 2,
+   "box": [
+    1903,
+    431,
+    1924,
+    488
+   ],
+   "support": 7,
+   "ridge": "f2eee39e3337b12271c55eaedb9982b91bfb125abe2dbb5046dade0c511b6a36",
+   "raw": "52326536c73e3bbdc30d72f8f8c35965012fdd1830d28c1cac574a80b0c8c403",
+   "hog": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 6,
+    "class_rank": 5,
+    "score": 0.656617,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 7,
+    "class_rank": 6,
+    "score": 0.523328,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev05/0014": {
+   "line": "ceipp/Ev05",
+   "code": 88,
+   "box": [
+    475,
+    287,
+    499,
+    365
+   ],
+   "support": 1,
+   "ridge": "6be53c2ec913aebc22ad1717cd5ae5084363c63a80663aab6d2b754c13631e55",
+   "raw": "d962eaa06c69056e96473008e7837ffdcf93e314ddf7c5e032e6da4c1b9b24fe",
+   "hog": {
+    "best": "ceipp/Ev04/0003",
+    "pred": 88,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.75607,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0003",
+    "pred": 88,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.636429,
+    "ties": 1
+   },
+   "freq": 44
+  },
+  "ceipp/Ev05/0025": {
+   "line": "ceipp/Ev05",
+   "code": 53,
+   "box": [
+    811,
+    293,
+    873,
+    375
+   ],
+   "support": 1,
+   "ridge": "5be296fa9527527f798f2e105758225f0e41e53e1824957b3182fe0ac493f1c2",
+   "raw": "1013260870b383954e40da9e5af4f581a08fd13a2687f40294fdcc779614c2ed",
+   "hog": {
+    "best": "ceipp/Ev03/0030",
+    "pred": 7,
+    "rank": 116,
+    "class_rank": 64,
+    "score": 0.828964,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0030",
+    "pred": 7,
+    "rank": 84,
+    "class_rank": 53,
+    "score": 0.574717,
+    "ties": 1
+   },
+   "freq": 38
+  },
+  "ceipp/Ev06/0023": {
+   "line": "ceipp/Ev06",
+   "code": 4,
+   "box": [
+    1088,
+    223,
+    1155,
+    289
+   ],
+   "support": 1,
+   "ridge": "015b2c9133372a9fa88969b665b57b62ccc2fd42981943a19e1a8fd8000037ba",
+   "raw": "562b7ee0b70b6e16e5fadf1682ba8db247eaf27e6292709152b044351330dcdb",
+   "hog": {
+    "best": "ceipp/Ev02/0014",
+    "pred": 211,
+    "rank": 95,
+    "class_rank": 62,
+    "score": 0.691939,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0005",
+    "pred": 35,
+    "rank": 34,
+    "class_rank": 25,
+    "score": 0.493816,
+    "ties": 1
+   },
+   "freq": 41
+  },
+  "ceipp/Ev06/0006": {
+   "line": "ceipp/Ev06",
+   "code": 7,
+   "box": [
+    1740,
+    246,
+    1790,
+    312
+   ],
+   "support": 4,
+   "ridge": "8c503451c5a89a512daf4b73b9432b336700f3e06a055639d9b4d06fd5c0ef14",
+   "raw": "1485bc331a0a7a3253a78a34feea198e9e83a8c64d1a9ecf8312d24d4074c072",
+   "hog": {
+    "best": "ceipp/Ev02/0014",
+    "pred": 211,
+    "rank": 19,
+    "class_rank": 15,
+    "score": 0.687303,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0011",
+    "pred": 35,
+    "rank": 41,
+    "class_rank": 29,
+    "score": 0.49542,
+    "ties": 1
+   },
+   "freq": 12
+  },
+  "ceipp/Ev06/0038": {
+   "line": "ceipp/Ev06",
+   "code": 670,
+   "box": [
+    585,
+    209,
+    647,
+    282
+   ],
+   "support": 1,
+   "ridge": "0a39d84ef27ade47d90f56ec916355959ce67d8e7d85d6b9de8c52818bfe053f",
+   "raw": "c6ee29df5983a02d8df95237cf330af96c334c36b475da8dacbd5348aecf2458",
+   "hog": {
+    "best": "ceipp/Ev03/0037",
+    "pred": 670,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.767785,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 25,
+    "class_rank": 17,
+    "score": 0.522692,
+    "ties": 1
+   },
+   "freq": 48
+  },
+  "ceipp/Ev01/0024": {
+   "line": "ceipp/Ev01",
+   "code": 5,
+   "box": [
+    1784,
+    574,
+    1835,
+    637
+   ],
+   "support": 2,
+   "ridge": "4a7ef17ab828306275b963337d8637b795c91051b30b9400b052c5b3552d5105",
+   "raw": "006d0caa0982f15c07d52dffa379c21853a5c19028172c25c564d97df5b0b489",
+   "hog": {
+    "best": "ceipp/Ev04/0022",
+    "pred": 200,
+    "rank": 111,
+    "class_rank": 70,
+    "score": 0.702149,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0002",
+    "pred": 2,
+    "rank": 100,
+    "class_rank": 63,
+    "score": 0.436975,
+    "ties": 1
+   },
+   "freq": 32
+  },
+  "ceipp/Ev01/0019": {
+   "line": "ceipp/Ev01",
+   "code": 694,
+   "box": [
+    1486,
+    574,
+    1616,
+    640
+   ],
+   "support": 0,
+   "ridge": "bcae72f0742e73deb43ed000ffa14808a05ca441b6c961c506add1a368b7d330",
+   "raw": "832a1d521df7f0920faa8c1124693af0285f27a62ec61589d1e4f197443c7dee"
+  },
+  "ceipp/Ev08/0041": {
+   "line": "ceipp/Ev08",
+   "code": 2,
+   "box": [
+    622,
+    59,
+    645,
+    120
+   ],
+   "support": 10,
+   "ridge": "379eed530bb43d2ba0dd30dacff2ff4e1b1e1f2c715ccae74ae44b6db89f93a3",
+   "raw": "13bf3453341131b3616a10e68673ac9ed15ae7493cd691cc561983871f3fd146",
+   "hog": {
+    "best": "ceipp/Ev03/0002",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.675702,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0023",
+    "pred": 92,
+    "rank": 6,
+    "class_rank": 6,
+    "score": 0.473859,
+    "ties": 1
+   },
+   "freq": 2
+  },
+  "ceipp/Ev06/0019": {
+   "line": "ceipp/Ev06",
+   "code": 324,
+   "box": [
+    1248,
+    231,
+    1331,
+    297
+   ],
+   "support": 0,
+   "ridge": "db553a041267b72bfeb00b91c994d1a09587054bc4d74f64356d37e04b776cab",
+   "raw": "2c908ade7101d500275591c65f004326c48671c1fc6f14e2f9313484f4d0bf26"
+  },
+  "ceipp/Ev04/0022": {
+   "line": "ceipp/Ev04",
+   "code": 200,
+   "box": [
+    1292,
+    390,
+    1341,
+    452
+   ],
+   "support": 0,
+   "ridge": "d57a384c19dcaf428e85cbf333689d8a65627daa64bca27723ef4ada46d3e208",
+   "raw": "6540c1aa8b9c4cdda9b34b8e828113f8081c15fbf73698382f7e1d55ed739632"
+  },
+  "ceipp/Ev01/0025": {
+   "line": "ceipp/Ev01",
+   "code": 22,
+   "box": [
+    1830,
+    574,
+    1858,
+    635
+   ],
+   "support": 8,
+   "ridge": "cb62f7ac4f0a2ade6e10cd77b0ff656e8e068c80690af476ba6911541315c36f",
+   "raw": "a8f08333421019d28aece3e12ce482ea3bf6793d518747c6a886cb4f221a3ef5",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 43,
+    "class_rank": 27,
+    "score": 0.754136,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0036",
+    "pred": 1,
+    "rank": 32,
+    "class_rank": 25,
+    "score": 0.434691,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev03/0053": {
+   "line": "ceipp/Ev03",
+   "code": 2,
+   "box": [
+    1664,
+    451,
+    1694,
+    514
+   ],
+   "support": 7,
+   "ridge": "2f6da9305788ea5e2b365d38217f9e98dabe53bee47c2474acb8bba005b984db",
+   "raw": "607f12bf7ac02628e12f30b1429a746eee8679732a5cde9b2ff2fc5a1d6fdb64",
+   "hog": {
+    "best": "ceipp/Ev06/0032",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.782414,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.544496,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev08/0019": {
+   "line": "ceipp/Ev08",
+   "code": 755,
+   "box": [
+    1303,
+    85,
+    1319,
+    151
+   ],
+   "support": 1,
+   "ridge": "5a407fd99713a7144b1080ecc8a025aee04dc1ea3948e9ac278c947da7d991ee",
+   "raw": "093dfec077fc1e25d11fd15864228547f31f8a4d3bbdc4683b237bf17d25d410",
+   "hog": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 101,
+    "class_rank": 45,
+    "score": 0.776634,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0019",
+    "pred": 1,
+    "rank": 58,
+    "class_rank": 38,
+    "score": 0.549487,
+    "ties": 1
+   },
+   "freq": 56
+  },
+  "ceipp/Ev07/0052": {
+   "line": "ceipp/Ev07",
+   "code": 1,
+   "box": [
+    1937,
+    188,
+    1954,
+    252
+   ],
+   "support": 16,
+   "ridge": "ad129a9f29be564b63191f7a2ab37b33b0f0138b4d4d11340282592d316950ff",
+   "raw": "f6c8162deef09eab25d8f562d03a76f11006626d29321762c253d9ab8a0414f5",
+   "hog": {
+    "best": "ceipp/Ev02/0005",
+    "pred": 22,
+    "rank": 4,
+    "class_rank": 4,
+    "score": 0.714869,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.481196,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev05/0009": {
+   "line": "ceipp/Ev05",
+   "code": 292,
+   "box": [
+    327,
+    281,
+    387,
+    353
+   ],
+   "support": 0,
+   "ridge": "a5618f6d9e478f518409404d79d05969e7a5de75542f30577991b4af37743c0a",
+   "raw": "ded9a627e0ca408d1df155dba7638ab796bb8c4dd0e451510d18bca0522c35fb"
+  },
+  "ceipp/Ev04/0013": {
+   "line": "ceipp/Ev04",
+   "code": 2,
+   "box": [
+    1567,
+    388,
+    1595,
+    450
+   ],
+   "support": 10,
+   "ridge": "961da4699b16f98d8d8f52b66783be617945de07d7c1eea4d6b9dfc9ac00c44e",
+   "raw": "47ec3ad321f473f81547445eadb39d7a88d18bf6571382f4623ac67f40674eb7",
+   "hog": {
+    "best": "ceipp/Ev03/0056",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.752476,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0006",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.55298,
+    "ties": 1
+   },
+   "freq": 2
+  },
+  "ceipp/Ev02/0027": {
+   "line": "ceipp/Ev02",
+   "code": 700,
+   "box": [
+    645,
+    525,
+    744,
+    591
+   ],
+   "support": 3,
+   "ridge": "278aa839ace7c5faea9c078f35b005a83b6468f13c0df91289d09a0de472c6b6",
+   "raw": "96c535403fdc8211264c2740962403240470a83f7f387e4565c3b5400d1907d1",
+   "hog": {
+    "best": "ceipp/Ev05/0047",
+    "pred": 224,
+    "rank": 93,
+    "class_rank": 60,
+    "score": 0.739709,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0002",
+    "pred": 2,
+    "rank": 60,
+    "class_rank": 44,
+    "score": 0.508765,
+    "ties": 1
+   },
+   "freq": 15
+  },
+  "ceipp/Ev01/0004": {
+   "line": "ceipp/Ev01",
+   "code": 2,
+   "box": [
+    895,
+    574,
+    938,
+    635
+   ],
+   "support": 8,
+   "ridge": "4b5d033e2c9821f98b278acb74957abb0b7f6494251d08a4e552f900fa1b6b57",
+   "raw": "53e922891b5e3cb023e24a99ee88b0ab6c6e827d12519a68bec30f00d8b93264",
+   "hog": {
+    "best": "ceipp/Ev04/0044",
+    "pred": 522,
+    "rank": 46,
+    "class_rank": 33,
+    "score": 0.731841,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0017",
+    "pred": 188,
+    "rank": 12,
+    "class_rank": 12,
+    "score": 0.486544,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev04/0054": {
+   "line": "ceipp/Ev04",
+   "code": 405,
+   "box": [
+    109,
+    334,
+    167,
+    408
+   ],
+   "support": 0,
+   "ridge": "49d30c2e40e7d30a5336544de04b4cb7690d2f53f5f8c7f722b5da5f30793679",
+   "raw": "cbce159881b85822806fc7e51d68a7a28eeda3820f1d0d05bacaf0874f046eae"
+  },
+  "ceipp/Ev03/0020": {
+   "line": "ceipp/Ev03",
+   "code": 6,
+   "box": [
+    691,
+    460,
+    730,
+    517
+   ],
+   "support": 1,
+   "ridge": "67d2c87944686181e166d04c67b7054cac490620fe1c7c4ba6cd462bc137d7f5",
+   "raw": "53918a913d39cbe46808ffdf05acc19a3b027fed98cd547784ca86b506bb450b",
+   "hog": {
+    "best": "ceipp/Ev08/0034",
+    "pred": 379,
+    "rank": 84,
+    "class_rank": 48,
+    "score": 0.645114,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0022",
+    "pred": 1,
+    "rank": 71,
+    "class_rank": 48,
+    "score": 0.44521,
+    "ties": 1
+   },
+   "freq": 64
+  },
+  "ceipp/Ev04/0028": {
+   "line": "ceipp/Ev04",
+   "code": 607,
+   "box": [
+    1088,
+    383,
+    1157,
+    447
+   ],
+   "support": 0,
+   "ridge": "8818df7f99f41c2f2a15de11a6f87167245b9cf706218ae26b8287ea194d064e",
+   "raw": "64cd696e25297760079b795da089fc113b1871dc174a8e9c145ad8650a70d1cc"
+  },
+  "ceipp/Ev02/0011": {
+   "line": "ceipp/Ev02",
+   "code": 294,
+   "box": [
+    1280,
+    523,
+    1362,
+    587
+   ],
+   "support": 0,
+   "ridge": "91433b98876b23f65c5c3c6e78d9625c2177bfe3ddc7e300c22de7e3b06e056c",
+   "raw": "6d3bbd5a8af9a40d6f639c80995827671f84d94de5eb91a390794344f5a36f87"
+  },
+  "ceipp/Ev02/0028": {
+   "line": "ceipp/Ev02",
+   "code": 4,
+   "box": [
+    620,
+    520,
+    647,
+    586
+   ],
+   "support": 2,
+   "ridge": "9b679727bfc97aa760dc126da0b1ad93ef07ca5e95f8262180c4640fe34a8af1",
+   "raw": "099f388fcd3dd1c19906c5d59b021622d90601688dcd4d5678eb0e771fb87fe2",
+   "hog": {
+    "best": "ceipp/Ev07/0019",
+    "pred": 509,
+    "rank": 47,
+    "class_rank": 30,
+    "score": 0.677258,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0050",
+    "pred": 206,
+    "rank": 13,
+    "class_rank": 10,
+    "score": 0.447287,
+    "ties": 1
+   },
+   "freq": 21
+  },
+  "ceipp/Ev02/0005": {
+   "line": "ceipp/Ev02",
+   "code": 22,
+   "box": [
+    1419,
+    527,
+    1443,
+    590
+   ],
+   "support": 10,
+   "ridge": "1ff362367f473e61fa9a9495e2ca6cc4dcf48a07c618c3f896b289691c87da84",
+   "raw": "4d0d61daaae2e1cd9f663583fdb432f41381ef4649729b18a502bbba941e318a",
+   "hog": {
+    "best": "ceipp/Ev07/0052",
+    "pred": 1,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.714869,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0046",
+    "pred": 22,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.642545,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev04/0019": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    1403,
+    392,
+    1420,
+    454
+   ],
+   "support": 12,
+   "ridge": "acc51bd3afaf282a3adce0973645e2d42fdece1dedcee08cf4d212fdc097fed3",
+   "raw": "58ce6e3cf2c94d88a62a6df9ea6ae2a27d309fe1604ec422c16974b6e63598b9",
+   "hog": {
+    "best": "ceipp/Ev07/0031",
+    "pred": 92,
+    "rank": 2,
+    "class_rank": 2,
+    "score": 0.866197,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0031",
+    "pred": 92,
+    "rank": 12,
+    "class_rank": 10,
+    "score": 0.673087,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev07/0001": {
+   "line": "ceipp/Ev07",
+   "code": 566,
+   "box": [
+    52,
+    129,
+    122,
+    195
+   ],
+   "support": 0,
+   "ridge": "dc71556e605282fe594394849121ddc0b4e425da8c03fc03b8c05340767572b7",
+   "raw": "db1d459592997e3382ec80d37f791ea3ea11d20e3ee3c26b763f3d29bba41714"
+  },
+  "ceipp/Ev03/0016": {
+   "line": "ceipp/Ev03",
+   "code": 9,
+   "box": [
+    561,
+    454,
+    606,
+    513
+   ],
+   "support": 2,
+   "ridge": "2676e175bf94ac2dd74ab2e4f6aa78806ae2d3d0c78485c85e56b0f091b42cdd",
+   "raw": "33afba57161b65bb57e19990a3774631d8a8d8c56ba7984cd375fbe4bbab4def",
+   "hog": {
+    "best": "ceipp/Ev04/0010",
+    "pred": 280,
+    "rank": 10,
+    "class_rank": 9,
+    "score": 0.657713,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev06/0022",
+    "pred": 30,
+    "rank": 24,
+    "class_rank": 19,
+    "score": 0.557901,
+    "ties": 1
+   },
+   "freq": 24
+  },
+  "ceipp/Ev08/0018": {
+   "line": "ceipp/Ev08",
+   "code": 22,
+   "box": [
+    1274,
+    80,
+    1322,
+    151
+   ],
+   "support": 6,
+   "ridge": "e73f9a4d95ad050eca9f87092f0dadf59f99b77332cd24466f766ccb32e5a124",
+   "raw": "f194f6809aa2a2c39e8654f864d2bd831d91649768c9fe8b1aaa6a4f7861bff2",
+   "hog": {
+    "best": "ceipp/Ev07/0014",
+    "pred": 35,
+    "rank": 57,
+    "class_rank": 39,
+    "score": 0.670007,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0038",
+    "pred": 92,
+    "rank": 84,
+    "class_rank": 49,
+    "score": 0.4906,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev04/0018": {
+   "line": "ceipp/Ev04",
+   "code": 57,
+   "box": [
+    1419,
+    392,
+    1464,
+    454
+   ],
+   "support": 1,
+   "ridge": "22f865b2c84e25f36d37a22bafb9cce3b6559706277ff82a21b5ea57c8456614",
+   "raw": "aa676014a639733a1b677ffcc6762d789e2a360e3c7c8e672ac62c21932750c7",
+   "hog": {
+    "best": "ceipp/Ev05/0009",
+    "pred": 292,
+    "rank": 19,
+    "class_rank": 16,
+    "score": 0.664539,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 94,
+    "class_rank": 59,
+    "score": 0.539083,
+    "ties": 1
+   },
+   "freq": 49
+  },
+  "ceipp/Ev08/0049": {
+   "line": "ceipp/Ev08",
+   "code": 19,
+   "box": [
+    368,
+    56,
+    396,
+    117
+   ],
+   "support": 1,
+   "ridge": "ab753032227bc056ec26c12af8a00f1e1bfecf94da1680200cd2eb8cf03c7c71",
+   "raw": "954f67645641861cca665594eac2749b87ab4592634763c04fcb57e2761aba0f",
+   "hog": {
+    "best": "ceipp/Ev06/0016",
+    "pred": 700,
+    "rank": 79,
+    "class_rank": 48,
+    "score": 0.700151,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0003",
+    "pred": 1,
+    "rank": 27,
+    "class_rank": 22,
+    "score": 0.48647,
+    "ties": 1
+   },
+   "freq": 58
+  },
+  "ceipp/Ev07/0002": {
+   "line": "ceipp/Ev07",
+   "code": 74,
+   "box": [
+    59,
+    144,
+    87,
+    193
+   ],
+   "support": 0,
+   "ridge": "b667ef0b252babb92f1099679a507be47555c6885aaeb18ceba4eff9f61589f2",
+   "raw": "cf8267ef27264f7eb5683515ba391aee6b35a9bed598366bcbbd67ba694fdd35"
+  },
+  "ceipp/Ev06/0052": {
+   "line": "ceipp/Ev06",
+   "code": 53,
+   "box": [
+    163,
+    201,
+    192,
+    265
+   ],
+   "support": 1,
+   "ridge": "8117496ffd30efa75b5012f19c2b443e2cb35eeb7eea062d474a0fdefc4f7584",
+   "raw": "e42e478ed87a70924b036324b355e8fd1ecaa2f4c0da2aaa7f640168cf27f88c",
+   "hog": {
+    "best": "ceipp/Ev07/0040",
+    "pred": 92,
+    "rank": 115,
+    "class_rank": 49,
+    "score": 0.742403,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0055",
+    "pred": 50,
+    "rank": 64,
+    "class_rank": 37,
+    "score": 0.673242,
+    "ties": 1
+   },
+   "freq": 36
+  },
+  "ceipp/Ev04/0011": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    1649,
+    386,
+    1665,
+    449
+   ],
+   "support": 12,
+   "ridge": "dcb54501d53cfaf6268c15cf378118cadf06014b03cf7d7f3f93100d90f08e4f",
+   "raw": "56d13f1fac795f17e8727bdd7a6ae3df30f4a1eb368dee1ff602e09f5c9996b9",
+   "hog": {
+    "best": "ceipp/Ev05/0007",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.808786,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0055",
+    "pred": 50,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.687103,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev06/0036": {
+   "line": "ceipp/Ev06",
+   "code": 515,
+   "box": [
+    677,
+    210,
+    736,
+    281
+   ],
+   "support": 0,
+   "ridge": "b6346de7261d8a5f425d5f89be039c78c598ac2b457c5e07c0192ec6a1d4cccd",
+   "raw": "f2b1f954a8319a26d38db22904ca8f2d3acd70e1a33cfabac6de9759c6699bef"
+  },
+  "ceipp/Ev03/0008": {
+   "line": "ceipp/Ev03",
+   "code": 70,
+   "box": [
+    310,
+    431,
+    360,
+    491
+   ],
+   "support": 3,
+   "ridge": "98d929056e018b0cbd06ec49e864af738a9e39d548ea8eeedcd76eb056fc4219",
+   "raw": "1fd67baab211b07233e47a26a1d3945196a7b455191ee57e9b503875644a2127",
+   "hog": {
+    "best": "ceipp/Ev05/0009",
+    "pred": 292,
+    "rank": 36,
+    "class_rank": 27,
+    "score": 0.709363,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0040",
+    "pred": 1,
+    "rank": 19,
+    "class_rank": 14,
+    "score": 0.524865,
+    "ties": 1
+   },
+   "freq": 15
+  },
+  "ceipp/Ev01/0022": {
+   "line": "ceipp/Ev01",
+   "code": 700,
+   "box": [
+    1688,
+    576,
+    1720,
+    637
+   ],
+   "support": 4,
+   "ridge": "34d8043563cfaff4f83bf839593d7bc220fdea413ecb8018c48a9f1e53946e02",
+   "raw": "59ec43bf65ba8dcf33085719db2c055e989a2b2c557c946bc91d4b420b4eaad3",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 27,
+    "class_rank": 18,
+    "score": 0.719987,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0035",
+    "pred": 44,
+    "rank": 10,
+    "class_rank": 7,
+    "score": 0.455851,
+    "ties": 1
+   },
+   "freq": 9
+  },
+  "ceipp/Ev04/0014": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    1547,
+    391,
+    1567,
+    454
+   ],
+   "support": 12,
+   "ridge": "c5eed385b974f7c0a6471697e9ab6e69f49713d7f973fb37cbebc304e84f5745",
+   "raw": "6567334312d460c0a5eda0ba13e9610fbad28f5c4d3428e4e12c04a16fcee065",
+   "hog": {
+    "best": "ceipp/Ev06/0033",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.816467,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0055",
+    "pred": 50,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.780147,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev01/0021": {
+   "line": "ceipp/Ev01",
+   "code": 34,
+   "box": [
+    1622,
+    576,
+    1697,
+    637
+   ],
+   "support": 0,
+   "ridge": "3e87d032dad46147cc3c0ac5822d53a920e28fc6045891e43bd473ed0f2b3faa",
+   "raw": "dca5171c51e33f7fc2217ecb9f26d1a1657ee1a6f5562181cae5704401155006"
+  },
+  "ceipp/Ev03/0005": {
+   "line": "ceipp/Ev03",
+   "code": 326,
+   "box": [
+    180,
+    426,
+    282,
+    488
+   ],
+   "support": 1,
+   "ridge": "a587e5b6be3ed543cef3a7393bdc4a09054b7e3576d0aac2aab8bf889e8bc964",
+   "raw": "b8198dc0abd9cdec8c83a981922919ad33a1779850671a6122053d82c137fdfe",
+   "hog": {
+    "best": "ceipp/Ev02/0035",
+    "pred": 44,
+    "rank": 18,
+    "class_rank": 18,
+    "score": 0.730139,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0047",
+    "pred": 224,
+    "rank": 98,
+    "class_rank": 62,
+    "score": 0.517746,
+    "ties": 1
+   },
+   "freq": 65
+  },
+  "ceipp/Ev08/0012": {
+   "line": "ceipp/Ev08",
+   "code": 22,
+   "box": [
+    1473,
+    95,
+    1491,
+    156
+   ],
+   "support": 6,
+   "ridge": "c8cda2666f37adfa7871cf5e9b0e7ed55ccec6d8f68c21c732afcf0ed7b9dafb",
+   "raw": "d46ae7c9d6f5f3e1d1321efb7ea1e376ce6002f544de00f0fcd7d99b80c28e4a",
+   "hog": {
+    "best": "ceipp/Ev06/0002",
+    "pred": 20,
+    "rank": 12,
+    "class_rank": 10,
+    "score": 0.723134,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0039",
+    "pred": 1,
+    "rank": 3,
+    "class_rank": 2,
+    "score": 0.667504,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev08/0021": {
+   "line": "ceipp/Ev08",
+   "code": 755,
+   "box": [
+    1190,
+    80,
+    1234,
+    146
+   ],
+   "support": 1,
+   "ridge": "ad6010bc1de3edd57af83c38315252c336bfa0f7d1b7d48cdd7e5018dde01c7a",
+   "raw": "63925113973fa529298dbc2dc72862111fe0af9816f45f082d94c5f478c07cb5",
+   "hog": {
+    "best": "ceipp/Ev04/0030",
+    "pred": 650,
+    "rank": 88,
+    "class_rank": 52,
+    "score": 0.654879,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0053",
+    "pred": 407,
+    "rank": 144,
+    "class_rank": 73,
+    "score": 0.47096,
+    "ties": 1
+   },
+   "freq": 56
+  },
+  "ceipp/Ev02/0014": {
+   "line": "ceipp/Ev02",
+   "code": 211,
+   "box": [
+    1172,
+    528,
+    1228,
+    591
+   ],
+   "support": 0,
+   "ridge": "0988db9f5e9d6d63369a9192cd86ebd928dfa7859ab6216f4dcd26552577d1fc",
+   "raw": "597f46e805286cb890a70df963e94a3ff7133cdc5916060801a544cef068ccbb"
+  },
+  "ceipp/Ev08/0007": {
+   "line": "ceipp/Ev08",
+   "code": 11,
+   "box": [
+    1537,
+    104,
+    1553,
+    164
+   ],
+   "support": 0,
+   "ridge": "29b378e99060adedd698a3faf68ace1f624e928ca933cac412c313d3b6955989",
+   "raw": "7993c3a57034b181a47b336931b966ffa6f9ab4919a8092529bb5eccdddc910b"
+  },
+  "ceipp/Ev04/0017": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    1465,
+    393,
+    1490,
+    456
+   ],
+   "support": 12,
+   "ridge": "7d90abf1f5e4eeb062bd1e3fbb5f566a3c79aad508668a25be8bb4d9645eba04",
+   "raw": "237bc858034d48c334b441ef59227419b6ded232d511eb4785b9ec0bd441249d",
+   "hog": {
+    "best": "ceipp/Ev06/0032",
+    "pred": 2,
+    "rank": 8,
+    "class_rank": 5,
+    "score": 0.763695,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0047",
+    "pred": 95,
+    "rank": 9,
+    "class_rank": 9,
+    "score": 0.584422,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev04/0030": {
+   "line": "ceipp/Ev04",
+   "code": 650,
+   "box": [
+    980,
+    379,
+    1025,
+    452
+   ],
+   "support": 0,
+   "ridge": "aa8d38657412bbc603e689fc4cc01c3d7e237aa2ba0025f87de5c61763273942",
+   "raw": "72b4ff64fe653b3f25a986cb683c9962dfa7af21cba0fc35335fcee3d6e9ffda"
+  },
+  "ceipp/Ev02/0015": {
+   "line": "ceipp/Ev02",
+   "code": 91,
+   "box": [
+    1092,
+    526,
+    1170,
+    592
+   ],
+   "support": 1,
+   "ridge": "5e2fc34cf66dcc38d9f49895a278d3d27be40dd548e29c903d2fea84d3dd6a37",
+   "raw": "e05f90d91627df6f5c4152fc7320e511edf2370cc5e5efe18cfaed5cd51ba5eb",
+   "hog": {
+    "best": "ceipp/Ev06/0019",
+    "pred": 324,
+    "rank": 43,
+    "class_rank": 34,
+    "score": 0.749079,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0033",
+    "pred": 739,
+    "rank": 29,
+    "class_rank": 27,
+    "score": 0.526593,
+    "ties": 1
+   },
+   "freq": 57
+  },
+  "ceipp/Ev03/0002": {
+   "line": "ceipp/Ev03",
+   "code": 2,
+   "box": [
+    116,
+    427,
+    140,
+    484
+   ],
+   "support": 7,
+   "ridge": "eeafa41e01e572e80d4f51e56213725f87d6956ee3bdc4993c4d04fdc64a5a2c",
+   "raw": "fac6bf9289ccc580264ca1cace35d8a448ad09aa3b9c9344769d5a37b6cdcac7",
+   "hog": {
+    "best": "ceipp/Ev01/0025",
+    "pred": 22,
+    "rank": 4,
+    "class_rank": 4,
+    "score": 0.697999,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0004",
+    "pred": 1,
+    "rank": 23,
+    "class_rank": 18,
+    "score": 0.470274,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev07/0042": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    1565,
+    171,
+    1608,
+    239
+   ],
+   "support": 0,
+   "ridge": "a339fb448cf64ce176969c5e015fc496bff8d10c9f0cee60082a2b31734d8d24",
+   "raw": "72560035f23adee97fdcb081c25343e6e4690c60d7fa65123f0ec7ae4b7baee7"
+  },
+  "ceipp/Ev07/0026": {
+   "line": "ceipp/Ev07",
+   "code": 9,
+   "box": [
+    994,
+    141,
+    1029,
+    212
+   ],
+   "support": 1,
+   "ridge": "8c1b8a6aac60959e2338b0924daecc923b9558c3f04a8104b5ef496b965a5375",
+   "raw": "6f2b5bba8dccdb63fb37269d23e52f179b8b7a632a6201ac31f236683d753456",
+   "hog": {
+    "best": "ceipp/Ev08/0046",
+    "pred": 55,
+    "rank": 38,
+    "class_rank": 20,
+    "score": 0.724859,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0012",
+    "pred": 280,
+    "rank": 81,
+    "class_rank": 53,
+    "score": 0.500337,
+    "ties": 1
+   },
+   "freq": 41
+  },
+  "ceipp/Ev03/0054": {
+   "line": "ceipp/Ev03",
+   "code": 760,
+   "box": [
+    1695,
+    445,
+    1763,
+    509
+   ],
+   "support": 0,
+   "ridge": "4063f4afcc9e8372c344de85ab502c512c24b790e445c54c9ce80051608a0825",
+   "raw": "39b75df72baedf7e87d8a77ced70253cb219a0f1cceb0ac536d226078772efa5"
+  },
+  "ceipp/Ev08/0022": {
+   "line": "ceipp/Ev08",
+   "code": 1,
+   "box": [
+    1165,
+    79,
+    1181,
+    147
+   ],
+   "support": 19,
+   "ridge": "02bddc23acde3c7c4252aad444d72676fe188a7976018e3b5471e3ca5347c67e",
+   "raw": "79403642f7b62775d6f8578f3dc4e9dbd350413c73cf1073ec574951e1131ea2",
+   "hog": {
+    "best": "ceipp/Ev04/0019",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.742569,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0005",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.45968,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev04/0025": {
+   "line": "ceipp/Ev04",
+   "code": 522,
+   "box": [
+    1210,
+    381,
+    1253,
+    445
+   ],
+   "support": 3,
+   "ridge": "ff5864d5b9ba1c2164fd7189f32b4b96a6edc36cde6461311c20da4de97caaa3",
+   "raw": "69ab63b7b84b385c502e5e22611811a41d4b565bc7209684e00bed98080a6852",
+   "hog": {
+    "best": "ceipp/Ev03/0056",
+    "pred": 2,
+    "rank": 4,
+    "class_rank": 3,
+    "score": 0.743125,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0022",
+    "pred": 9,
+    "rank": 19,
+    "class_rank": 15,
+    "score": 0.51332,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev04/0003": {
+   "line": "ceipp/Ev04",
+   "code": 88,
+   "box": [
+    1856,
+    383,
+    1883,
+    437
+   ],
+   "support": 1,
+   "ridge": "0df2763ab2e617d5df8ceea12e3eb3106e4b9c2f051366820c71a24d36d3a837",
+   "raw": "bfa9c777878e9b245d2a28ef9e4b848589c97497d9964d2f961d9ee3e9001c02",
+   "hog": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.75607,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.636429,
+    "ties": 1
+   },
+   "freq": 33
+  },
+  "ceipp/Ev08/0037": {
+   "line": "ceipp/Ev08",
+   "code": 202,
+   "box": [
+    703,
+    58,
+    796,
+    122
+   ],
+   "support": 0,
+   "ridge": "8dc2a82e55fc1fa815b4bba06935910f6368574131614112b56e5dc668b950ae",
+   "raw": "a6d3b0665c08035c7166780583d5736ea30b5ef6357f072cbd1ec6bdd46abf19"
+  },
+  "ceipp/Ev08/0029": {
+   "line": "ceipp/Ev08",
+   "code": 55,
+   "box": [
+    973,
+    67,
+    997,
+    127
+   ],
+   "support": 0,
+   "ridge": "95edb6518d859d8318ef18877687677772270045c2dc4b8178149a94dec9372a",
+   "raw": "6ebc62ac94167566296a20c77a8eb57f937b46b8902c6a81c8ed55797852768d"
+  },
+  "ceipp/Ev07/0006": {
+   "line": "ceipp/Ev07",
+   "code": 400,
+   "box": [
+    229,
+    131,
+    276,
+    195
+   ],
+   "support": 1,
+   "ridge": "524472769330376283938f3f03a821858aa572cb54cb6a3fbd984b369bf98c78",
+   "raw": "fdb0b3ba6afa35ba541d2838a43495da3b846529628207d80fb79702ee8bee00",
+   "hog": {
+    "best": "ceipp/Ev01/0024",
+    "pred": 5,
+    "rank": 40,
+    "class_rank": 31,
+    "score": 0.687391,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0009",
+    "pred": 292,
+    "rank": 31,
+    "class_rank": 26,
+    "score": 0.468547,
+    "ties": 1
+   },
+   "freq": 51
+  },
+  "ceipp/Ev03/0037": {
+   "line": "ceipp/Ev03",
+   "code": 670,
+   "box": [
+    1163,
+    448,
+    1218,
+    518
+   ],
+   "support": 1,
+   "ridge": "b86797dc90dff6e944d3d81b38c6e42d1270a96d2587a007cfa94a1560ce3b45",
+   "raw": "4eb52eb6780f6a13241d467af8e6123597a394f6877c2878ddce1251d7b1c3b3",
+   "hog": {
+    "best": "ceipp/Ev06/0038",
+    "pred": 670,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.767785,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0042",
+    "pred": 92,
+    "rank": 26,
+    "class_rank": 18,
+    "score": 0.508139,
+    "ties": 1
+   },
+   "freq": 34
+  },
+  "ceipp/Ev07/0011": {
+   "line": "ceipp/Ev07",
+   "code": 35,
+   "box": [
+    456,
+    135,
+    517,
+    199
+   ],
+   "support": 0,
+   "ridge": "2383e6e6e8c8e14021dd770062c9a9e561d526f85351baf43b8ce2c428bbc63c",
+   "raw": "73a7654c9c21c2a38c7770b4c309931ad01c75ccbbd047a578bbe179803a156b"
+  },
+  "ceipp/Ev02/0034": {
+   "line": "ceipp/Ev02",
+   "code": 343,
+   "box": [
+    446,
+    516,
+    512,
+    580
+   ],
+   "support": 0,
+   "ridge": "75c899a0ad3a62b00e992d0e17b01af17954a814a62a8420ef0dedaaa1131abc",
+   "raw": "766b9833874a487cdde49e4c5bb4ffd577b502bce0458b38594ce4d45537faed"
+  },
+  "ceipp/Ev01/0014": {
+   "line": "ceipp/Ev01",
+   "code": 70,
+   "box": [
+    1316,
+    571,
+    1372,
+    624
+   ],
+   "support": 2,
+   "ridge": "f9b2e4ac0a25d18ebb42fd92a358bea30356224011882f4c4cd933f60c524722",
+   "raw": "49613f2c4953b5319567a932672bf50a596f7af188c057b547ef86d66652fd0c",
+   "hog": {
+    "best": "ceipp/Ev07/0011",
+    "pred": 35,
+    "rank": 6,
+    "class_rank": 6,
+    "score": 0.60298,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev06/0049",
+    "pred": 13,
+    "rank": 7,
+    "class_rank": 6,
+    "score": 0.44189,
+    "ties": 1
+   },
+   "freq": 23
+  },
+  "ceipp/Ev01/0007": {
+   "line": "ceipp/Ev01",
+   "code": 34,
+   "box": [
+    982,
+    596,
+    1046,
+    640
+   ],
+   "support": 0,
+   "ridge": "bf1fc2e7884a35658d0e9b93311dcfd6df871429f12fd93397c8090481a6d431",
+   "raw": "9723661ae55af961062075969d4cf35e7f0ed0e17a98114ee8345b17466fce28"
+  },
+  "ceipp/Ev04/0052": {
+   "line": "ceipp/Ev04",
+   "code": 430,
+   "box": [
+    227,
+    348,
+    262,
+    417
+   ],
+   "support": 0,
+   "ridge": "bf13a2d355075a1c31876bcc35ac3a8dac155f464017de756bb47bdc75c2f40c",
+   "raw": "49bc7519faef665bc3d3551363ae8515b19dd2d678e296d549229efc2e774551"
+  },
+  "ceipp/Ev07/0004": {
+   "line": "ceipp/Ev07",
+   "code": 70,
+   "box": [
+    131,
+    127,
+    170,
+    192
+   ],
+   "support": 3,
+   "ridge": "c827d15b13f59a5afb7e587ebb9fb82d30c3b7f613f5a019fdd95a7a2bce0256",
+   "raw": "ed40006d61c3e736e0f8511074386b96ef1f0bb0a996921f37d03e8c2f0169cc",
+   "hog": {
+    "best": "ceipp/Ev06/0032",
+    "pred": 2,
+    "rank": 49,
+    "class_rank": 31,
+    "score": 0.672767,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0058",
+    "pred": 50,
+    "rank": 32,
+    "class_rank": 27,
+    "score": 0.547288,
+    "ties": 1
+   },
+   "freq": 11
+  },
+  "ceipp/Ev02/0016": {
+   "line": "ceipp/Ev02",
+   "code": 71,
+   "box": [
+    1066,
+    527,
+    1094,
+    591
+   ],
+   "support": 0,
+   "ridge": "431085000edb2e827145535dd684eecab451d15e1e48dfaac9209858f54d6c29",
+   "raw": "87d39a0ae6fb0ddbb36b94a0f0d28ea91998be520e237c0d6aaa935367e06a29"
+  },
+  "ceipp/Ev01/0030": {
+   "line": "ceipp/Ev01",
+   "code": 5,
+   "box": [
+    1982,
+    574,
+    1988,
+    637
+   ],
+   "support": 2,
+   "ridge": "12a5089e0a85af517c0a4a885b49af9aced3ab79b3406ff84c072b04c6beedf5",
+   "raw": "94cfa6195c9fc33fb8eb5cca0f4cd63009084292fd21aa9fb79da3f20781776b",
+   "hog": {
+    "best": "ceipp/Ev07/0052",
+    "pred": 1,
+    "rank": 73,
+    "class_rank": 33,
+    "score": 0.638373,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0052",
+    "pred": 1,
+    "rank": 37,
+    "class_rank": 28,
+    "score": 0.375858,
+    "ties": 1
+   },
+   "freq": 32
+  },
+  "ceipp/Ev01/0016": {
+   "line": "ceipp/Ev01",
+   "code": 22,
+   "box": [
+    1420,
+    574,
+    1452,
+    622
+   ],
+   "support": 8,
+   "ridge": "21a370c7cf9262b86dfe9db81808c83742e8fc73d82a63e343cda9e1ddd78772",
+   "raw": "7f8eff5c54d6b75204ea2041c3d59e259e56633a5a087970540425910ec9c000",
+   "hog": {
+    "best": "ceipp/Ev05/0009",
+    "pred": 292,
+    "rank": 92,
+    "class_rank": 57,
+    "score": 0.691766,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0054",
+    "pred": 760,
+    "rank": 17,
+    "class_rank": 15,
+    "score": 0.409683,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev06/0018": {
+   "line": "ceipp/Ev06",
+   "code": 59,
+   "box": [
+    1313,
+    239,
+    1373,
+    298
+   ],
+   "support": 0,
+   "ridge": "c02efa377ad67ec39f4a433b3788fb0c4fe22bd967316e0aa3bc1228c1dc8dba",
+   "raw": "4466e93b326ce745001896f5fd315f2255747f891b9f874cd4dab7b9f1179e0c"
+  },
+  "ceipp/Ev04/0039": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    659,
+    372,
+    679,
+    448
+   ],
+   "support": 12,
+   "ridge": "2404da0c1ac5c969f74dad5f8f9d6576182a3f9782e005764f2f6b723c331532",
+   "raw": "cfe2c88f00a34c8e730431c48f6f80eba025dd4a4c2b5449fdb99e11da9728ad",
+   "hog": {
+    "best": "ceipp/Ev06/0033",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.842434,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0012",
+    "pred": 22,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.667504,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev04/0020": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    1378,
+    393,
+    1402,
+    453
+   ],
+   "support": 12,
+   "ridge": "7e3b68d8573a4a068cec2c2ddccfb8cff678c5bdefc9e295d772ecfb87eb3ba1",
+   "raw": "80981f4774cb95d318a4e0995024706a57cdd0271a1a56480bc279555bf71cb5",
+   "hog": {
+    "best": "ceipp/Ev06/0032",
+    "pred": 2,
+    "rank": 19,
+    "class_rank": 15,
+    "score": 0.732636,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0010",
+    "pred": 70,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.564243,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev04/0045": {
+   "line": "ceipp/Ev04",
+   "code": 405,
+   "box": [
+    409,
+    361,
+    469,
+    438
+   ],
+   "support": 0,
+   "ridge": "d66249f0f0c30716d7f6195b109cabd7bce65cb46081dcfc767bed6943c41cae",
+   "raw": "ad0bf553eac79f7c745958512249287c4ee24e20761149bb9d1492c8b280bb68"
+  },
+  "ceipp/Ev05/0048": {
+   "line": "ceipp/Ev05",
+   "code": 7,
+   "box": [
+    1731,
+    314,
+    1791,
+    377
+   ],
+   "support": 3,
+   "ridge": "4c2d2b16ada171c58c0d33d16f2dc8291bef78230b3246304077ce44f7ecef12",
+   "raw": "6c67ae38e8432195fc6898e66c81b13c2bbd06100be621dff77400d5028caafa",
+   "hog": {
+    "best": "ceipp/Ev07/0011",
+    "pred": 35,
+    "rank": 27,
+    "class_rank": 20,
+    "score": 0.685443,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0023",
+    "pred": 92,
+    "rank": 83,
+    "class_rank": 50,
+    "score": 0.482823,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev05/0047": {
+   "line": "ceipp/Ev05",
+   "code": 224,
+   "box": [
+    1656,
+    316,
+    1754,
+    376
+   ],
+   "support": 0,
+   "ridge": "c46215c51871f91c50c481e87a767e4acb11b285fbc1eed2515bd7d1981c01de",
+   "raw": "e62941974e081cbb6e1f2be56121bf49b25d21905cec217f9a1613aab8b38ff3"
+  },
+  "ceipp/Ev07/0019": {
+   "line": "ceipp/Ev07",
+   "code": 509,
+   "box": [
+    813,
+    128,
+    857,
+    206
+   ],
+   "support": 0,
+   "ridge": "2f95742cb775018b4da6c2cfa26abef6225d29ca6823fca605e93ed67a0b838a",
+   "raw": "5ba29aabcc077dce27d1603c8ef845ab620bbe65a572d24171918c870d533377"
+  },
+  "ceipp/Ev06/0032": {
+   "line": "ceipp/Ev06",
+   "code": 2,
+   "box": [
+    831,
+    218,
+    867,
+    291
+   ],
+   "support": 10,
+   "ridge": "8a81cfdcb5e0f270171504bb870759ebefacc0e1f512d489a928066e4f63f181",
+   "raw": "2dfb5953eeb14486b1c347238876050b1c9f0a9febd0743a6447bece612dbd56",
+   "hog": {
+    "best": "ceipp/Ev03/0053",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.782414,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 4,
+    "class_rank": 4,
+    "score": 0.507001,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev01/0005": {
+   "line": "ceipp/Ev01",
+   "code": 1,
+   "box": [
+    936,
+    596,
+    955,
+    637
+   ],
+   "support": 18,
+   "ridge": "63555182e418ec393f61285b156899369d01d4358ec43dcdeb19bebe238a79e0",
+   "raw": "ccf959b77de6014e69a2e1f0414a25aea930a94b2d686c26ac16e6f612de1027",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.656742,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0040",
+    "pred": 20,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.510635,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev05/0006": {
+   "line": "ceipp/Ev05",
+   "code": 2,
+   "box": [
+    235,
+    277,
+    265,
+    346
+   ],
+   "support": 10,
+   "ridge": "6562d263c684387ead0f192bdb3d7bf74b71649d539aedcafb7629ead41bd7f3",
+   "raw": "97a2ae4c424015422ab1ea0a60a0a5a115aeb1f7cccaa731e6052f652a614619",
+   "hog": {
+    "best": "ceipp/Ev03/0056",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.751728,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0056",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.693012,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev05/0049": {
+   "line": "ceipp/Ev05",
+   "code": 400,
+   "box": [
+    1769,
+    319,
+    1839,
+    381
+   ],
+   "support": 1,
+   "ridge": "fc97f7c4714224407d78ac7419981360e5af173a46991ede966f59ab1f96c4d4",
+   "raw": "ad6d6a1d48dbeb69860dff4c65519421cdc41f7c32f01b91590f20f1cce1c562",
+   "hog": {
+    "best": "ceipp/Ev07/0007",
+    "pred": 35,
+    "rank": 60,
+    "class_rank": 39,
+    "score": 0.729401,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0011",
+    "pred": 294,
+    "rank": 75,
+    "class_rank": 47,
+    "score": 0.535424,
+    "ties": 1
+   },
+   "freq": 46
+  },
+  "ceipp/Ev03/0030": {
+   "line": "ceipp/Ev03",
+   "code": 7,
+   "box": [
+    928,
+    454,
+    987,
+    523
+   ],
+   "support": 3,
+   "ridge": "afa5e2803b228d7f79888d8f1c792106314b922625897f1c1388ca67b9c80f7e",
+   "raw": "0d2d51d2bdab03b4f047fab46cc70f7fdcefa5fba12d7a7c678130b3ba7ba006",
+   "hog": {
+    "best": "ceipp/Ev05/0030",
+    "pred": 19,
+    "rank": 29,
+    "class_rank": 23,
+    "score": 0.829368,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0030",
+    "pred": 19,
+    "rank": 37,
+    "class_rank": 31,
+    "score": 0.707396,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev07/0014": {
+   "line": "ceipp/Ev07",
+   "code": 35,
+   "box": [
+    581,
+    124,
+    647,
+    203
+   ],
+   "support": 0,
+   "ridge": "b0209f72bb84276618b83177ce9898db2f18b1205a8348d5baae6c77c357190e",
+   "raw": "12374100bd443df54c63b20fedccf867c72858a3dee9fdaf0fbcf132a8d1f28f"
+  },
+  "ceipp/Ev03/0058": {
+   "line": "ceipp/Ev03",
+   "code": 50,
+   "box": [
+    1880,
+    433,
+    1903,
+    489
+   ],
+   "support": 1,
+   "ridge": "7aa6398afee6661e33b1ed503322bbf51f98ecf73832b6fcecd086b4da99d847",
+   "raw": "b9321f609c58ddcac0889784828d89b95970353c380f354beb646be90ca54212",
+   "hog": {
+    "best": "ceipp/Ev04/0014",
+    "pred": 1,
+    "rank": 58,
+    "class_rank": 27,
+    "score": 0.691446,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0004",
+    "pred": 70,
+    "rank": 48,
+    "class_rank": 35,
+    "score": 0.547288,
+    "ties": 1
+   },
+   "freq": 60
+  },
+  "ceipp/Ev08/0050": {
+   "line": "ceipp/Ev08",
+   "code": 57,
+   "box": [
+    333,
+    56,
+    376,
+    120
+   ],
+   "support": 1,
+   "ridge": "707ee3fe03c172aed431c2b414c44121eef3b79cb93dd99ed1e9f5ef175ef929",
+   "raw": "55c93e176ba35f5859fd1407d5054fe4314813848b4fb08ec039fbec9f6e509b",
+   "hog": {
+    "best": "ceipp/Ev05/0039",
+    "pred": 91,
+    "rank": 54,
+    "class_rank": 38,
+    "score": 0.700573,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev06/0038",
+    "pred": 670,
+    "rank": 97,
+    "class_rank": 53,
+    "score": 0.510697,
+    "ties": 1
+   },
+   "freq": 41
+  },
+  "ceipp/Ev05/0022": {
+   "line": "ceipp/Ev05",
+   "code": 40,
+   "box": [
+    731,
+    289,
+    782,
+    370
+   ],
+   "support": 1,
+   "ridge": "69fc656e7526e39ea25cf8c8e5e1afd2db5f15e46bcb2cf798b9c983e92df044",
+   "raw": "ac23c730f74cf69a3cc1b251cc15717090267ce9e3f114c22c73571ecfcf71ae",
+   "hog": {
+    "best": "ceipp/Ev07/0019",
+    "pred": 509,
+    "rank": 65,
+    "class_rank": 39,
+    "score": 0.749989,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0055",
+    "pred": 50,
+    "rank": 115,
+    "class_rank": 62,
+    "score": 0.541539,
+    "ties": 1
+   },
+   "freq": 63
+  },
+  "ceipp/Ev07/0022": {
+   "line": "ceipp/Ev07",
+   "code": 9,
+   "box": [
+    889,
+    134,
+    933,
+    208
+   ],
+   "support": 1,
+   "ridge": "d2848c92343a0b793d569b86fa92680ed07c7d65b685fe2a75184c09472899ba",
+   "raw": "b063e11a73cb39929c90629d5d420348c44afed8f7e52080e8a1cd1a1a4aad8c",
+   "hog": {
+    "best": "ceipp/Ev04/0044",
+    "pred": 522,
+    "rank": 123,
+    "class_rank": 65,
+    "score": 0.75939,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0004",
+    "pred": 522,
+    "rank": 59,
+    "class_rank": 37,
+    "score": 0.578313,
+    "ties": 1
+   },
+   "freq": 41
+  },
+  "ceipp/Ev04/0053": {
+   "line": "ceipp/Ev04",
+   "code": 407,
+   "box": [
+    165,
+    343,
+    228,
+    413
+   ],
+   "support": 0,
+   "ridge": "113cc91d48f64d13c5081037fa9d76d5bd61eaddd2437ea031420a5f83a9715f",
+   "raw": "8236360d31a86e261893a8068faf3a5838be1aba10f310e9f7f30cef4c066363"
+  },
+  "ceipp/Ev05/0007": {
+   "line": "ceipp/Ev05",
+   "code": 1,
+   "box": [
+    266,
+    279,
+    283,
+    349
+   ],
+   "support": 19,
+   "ridge": "51307c8ef39bd7808bc52cb5a891b294c4f21fd51f47deec3f4dcee54eca959d",
+   "raw": "c0366f17fa3f47cd332b77c78647f47675c04daa458c0c3c836d51ff2d3ef242",
+   "hog": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.808786,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.648028,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev08/0052": {
+   "line": "ceipp/Ev08",
+   "code": 107,
+   "box": [
+    283,
+    58,
+    306,
+    119
+   ],
+   "support": 0,
+   "ridge": "f9f985d2ec270deb1b18c66e37cb29a7af3276d515f6da06493371b34d2e533a",
+   "raw": "f0eacb85aaaf43a83e99ecfd6a35601fc4aee4fac08e85bf9224bdbf725f50ef"
+  },
+  "ceipp/Ev07/0018": {
+   "line": "ceipp/Ev07",
+   "code": 31,
+   "box": [
+    755,
+    125,
+    813,
+    207
+   ],
+   "support": 0,
+   "ridge": "8bbbf9e4dbab9c16319ea0db81e195a93988e72bc3db50b2006a66802a3cae57",
+   "raw": "eaddcaa83059a8ba8e2f0d3378ef77c0c6d4c701c1e7606c08afa083b1ca2239"
+  },
+  "ceipp/Ev07/0003": {
+   "line": "ceipp/Ev07",
+   "code": 35,
+   "box": [
+    91,
+    127,
+    136,
+    192
+   ],
+   "support": 0,
+   "ridge": "54805d102a9528f055bf75421cf830a95174f745dbe4d11d43009e5b59d34823",
+   "raw": "0ff5554188c114db12a41dfccefc9a9616b4a2c9ed8d7338de9f18f42926734a"
+  },
+  "ceipp/Ev08/0047": {
+   "line": "ceipp/Ev08",
+   "code": 95,
+   "box": [
+    473,
+    57,
+    516,
+    123
+   ],
+   "support": 0,
+   "ridge": "5727229baacc0f21c7b1407148cd9fc4631e4b6c9c7b9d04bbad35143f5f73cc",
+   "raw": "04a1bf8a95e965a0752e3a68b34ca8f8a5d90f96225f10e5ddfc69a5ee122783"
+  },
+  "ceipp/Ev06/0017": {
+   "line": "ceipp/Ev06",
+   "code": 600,
+   "box": [
+    1361,
+    243,
+    1427,
+    307
+   ],
+   "support": 0,
+   "ridge": "3a68c0aa05c67333a4b63e999ab831d1a6625a2e9ebd09a06b148ab629074b9d",
+   "raw": "1e898db944ecbef99ad7a8eded750d447e30e4adc1196dd3d13dd41eeef48892"
+  },
+  "ceipp/Ev07/0030": {
+   "line": "ceipp/Ev07",
+   "code": 5,
+   "box": [
+    1155,
+    154,
+    1195,
+    221
+   ],
+   "support": 2,
+   "ridge": "2545704cfa8c6806b94d545540757e552b3c6e97018520b2304b66f6558f4358",
+   "raw": "e8c44157d7b4380b057fb3d6c54c3ac4863fb2011cd5d580b2d352d42f03621c",
+   "hog": {
+    "best": "ceipp/Ev05/0034",
+    "pred": 631,
+    "rank": 133,
+    "class_rank": 63,
+    "score": 0.694701,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 133,
+    "class_rank": 72,
+    "score": 0.513366,
+    "ties": 1
+   },
+   "freq": 19
+  },
+  "ceipp/Ev03/0038": {
+   "line": "ceipp/Ev03",
+   "code": 580,
+   "box": [
+    1217,
+    449,
+    1254,
+    522
+   ],
+   "support": 0,
+   "ridge": "2f137fb4a864ac056cfda16c13d667170c60d59ff83e988a0ffdb32682aabeaf",
+   "raw": "20c148bfe5bf10e92dfe3d9ab3e8041fe8a38ff0a713d8faf48bca693f91e729"
+  },
+  "ceipp/Ev06/0015": {
+   "line": "ceipp/Ev06",
+   "code": 522,
+   "box": [
+    1443,
+    244,
+    1509,
+    310
+   ],
+   "support": 4,
+   "ridge": "ceb604453c9c662c2a649ba0d4ac14be41f06fb17848fc66b701e87e3dfcfc6c",
+   "raw": "c82b7606297ba4adf1f2eb1cfd491239a9d23a4f114e16a48023ad0b698d4cc3",
+   "hog": {
+    "best": "ceipp/Ev02/0004",
+    "pred": 522,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.703911,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0046",
+    "pred": 298,
+    "rank": 2,
+    "class_rank": 2,
+    "score": 0.47112,
+    "ties": 1
+   },
+   "freq": 6
+  },
+  "ceipp/Ev02/0008": {
+   "line": "ceipp/Ev02",
+   "code": 77,
+   "box": [
+    1361,
+    528,
+    1369,
+    583
+   ],
+   "support": 0,
+   "ridge": "18ea2f879610f002bdce008974ce6f2dd1970495c931e647940cfc9da67a0fac",
+   "raw": "64b5f3037b558ef5086d7bca851b4dc589a5d5bc5e3201592cef8fa389cb4852"
+  },
+  "ceipp/Ev07/0045": {
+   "line": "ceipp/Ev07",
+   "code": 755,
+   "box": [
+    1695,
+    158,
+    1756,
+    224
+   ],
+   "support": 3,
+   "ridge": "02b1d0fad4d0df1be386dfe9b03db03c2f1f82e4d8d5fb1a8f5cf6bd294550b4",
+   "raw": "afaad301619c882ed6314a6450c8c051ae47294120525fd4edb94f8619a0bc8b",
+   "hog": {
+    "best": "ceipp/Ev01/0004",
+    "pred": 2,
+    "rank": 36,
+    "class_rank": 26,
+    "score": 0.714826,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 55,
+    "class_rank": 33,
+    "score": 0.471821,
+    "ties": 1
+   },
+   "freq": 8
+  },
+  "ceipp/Ev05/0051": {
+   "line": "ceipp/Ev05",
+   "code": 80,
+   "box": [
+    1888,
+    343,
+    1937,
+    385
+   ],
+   "support": 0,
+   "ridge": "b766f1c6c509cec722ab6ecbf0ddc79226d9a2064ea676bfe446d3f2b8f854c4",
+   "raw": "1a660af3b447f8dd283e1727f1a4e297736bd6e8f546967dd7392b43fddae42f"
+  },
+  "ceipp/Ev05/0030": {
+   "line": "ceipp/Ev05",
+   "code": 19,
+   "box": [
+    993,
+    296,
+    1057,
+    378
+   ],
+   "support": 3,
+   "ridge": "7bf4b90aac3ed218b62a9acfadeeaf475c6fd48b247c8491966fee0f49244026",
+   "raw": "70a6dfcc223ccc9ad3af9fd5924bc0ec957f7b1478a09783264171b1fc81f6ff",
+   "hog": {
+    "best": "ceipp/Ev03/0030",
+    "pred": 7,
+    "rank": 107,
+    "class_rank": 61,
+    "score": 0.829368,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0030",
+    "pred": 7,
+    "rank": 62,
+    "class_rank": 43,
+    "score": 0.707396,
+    "ties": 1
+   },
+   "freq": 16
+  },
+  "ceipp/Ev04/0004": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    1839,
+    388,
+    1855,
+    437
+   ],
+   "support": 12,
+   "ridge": "deb547155c6f0c6d7adb28743a65e2fb58f29b5400b5af9b7c4d7cbfb251fc8c",
+   "raw": "1f0c8473d63da6ceb1e3063dfd3087941a2cc6ba73816dd7b08f489999e0e261",
+   "hog": {
+    "best": "ceipp/Ev06/0033",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.738042,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0010",
+    "pred": 700,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.693186,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev03/0001": {
+   "line": "ceipp/Ev03",
+   "code": 204,
+   "box": [
+    34,
+    423,
+    137,
+    483
+   ],
+   "support": 1,
+   "ridge": "780070d05a3817e45487a87e0f7029f1dcc6ea6d163ddf0384283cab47265978",
+   "raw": "d7aa1150593e76c0a37d3039237b6ed19899e90c64ea6ac59c220044423d85bf",
+   "hog": {
+    "best": "ceipp/Ev01/0023",
+    "pred": 204,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.734052,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0028",
+    "pred": 607,
+    "rank": 7,
+    "class_rank": 7,
+    "score": 0.463145,
+    "ties": 1
+   },
+   "freq": 62
+  },
+  "ceipp/Ev04/0040": {
+   "line": "ceipp/Ev04",
+   "code": 1,
+   "box": [
+    633,
+    371,
+    659,
+    449
+   ],
+   "support": 12,
+   "ridge": "9a9d494a152fd89061b59e6d6a2dfa025dda9a0d9e6914e9a29d7c1d00cae12e",
+   "raw": "d56c46ace4cd488dcb28db99371a3ac73429a12b96c2e8555e514262dab646a7",
+   "hog": {
+    "best": "ceipp/Ev05/0007",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.70975,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0006",
+    "pred": 2,
+    "rank": 6,
+    "class_rank": 6,
+    "score": 0.58835,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev07/0024": {
+   "line": "ceipp/Ev07",
+   "code": 1,
+   "box": [
+    945,
+    141,
+    952,
+    205
+   ],
+   "support": 16,
+   "ridge": "5ddc545c28ec848f119bf1a1b6c3b1c45ec5c10f0a567b6c3e1529c91094bbbe",
+   "raw": "515c73bfcb1142c152b6b3020d289011df8586144ebe35ede27c1ad7bd583d1d",
+   "hog": {
+    "best": "ceipp/Ev04/0039",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.649145,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0029",
+    "pred": 55,
+    "rank": 19,
+    "class_rank": 16,
+    "score": 0.453675,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev05/0039": {
+   "line": "ceipp/Ev05",
+   "code": 91,
+   "box": [
+    1302,
+    307,
+    1363,
+    385
+   ],
+   "support": 1,
+   "ridge": "af023db51009cef46dd8cfba9046e35ae7dda8e95bfd5d474c810272bc0432bf",
+   "raw": "b1e79304578e70a8625c5bd9c683f415fc322108b85626b407e9242122175254",
+   "hog": {
+    "best": "ceipp/Ev04/0022",
+    "pred": 200,
+    "rank": 45,
+    "class_rank": 30,
+    "score": 0.709089,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0039",
+    "pred": 22,
+    "rank": 29,
+    "class_rank": 20,
+    "score": 0.498508,
+    "ties": 1
+   },
+   "freq": 43
+  },
+  "ceipp/Ev03/0019": {
+   "line": "ceipp/Ev03",
+   "code": 1,
+   "box": [
+    650,
+    458,
+    673,
+    519
+   ],
+   "support": 17,
+   "ridge": "7d2f02970883241edd2e2271a938b1087853b2f279e28f454b9d157b45531990",
+   "raw": "6dedfeeab82a8f728dd2e926078cdc13ddf9f592622dff13836df664ce47b895",
+   "hog": {
+    "best": "ceipp/Ev06/0033",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.772762,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0039",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.638588,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev01/0026": {
+   "line": "ceipp/Ev01",
+   "code": 68,
+   "box": [
+    1855,
+    571,
+    1926,
+    633
+   ],
+   "support": 0,
+   "ridge": "7d22cf9e38637205021d2e5e1aaa8d32a0104c5e5f0d494c594cf6194f4ae39e",
+   "raw": "71ef35e3702bc2f3a81de6b7e05dce819f6b0c8e2d2a9a7a5fdfdc3c1eac0bdb"
+  },
+  "ceipp/Ev08/0046": {
+   "line": "ceipp/Ev08",
+   "code": 55,
+   "box": [
+    507,
+    56,
+    534,
+    120
+   ],
+   "support": 0,
+   "ridge": "76ba4dd0baf87934fba91fcea0e02bc925f84a7c5b548e4ece79c18072751973",
+   "raw": "f23cf70364f469591785cec8d3475207f6366265a713224b73359b7f9569c9ea"
+  },
+  "ceipp/Ev06/0049": {
+   "line": "ceipp/Ev06",
+   "code": 13,
+   "box": [
+    256,
+    205,
+    304,
+    277
+   ],
+   "support": 0,
+   "ridge": "c8769c4152268721623411e992923303f780dc895112d6b4b47ea6a06463f20f",
+   "raw": "6d6ac83efe4f11b414916a1448b0ea60ec2c3eabb7a9633857b13abeeb31d41e"
+  },
+  "ceipp/Ev08/0027": {
+   "line": "ceipp/Ev08",
+   "code": 50,
+   "box": [
+    1031,
+    76,
+    1058,
+    142
+   ],
+   "support": 2,
+   "ridge": "1ed83a6ae5c18e9f339aad74c6351bd4f874be008f14351a1bb7d8752c85beb0",
+   "raw": "b2eb4f9e47874c62b78c2b066c9bd455262d180156bde9bc25e4cd739191cd15",
+   "hog": {
+    "best": "ceipp/Ev01/0025",
+    "pred": 22,
+    "rank": 87,
+    "class_rank": 45,
+    "score": 0.649197,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0024",
+    "pred": 1,
+    "rank": 13,
+    "class_rank": 12,
+    "score": 0.443924,
+    "ties": 1
+   },
+   "freq": 27
+  },
+  "ceipp/Ev06/0014": {
+   "line": "ceipp/Ev06",
+   "code": 4,
+   "box": [
+    1498,
+    247,
+    1517,
+    309
+   ],
+   "support": 1,
+   "ridge": "eb69485cea33374b778f713dc21d5636a0a33d00683542f19196fb8c6b2d8a84",
+   "raw": "74c2ba2f258dc0ba40b46ae9a704f9c2ffdb4cf95a43e1d9f5c0be25a4537e4d",
+   "hog": {
+    "best": "ceipp/Ev04/0039",
+    "pred": 1,
+    "rank": 39,
+    "class_rank": 17,
+    "score": 0.771982,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0058",
+    "pred": 50,
+    "rank": 161,
+    "class_rank": 78,
+    "score": 0.482291,
+    "ties": 1
+   },
+   "freq": 41
+  },
+  "ceipp/Ev08/0011": {
+   "line": "ceipp/Ev08",
+   "code": 22,
+   "box": [
+    1470,
+    89,
+    1492,
+    152
+   ],
+   "support": 6,
+   "ridge": "08bce2d7c95b75a40b5745216c842a797438905cc7f7f03ac82a0c5f4a8db926",
+   "raw": "4e92d4bde28626ab1dee0aaca87a46b76cdc903ec070a338123dcf7103e0841e",
+   "hog": {
+    "best": "ceipp/Ev05/0006",
+    "pred": 2,
+    "rank": 2,
+    "class_rank": 2,
+    "score": 0.728128,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0039",
+    "pred": 1,
+    "rank": 9,
+    "class_rank": 5,
+    "score": 0.633178,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev06/0033": {
+   "line": "ceipp/Ev06",
+   "code": 1,
+   "box": [
+    814,
+    212,
+    834,
+    289
+   ],
+   "support": 19,
+   "ridge": "386a4937d9ee17ef18c0cb37bc9e804829d4bdb58e038d8b4f5d48bdd7d8a20e",
+   "raw": "ef10150df63b90e097e8b0f659a9c462c374979b04edc894b01450b22f8ce959",
+   "hog": {
+    "best": "ceipp/Ev07/0031",
+    "pred": 92,
+    "rank": 2,
+    "class_rank": 2,
+    "score": 0.843079,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0051",
+    "pred": 19,
+    "rank": 16,
+    "class_rank": 14,
+    "score": 0.526009,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev05/0021": {
+   "line": "ceipp/Ev05",
+   "code": 207,
+   "box": [
+    657,
+    291,
+    730,
+    371
+   ],
+   "support": 0,
+   "ridge": "83d517ebe24f2a0640d7145f859d72102e07bfc12256eb3b9e663fd5be7a6909",
+   "raw": "8ae52b4f4a3f706ad17a347fd3148e40545769fea282fcba7f28480b9dd7dcac"
+  },
+  "ceipp/Ev01/0023": {
+   "line": "ceipp/Ev01",
+   "code": 204,
+   "box": [
+    1700,
+    574,
+    1807,
+    640
+   ],
+   "support": 1,
+   "ridge": "a1a70ebbabf753df319f2c6ccd58ad83ec9cacf7676b6dacc9aae2f985348e91",
+   "raw": "7b09510c67d8272b7074190fc3b50da37d39dadc8a40223031c65514b8081b29",
+   "hog": {
+    "best": "ceipp/Ev02/0003",
+    "pred": 254,
+    "rank": 6,
+    "class_rank": 6,
+    "score": 0.784057,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0036",
+    "pred": 1,
+    "rank": 50,
+    "class_rank": 39,
+    "score": 0.490578,
+    "ties": 1
+   },
+   "freq": 60
+  },
+  "ceipp/Ev02/0004": {
+   "line": "ceipp/Ev02",
+   "code": 522,
+   "box": [
+    1441,
+    523,
+    1501,
+    585
+   ],
+   "support": 4,
+   "ridge": "2c25660a103ebc68d5b4517ec25522d876aaa574d7908025c0dd80daeac45622",
+   "raw": "206912b0ab75fb54fb7e7dfb122cbbee4f97aed288616ed06bc9bdf80b4f4799",
+   "hog": {
+    "best": "ceipp/Ev04/0025",
+    "pred": 522,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.721872,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0022",
+    "pred": 9,
+    "rank": 11,
+    "class_rank": 8,
+    "score": 0.578313,
+    "ties": 1
+   },
+   "freq": 7
+  },
+  "ceipp/Ev03/0036": {
+   "line": "ceipp/Ev03",
+   "code": 1,
+   "box": [
+    1088,
+    448,
+    1165,
+    519
+   ],
+   "support": 17,
+   "ridge": "a1e997755abd160cd5c06f6c8d956f2b3d2ec5dc8430a4f3dc51c8c9406ed6cb",
+   "raw": "fa62d365853aed6582be67c256f8a06dc9699471ec7c16fa74df768066386306",
+   "hog": {
+    "best": "ceipp/Ev05/0009",
+    "pred": 292,
+    "rank": 70,
+    "class_rank": 54,
+    "score": 0.70146,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0010",
+    "pred": 280,
+    "rank": 20,
+    "class_rank": 18,
+    "score": 0.510574,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev01/0010": {
+   "line": "ceipp/Ev01",
+   "code": 70,
+   "box": [
+    1127,
+    594,
+    1176,
+    635
+   ],
+   "support": 2,
+   "ridge": "839d97f8af92b7f39b2fbd7bd2820868823b0183a2a65998ee89a8b4434f49a2",
+   "raw": "cdc8de0a1d3a2af2a2792aad0bfcb6c01f171696e2d8aea7d635d567b353a305",
+   "hog": {
+    "best": "ceipp/Ev07/0011",
+    "pred": 35,
+    "rank": 33,
+    "class_rank": 31,
+    "score": 0.730755,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0020",
+    "pred": 1,
+    "rank": 130,
+    "class_rank": 74,
+    "score": 0.564243,
+    "ties": 1
+   },
+   "freq": 23
+  },
+  "ceipp/Ev08/0020": {
+   "line": "ceipp/Ev08",
+   "code": 99,
+   "box": [
+    1217,
+    80,
+    1265,
+    144
+   ],
+   "support": 0,
+   "ridge": "baa961dc1c792a14216174f0fc904f2b87f29b996bcf2c92673e979059b6c34c",
+   "raw": "c6caaeac41f7f1303db1bc69600378eac93c2488590e482f3d76123b8a761c8f"
+  },
+  "ceipp/Ev08/0051": {
+   "line": "ceipp/Ev08",
+   "code": 19,
+   "box": [
+    312,
+    56,
+    331,
+    118
+   ],
+   "support": 1,
+   "ridge": "d69245ca81edca093b1f4ec06ca24270c4fa7750c9c858d1e61db838ec96740f",
+   "raw": "533614de14aaf6365a921dd5b870ba275ac07bdf4f588714d9a100f04986d885",
+   "hog": {
+    "best": "ceipp/Ev05/0014",
+    "pred": 88,
+    "rank": 142,
+    "class_rank": 66,
+    "score": 0.720399,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev06/0033",
+    "pred": 1,
+    "rank": 94,
+    "class_rank": 57,
+    "score": 0.526009,
+    "ties": 1
+   },
+   "freq": 58
+  },
+  "ceipp/Ev06/0002": {
+   "line": "ceipp/Ev06",
+   "code": 20,
+   "box": [
+    1862,
+    251,
+    1881,
+    313
+   ],
+   "support": 2,
+   "ridge": "bfbb73e674551d51f3072df9feb0c279e2df9250e4aa34c9c3c5b412251b07ee",
+   "raw": "e829d53de28aa05dcc8858a525403ee864f37afe20b8354f79bb9d46b97ec41a",
+   "hog": {
+    "best": "ceipp/Ev08/0012",
+    "pred": 22,
+    "rank": 86,
+    "class_rank": 46,
+    "score": 0.723134,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0017",
+    "pred": 22,
+    "rank": 33,
+    "class_rank": 25,
+    "score": 0.473652,
+    "ties": 1
+   },
+   "freq": 30
+  },
+  "ceipp/Ev08/0010": {
+   "line": "ceipp/Ev08",
+   "code": 700,
+   "box": [
+    1473,
+    98,
+    1492,
+    154
+   ],
+   "support": 4,
+   "ridge": "7e2535b870ba8d999d84defc0c7da3463bb056ca6c83c4389df604d158169726",
+   "raw": "adcb257ba589d7daf016004b0b8b8cf4d10940faadb562dc538dd24f889b079a",
+   "hog": {
+    "best": "ceipp/Ev03/0058",
+    "pred": 50,
+    "rank": 3,
+    "class_rank": 3,
+    "score": 0.640707,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0004",
+    "pred": 1,
+    "rank": 19,
+    "class_rank": 12,
+    "score": 0.693186,
+    "ties": 1
+   },
+   "freq": 9
+  },
+  "ceipp/Ev06/0005": {
+   "line": "ceipp/Ev06",
+   "code": 56,
+   "box": [
+    1780,
+    252,
+    1828,
+    312
+   ],
+   "support": 1,
+   "ridge": "f1b07fb515767655cf2316dda7114b6c751c33a0d15953be52f4c858049107df",
+   "raw": "c6c46ca834a0bdeff9073ae0e587db410212c004a480c5e782db84cb39f8fdb7",
+   "hog": {
+    "best": "ceipp/Ev01/0004",
+    "pred": 2,
+    "rank": 156,
+    "class_rank": 77,
+    "score": 0.712715,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0025",
+    "pred": 522,
+    "rank": 147,
+    "class_rank": 71,
+    "score": 0.480993,
+    "ties": 1
+   },
+   "freq": 35
+  },
+  "ceipp/Ev07/0027": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    1029,
+    143,
+    1068,
+    213
+   ],
+   "support": 0,
+   "ridge": "8e04ad1892a03e9199e0423d138a929a6da15b055d0112d12e3fe5533273ec64",
+   "raw": "1e6dbfe8070ebeb181310e6b00efcd06d53f991e8e3e92854a9e97ef809bd2d5"
+  },
+  "ceipp/Ev02/0017": {
+   "line": "ceipp/Ev02",
+   "code": 6,
+   "box": [
+    1034,
+    529,
+    1077,
+    591
+   ],
+   "support": 1,
+   "ridge": "d6c85c7b62885543a1b94c98da9ccdf6649847855a8eaef96096b6cc2e2f24f0",
+   "raw": "2b7778b9d1c54a1b174c9198060712ac96811080aa02aedfcecf3b38e46c491f",
+   "hog": {
+    "best": "ceipp/Ev04/0010",
+    "pred": 280,
+    "rank": 114,
+    "class_rank": 64,
+    "score": 0.697239,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0038",
+    "pred": 580,
+    "rank": 107,
+    "class_rank": 62,
+    "score": 0.491243,
+    "ties": 1
+   },
+   "freq": 41
+  },
+  "ceipp/Ev08/0048": {
+   "line": "ceipp/Ev08",
+   "code": 326,
+   "box": [
+    401,
+    57,
+    479,
+    123
+   ],
+   "support": 1,
+   "ridge": "813f849be1d7459091d68b5ce5e1a7d84e05603abe05acb80a1544e5b230ee20",
+   "raw": "233c297581db6e15c3c56958f242038e53f598b3b5080c7b3bb9f61fdc5e73ef",
+   "hog": {
+    "best": "ceipp/Ev02/0014",
+    "pred": 211,
+    "rank": 25,
+    "class_rank": 24,
+    "score": 0.705084,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0005",
+    "pred": 1,
+    "rank": 111,
+    "class_rank": 69,
+    "score": 0.469334,
+    "ties": 1
+   },
+   "freq": 44
+  },
+  "ceipp/Ev08/0033": {
+   "line": "ceipp/Ev08",
+   "code": 459,
+   "box": [
+    924,
+    64,
+    931,
+    129
+   ],
+   "support": 0,
+   "ridge": "1311c29c0cfaeb2ae063bf2bec8f3af026d13361128f0d23068dddc1b7777864",
+   "raw": "02346dcf260be4c6822997c68de6ca064a2de6fcd537d788b73bff5d044a8d3a"
+  },
+  "ceipp/Ev04/0051": {
+   "line": "ceipp/Ev04",
+   "code": 430,
+   "box": [
+    262,
+    350,
+    293,
+    419
+   ],
+   "support": 0,
+   "ridge": "31557ec70e08ddb96236473088684f6ad4f52296ba8632310a30cf7423b4ad1b",
+   "raw": "a79fc3009d6587cab1e04abd0b6bc44d642651e6711e19a57f302364b68979b7"
+  },
+  "ceipp/Ev04/0043": {
+   "line": "ceipp/Ev04",
+   "code": 405,
+   "box": [
+    514,
+    368,
+    581,
+    442
+   ],
+   "support": 0,
+   "ridge": "f52f9266b1a589d3dc631bf9bf700cca76e730398cc4ca587703dcf1a7aed41b",
+   "raw": "3a33f58bd15a352d7a5264ee14b9eaa598a9ccfe8f4f505f7dcaba89ab76aa7d"
+  },
+  "ceipp/Ev07/0028": {
+   "line": "ceipp/Ev07",
+   "code": 5,
+   "box": [
+    1072,
+    146,
+    1107,
+    217
+   ],
+   "support": 2,
+   "ridge": "5fe9896aa2e16d4666efac4f00cff4b96433d54546dad551bad504a46bf82349",
+   "raw": "ba977d0e04aa6f3412edaf7555bfd1629ff1188ed3b56f3b5308eb9222ed3259",
+   "hog": {
+    "best": "ceipp/Ev06/0052",
+    "pred": 53,
+    "rank": 139,
+    "class_rank": 67,
+    "score": 0.738561,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0039",
+    "pred": 1,
+    "rank": 91,
+    "class_rank": 55,
+    "score": 0.574138,
+    "ties": 1
+   },
+   "freq": 19
+  },
+  "ceipp/Ev06/0016": {
+   "line": "ceipp/Ev06",
+   "code": 700,
+   "box": [
+    1417,
+    245,
+    1451,
+    308
+   ],
+   "support": 4,
+   "ridge": "4024ebec530a5a665dd5f24f1edf67bb1c01c6fc89a75fc8a011bf0ed855a0d5",
+   "raw": "1ee878168ddea44312f6cfb584814b45e7675cc918b7b0ef4b1d20e6097c5057",
+   "hog": {
+    "best": "ceipp/Ev05/0034",
+    "pred": 631,
+    "rank": 11,
+    "class_rank": 9,
+    "score": 0.733521,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev03/0054",
+    "pred": 760,
+    "rank": 36,
+    "class_rank": 28,
+    "score": 0.501248,
+    "ties": 1
+   },
+   "freq": 9
+  },
+  "ceipp/Ev08/0053": {
+   "line": "ceipp/Ev08",
+   "code": 19,
+   "box": [
+    279,
+    58,
+    297,
+    122
+   ],
+   "support": 1,
+   "ridge": "c24ef1a41b2366358a3d44362889b010ba9adcc6c8ff6b978cc35314cea81327",
+   "raw": "6556e35de2b91ce45606791d3eac6e4470994e01637bafefc98c1ca9da3ee1b1",
+   "hog": {
+    "best": "ceipp/Ev05/0007",
+    "pred": 1,
+    "rank": 121,
+    "class_rank": 55,
+    "score": 0.728982,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0046",
+    "pred": 22,
+    "rank": 138,
+    "class_rank": 74,
+    "score": 0.620938,
+    "ties": 1
+   },
+   "freq": 58
+  },
+  "ceipp/Ev08/0023": {
+   "line": "ceipp/Ev08",
+   "code": 46,
+   "box": [
+    1128,
+    78,
+    1157,
+    150
+   ],
+   "support": 0,
+   "ridge": "7afbbda7e9e99ec9562c1923f0cf277c0c4c0a69038825c4dc30086922396035",
+   "raw": "95e378e8e6d535b8f3ca2020fb344217358fcff49ac741cc8891b9c57e2ec8da"
+  },
+  "ceipp/Ev05/0050": {
+   "line": "ceipp/Ev05",
+   "code": 206,
+   "box": [
+    1823,
+    319,
+    1916,
+    381
+   ],
+   "support": 0,
+   "ridge": "92cf88cfd8dd28ce6cdb835074824a4aaf6b2b599edaa6c87220e969af02754e",
+   "raw": "025cd686d267a7759261b98f5e7a5d603f2aaf5bef2b7ef18f0b0360eb054589"
+  },
+  "ceipp/Ev04/0046": {
+   "line": "ceipp/Ev04",
+   "code": 22,
+   "box": [
+    389,
+    363,
+    409,
+    433
+   ],
+   "support": 10,
+   "ridge": "15b7b6fa1d65e5f037924e2315d20181b9afd6a61b724c2103baa4c463fab66c",
+   "raw": "16202c18f5068b4ca2224824cb3de4ebcf88ae087bd6a4cf7bea037d20cfb46f",
+   "hog": {
+    "best": "ceipp/Ev07/0031",
+    "pred": 92,
+    "rank": 13,
+    "class_rank": 9,
+    "score": 0.771292,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0005",
+    "pred": 22,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.642545,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev07/0041": {
+   "line": "ceipp/Ev07",
+   "code": 90,
+   "box": [
+    1534,
+    173,
+    1575,
+    237
+   ],
+   "support": 0,
+   "ridge": "036509e2b784c38a36ef85c52d0446e18437afb8c9c8cf2ea821501b54b13df4",
+   "raw": "9939016137f52f252649f7546620a24e9bff53e967429188c74bc46e4c769c9b"
+  },
+  "ceipp/Ev07/0032": {
+   "line": "ceipp/Ev07",
+   "code": 1,
+   "box": [
+    1215,
+    149,
+    1251,
+    223
+   ],
+   "support": 16,
+   "ridge": "a26357f04c0ea54e7bbeb1b7eb483a6247d01aa7ae240985b39da868a9545444",
+   "raw": "3ebc562d366f38f26b11b5b6228538140ce686d1e5e798d12a0ab064d6a4b785",
+   "hog": {
+    "best": "ceipp/Ev04/0051",
+    "pred": 430,
+    "rank": 4,
+    "class_rank": 3,
+    "score": 0.767587,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0052",
+    "pred": 430,
+    "rank": 5,
+    "class_rank": 3,
+    "score": 0.553549,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev06/0037": {
+   "line": "ceipp/Ev06",
+   "code": 40,
+   "box": [
+    646,
+    211,
+    679,
+    280
+   ],
+   "support": 1,
+   "ridge": "8e5ec20615f7875f72a246411b881f75d9cb968e50bd00f1f64f7d6cd8d73bf3",
+   "raw": "07f06e38ae95367043a8d37130dd43ef54ae89e2ba05e3ad3b729e6785c6811d",
+   "hog": {
+    "best": "ceipp/Ev08/0011",
+    "pred": 22,
+    "rank": 34,
+    "class_rank": 21,
+    "score": 0.664171,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0029",
+    "pred": 607,
+    "rank": 71,
+    "class_rank": 47,
+    "score": 0.47951,
+    "ties": 1
+   },
+   "freq": 53
+  },
+  "ceipp/Ev01/0011": {
+   "line": "ceipp/Ev01",
+   "code": 521,
+   "box": [
+    1151,
+    591,
+    1258,
+    631
+   ],
+   "support": 0,
+   "ridge": "ddeb96bbd4a30b53613bf15aeb8f79d46d29537b7f5cdb69c02bd6b06b45b68f",
+   "raw": "ef6fc4d7d44186c2fb636992487d5bf1829e40d5d57f245a18083b9582209811"
+  },
+  "ceipp/Ev05/0002": {
+   "line": "ceipp/Ev05",
+   "code": 205,
+   "box": [
+    114,
+    269,
+    167,
+    333
+   ],
+   "support": 0,
+   "ridge": "b50629fae480249c04f2ac09e413e4f93e9759477ce2afca1a03d345a2bcc8c7",
+   "raw": "48c2a71a075f0f4659f790bafd9e25022c6baefc8df5824293482cf33df11283"
+  },
+  "ceipp/Ev08/0040": {
+   "line": "ceipp/Ev08",
+   "code": 20,
+   "box": [
+    644,
+    59,
+    671,
+    123
+   ],
+   "support": 3,
+   "ridge": "09ce06ffd733de8addb59ebb193e469104543da713a50de80c0b938db51541d7",
+   "raw": "857a7e14de12825c96c7905ca37f879eed2c396531f8fc2db5db9a5cab47f17e",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 67,
+    "class_rank": 37,
+    "score": 0.675147,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev01/0005",
+    "pred": 1,
+    "rank": 77,
+    "class_rank": 54,
+    "score": 0.510635,
+    "ties": 1
+   },
+   "freq": 14
+  },
+  "ceipp/Ev04/0012": {
+   "line": "ceipp/Ev04",
+   "code": 280,
+   "box": [
+    1595,
+    388,
+    1651,
+    452
+   ],
+   "support": 0,
+   "ridge": "700fa389af41781d9c170fd61731f24fe2e3fc1e1c00cb70cb05a3ae19be10a7",
+   "raw": "5f36a29cd603f395574e6a064bb879eb66c862bf484ed63f7afcad1bc94c2faf"
+  },
+  "ceipp/Ev02/0029": {
+   "line": "ceipp/Ev02",
+   "code": 700,
+   "box": [
+    593,
+    517,
+    620,
+    586
+   ],
+   "support": 3,
+   "ridge": "b418a980283a664a7cc5fc2c15bdca366f06abc94ef89b8297aac3e63deec317",
+   "raw": "c99c2a39f9b6ad3c9a585d02e00e7f0d6a5914416f62730bb1607f234523b0c9",
+   "hog": {
+    "best": "ceipp/Ev04/0040",
+    "pred": 1,
+    "rank": 17,
+    "class_rank": 11,
+    "score": 0.688969,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0011",
+    "pred": 1,
+    "rank": 10,
+    "class_rank": 7,
+    "score": 0.657975,
+    "ties": 1
+   },
+   "freq": 15
+  },
+  "ceipp/Ev07/0005": {
+   "line": "ceipp/Ev07",
+   "code": 35,
+   "box": [
+    186,
+    126,
+    230,
+    199
+   ],
+   "support": 0,
+   "ridge": "9a57f86731c32780698719bc104ce85b151801efb69543d7d8cc738d39d11c23",
+   "raw": "0953ebed6074cd29e363f6971f7fdc1318548ecd662e2d842be0cba9f3220b04"
+  },
+  "ceipp/Ev05/0008": {
+   "line": "ceipp/Ev05",
+   "code": 7,
+   "box": [
+    283,
+    279,
+    327,
+    351
+   ],
+   "support": 3,
+   "ridge": "19576da02a2d8008d432747b11911e22287fbbecf83801eef5d725906b772816",
+   "raw": "2e4f2686555f33a81b7af87fd0ce839abfeb203fd90a971d6a9a4d69f95f99a5",
+   "hog": {
+    "best": "ceipp/Ev06/0032",
+    "pred": 2,
+    "rank": 77,
+    "class_rank": 44,
+    "score": 0.70133,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0021",
+    "pred": 163,
+    "rank": 25,
+    "class_rank": 21,
+    "score": 0.564544,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev04/0038": {
+   "line": "ceipp/Ev04",
+   "code": 376,
+   "box": [
+    679,
+    374,
+    752,
+    451
+   ],
+   "support": 0,
+   "ridge": "ba1dbb7db676059b81a20fb005bf99e01b65a041e561c22b49e71c56bb71de1d",
+   "raw": "d65a7b7e5dd597e37279ba268abdde136afb3726e611c7b495244a9022d438e0"
+  },
+  "ceipp/Ev06/0001": {
+   "line": "ceipp/Ev06",
+   "code": 20,
+   "box": [
+    1897,
+    252,
+    1915,
+    314
+   ],
+   "support": 2,
+   "ridge": "99b542272c697e21934349d0069f2372b76faa072c01107c3c6aa846a0ab2a0e",
+   "raw": "b8dac3dd6227e0726d778d70e647f3e5599caf53f2d3600eac138bcccbc37233",
+   "hog": {
+    "best": "ceipp/Ev08/0053",
+    "pred": 19,
+    "rank": 89,
+    "class_rank": 44,
+    "score": 0.697027,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0012",
+    "pred": 280,
+    "rank": 55,
+    "class_rank": 40,
+    "score": 0.464115,
+    "ties": 1
+   },
+   "freq": 30
+  },
+  "ceipp/Ev03/0055": {
+   "line": "ceipp/Ev03",
+   "code": 50,
+   "box": [
+    1761,
+    444,
+    1784,
+    506
+   ],
+   "support": 1,
+   "ridge": "57148c0d046c4aaa73382bf4cc0396c456f9f253d777d276d352d211f97cd5be",
+   "raw": "594c26d71ef15af09805042563b1ca068cda66aeed60165124a601b034426aac",
+   "hog": {
+    "best": "ceipp/Ev04/0014",
+    "pred": 1,
+    "rank": 79,
+    "class_rank": 37,
+    "score": 0.750646,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0014",
+    "pred": 1,
+    "rank": 53,
+    "class_rank": 36,
+    "score": 0.780147,
+    "ties": 1
+   },
+   "freq": 60
+  },
+  "ceipp/Ev06/0009": {
+   "line": "ceipp/Ev06",
+   "code": 244,
+   "box": [
+    1609,
+    250,
+    1706,
+    314
+   ],
+   "support": 0,
+   "ridge": "5a6f63b7b5874b3b90b5b965bb7dacb657df8fa47437087e77f8e08d2860daf0",
+   "raw": "03a2a0bf653db61094d6670698c3afa573c3946e8c0d1f13fe81ce496489b5a7"
+  },
+  "ceipp/Ev03/0003": {
+   "line": "ceipp/Ev03",
+   "code": 1,
+   "box": [
+    144,
+    428,
+    160,
+    487
+   ],
+   "support": 17,
+   "ridge": "0190691e82920e7f2e204ec438d706efad3abdf265f9d6a232528423c6579725",
+   "raw": "dd4e8ff6066881688c01a9bec742394ad3c0f1c6c05f969c418cbb6c70365eca",
+   "hog": {
+    "best": "ceipp/Ev04/0014",
+    "pred": 1,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.663393,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev07/0022",
+    "pred": 9,
+    "rank": 53,
+    "class_rank": 37,
+    "score": 0.508186,
+    "ties": 1
+   },
+   "freq": 1
+  },
+  "ceipp/Ev07/0007": {
+   "line": "ceipp/Ev07",
+   "code": 35,
+   "box": [
+    278,
+    123,
+    329,
+    202
+   ],
+   "support": 0,
+   "ridge": "8aade6d9529e8af61e34443dcf456d335862e28289e818df1e2deba17b194d43",
+   "raw": "e53dc9a7377ca9d4f0193ea89e6bfc9515e7b4a3d49f9a168a5b19d9ba96a44f"
+  },
+  "ceipp/Ev07/0033": {
+   "line": "ceipp/Ev07",
+   "code": 739,
+   "box": [
+    1253,
+    151,
+    1326,
+    223
+   ],
+   "support": 0,
+   "ridge": "444f4d7fc9fb62b64662dd619b2f8a5905d74c706c57295287b153105444cba8",
+   "raw": "cbce9a94a04966aa4884b6f0524077baac83ef9eea7fd46d0b22d9f42f2f7acb"
+  },
+  "ceipp/Ev02/0036": {
+   "line": "ceipp/Ev02",
+   "code": 697,
+   "box": [
+    309,
+    514,
+    406,
+    576
+   ],
+   "support": 0,
+   "ridge": "24fde1b68e6795b3b11b42a2defd5676df16ab884b8fba4c45cbca9ddc882535",
+   "raw": "1374496a3705c9a2a93f2b4fadaafea2f0fbdd4757c2b96dd50daa1047e67127"
+  },
+  "ceipp/Ev07/0031": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    1194,
+    150,
+    1215,
+    221
+   ],
+   "support": 0,
+   "ridge": "0190fd6cab902d680550c972731b8b920a3a29084612b49a0cdf0c526b3f7f0c",
+   "raw": "7dff2ad8e67d25788970085eec94b355879c547d7b6366be3412d75f1946dddf"
+  },
+  "ceipp/Ev08/0028": {
+   "line": "ceipp/Ev08",
+   "code": 22,
+   "box": [
+    997,
+    67,
+    1020,
+    132
+   ],
+   "support": 6,
+   "ridge": "dd36f10a66cbc9663ebc5fef64bbd4e5343ea28ba4ead1dbb30fedcc3be544c1",
+   "raw": "201ad9c84083c1c84a5911a235dd03c85701a7da06fd2dbe40c5c736035370fa",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 2,
+    "class_rank": 2,
+    "score": 0.676359,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0008",
+    "pred": 77,
+    "rank": 11,
+    "class_rank": 7,
+    "score": 0.435547,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev07/0047": {
+   "line": "ceipp/Ev07",
+   "code": 20,
+   "box": [
+    1820,
+    188,
+    1896,
+    251
+   ],
+   "support": 3,
+   "ridge": "6bb6acd45140dfb56a329fae090c920b77b45504afc1d5d3906549eb98b7a518",
+   "raw": "68bb45390fb8e85774bb024b8b934830a5e132eb93dd2a33db7acd7f7ec3f9a5",
+   "hog": {
+    "best": "ceipp/Ev02/0011",
+    "pred": 294,
+    "rank": 107,
+    "class_rank": 67,
+    "score": 0.685093,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0045",
+    "pred": 680,
+    "rank": 101,
+    "class_rank": 59,
+    "score": 0.469622,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev08/0017": {
+   "line": "ceipp/Ev08",
+   "code": 22,
+   "box": [
+    1344,
+    91,
+    1360,
+    155
+   ],
+   "support": 6,
+   "ridge": "da3385754978611caf5ba20cac27c6b99166d074b0f7fe954a2b863f0ef15130",
+   "raw": "3fddf9d5325d15cc8d33bfa5cdb87e218ee1af338a596634fbe444cd0ace378a",
+   "hog": {
+    "best": "ceipp/Ev06/0001",
+    "pred": 20,
+    "rank": 4,
+    "class_rank": 3,
+    "score": 0.683484,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev06/0002",
+    "pred": 20,
+    "rank": 17,
+    "class_rank": 16,
+    "score": 0.473652,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev04/0010": {
+   "line": "ceipp/Ev04",
+   "code": 280,
+   "box": [
+    1664,
+    385,
+    1713,
+    445
+   ],
+   "support": 0,
+   "ridge": "afcd373147721f50f438d7d6bcf6a47c664f8090db081d7e79000a76eea30a04",
+   "raw": "57f6a4213caa5c954bba0e7b098885df30cd60e7c711e64b90ae847edd251d00"
+  },
+  "ceipp/Ev05/0046": {
+   "line": "ceipp/Ev05",
+   "code": 684,
+   "box": [
+    1567,
+    321,
+    1692,
+    383
+   ],
+   "support": 0,
+   "ridge": "04d9491372111b8acb9dc9ef6bee60afa3ae242357fc4beb53433282cd5e7a10",
+   "raw": "3ea45dfdc43738b2d0f9514af3111981fa67dfb735033a2e73d6ca1f1cea496d"
+  },
+  "ceipp/Ev05/0033": {
+   "line": "ceipp/Ev05",
+   "code": 172,
+   "box": [
+    1111,
+    299,
+    1160,
+    376
+   ],
+   "support": 0,
+   "ridge": "0fa60750ef7929e42a4843a87124ff4cb45b04afcfece1f7f65e6e6d0c88364a",
+   "raw": "a2c530025d270a4c683b4a711e858e12ad5751fc69d1e937cf3442ccb5b2d6bf"
+  },
+  "ceipp/Ev04/0029": {
+   "line": "ceipp/Ev04",
+   "code": 607,
+   "box": [
+    1023,
+    379,
+    1086,
+    449
+   ],
+   "support": 0,
+   "ridge": "ccdad925fbb9da729f12fdadb26a42fb4ff6e6c3e6999f229f973a5632796c67",
+   "raw": "3e28847ccf2ad22ae2b8a4a207558b9b23f93753f4f1c4c309adfdd79c99f040"
+  },
+  "ceipp/Ev04/0005": {
+   "line": "ceipp/Ev04",
+   "code": 47,
+   "box": [
+    1807,
+    383,
+    1837,
+    438
+   ],
+   "support": 0,
+   "ridge": "1c5da85d8b1dd2cafbeb38fab32da19fa468a60ede3b5735b04146e21b0207ed",
+   "raw": "1b9c5d353c60c9b61cf7d567b3f70c72f061fc24542ac981393f4c2e3f4904db"
+  },
+  "ceipp/Ev01/0002": {
+   "line": "ceipp/Ev01",
+   "code": 2,
+   "box": [
+    810,
+    596,
+    837,
+    635
+   ],
+   "support": 8,
+   "ridge": "8b659fb1219d61a89aab90c1affa0cdd548a955134ea548a1eef39e65b076fb4",
+   "raw": "31dbbe06b2995cabbbb10bcf7e7710534c4c713a00737475ca10a41e367b4f20",
+   "hog": {
+    "best": "ceipp/Ev04/0044",
+    "pred": 522,
+    "rank": 17,
+    "class_rank": 14,
+    "score": 0.662004,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev02/0027",
+    "pred": 700,
+    "rank": 13,
+    "class_rank": 13,
+    "score": 0.508765,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev01/0001": {
+   "line": "ceipp/Ev01",
+   "code": 22,
+   "box": [
+    779,
+    574,
+    806,
+    633
+   ],
+   "support": 8,
+   "ridge": "5880f3af6a5cf2d626b047ce3130b145335e311c919979a07fd12a160bb145a5",
+   "raw": "bb8e293a21e81946057f6ea2cf5f9db06fb84784747d0f9a242fa175a972f1c4",
+   "hog": {
+    "best": "ceipp/Ev04/0017",
+    "pred": 1,
+    "rank": 28,
+    "class_rank": 16,
+    "score": 0.7553,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev04/0052",
+    "pred": 430,
+    "rank": 37,
+    "class_rank": 26,
+    "score": 0.486238,
+    "ties": 1
+   },
+   "freq": 3
+  },
+  "ceipp/Ev02/0003": {
+   "line": "ceipp/Ev02",
+   "code": 254,
+   "box": [
+    1474,
+    519,
+    1581,
+    581
+   ],
+   "support": 0,
+   "ridge": "14123d0c6a701759571c3e2231c9039305566b32c9ca824ce2b5496214b04e43",
+   "raw": "c88f3d435aecd6f6dafc48d460e07695a37d148219a130d5a5d3f7a0857d6a92"
+  },
+  "ceipp/Ev07/0025": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    952,
+    140,
+    996,
+    210
+   ],
+   "support": 0,
+   "ridge": "ecd837412c467998df377de449b812d6ac54560ca0c63a3528655deff8011e98",
+   "raw": "ef017d69595a225552ff0c76197854ff4e750ad0c3bb116d7ef36ec29e4e485a"
+  },
+  "ceipp/Ev05/0045": {
+   "line": "ceipp/Ev05",
+   "code": 680,
+   "box": [
+    1497,
+    331,
+    1520,
+    382
+   ],
+   "support": 0,
+   "ridge": "8100a5c9855977731e19554ba73ab29b3eaa3025676655bfb0dcad500df9d09a",
+   "raw": "be302ffdbf57566162fbe83ddb5c187ab2f0a58e2bdbb30e6adad61184c8b647"
+  },
+  "ceipp/Ev06/0022": {
+   "line": "ceipp/Ev06",
+   "code": 30,
+   "box": [
+    1166,
+    232,
+    1231,
+    298
+   ],
+   "support": 0,
+   "ridge": "7700be39ddca03dff1e5aa07345438fcdf6a3685b05e3c2206d139d16f43acc3",
+   "raw": "e5de58a213354443851bdeb7a7acb1ee7901a290e29fec144863f40d1959e0b6"
+  },
+  "ceipp/Ev07/0040": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    1500,
+    164,
+    1537,
+    237
+   ],
+   "support": 0,
+   "ridge": "96d5571ffa44a762de570e35b65913424d9f0c905c2330532aa89521ea527d2f",
+   "raw": "2322d90ce8a3a7a72291cc510ae95d89f18a317ffec66d0ff0a650f6193feb20"
+  },
+  "ceipp/Ev04/0055": {
+   "line": "ceipp/Ev04",
+   "code": 407,
+   "box": [
+    56,
+    332,
+    108,
+    402
+   ],
+   "support": 0,
+   "ridge": "789eee0a5c5b442e5308f29b5bce2920f465adbd3660d34b10ae2cd0111607e6",
+   "raw": "a16ce201fba4dfdb3fb61e98db94e6cdd6bab6307151ee12a1053f7c89a747bb"
+  },
+  "ceipp/Ev03/0004": {
+   "line": "ceipp/Ev03",
+   "code": 7,
+   "box": [
+    160,
+    427,
+    205,
+    488
+   ],
+   "support": 3,
+   "ridge": "f933d7b689bbb662ba099c9c3d8e6efbd8a1b8f99905ebcb204fa04fb8d403da",
+   "raw": "9e4c0327c929b407daa8e69988785403d64e290f1329076cc571bdf43a6bdb65",
+   "hog": {
+    "best": "ceipp/Ev07/0018",
+    "pred": 31,
+    "rank": 42,
+    "class_rank": 36,
+    "score": 0.671534,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev08/0010",
+    "pred": 700,
+    "rank": 15,
+    "class_rank": 12,
+    "score": 0.434918,
+    "ties": 1
+   },
+   "freq": 13
+  },
+  "ceipp/Ev04/0021": {
+   "line": "ceipp/Ev04",
+   "code": 163,
+   "box": [
+    1341,
+    390,
+    1377,
+    452
+   ],
+   "support": 0,
+   "ridge": "0ea9eb4283c762394390badf65ded719a199504a81cba0bad7958d3bb9b2e02d",
+   "raw": "4bddfa4cd1edb27effd0f4610fb42fd51b4f114eeac0820e32c1d02e910c7df4"
+  },
+  "ceipp/Ev03/0057": {
+   "line": "ceipp/Ev03",
+   "code": 760,
+   "box": [
+    1817,
+    438,
+    1879,
+    501
+   ],
+   "support": 0,
+   "ridge": "1d9a895be1a8b78fa4f6a8ed1313a8fcf14115166632cf0400aa08475078a3bc",
+   "raw": "ad4f99aaf00b0a0c3af1e37d04c12226301047986f757eed0e91fa942025214f"
+  },
+  "ceipp/Ev08/0034": {
+   "line": "ceipp/Ev08",
+   "code": 379,
+   "box": [
+    848,
+    62,
+    903,
+    129
+   ],
+   "support": 0,
+   "ridge": "d175f9d8ceab68f09196150318091d85bfbf65b508ef532f425a75e1358a5be0",
+   "raw": "9c9eba26ad63cde9cfac1936dae62a4de1a85a638cc76046e19aa04ae3889cd6"
+  },
+  "ceipp/Ev07/0023": {
+   "line": "ceipp/Ev07",
+   "code": 92,
+   "box": [
+    935,
+    134,
+    948,
+    207
+   ],
+   "support": 0,
+   "ridge": "8fea4857e9f39d564a3d6305f94d93cca341481bd788e868bd7626d5d88b0287",
+   "raw": "6fcd9dfbde7de2aebc5fd717e6f32bd93cab47b2de94842ad7fa0c7d5635f2c4"
+  },
+  "ceipp/Ev07/0046": {
+   "line": "ceipp/Ev07",
+   "code": 298,
+   "box": [
+    1738,
+    183,
+    1835,
+    249
+   ],
+   "support": 0,
+   "ridge": "5f273d9a6c290f3e34fd4f40633688cc4f62142361d0c2ed3864fed3cb3f3608",
+   "raw": "781a30945e2a0abbfb834fc1b7a37dacef54d7a40091b9bdb716433430064a5b"
+  },
+  "ceipp/Ev03/0056": {
+   "line": "ceipp/Ev03",
+   "code": 2,
+   "box": [
+    1787,
+    443,
+    1815,
+    502
+   ],
+   "support": 7,
+   "ridge": "4e98d601051e45f18cbf3f29c18654d8c1acaec99f398425987ad35bec569104",
+   "raw": "8985010378cc7b13a0d87cb3d10afa1e5f20a92dbefcd6c08a7a0ae8da42c022",
+   "hog": {
+    "best": "ceipp/Ev06/0032",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.754332,
+    "ties": 1
+   },
+   "old": {
+    "best": "ceipp/Ev05/0006",
+    "pred": 2,
+    "rank": 1,
+    "class_rank": 1,
+    "score": 0.693012,
+    "ties": 1
+   },
+   "freq": 4
+  },
+  "ceipp/Ev07/0017": {
+   "line": "ceipp/Ev07",
+   "code": 188,
+   "box": [
+    714,
+    126,
+    755,
+    206
+   ],
+   "support": 0,
+   "ridge": "50d33d4743b84e677c884b8b6b18e5a807748af6a72df4604dd88037b397ae0d",
+   "raw": "0e1a6b4e7dd40ceab2abdad1407984426f9db87f5b632728eda1ba8ed5dd6e7b"
+  }
+ },
+ "cohort": "ed950a0492103876ee5c28000f876d443e7adfa4cd08e2b74476cba8e3db7b0d",
+ "numpy": "2.5.5",
+ "torch": "2.16.0+cpu"
+}
