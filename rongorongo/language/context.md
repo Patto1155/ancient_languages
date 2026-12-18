@@ -11,3 +11,14 @@ separately. A recurring fixed template predicts one slot, a rigid continuation
 predicts the same next unit, a list predicts local repetition. Examine
 whether 400 and 600 persist as alternatives outside the discovery series.
 Descriptive only, no search significance.
+
+## Follow-up frozen after observing G/K left contexts
+
+Gr02 600 4 605 and Kr03 400 4 405 immediately precede the template.
+Test whether the first raw code predicts the third across unrelated contexts.
+Find X 4 Y for X in 400,600 and Y in 405,605; report all X 4 denominators,
+also reverse Y 4 X. Remove whole cluster_01 for validation. Test stricter
+same-prefix rule X 4 (X+5) 4 522 700 X against all variants in five
+editions as transcription sensitivity. Separately ask if 400/600 switch
+between objects with identical two components each side outside cluster_01.
+No linguistic interpretation of catalogue arithmetic. No confirmatory p.
