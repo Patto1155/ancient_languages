@@ -24,3 +24,6 @@ Exact flanks failed. Shortening left anchor to 711 300 5 and using a first subse
 ## Generalization beyond 22
 
 Search every CEIPP A X B X C X window (four distinct codes), ask whether a different tablet contains A B C X in a numbered run. Fold 400 into 600 after detecting windows, allow A=B after folding. Exclude the discovery lines Cb02, Hr08, Pr08 and Qr08 from both pools. Compare competing retention of first X, middle X and deletion of all X. Distinguish known family vs separate families. Require at least one exact exterior neighbor shared on each side for localization, counting unanchored opportunities too. Run raw as sensitivity. The discovery example is a positive control only, its right boundary is flagged.
+
+## Follow-up to B/H/P
+Both last-only hits had the same two left components 306 3. Predict 306 3 1 9 5 6 on Q if that passage is preserved, before checking Q. Search all 306 3 1 opportunities. This relaxes the failed two-sided criterion and tests a related copy only.
