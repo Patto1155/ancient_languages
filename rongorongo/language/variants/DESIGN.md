@@ -20,3 +20,7 @@ Exploring CEIPP mixed-object ranks exposed Cb02/22 and then a distance-two scan 
 ## Adversarial H/P check
 
 Exact flanks failed. Shortening left anchor to 711 300 5 and using a first subsequent 240/244/246 boundary revealed H and P, including flagged endpoints. Q 600 22 660 600 22 400 22 660 22 reduces to H 600 660 600 600 660 22 after base normalization and deleting non-final 22. P differs in length. Test outside these lines whether any other adjacent identical raw bases in H/P/Q copies separated only by 22 in a longer copy show optional 22. More precisely seek a numbered five-sign span a b 22 c d in one vs a b c d in another with b in {400,600,660}, folding 400 into 600. Compare other inserted codes, require unique four anchors within each object, and repeat without b restriction. No same-family observation is external replication.
+
+## Generalization beyond 22
+
+Search every CEIPP A X B X C X window (four distinct codes), ask whether a different tablet contains A B C X in a numbered run. Fold 400 into 600 after detecting windows, allow A=B after folding. Exclude the discovery lines Cb02, Hr08, Pr08 and Qr08 from both pools. Compare competing retention of first X, middle X and deletion of all X. Distinguish known family vs separate families. Require at least one exact exterior neighbor shared on each side for localization, counting unanchored opportunities too. Run raw as sensitivity. The discovery example is a positive control only, its right boundary is flagged.
