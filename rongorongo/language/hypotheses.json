@@ -28,8 +28,23 @@
       "G2"
     ],
     "confidence": "established positional correspondence, interpretation unresolved",
-    "next": "Raking-light or depth imaging of P84\u201394 and H17\u201327 with nearby controls",
+    "next": "Raking-light or depth imaging of P84–94 and H17–27 with nearby controls",
     "reject": "reject this spelling argument if G and K tips are identical on verified surfaces"
+  },
+  {
+    "id": "C3",
+    "description": "Cb02 and Qr08 preserve 600 X 400 X 660 X",
+    "assumptions": "Contiguous numbered components, variable X",
+    "reading": "ordered series, no lexical gloss",
+    "support": "unique shared ordered triple across five streams",
+    "against": "Q continuation 244 contradicts predicted 660",
+    "prediction": "same ordered arguments under a changed repeated sign",
+    "results": "1/3041 CEIPP eligible pairs, zero reverse, conditional order null 1/6",
+    "validation": "independent count replay, post hoc search, quarantine Cb02 with Qr08",
+    "dependencies": [],
+    "confidence": "observed",
+    "next": "inspect source surfaces and P compounds",
+    "reject": "independent transcription breaks either order"
   },
   {
     "id": "G2",
@@ -203,7 +218,7 @@
       "G4"
     ],
     "confidence": "unresolved competing reading",
-    "next": "Capture Pr04/84\u201394 with opposing illumination",
+    "next": "Capture Pr04/84–94 with opposing illumination",
     "reject": "Unambiguous curved fingers at either first tip with resolved fork control"
   },
   {
@@ -245,10 +260,76 @@
     "against": "only N and O outside family after X 4, neither 405 nor 605",
     "prediction": "prefix tracks slot",
     "results": "two matches in 27 forward starts, no reverse among three",
-    "validation": "no transfer",
+    "validation": "Registered both plates. Six masked head directions agree, confounded with image and object. K hand target and control unreadable.",
     "dependencies": [],
     "confidence": "unresolved",
-    "next": "inspect all three physical positions together",
+    "next": "seek independently lit surfaces for G and K",
     "reject": "mismatched verified prefix and slot"
+  },
+  {
+    "id": "V2",
+    "description": "400 and 600 are graphically separable bases",
+    "assumptions": "indexed drawings approximate editorial shapes",
+    "reading": "maintain raw alternatives",
+    "support": "upper halves retain discrimination",
+    "against": "whole derived labels only 55.0 and 55.6 percent balanced accuracy",
+    "prediction": "base centroids transfer across objects",
+    "results": "95.0 and 85.8 percent balanced vs chance 50",
+    "validation": "object-disjoint drawings, no verified surface validation",
+    "dependencies": [],
+    "confidence": "drawing observation",
+    "next": "independent groove samples on mixed objects",
+    "reject": "failure on new drawings"
+  },
+  {
+    "id": "C4",
+    "description": "Internal repeats can drop while the last remains",
+    "assumptions": "fold 400 to 600 locally",
+    "reading": "possible abbreviation or expansion",
+    "support": "Q to H after three internal 22 deletions",
+    "against": "P diverges, B vs H/P depends on 9 and 5 order and 6 grouping",
+    "prediction": "other series preserve both flanks and terminal only",
+    "results": "0 anchored of 121 windows, 2 unanchored in one family vs 0 first or middle",
+    "validation": "exploratory, Qr01 gap unscorable",
+    "dependencies": [
+      "C3"
+    ],
+    "confidence": "unresolved",
+    "next": "verify internal 22 strokes and P attachments",
+    "reject": "reject general rule if apparent omissions are editorial"
+  },
+  {
+    "id": "V3",
+    "description": "Immediate neighbors predict base contrast across families",
+    "assumptions": "unseen two-sided flanks, equal object weight",
+    "reading": "possible distinct functions",
+    "support": "C AUC 0.825",
+    "against": "S 0.25, Staff 0.365, C drops to 0.646 after exclusions",
+    "prediction": "above chance transferable ranks",
+    "results": "CEIPP 0.538 vs 0.5, permutation p=0.4484",
+    "validation": "only two mixed objects",
+    "dependencies": [
+      "V2"
+    ],
+    "confidence": "unsupported",
+    "next": "additional mixed-object contexts",
+    "reject": "no transferable advantage for this estimator"
+  },
+  {
+    "id": "V4",
+    "description": "Object base majority predicts 4xx versus 6xx derivatives better than suffix",
+    "assumptions": "Tier 1 paired expansions",
+    "reading": "object preference",
+    "support": "shared cluster 101 vs 93 of 119",
+    "against": "both isolated 4xx missed",
+    "prediction": "positive object sign test",
+    "results": "33 vs 36 of 38, zero wins, one loss, p=1",
+    "validation": "pre-specified retrospective isolated comparison",
+    "dependencies": [
+      "C2"
+    ],
+    "confidence": "failed under tested conditions",
+    "next": "test specific suffixes on new mixed objects",
+    "reject": "no advantage outside shared family"
   }
 ]
