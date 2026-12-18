@@ -205,5 +205,20 @@
     "confidence": "unresolved competing reading",
     "next": "Capture Pr04/84\u201394 with opposing illumination",
     "reject": "Unambiguous curved fingers at either first tip with resolved fork control"
+  },
+  {
+    "id": "V1",
+    "description": "Keiti localization benefit",
+    "assumptions": "shared landmarks",
+    "reading": "graphic only",
+    "support": "three tentative defects",
+    "against": "outer defects unclear",
+    "prediction": "registration improves retrieval",
+    "results": "HOG 24 vs frequency 20, 13 gains 9 losses",
+    "validation": "gate failed",
+    "dependencies": [],
+    "confidence": "unresolved",
+    "next": "independent cast landmarks",
+    "reject": "no gain after verified registration"
   }
 ]
