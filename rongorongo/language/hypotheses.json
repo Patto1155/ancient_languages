@@ -220,5 +220,20 @@
     "confidence": "unresolved",
     "next": "independent cast landmarks",
     "reject": "no gain after verified registration"
+  },
+  {
+    "id": "C1",
+    "description": "Bounded 522 sequence",
+    "assumptions": "CEIPP adjacency",
+    "reading": "shared expression",
+    "support": "six single slots, zero omitted, expanded or reversed",
+    "against": "no unrelated examples",
+    "prediction": "fixed gap variable continuation",
+    "results": "six vs permutation maximum one, five continuation fragments",
+    "validation": "retrospective",
+    "dependencies": [],
+    "confidence": "observed",
+    "next": "test covariation outside G/K",
+    "reject": "new extended or missing slots"
   }
 ]
