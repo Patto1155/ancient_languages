@@ -7,3 +7,4 @@ G has 600 and 605 where K has 400 and 405. We inspected counts for G and K and t
 Registration used surrounding atlas drawings. Investigator saw images. One context-masked scorer will call t0 fork, t1/t2/t3 fingers under the literal code hypothesis. Require both controls t1 and t3 correct and both targets legible. For heads predict upturned h1/h2/h5 and drooping h0/h3/h4. Retain uncertainty. Contrast and object are confounded. No statistical inference from six related slots.
 
 Train two normalized HOG centroids on isolated non-Staff 400 vs 600 drawings only, predict shared cluster base and derived labels by cosine. Separate editions and test the visible upper half as an ablation. Score both classes separately, inspect G/K, compare with the object rule. This tests whether a visible editorial distinction transfers across suffixes, without testing the reading.
+Before dispatch, corrected t3 to x181–206 after checking full control group. Previous box clipped the tip.
