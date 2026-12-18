@@ -8,3 +8,7 @@ Registration used surrounding atlas drawings. Investigator saw images. One conte
 
 Train two normalized HOG centroids on isolated non-Staff 400 vs 600 drawings only, predict shared cluster base and derived labels by cosine. Separate editions and test the visible upper half as an ablation. Score both classes separately, inspect G/K, compare with the object rule. This tests whether a visible editorial distinction transfers across suffixes, without testing the reading.
 Before dispatch, corrected t3 to x181–206 after checking full control group. Previous box clipped the tip.
+
+## Does surrounding text preserve the contrast?
+
+After whole-drawing transfer succeeded on bases but failed on derivatives, ask if bases have different immediate contexts transferable from the shared cluster to isolated non-Staff objects. CEIPP, contiguous numbered triples, exclude all lines with 522 and exact shared flank pairs seen in training. Score the sum of left and right log conditional likelihood ratios for 400 vs 600 with add-one smoothing on a common vocabulary. Compare within-object ranks (ties half, equal weight per informative object) to 9999 within-object permutations, seed 4600, one-sided. Report coverage, same-unit vs across-unit and left/right sensitivities. Staff separate. A null result with few mixed objects has limited power. No claims of blindness.
