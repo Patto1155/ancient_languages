@@ -15,3 +15,7 @@ The sole strict CEIPP four-flank overlap discovered independently was Na01/19 20
 ## B/N tracing check
 
 The preparer has seen the selected masks. Ask a fresh reader to classify arms as rising left only, right only, both, neither or unclear. Predict both for 215 and exactly one for 205 from the h10 count. Include all numbered Barthel 215 and both Na01 205, plus eleven other random 205. Record all calls including broken paths. These drawings and the grouping labels share editorial sources. This tests literal consistency only.
+
+## After inspection of 22 … 9
+
+The 22 X Y 9 endpoints alone also occur on A, E, P and S. Record all competing continuations after 4 64 22 and 670 22. Test if the B/N match is predictable in either direction from other 205 and 215. Exclude both lines from training, count nearest raw left and right neighbors separately and jointly, same-unit 10 205 alternatives, and inspect masked calls. To calibrate the small overlap scan, permute intact middle codes among eligible windows within each object, keeping positions and outer flanks fixed. Use 9999 draws seed 215. Count distinct four-flank keys with any shared resolved component between different central codes across families. This breaks natural adjacency and controls only a fixed frame design. Also test the stricter criterion that the shorter expansion is a contiguous subsequence of the other. The latter criterion was chosen after inspection. Do not treat this as independent validation of B/N.
