@@ -1,0 +1,538 @@
+{
+  "barthel": [
+    {
+      "id": "barthel/Aa01/0022",
+      "hash": "57658ffab0687a0aeabb1c6844eba83c382c135e7480ecda1f977adbb13a2fc9",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 395,
+          "ratio": 1.941
+        },
+        {
+          "area": 409,
+          "ratio": 1.941
+        },
+        {
+          "area": 425,
+          "ratio": 1.941
+        }
+      ]
+    },
+    {
+      "id": "barthel/Aa01/0027",
+      "hash": "e62db13a999f6f898a5a6a26fe8b6e3dd56c28f4e92d169d2bea8135d691c448",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 545,
+          "ratio": 1.375
+        },
+        {
+          "area": 561,
+          "ratio": 1.417
+        },
+        {
+          "area": 585,
+          "ratio": 1.417
+        }
+      ]
+    },
+    {
+      "id": "barthel/Hr03/0067",
+      "hash": "54c1653dc37184e49c1ab2a81ee31486d8098055b02c4ae1d97cf581e5f1be99",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 315,
+          "ratio": 1.5
+        },
+        {
+          "area": 331,
+          "ratio": 1.5
+        },
+        {
+          "area": 347,
+          "ratio": 1.6
+        }
+      ]
+    },
+    {
+      "id": "barthel/Hr03/0076",
+      "hash": "9c4bb773189656966c60e8bcc912f2ff2a675245086bcae35a7785784291ff2e",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 432,
+          "ratio": 1.65
+        },
+        {
+          "area": 450,
+          "ratio": 1.65
+        },
+        {
+          "area": 474,
+          "ratio": 1.667
+        }
+      ]
+    },
+    {
+      "id": "barthel/Hr05/0079",
+      "hash": "3edc9a54e537f2af9fc2ad72b21c3a709bb6fc4dfa0059fb5ea083171a9922e5",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 255,
+          "ratio": 1.143
+        },
+        {
+          "area": 273,
+          "ratio": 1.091
+        },
+        {
+          "area": 285,
+          "ratio": 1.091
+        }
+      ]
+    },
+    {
+      "id": "barthel/Hr05/0084",
+      "hash": "5e7607cb5cae16a10006eb4ddbfa18a03cb2dd2bcb5909980357cd176266f0df",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 333,
+          "ratio": 0.833
+        },
+        {
+          "area": 348,
+          "ratio": 0.8
+        },
+        {
+          "area": 378,
+          "ratio": 0.84
+        }
+      ]
+    },
+    {
+      "id": "barthel/Hr06/0001",
+      "hash": "f399cf154d726b66dde73e72926d782f70aba7296a3de5218cbb91350416ec06",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 273,
+          "ratio": 1.053
+        },
+        {
+          "area": 286,
+          "ratio": 1.05
+        },
+        {
+          "area": 302,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "id": "barthel/Pr03/0059",
+      "hash": "f9352915bc2a607919f338551fae70e12033409fa37caaffea9785350cbb1889",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 1694,
+          "ratio": 1.172
+        },
+        {
+          "area": 1748,
+          "ratio": 1.133
+        },
+        {
+          "area": 1801,
+          "ratio": 1.133
+        }
+      ]
+    },
+    {
+      "id": "barthel/Pr03/0068",
+      "hash": "e86d8b7eb2f6b54860dc2267da61d6d0e99325895dc614606e5dd660e854ff76",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 1975,
+          "ratio": 0.709
+        },
+        {
+          "area": 2044,
+          "ratio": 0.709
+        },
+        {
+          "area": 2118,
+          "ratio": 0.709
+        }
+      ]
+    },
+    {
+      "id": "barthel/Qr03/0047",
+      "hash": "334c29d6bb150d110e57ae247d2827eb265a96247a12b5d1ea2e542c15febd29",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 411,
+          "ratio": 1.905
+        },
+        {
+          "area": 433,
+          "ratio": 1.905
+        },
+        {
+          "area": 451,
+          "ratio": 1.818
+        }
+      ]
+    },
+    {
+      "id": "barthel/Qr03/0056",
+      "hash": "95c9e806be293b50386f64fe7e657a5d85e1e7d168107f8c6c93f9f03a81ae50",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 238,
+          "ratio": 1.412
+        },
+        {
+          "area": 250,
+          "ratio": 1.471
+        },
+        {
+          "area": 264,
+          "ratio": 1.471
+        }
+      ]
+    },
+    {
+      "id": "barthel/Qr05/0060",
+      "hash": "ae5ef6c0557ca5c9e0266ba7ff3e9c085dc24e40587184c7c38d7af18701f39b",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 369,
+          "ratio": 1.55
+        },
+        {
+          "area": 384,
+          "ratio": 1.6
+        },
+        {
+          "area": 405,
+          "ratio": 1.524
+        }
+      ]
+    },
+    {
+      "id": "barthel/Qr05/0064",
+      "hash": "786e7896db18e8953c0a09160ccee81795f74acee8e55c32f51c86e137cf77dd",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 374,
+          "ratio": 0.926
+        },
+        {
+          "area": 389,
+          "ratio": 0.926
+        },
+        {
+          "area": 399,
+          "ratio": 0.926
+        }
+      ]
+    },
+    {
+      "id": "barthel/Qr05/0068",
+      "hash": "394c5173d277f0ca8ae0e365bbb8fe85a9a08792d4d043e70f4d0327a8bfff79",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 484,
+          "ratio": 1.115
+        },
+        {
+          "area": 498,
+          "ratio": 1.074
+        },
+        {
+          "area": 514,
+          "ratio": 1.036
+        }
+      ]
+    }
+  ],
+  "fischer": [
+    {
+      "id": "fischer/Aa01/0022",
+      "hash": "26f135eeefcb34c26c55327ff00c3524e5d18b7768211b300e942090d1c245ed",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 374,
+          "ratio": 1.556
+        },
+        {
+          "area": 393,
+          "ratio": 1.611
+        },
+        {
+          "area": 411,
+          "ratio": 1.611
+        }
+      ]
+    },
+    {
+      "id": "fischer/Aa01/0027",
+      "hash": "4aa8ae4d97db63e267c3e25129be453ef05ba5dee3bbb30cd6ee824dfe8d56ad",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 240,
+          "ratio": 1.769
+        },
+        {
+          "area": 251,
+          "ratio": 1.769
+        },
+        {
+          "area": 264,
+          "ratio": 1.714
+        }
+      ]
+    },
+    {
+      "id": "fischer/Hr03/0067",
+      "hash": "f791a44f36132e914990f33bc237e89770fbe865ce29af323bddd9322d3cbda2",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 613,
+          "ratio": 1.0
+        },
+        {
+          "area": 636,
+          "ratio": 0.966
+        },
+        {
+          "area": 654,
+          "ratio": 0.933
+        }
+      ]
+    },
+    {
+      "id": "fischer/Hr03/0076",
+      "hash": "ac72d4512b7104c06e9f094c8beb704c02efe8f5532f2e10647eb18882692f01",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 620,
+          "ratio": 1.0
+        },
+        {
+          "area": 641,
+          "ratio": 1.036
+        },
+        {
+          "area": 655,
+          "ratio": 1.036
+        }
+      ]
+    },
+    {
+      "id": "fischer/Hr05/0079",
+      "hash": "56e7af2d82a0350c15d2c419d9be482d51f1b6fcb7dceeee1b7af301bd339731",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 395,
+          "ratio": 0.966
+        },
+        {
+          "area": 409,
+          "ratio": 0.966
+        },
+        {
+          "area": 431,
+          "ratio": 0.967
+        }
+      ]
+    },
+    {
+      "id": "fischer/Hr05/0084",
+      "hash": "b91613abf7bb0f09df756188bad7c3adc493f9c2c2d3acc27e283b887a52dde5",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 464,
+          "ratio": 1.333
+        },
+        {
+          "area": 485,
+          "ratio": 1.333
+        },
+        {
+          "area": 505,
+          "ratio": 1.32
+        }
+      ]
+    },
+    {
+      "id": "fischer/Hr06/0001",
+      "hash": "9b55018eb9420e004d265cd2a19bf28edf32d8bb24c169cdd47f0200bd69cfde",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 451,
+          "ratio": 1.44
+        },
+        {
+          "area": 474,
+          "ratio": 1.385
+        },
+        {
+          "area": 496,
+          "ratio": 1.423
+        }
+      ]
+    },
+    {
+      "id": "fischer/Pr03/0059",
+      "hash": "b95b2e446925fa4406937ff57b9d8818d0d5ec5dba6401d44f5ad8930a701608",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 1232,
+          "ratio": 1.261
+        },
+        {
+          "area": 1287,
+          "ratio": 1.255
+        },
+        {
+          "area": 1321,
+          "ratio": 1.229
+        }
+      ]
+    },
+    {
+      "id": "fischer/Pr03/0068",
+      "hash": "df70fada65c53b7c1e1d1d203f2605d79905ba4af2d0c1e3e202c83e246c11b2",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 3046,
+          "ratio": 0.59
+        },
+        {
+          "area": 3133,
+          "ratio": 0.61
+        },
+        {
+          "area": 3208,
+          "ratio": 0.604
+        }
+      ]
+    },
+    {
+      "id": "fischer/Qr03/0047",
+      "hash": "f71535b54e584f0866ae90655b4a15575a53a7a26f2b31631453a9fbd8f2587c",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 175,
+          "ratio": 3.1
+        },
+        {
+          "area": 197,
+          "ratio": 2.909
+        },
+        {
+          "area": 210,
+          "ratio": 3.0
+        }
+      ]
+    },
+    {
+      "id": "fischer/Qr03/0056",
+      "hash": "f746c70b45473abcac22240fc4c3b5248d681b54aad7876bf27585bbede562e7",
+      "class": "RN",
+      "holes": [
+        {
+          "area": 127,
+          "ratio": 1.545
+        },
+        {
+          "area": 137,
+          "ratio": 1.545
+        },
+        {
+          "area": 142,
+          "ratio": 1.545
+        }
+      ]
+    },
+    {
+      "id": "fischer/Qr05/0061",
+      "hash": "da0f7e9b1cdd434d9f8ca451aadd801cd2b14a3cdc7d96d8260d67697b2a08f5",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 451,
+          "ratio": 1.111
+        },
+        {
+          "area": 465,
+          "ratio": 1.148
+        },
+        {
+          "area": 483,
+          "ratio": 1.148
+        }
+      ]
+    },
+    {
+      "id": "fischer/Qr05/0065",
+      "hash": "2e26956cf2137ca8da4cd64b3401901c125773135188291e6e38eab8a8fc79ee",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 445,
+          "ratio": 1.24
+        },
+        {
+          "area": 470,
+          "ratio": 1.185
+        },
+        {
+          "area": 489,
+          "ratio": 1.185
+        }
+      ]
+    },
+    {
+      "id": "fischer/Qr05/0069",
+      "hash": "77cecea80292076fe252c1bb3678a0548bf8665a1a32f3154f31792d7e6e3839",
+      "class": "NT",
+      "holes": [
+        {
+          "area": 480,
+          "ratio": 1.107
+        },
+        {
+          "area": 500,
+          "ratio": 1.143
+        },
+        {
+          "area": 519,
+          "ratio": 1.138
+        }
+      ]
+    }
+  ]
+}
