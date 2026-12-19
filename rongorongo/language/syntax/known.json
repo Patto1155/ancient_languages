@@ -1,0 +1,346 @@
+{
+  "training_triples": 8443,
+  "targets": [
+    "a",
+    "e",
+    "he",
+    "i",
+    "ka",
+    "ki",
+    "ko",
+    "o",
+    "te"
+  ],
+  "shuffle_seeds": [
+    551,
+    649
+  ],
+  "kieviet_held_chapters": {
+    "all": {
+      "eligible": 8229,
+      "scored": 5990,
+      "types": 2220,
+      "macro_bits": [
+        0.919765,
+        -3.549882,
+        -1.193381,
+        -1.436736
+      ],
+      "delta": 4.469646,
+      "wins": 1872,
+      "ties": 143,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 3136.777778,
+      "shuffle_mean_macro_bits": [
+        -3.285582,
+        -3.289506,
+        -3.28724,
+        -3.287848
+      ],
+      "shuffle_mean_delta": 0.003924,
+      "shuffle_delta_range": [
+        -0.151083,
+        0.192843
+      ]
+    },
+    "target": {
+      "eligible": 5515,
+      "scored": 4227,
+      "types": 1177,
+      "macro_bits": [
+        0.63679,
+        -4.427893,
+        -2.041894,
+        -1.74921
+      ],
+      "delta": 5.064683,
+      "wins": 1036,
+      "ties": 45,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 1507.727273,
+      "shuffle_mean_macro_bits": [
+        -3.930405,
+        -3.938628,
+        -3.940289,
+        -3.928744
+      ],
+      "shuffle_mean_delta": 0.008224,
+      "shuffle_delta_range": [
+        -0.282635,
+        0.321553
+      ]
+    },
+    "other": {
+      "eligible": 2714,
+      "scored": 1763,
+      "types": 1043,
+      "macro_bits": [
+        1.239095,
+        -2.559067,
+        -0.235855,
+        -1.084117
+      ],
+      "delta": 3.798162,
+      "wins": 836,
+      "ties": 98,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 1629.050505,
+      "shuffle_mean_macro_bits": [
+        -2.688923,
+        -2.688546,
+        -2.682873,
+        -2.694596
+      ],
+      "shuffle_mean_delta": -0.000378,
+      "shuffle_delta_range": [
+        -0.207573,
+        0.228083
+      ]
+    },
+    "novel": {
+      "eligible": 2721,
+      "scored": 969,
+      "types": 776,
+      "macro_bits": [
+        0.874455,
+        -2.80294,
+        -0.668973,
+        -1.259512
+      ],
+      "delta": 3.677395,
+      "wins": 598,
+      "ties": 96,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 1669.353535,
+      "shuffle_mean_macro_bits": [
+        -2.778103,
+        -2.783129,
+        -2.777949,
+        -2.783283
+      ],
+      "shuffle_mean_delta": 0.005025,
+      "shuffle_delta_range": [
+        -0.156046,
+        0.24067
+      ]
+    },
+    "novel_target": {
+      "eligible": 1276,
+      "scored": 343,
+      "types": 250,
+      "macro_bits": [
+        0.602699,
+        -3.985373,
+        -1.512863,
+        -1.869811
+      ],
+      "delta": 4.588072,
+      "wins": 203,
+      "ties": 20,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 453.020202,
+      "shuffle_mean_macro_bits": [
+        -3.635103,
+        -3.643745,
+        -3.637483,
+        -3.641365
+      ],
+      "shuffle_mean_delta": 0.008642,
+      "shuffle_delta_range": [
+        -0.485539,
+        0.3818
+      ]
+    },
+    "novel_other": {
+      "eligible": 1445,
+      "scored": 626,
+      "types": 526,
+      "macro_bits": [
+        1.003616,
+        -2.240948,
+        -0.267885,
+        -0.969446
+      ],
+      "delta": 3.244564,
+      "wins": 395,
+      "ties": 76,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 1216.333333,
+      "shuffle_mean_macro_bits": [
+        -2.459069,
+        -2.462625,
+        -2.457834,
+        -2.46386
+      ],
+      "shuffle_mean_delta": 0.003556,
+      "shuffle_delta_range": [
+        -0.194459,
+        0.235829
+      ]
+    }
+  },
+  "chants": {
+    "all": {
+      "eligible": 4282,
+      "scored": 1934,
+      "types": 975,
+      "macro_bits": [
+        -1.448951,
+        -3.929963,
+        -2.727385,
+        -2.651529
+      ],
+      "delta": 2.481012,
+      "wins": 599,
+      "ties": 222,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 1258.808081,
+      "shuffle_mean_macro_bits": [
+        -3.846882,
+        -3.855939,
+        -3.849605,
+        -3.853217
+      ],
+      "shuffle_mean_delta": 0.009057,
+      "shuffle_delta_range": [
+        -0.26025,
+        0.312942
+      ]
+    },
+    "target": {
+      "eligible": 2649,
+      "scored": 1454,
+      "types": 608,
+      "macro_bits": [
+        -1.814451,
+        -4.709981,
+        -3.362576,
+        -3.161856
+      ],
+      "delta": 2.895531,
+      "wins": 410,
+      "ties": 94,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 784.505051,
+      "shuffle_mean_macro_bits": [
+        -4.588708,
+        -4.599583,
+        -4.58883,
+        -4.599461
+      ],
+      "shuffle_mean_delta": 0.010875,
+      "shuffle_delta_range": [
+        -0.315389,
+        0.321485
+      ]
+    },
+    "other": {
+      "eligible": 1633,
+      "scored": 480,
+      "types": 367,
+      "macro_bits": [
+        -0.843437,
+        -2.637725,
+        -1.67508,
+        -1.806082
+      ],
+      "delta": 1.794289,
+      "wins": 189,
+      "ties": 128,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 474.30303,
+      "shuffle_mean_macro_bits": [
+        -2.619834,
+        -2.625709,
+        -2.626657,
+        -2.618886
+      ],
+      "shuffle_mean_delta": 0.005875,
+      "shuffle_delta_range": [
+        -0.275524,
+        0.320476
+      ]
+    },
+    "novel": {
+      "eligible": 2676,
+      "scored": 498,
+      "types": 389,
+      "macro_bits": [
+        -1.476745,
+        -3.064496,
+        -2.136216,
+        -2.405025
+      ],
+      "delta": 1.587751,
+      "wins": 184,
+      "ties": 139,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 608.181818,
+      "shuffle_mean_macro_bits": [
+        -3.004733,
+        -3.006763,
+        -3.002075,
+        -3.009421
+      ],
+      "shuffle_mean_delta": 0.00203,
+      "shuffle_delta_range": [
+        -0.262639,
+        0.349668
+      ]
+    },
+    "novel_target": {
+      "eligible": 1263,
+      "scored": 211,
+      "types": 148,
+      "macro_bits": [
+        -1.938427,
+        -4.347232,
+        -2.935669,
+        -3.349989
+      ],
+      "delta": 2.408805,
+      "wins": 82,
+      "ties": 38,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 224.737374,
+      "shuffle_mean_macro_bits": [
+        -4.123719,
+        -4.127758,
+        -4.106243,
+        -4.145234
+      ],
+      "shuffle_mean_delta": 0.00404,
+      "shuffle_delta_range": [
+        -0.567932,
+        0.522212
+      ]
+    },
+    "novel_other": {
+      "eligible": 1413,
+      "scored": 287,
+      "types": 241,
+      "macro_bits": [
+        -1.193223,
+        -2.276758,
+        -1.645265,
+        -1.824715
+      ],
+      "delta": 1.083535,
+      "wins": 102,
+      "ties": 101,
+      "shuffle_draws_scored": 99,
+      "shuffle_mean_types": 383.444444,
+      "shuffle_mean_macro_bits": [
+        -2.34898,
+        -2.349931,
+        -2.35436,
+        -2.344551
+      ],
+      "shuffle_mean_delta": 0.00095,
+      "shuffle_delta_range": [
+        -0.333887,
+        0.284593
+      ]
+    }
+  }
+}

@@ -1,5 +1,20 @@
 [
   {
+    "id": "SY1",
+    "description": "22 precedes every intact 243",
+    "assumptions": "Raw numbered positions in line order",
+    "reading": "Local graphic group",
+    "support": "10/10 CEIPP spanning A C H P Q S, same ten in three other layers and 11/11 RRTop",
+    "against": "Nine share a unit. Equivalent expansions 253 and 343 break the rule. Da06 unknown",
+    "prediction": "Predict 22 immediately before confirmed Da6 243 if recoverable",
+    "results": "Only fixed predecessor among 146 eligible types. 0/9999 per shuffle design. See syntax/README.md",
+    "validation": "Exposed data. Da6 missing position inspected and prediction frozen, no recovered answer",
+    "dependencies": [],
+    "confidence": "established transcription observation",
+    "next": "Masked independent Da6 assessment",
+    "reject": "Clear intact non-22 predecessor defeats extension"
+  },
+  {
     "id": "G1",
     "description": "Forward 4.64 and 73.6 favor horizontal overlap",
     "assumptions": "Adjacent numbered paths, non-Staff",
@@ -28,6 +43,23 @@
     "confidence": "established observation in transcription",
     "next": "Blind surface comparisons at Pr05/58–76 and Hr06/7–11",
     "reject": "Secure zero or multiple members reject extension"
+  },
+  {
+    "id": "SY2",
+    "description": "Aa02 and Sa02 share a variable position in 22 243 X 77 34 522 11",
+    "assumptions": "Same order with flexible segmentation",
+    "reading": "Candidate repeated construction with 5 versus 27 6",
+    "support": "Only qualifying unequal gap with 2 left and 4 right and no retained singleton in each layer",
+    "against": "Different unit assignment in RRTop, potential copy relationship",
+    "prediction": "New corresponding passage retains flanks with variable interior",
+    "results": "One comparison in five editions. CEIPP has five units on both",
+    "validation": "Selected on the observed pair. Quarantine together",
+    "dependencies": [
+      "SY1"
+    ],
+    "confidence": "structural correspondence",
+    "next": "Independently trace the two interiors",
+    "reject": "Corrected flanks removing correspondence or insertion without replacement"
   },
   {
     "id": "SP6",
@@ -606,5 +638,52 @@
     "confidence": "rejected as consistent drawing rule",
     "next": "Check groove clearance on relief if available",
     "reject": "Any nonpositive R minus T difference rejects strict rule"
+  },
+  {
+    "id": "SY3",
+    "description": "Catalogue order predicts compound edges across families better than marginal frequencies",
+    "assumptions": "Single-label context transfer",
+    "reading": "Possible ordered writing",
+    "support": "Forward beats reverse by 0.365 bits in CEIPP",
+    "against": "Loss of 1.910 bits to marginal. Outside shared cluster directional gain disappears",
+    "prediction": "Positive absolute and directional gains across splits",
+    "results": "749/885 scored, 150 types. Known chants gain 2.481 directionally despite absolute loss",
+    "validation": "Held-family retrospective with controls",
+    "dependencies": [],
+    "confidence": "failed for primary model",
+    "next": "Test on reliably segmented new text",
+    "reject": "Nonpositive gains against either control"
+  },
+  {
+    "id": "SY4",
+    "description": "Reverse 551 transfers to the 52 … 3 frame",
+    "assumptions": "h381 precedes h8",
+    "reading": "Candidate local ordering",
+    "support": "Ab03 alternative agrees with 5.978-bit reverse advantage",
+    "against": "Remove C and order ties. Across units overall tie",
+    "prediction": "Reverse wins after removing any one training object",
+    "results": "8 contexts, both orders below marginal overall",
+    "validation": "Previously seen parallel and exposed C evidence",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "unsupported as general order",
+    "next": "New independent exterior contexts",
+    "reject": "Tie after removing C defeats robustness"
+  },
+  {
+    "id": "SY5",
+    "description": "205 and 215 alternate in the same 4 64 22 X 381 9 slot",
+    "assumptions": "B and N comparable passages",
+    "reading": "Possible additional raised arm",
+    "support": "Masked B both, N right only",
+    "against": "No independent matching environment, 215 arm exceptions",
+    "prediction": "Variation repeats elsewhere in the same frame",
+    "results": "One of ten different-center pairs with shared labels. 2508/9999 shuffles have overlap",
+    "validation": "Drawing check only",
+    "dependencies": [],
+    "confidence": "candidate graphic alternation",
+    "next": "Check a new occurrence with complete arms",
+    "reject": "Revised alignment or absence of arm difference on verified surfaces"
   }
 ]
