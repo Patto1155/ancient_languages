@@ -30,6 +30,23 @@
     "reject": "Secure zero or multiple members reject extension"
   },
   {
+    "id": "SP6",
+    "description": "081 and 553 share a radial outline with local 008 in the Pr05 print",
+    "assumptions": "Barthel positions registered correctly, central projections distinguish the motif",
+    "reading": "Local graphic resemblance",
+    "support": "Two masked readers agree at Pr05/55,60,87. Adjacent 61 negative",
+    "against": "Central rings fail calibration. Hr06/9–10 and Pr05/74–75 unresolved",
+    "prediction": "Radial projections recur on independently imaged P surfaces",
+    "results": "P radial controls 4/4 positive and 4/4 negative. H 2/2 each. See relief8/results.json",
+    "validation": "Blinded AI readers on selected published prints of exposed passage",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "established observation in print",
+    "next": "Trace stacked forms separately on depth data",
+    "reject": "Corrected registration or contradictory clear independent images defeat extension to the wood"
+  },
+  {
     "id": "G4",
     "description": "6 and 64 occupy the same local slot after 4 in a repeated formula",
     "assumptions": "Matching passages share structure, variation can be editorial",
@@ -497,12 +514,12 @@
     "against": "0/9 carriers above cutoff in both editions",
     "prediction": "Recognizable motif in blinded views",
     "results": "3/25 held-out positives and 1/7 same-series code 8 detected",
-    "validation": "Failed calibration, unresolved",
+    "validation": "Template calibration failed. SP6 supports only the radial outline on 081 and 553. Ring calibration failed.",
     "dependencies": [
       "SP1"
     ],
     "confidence": "inconclusive",
-    "next": "Score ring and projections separately on relief",
+    "next": "Isolate 005 from 082bx on relief and compare 551 independently",
     "reject": "Reliable controls with systematically absent motif reject visual extension"
   },
   {

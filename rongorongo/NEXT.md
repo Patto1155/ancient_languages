@@ -2,7 +2,7 @@
 
 | Lead | Evidence and next decision |
 |---|---|
-| [Compound spellings](language/spellings/README.md) and [008 visual calibration](language/eight/REPORT.md) | Five numbers uniquely cover the 16 strict H/P/Q intervals. Blindly score Pr05/58–76 and Hr06/7–11 on relief. Check Hv04/8 against Pv06/5–6 for chevron placement. |
+| [Compound spellings](language/spellings/README.md) and [008 visual calibration](language/eight/REPORT.md) | Five numbers uniquely cover the 16 strict H/P/Q intervals. [Masked prints](language/relief8/README.md) support radial 081 and 553. Seek depth data for Hr06/9–10 and Pr05/74–75. Check Hv04/8 against Pv06/5–6 for chevron placement. |
 | [Great Washington additions](language/host22/README.md) and [synthetic role stress test](language/markstress/README.md) | Prioritize Sa05/11–17 relief with both 607s and flanking 068s. Sparse synthetic role recovery depends on host and geometry assumptions. |
 | [Masked 522 gaps](language/context.md) and [Keiti replay](identification/PILOT.md) | Six one-sign gaps in one family. [G/K plate check and C/Q alternating series](language/variants/README.md) completed. [Masked Q, H and P print comparison](language/marks22/README.md) narrows the match to five components. Seek relief at the endpoint. Keiti registration stopped before fitting. |
 | [Masked attachment comparison](language/junctions/README.md) | Da04 fork resolved against curved control. G/K alternate 4.6 and 4.64 in a shared passage. [P/H print audit](language/junctions/surface/README.md) abstained. Seek raking-light views of Pr04 components 84–94 with both terminals. |

@@ -33,3 +33,14 @@ class PanelTests(unittest.TestCase):
         for group in summarize({k: ["???"] * 18 for k in ("173", "421")}).values():
             self.assertFalse(group["S"]["pass"])
             self.assertEqual(group["R"]["rejected"], 0)
+
+    def test_noncontrol_rivals(self):
+        from relief8.rivals import study
+
+        d = study()
+        self.assertEqual([v[1] for v in d["votes"]], [81, 81, 61, 553])
+        self.assertEqual(
+            [m["model"] for m in d["models"]["full"] if not m["conflicts"]],
+            [[8, 81, 82, 551, 553]],
+        )
+        self.assertEqual(sum(not m["conflicts"] for m in d["models"]["Pr05/72"]), 2)
