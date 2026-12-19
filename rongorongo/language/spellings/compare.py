@@ -1,10 +1,11 @@
 """Compare one compound against two adjacent components in matched windows."""
 
-from collections import Counter, defaultdict
 import json
+from collections import Counter, defaultdict
 from pathlib import Path
-from variants.object_test import MAP, family
+
 from transfer import runs
+from variants.object_test import MAP, family
 
 ROOT = Path(__file__).parent
 
@@ -67,18 +68,18 @@ def evaluate(data, k, n, details):
                 counts[group][call] += 1
                 if details or call != "miss" and n == 2:
                     examples.append(
-                        dict(
-                            source=[l, q, x],
-                            target=[line, r[0][2], [a for a, _, _ in r]],
-                            flanks=key,
-                            pred=pred,
-                            obs=obs,
-                            call=call,
-                            group=group,
-                            same_unit=len(set(u for _, u, _ in r)) == 1,
-                        )
+                        {
+                            "source": [l, q, x],
+                            "target": [line, r[0][2], [a for a, _, _ in r]],
+                            "flanks": key,
+                            "pred": pred,
+                            "obs": obs,
+                            "call": call,
+                            "group": group,
+                            "same_unit": len({u for _, u, _ in r}) == 1,
+                        }
                     )
-    return dict(counts=counts, examples=examples)
+    return {"counts": counts, "examples": examples}
 
 
 def study(ed):

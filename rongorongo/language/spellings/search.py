@@ -1,11 +1,12 @@
 """Post-selection controls for fixed and competing anchors."""
 
+import json
 from collections import Counter, defaultdict
 from random import Random
-import json
-from spellings.compare import expand, ROOT
-from variants.object_test import family
+
+from spellings.compare import ROOT, expand
 from transfer import runs
+from variants.object_test import family
 
 
 def intervals(x, width):
@@ -51,12 +52,12 @@ def main(ed, draws=999):
         for i in sorted({i for v in pool.values() for i, _, _ in v})
     }
     observed = [
-        dict(
-            anchor=k,
-            components=common(k, v, streams),
-            n=len(v),
-            objects=sorted({data[i][0] for i, _, _ in v}),
-        )
+        {
+            "anchor": k,
+            "components": common(k, v, streams),
+            "n": len(v),
+            "objects": sorted({data[i][0] for i, _, _ in v}),
+        }
         for k, v in pool.items()
     ]
     selected = pool[15, 22]
@@ -95,13 +96,13 @@ def main(ed, draws=999):
                 hit=int(sum(expand(x).count("h8") for x, _, _ in data[i][2][a:b]) == 1),
             )
         single[k] = counts
-    return dict(
-        anchors=len(pool),
-        perfect=[r for r in observed if r["components"]],
-        maxima=maxima,
-        shuffled=shuffled,
-        single=single,
-    )
+    return {
+        "anchors": len(pool),
+        "perfect": [r for r in observed if r["components"]],
+        "maxima": maxima,
+        "shuffled": shuffled,
+        "single": single,
+    }
 
 
 if __name__ == "__main__":

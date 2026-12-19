@@ -25,3 +25,7 @@ After seeing the intervals and the weak C-template calibration, ignore the map a
 ## Flexibility control
 
 Allow the shortest raw-number solution to be refitted in each of 999 CEIPP shuffles within line, preserving gap lengths, pooling only gap contents and using seed 551. Count how often any set of at most five succeeds and how often the catalogue's observed five succeed. Conditioning on the selected series does not correct for its discovery.
+
+## Adjudicate replication discrepancy
+
+An independent SQL count reported 18 CEIPP intervals and identical solution sizes. Hr06 has flagged anchors. Repeat separately with flagged codes, then join contiguous numbered lines in catalogue order within each face. Hr05–06 is already known to continue with 551 200. Test whether all additional intervals still carry exactly one of the five, retaining every intervening position and closing on the next anchor regardless of distance. Do not count cross-line extensions as new texts.

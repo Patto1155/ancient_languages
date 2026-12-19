@@ -1,7 +1,8 @@
 """Reproduce exposed candidates, including repeated and incomplete anchors."""
 
-from itertools import groupby
 import json
+from itertools import groupby
+
 from marks22.study import records, valid
 from spellings.compare import ROOT, expand
 from transfer import runs
@@ -49,13 +50,13 @@ def census(ed):
                 gap = r[i + 2 : j]
                 if not all(map(valid, r[i + 2 : j + 1])):
                     continue
-                row = dict(
-                    line=l,
-                    start=r[i]["seq"],
-                    gap=[v["raw"] for v in gap],
-                    expanded=[expand(v["code"]) for v in gap],
-                    end=x[j],
-                )
+                row = {
+                    "line": l,
+                    "start": r[i]["seq"],
+                    "gap": [v["raw"] for v in gap],
+                    "expanded": [expand(v["code"]) for v in gap],
+                    "end": x[j],
+                }
                 if x[j] in (110, 13, 200):
                     out["15"].append(row)
                 if x[j : j + 2] == [15, 22] and valid(r[j + 1]):
@@ -82,7 +83,7 @@ def other(ed):
                 for line, q in table.get(key, []):
                     if line[0] != t and 551 not in x[i:j]:
                         hits.append([line, q, l, r[i][2], x[i:j]])
-    return dict(opportunities=sum(map(len, table.values())), hits=hits)
+    return {"opportunities": sum(map(len, table.values())), "hits": hits}
 
 
 if __name__ == "__main__":

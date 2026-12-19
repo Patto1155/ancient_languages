@@ -1,6 +1,7 @@
 """Enumerate exact covers by raw number, without component or order information."""
 
 import json
+
 from spellings.compare import ROOT, expand
 
 
@@ -36,17 +37,28 @@ def study(rows):
         test = [r["gap"] for r in rows if r["line"][0] == item]
         models = list(covers(train))
         size = min(map(len, models))
-        folds[item] = dict(
-            n=len(test),
-            predictions=[
-                dict(model=m, correct=hits(test, m)) for m in models if len(m) == size
+        folds[item] = {
+            "n": len(test),
+            "predictions": [
+                {"model": m, "correct": hits(test, m)} for m in models if len(m) == size
             ],
+        }
+    deletions = []
+    for i, r in enumerate(rows):
+        models = list(covers(gaps[:i] + gaps[i + 1 :]))
+        size = min(map(len, models))
+        deletions.append(
+            {
+                "removed": [r["line"], r["seq"]],
+                "shortest": [m for m in models if len(m) == size],
+            }
         )
-    return dict(
-        solutions=solutions,
-        ablation={x: hits(gaps, target - {x}) for x in sorted(target)},
-        folds=folds,
-    )
+    return {
+        "deletions": deletions,
+        "solutions": solutions,
+        "ablation": {x: hits(gaps, target - {x}) for x in sorted(target)},
+        "folds": folds,
+    }
 
 
 if __name__ == "__main__":

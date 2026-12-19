@@ -1,12 +1,16 @@
 """Recovery of the candidate drawing windows, without modifying atlas sources."""
 
+import csv
+import json
+import sys
 from pathlib import Path
-import csv, json, sys
-from PIL import Image
+
 import numpy as np
-from transfer import ATLAS_DB
-from spellings.compare import ROOT
+from PIL import Image
+
 from marks22.staff_geometry import ink_points
+from spellings.compare import ROOT
+from transfer import ATLAS_DB
 
 
 def extract(ed, out=None):
@@ -24,15 +28,15 @@ def extract(ed, out=None):
         dist = float(b["left"]) - float(a["right"])
         mid = (float(b["top"]) + float(b["bottom"])) / 2
         results.append(
-            dict(
-                site=b["id"],
-                raw=b["raw"],
-                prev=a["raw"],
-                gap=round(dist, 2),
-                center_y=round(
+            {
+                "site": b["id"],
+                "raw": b["raw"],
+                "prev": a["raw"],
+                "gap": round(dist, 2),
+                "center_y": round(
                     (mid - float(a["top"])) / (float(a["bottom"]) - float(a["top"])), 3
                 ),
-            )
+            }
         )
     if out:
         canvas = Image.new("L", (1000, 320))
