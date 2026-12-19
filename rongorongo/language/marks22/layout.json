@@ -1,0 +1,724 @@
+{
+  "all": {
+    "barthel/C/64": {
+      "summary": {
+        "width": [
+          [
+            3,
+            0.134
+          ],
+          [
+            3,
+            0.454
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.62
+          ],
+          [
+            3,
+            0.058
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Cb02",
+          "seq": "27",
+          "raw": "064h",
+          "h": true,
+          "width": 0.12,
+          "advantage": 0.62
+        },
+        {
+          "label": "Cb04",
+          "seq": "21",
+          "raw": "064h",
+          "h": true,
+          "width": 0.134,
+          "advantage": null
+        },
+        {
+          "label": "Cb04",
+          "seq": "24",
+          "raw": "064h",
+          "h": true,
+          "width": 0.179,
+          "advantage": null
+        }
+      ]
+    },
+    "barthel/I/22": {
+      "summary": {
+        "width": [
+          [
+            4,
+            0.202
+          ],
+          [
+            7,
+            0.311
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.28
+          ],
+          [
+            5,
+            0.165
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Ia08",
+          "seq": "98",
+          "raw": "022h",
+          "h": true,
+          "width": 0.201,
+          "advantage": null
+        },
+        {
+          "label": "Ia09",
+          "seq": "109",
+          "raw": "022h",
+          "h": true,
+          "width": 0.208,
+          "advantage": 0.28
+        },
+        {
+          "label": "Ia11",
+          "seq": "35",
+          "raw": "022h",
+          "h": true,
+          "width": 0.203,
+          "advantage": null
+        },
+        {
+          "label": "Ia13",
+          "seq": "64",
+          "raw": "022h",
+          "h": true,
+          "width": 0.097,
+          "advantage": null
+        }
+      ]
+    },
+    "barthel/Q/22": {
+      "summary": {
+        "width": [
+          [
+            3,
+            0.177
+          ],
+          [
+            8,
+            0.593
+          ]
+        ],
+        "advantage": [
+          [
+            3,
+            0.456
+          ],
+          [
+            8,
+            0.095
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Qr08",
+          "seq": "24",
+          "raw": "022h",
+          "h": true,
+          "width": 0.11,
+          "advantage": 0.474
+        },
+        {
+          "label": "Qr08",
+          "seq": "27",
+          "raw": "022h",
+          "h": true,
+          "width": 0.195,
+          "advantage": 0.261
+        },
+        {
+          "label": "Qr08",
+          "seq": "29",
+          "raw": "022h",
+          "h": true,
+          "width": 0.177,
+          "advantage": 0.456
+        }
+      ]
+    },
+    "barthel/R/22": {
+      "summary": {
+        "width": [
+          [
+            2,
+            0.07200000000000001
+          ],
+          [
+            5,
+            0.371
+          ]
+        ],
+        "advantage": [
+          [
+            2,
+            0.27249999999999996
+          ],
+          [
+            5,
+            0.065
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Ra02",
+          "seq": "28",
+          "raw": "022h",
+          "h": true,
+          "width": 0.074,
+          "advantage": 0.251
+        },
+        {
+          "label": "Ra02",
+          "seq": "30",
+          "raw": "022h",
+          "h": true,
+          "width": 0.07,
+          "advantage": 0.294
+        }
+      ]
+    },
+    "barthel/S/22": {
+      "summary": {
+        "width": [
+          [
+            2,
+            0.21350000000000002
+          ],
+          [
+            18,
+            0.4635
+          ]
+        ],
+        "advantage": [
+          [
+            2,
+            0.3395
+          ],
+          [
+            17,
+            -0.011
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Sa05",
+          "seq": "16",
+          "raw": "022h",
+          "h": true,
+          "width": 0.227,
+          "advantage": 0.361
+        },
+        {
+          "label": "Sa06",
+          "seq": "4",
+          "raw": "022h",
+          "h": true,
+          "width": 0.2,
+          "advantage": 0.318
+        }
+      ]
+    },
+    "fischer/C/64": {
+      "summary": {
+        "width": [
+          [
+            3,
+            0.516
+          ],
+          [
+            3,
+            0.795
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.658
+          ],
+          [
+            3,
+            0.053
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Cb02",
+          "seq": "27",
+          "raw": "064h",
+          "h": true,
+          "width": 0.306,
+          "advantage": 0.658
+        },
+        {
+          "label": "Cb04",
+          "seq": "21",
+          "raw": "064h",
+          "h": true,
+          "width": 0.516,
+          "advantage": null
+        },
+        {
+          "label": "Cb04",
+          "seq": "24",
+          "raw": "064h",
+          "h": true,
+          "width": 0.527,
+          "advantage": null
+        }
+      ]
+    },
+    "fischer/I/22": {
+      "summary": {
+        "width": [
+          [
+            4,
+            0.302
+          ],
+          [
+            7,
+            0.473
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.2
+          ],
+          [
+            5,
+            0.149
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Ia08",
+          "seq": "101",
+          "raw": "022h",
+          "h": true,
+          "width": 0.292,
+          "advantage": null
+        },
+        {
+          "label": "Ia09",
+          "seq": "111",
+          "raw": "022h",
+          "h": true,
+          "width": 0.434,
+          "advantage": 0.2
+        },
+        {
+          "label": "Ia11",
+          "seq": "36",
+          "raw": "022h",
+          "h": true,
+          "width": 0.312,
+          "advantage": null
+        },
+        {
+          "label": "Ia13",
+          "seq": "64",
+          "raw": "022h",
+          "h": true,
+          "width": 0.264,
+          "advantage": null
+        }
+      ]
+    },
+    "fischer/P/22": {
+      "summary": {
+        "width": [
+          [
+            1,
+            0.324
+          ],
+          [
+            27,
+            0.804
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.007
+          ],
+          [
+            24,
+            0.0395
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Pv11",
+          "seq": "67",
+          "raw": "022h",
+          "h": true,
+          "width": 0.324,
+          "advantage": 0.007
+        }
+      ]
+    },
+    "fischer/Q/22": {
+      "summary": {
+        "width": [
+          [
+            3,
+            0.32
+          ],
+          [
+            8,
+            0.813
+          ]
+        ],
+        "advantage": [
+          [
+            3,
+            0.307
+          ],
+          [
+            8,
+            0.0415
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Qr08",
+          "seq": "24",
+          "raw": "022h",
+          "h": true,
+          "width": 0.28,
+          "advantage": 0.307
+        },
+        {
+          "label": "Qr08",
+          "seq": "27",
+          "raw": "022h",
+          "h": true,
+          "width": 0.447,
+          "advantage": 0.164
+        },
+        {
+          "label": "Qr08",
+          "seq": "29",
+          "raw": "022h",
+          "h": true,
+          "width": 0.32,
+          "advantage": 0.617
+        }
+      ]
+    },
+    "fischer/R/22": {
+      "summary": {
+        "width": [
+          [
+            2,
+            0.20400000000000001
+          ],
+          [
+            5,
+            0.524
+          ]
+        ],
+        "advantage": [
+          [
+            2,
+            0.2365
+          ],
+          [
+            5,
+            0.124
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Ra02",
+          "seq": "28",
+          "raw": "022h",
+          "h": true,
+          "width": 0.245,
+          "advantage": 0.239
+        },
+        {
+          "label": "Ra02",
+          "seq": "30",
+          "raw": "022h",
+          "h": true,
+          "width": 0.163,
+          "advantage": 0.234
+        }
+      ]
+    },
+    "fischer/S/22": {
+      "summary": {
+        "width": [
+          [
+            2,
+            0.36
+          ],
+          [
+            18,
+            0.8035
+          ]
+        ],
+        "advantage": [
+          [
+            2,
+            0.226
+          ],
+          [
+            17,
+            0.028
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Sa05",
+          "seq": "16",
+          "raw": "022h",
+          "h": true,
+          "width": 0.305,
+          "advantage": 0.26
+        },
+        {
+          "label": "Sa06",
+          "seq": "3",
+          "raw": "022h",
+          "h": true,
+          "width": 0.415,
+          "advantage": 0.192
+        }
+      ]
+    }
+  },
+  "reduced": {
+    "barthel/I/22": {
+      "summary": {
+        "width": [
+          [
+            4,
+            0.202
+          ],
+          [
+            7,
+            0.311
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.28
+          ],
+          [
+            5,
+            0.165
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Ia08",
+          "seq": "98",
+          "raw": "022h",
+          "h": true,
+          "width": 0.201,
+          "advantage": null
+        },
+        {
+          "label": "Ia09",
+          "seq": "109",
+          "raw": "022h",
+          "h": true,
+          "width": 0.208,
+          "advantage": 0.28
+        },
+        {
+          "label": "Ia11",
+          "seq": "35",
+          "raw": "022h",
+          "h": true,
+          "width": 0.203,
+          "advantage": null
+        },
+        {
+          "label": "Ia13",
+          "seq": "64",
+          "raw": "022h",
+          "h": true,
+          "width": 0.097,
+          "advantage": null
+        }
+      ]
+    },
+    "barthel/S/22": {
+      "summary": {
+        "width": [
+          [
+            2,
+            0.21350000000000002
+          ],
+          [
+            18,
+            0.4635
+          ]
+        ],
+        "advantage": [
+          [
+            2,
+            0.3395
+          ],
+          [
+            17,
+            -0.011
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Sa05",
+          "seq": "16",
+          "raw": "022h",
+          "h": true,
+          "width": 0.227,
+          "advantage": 0.361
+        },
+        {
+          "label": "Sa06",
+          "seq": "4",
+          "raw": "022h",
+          "h": true,
+          "width": 0.2,
+          "advantage": 0.318
+        }
+      ]
+    },
+    "fischer/I/22": {
+      "summary": {
+        "width": [
+          [
+            4,
+            0.302
+          ],
+          [
+            7,
+            0.473
+          ]
+        ],
+        "advantage": [
+          [
+            1,
+            0.2
+          ],
+          [
+            5,
+            0.149
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Ia08",
+          "seq": "101",
+          "raw": "022h",
+          "h": true,
+          "width": 0.292,
+          "advantage": null
+        },
+        {
+          "label": "Ia09",
+          "seq": "111",
+          "raw": "022h",
+          "h": true,
+          "width": 0.434,
+          "advantage": 0.2
+        },
+        {
+          "label": "Ia11",
+          "seq": "36",
+          "raw": "022h",
+          "h": true,
+          "width": 0.312,
+          "advantage": null
+        },
+        {
+          "label": "Ia13",
+          "seq": "64",
+          "raw": "022h",
+          "h": true,
+          "width": 0.264,
+          "advantage": null
+        }
+      ]
+    },
+    "fischer/S/22": {
+      "summary": {
+        "width": [
+          [
+            2,
+            0.36
+          ],
+          [
+            18,
+            0.8035
+          ]
+        ],
+        "advantage": [
+          [
+            2,
+            0.226
+          ],
+          [
+            17,
+            0.028
+          ]
+        ]
+      },
+      "targets": [
+        {
+          "label": "Sa05",
+          "seq": "16",
+          "raw": "022h",
+          "h": true,
+          "width": 0.305,
+          "advantage": 0.26
+        },
+        {
+          "label": "Sa06",
+          "seq": "3",
+          "raw": "022h",
+          "h": true,
+          "width": 0.415,
+          "advantage": 0.192
+        }
+      ]
+    }
+  }
+}

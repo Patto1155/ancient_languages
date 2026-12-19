@@ -1,0 +1,40 @@
+{
+  "barthel": {
+    "marked": 4,
+    "controls": 41,
+    "flank_x_gap": {
+      "observed": 59.480000000000004,
+      "n": 2880,
+      "p": 0.0006944444444444445
+    },
+    "flank_ink_distance": {
+      "observed": 68.16,
+      "n": 2880,
+      "p": 0.003125
+    },
+    "left_top_minus_right_top": {
+      "observed": 113.78,
+      "n": 2880,
+      "p": 0.08055555555555556
+    }
+  },
+  "fischer": {
+    "marked": 4,
+    "controls": 41,
+    "flank_x_gap": {
+      "observed": 109.3,
+      "n": 2880,
+      "p": 0.001736111111111111
+    },
+    "flank_ink_distance": {
+      "observed": 118.49,
+      "n": 2880,
+      "p": 0.007638888888888889
+    },
+    "left_top_minus_right_top": {
+      "observed": 139.89000000000001,
+      "n": 2880,
+      "p": 0.096875
+    }
+  }
+}

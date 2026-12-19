@@ -1,5 +1,7 @@
 # Alternating series and the G/K contrast
 
+> Updated by the [raw variant and plate check](../marks22/README.md). The five-component core survives. The sixth component changes form in both passages.
+
 ## What changed
 
 A search for counterexamples to a tablet preference for 400 or 600 exposed a passage on Mamari with **both forms in succession around 64**. Scanning pairs at distance two revealed Q. In CEIPP component coordinates the alignment is

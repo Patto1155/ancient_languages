@@ -33,18 +33,50 @@
   },
   {
     "id": "C3",
-    "description": "Cb02 and Qr08 preserve 600 X 400 X 660 X",
-    "assumptions": "Contiguous numbered components, variable X",
+    "description": "Cb02 and Qr08 share the five-component core 600 X 400 X 660",
+    "assumptions": "Base numbers for arguments, raw identity for intervening X within each line",
     "reading": "ordered series, no lexical gloss",
-    "support": "unique shared ordered triple across five streams",
-    "against": "Q continuation 244 contradicts predicted 660",
+    "support": "Unique pair among 438 exact-separator CEIPP five-component windows, present in all editions",
+    "against": "Third X differs in raw form on both tablets. Q has 244 after it, not predicted 660.",
     "prediction": "same ordered arguments under a changed repeated sign",
-    "results": "1/3041 CEIPP eligible pairs, zero reverse, conditional order null 1/6",
+    "results": "1 matching pair at five components. Numeric six-component hit disappears with identical raw X or uniform height.",
     "validation": "independent count replay, post hoc search, quarantine Cb02 with Qr08",
     "dependencies": [],
     "confidence": "observed",
-    "next": "inspect source surfaces and P compounds",
+    "next": "check relief at the Q endpoint and compare Cb04",
     "reject": "independent transcription breaks either order"
+  },
+  {
+    "id": "C5",
+    "description": "Three Qr08 upper marks accompany upright forms",
+    "assumptions": "Plate outlines preserve relative position",
+    "reading": "candidate local modifier or separator",
+    "support": "Two masked readers place them after groups 1, 3 and 4 of five. H readers find no comparable oval series.",
+    "against": "P count disagrees. Q endpoint unreadable. Enhancement unknown.",
+    "prediction": "Independent surface shows these three marks and no fourth after either 660",
+    "results": "Q 3/3 upright forms vs 0/2 bent in one sequence",
+    "validation": "shared plate, masked readers, no independent surface",
+    "dependencies": [
+      "C3"
+    ],
+    "confidence": "local observation",
+    "next": "masked relief with empty-gap controls",
+    "reject": "verified absence or misregistration of marks"
+  },
+  {
+    "id": "C6",
+    "description": "Small marks use narrow upper spaces",
+    "assumptions": "Atlas geometry approximates relative placement",
+    "reading": "interstitial detail, possible separate sign",
+    "support": "Narrower median gap than other same-code marks in all measured groups",
+    "against": "Only Staff and S left after exclusions, missing upper ink, editorial dependence",
+    "prediction": "Staff marked gaps wider than direct 76 to 53x",
+    "results": "16.95 vs 2.87 median, 4 vs 41. Matched wider-gap tail 2/2880 Barthel and 5/2880 Fischer",
+    "validation": "post hoc drawing test",
+    "dependencies": [],
+    "confidence": "drawing observation",
+    "next": "check physical spacing at Staff controls",
+    "reject": "effect disappears on independent surfaces"
   },
   {
     "id": "G2",
@@ -287,15 +319,15 @@
     "assumptions": "fold 400 to 600 locally",
     "reading": "possible abbreviation or expansion",
     "support": "Q to H after three internal 22 deletions",
-    "against": "P diverges, B vs H/P depends on 9 and 5 order and 6 grouping",
+    "against": "Q internal marks are 022h but terminal is 022bf grouped with next sign in CEIPP. P diverges. H/P 9 and 5 order disputed.",
     "prediction": "other series preserve both flanks and terminal only",
     "results": "0 anchored of 121 windows, 2 unanchored in one family vs 0 first or middle",
     "validation": "exploratory, Qr01 gap unscorable",
     "dependencies": [
       "C3"
     ],
-    "confidence": "unresolved",
-    "next": "verify internal 22 strokes and P attachments",
+    "confidence": "unsupported as a general rule",
+    "next": "test short marks separately from columns",
     "reject": "reject general rule if apparent omissions are editorial"
   },
   {
@@ -331,5 +363,22 @@
     "confidence": "failed under tested conditions",
     "next": "test specific suffixes on new mixed objects",
     "reject": "no advantage outside shared family"
+  },
+  {
+    "id": "C7",
+    "description": "Staff 022h compensates for a missing component",
+    "assumptions": "76 frames matched on following 53x",
+    "reading": "replacement or count marker",
+    "support": "Ia01 and Ia03 near-match with extra 700",
+    "against": "Other frames vary, only two complete marked cases in vector editions",
+    "prediction": "one fewer remaining component",
+    "results": "CEIPP +0.507, shortening p=.795, drawing editions -0.55 p=.378",
+    "validation": "retrospective",
+    "dependencies": [
+      "C6"
+    ],
+    "confidence": "unsupported",
+    "next": "inspect flagged readings",
+    "reject": "no consistent shortening"
   }
 ]
