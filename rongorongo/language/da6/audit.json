@@ -1,0 +1,196 @@
+{
+  "calls": {
+    "Da6_gap": [
+      [
+        4,
+        "P??"
+      ],
+      [
+        6,
+        "PN?"
+      ]
+    ],
+    "Da6_1": [
+      [
+        10,
+        "UN?"
+      ],
+      [
+        3,
+        "UNN"
+      ]
+    ],
+    "Da6_50": [
+      [
+        7,
+        "PY?"
+      ],
+      [
+        7,
+        "PY?"
+      ]
+    ],
+    "Da6_700a": [
+      [
+        2,
+        "F?N"
+      ],
+      [
+        1,
+        "FYN"
+      ]
+    ],
+    "Da6_700b": [
+      [
+        8,
+        "F?N"
+      ],
+      [
+        8,
+        "FYN"
+      ]
+    ],
+    "Db4_22": [
+      [
+        1,
+        "PYY"
+      ],
+      [
+        4,
+        "PYY"
+      ]
+    ],
+    "Db4_1": [
+      [
+        5,
+        "U?N"
+      ],
+      [
+        5,
+        "U?N"
+      ]
+    ],
+    "Db4_50a": [
+      [
+        3,
+        "P??"
+      ],
+      [
+        10,
+        "PY?"
+      ]
+    ],
+    "Db4_50b": [
+      [
+        9,
+        "?Y?"
+      ],
+      [
+        2,
+        "?Y?"
+      ]
+    ],
+    "Db6_22f": [
+      [
+        6,
+        "PN?"
+      ],
+      [
+        9,
+        "PN?"
+      ]
+    ]
+  },
+  "checks": {
+    "Da6_gap": false,
+    "Db4_22": false,
+    "Da6_1": true,
+    "Da6_700a": true,
+    "Da6_700b": true,
+    "Da6_50": true
+  },
+  "passed": false,
+  "interior": {
+    "Da6_gap": {
+      "lower": {
+        "chevron": 0,
+        "height": 85,
+        "offset": -10,
+        "score": 0.020421
+      }
+    },
+    "Da6_1": {
+      "lower": {
+        "chevron": 0,
+        "height": 136,
+        "offset": -10,
+        "score": 0.038748
+      }
+    },
+    "Da6_50": {
+      "lower": {
+        "chevron": 0,
+        "height": 129,
+        "offset": -9,
+        "score": 0.099393
+      }
+    },
+    "Db4_22": {
+      "lower": {
+        "chevron": 0,
+        "height": 68,
+        "offset": 10,
+        "score": 0.054537
+      },
+      "upper": {
+        "chevron": 0,
+        "height": 230,
+        "offset": -10,
+        "score": 0.036808
+      }
+    },
+    "Db4_1": {
+      "lower": {
+        "chevron": 0,
+        "height": 150,
+        "offset": -10,
+        "score": 0.067657
+      },
+      "upper": {
+        "chevron": 0,
+        "height": 226,
+        "offset": -10,
+        "score": 0.109955
+      }
+    },
+    "Db4_50a": {
+      "lower": {
+        "chevron": 0,
+        "height": 140,
+        "offset": 7,
+        "score": 0.101492
+      },
+      "upper": {
+        "chevron": 1,
+        "height": 183,
+        "offset": 3,
+        "score": 0.088323
+      }
+    },
+    "Db4_50b": {
+      "lower": {
+        "chevron": 0,
+        "height": 125,
+        "offset": -10,
+        "score": 0.118166
+      },
+      "upper": {
+        "chevron": 0,
+        "height": 160,
+        "offset": -10,
+        "score": 0.084223
+      }
+    }
+  },
+  "separates": true
+}

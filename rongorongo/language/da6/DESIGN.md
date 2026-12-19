@@ -9,3 +9,7 @@ Quantitative diagnostic after visual preparation, before reader returns: test na
 ## Adversarial diagnostic following reader calls
 
 Both readers saw a point at the target. Both saw an interior feature at Db4 22. The strict plain-point gate fails. Two Db4 50s also narrow. A wider unmasked view suggests the upper interior chevrons of 50 can fall above the lower surviving portion. Check whether loss of the upper section alone destroys this proposed distinction. In the same depth representation measure the maximum median detrended depression within a central 15-pixel span across a horizontal row, allowing an upward 1:1 chevron alternative. Search ±10 around the nominal horizontal center, 55–150 pixels above the end (retained) and 151–230 above the end (upper, only on Db4 where present). Use 1 as the unmarked comparison, 50 as marked, 22 as disputed. Only interpret if all 50 exceed all 1 in retained sections. Report rather than adjust sensitivity to grain, inclination, side grooves, and loss. No new sign identification from this analysis.
+
+## Registration uncertainty
+
+After finding a stable 14–15 pixel narrowing in the primary bands, shift the nominal terminal vertically by −10, −5, +5 and +10 pixels as well as zero, crossing the initial offsets and filter scales. For each site count positive reductions and their range. These are perturbations of the same measurements, not independent trials.
