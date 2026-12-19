@@ -1,0 +1,450 @@
+{
+  "barthel": {
+    "sites": [
+      {
+        "site": "barthel/Aa01/0022",
+        "line": "Aa01",
+        "points": "R",
+        "flanks": [
+          "022bf",
+          "061c"
+        ],
+        "values": {
+          "opening": 78.0652,
+          "normalized": 1.0845,
+          "centers": 1.601,
+          "aspect": 0.8327
+        }
+      },
+      {
+        "site": "barthel/Aa01/0027",
+        "line": "Aa01",
+        "points": "R",
+        "flanks": [
+          "022bfy",
+          "022bfy"
+        ],
+        "values": {
+          "opening": 115.9393,
+          "normalized": 1.5631,
+          "centers": 1.9104,
+          "aspect": 1.089
+        }
+      },
+      {
+        "site": "barthel/Hr03/0067",
+        "line": "Hr03",
+        "points": "R",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 69.8401,
+          "normalized": 0.9573,
+          "centers": 1.3413,
+          "aspect": 0.7034
+        }
+      },
+      {
+        "site": "barthel/Hr03/0076",
+        "line": "Hr03",
+        "points": "T",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 67.4719,
+          "normalized": 0.9849,
+          "centers": 1.3893,
+          "aspect": 0.7687
+        }
+      },
+      {
+        "site": "barthel/Hr05/0079",
+        "line": "Hr05",
+        "points": "R",
+        "flanks": [
+          "022bfy",
+          "059x"
+        ],
+        "values": {
+          "opening": 80.0,
+          "normalized": 1.3586,
+          "centers": 1.7842,
+          "aspect": 0.7221
+        }
+      },
+      {
+        "site": "barthel/Hr05/0084",
+        "line": "Hr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "110y"
+        ],
+        "values": {
+          "opening": 60.4573,
+          "normalized": 0.7799,
+          "centers": 1.1799,
+          "aspect": 0.5771
+        }
+      },
+      {
+        "site": "barthel/Hr06/0001",
+        "line": "Hr06",
+        "points": "T",
+        "flanks": null,
+        "values": null
+      },
+      {
+        "site": "barthel/Pr03/0059",
+        "line": "Pr03",
+        "points": "T",
+        "flanks": [
+          "010",
+          "003a"
+        ],
+        "values": {
+          "opening": 81.4097,
+          "normalized": 1.1706,
+          "centers": 1.5673,
+          "aspect": 0.7785
+        }
+      },
+      {
+        "site": "barthel/Pr03/0068",
+        "line": "Pr03",
+        "points": "R",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 66.5659,
+          "normalized": 0.882,
+          "centers": 1.2608,
+          "aspect": 0.7282
+        }
+      },
+      {
+        "site": "barthel/Qr03/0047",
+        "line": "Qr03",
+        "points": "T",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 66.1719,
+          "normalized": 0.989,
+          "centers": 1.4726,
+          "aspect": 0.797
+        }
+      },
+      {
+        "site": "barthel/Qr03/0056",
+        "line": "Qr03",
+        "points": "R",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 76.571,
+          "normalized": 1.1034,
+          "centers": 1.5904,
+          "aspect": 0.797
+        }
+      },
+      {
+        "site": "barthel/Qr05/0060",
+        "line": "Qr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "110a"
+        ],
+        "values": {
+          "opening": 90.6338,
+          "normalized": 1.1276,
+          "centers": 1.436,
+          "aspect": 0.7393
+        }
+      },
+      {
+        "site": "barthel/Qr05/0064",
+        "line": "Qr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "013"
+        ],
+        "values": {
+          "opening": 70.4893,
+          "normalized": 0.8719,
+          "centers": 1.2823,
+          "aspect": 0.7254
+        }
+      },
+      {
+        "site": "barthel/Qr05/0068",
+        "line": "Qr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "200"
+        ],
+        "values": {
+          "opening": 90.4211,
+          "normalized": 1.1304,
+          "centers": 1.6457,
+          "aspect": 0.8154
+        }
+      }
+    ],
+    "R_greater": {
+      "normalized": [
+        26,
+        42
+      ],
+      "opening": [
+        24,
+        42
+      ],
+      "centers": [
+        29,
+        42
+      ],
+      "aspect": [
+        23,
+        42
+      ]
+    }
+  },
+  "fischer": {
+    "sites": [
+      {
+        "site": "fischer/Aa01/0022",
+        "line": "Aa01",
+        "points": "R",
+        "flanks": [
+          "022bf",
+          "061c"
+        ],
+        "values": {
+          "opening": 81.8693,
+          "normalized": 1.0784,
+          "centers": 1.5772,
+          "aspect": 0.7718
+        }
+      },
+      {
+        "site": "fischer/Aa01/0027",
+        "line": "Aa01",
+        "points": "R",
+        "flanks": [
+          "022bfy",
+          "022bfy"
+        ],
+        "values": {
+          "opening": 152.5531,
+          "normalized": 1.9127,
+          "centers": 2.2897,
+          "aspect": 1.1474
+        }
+      },
+      {
+        "site": "fischer/Hr03/0067",
+        "line": "Hr03",
+        "points": "R",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 72.1882,
+          "normalized": 0.8647,
+          "centers": 1.2451,
+          "aspect": 0.6576
+        }
+      },
+      {
+        "site": "fischer/Hr03/0076",
+        "line": "Hr03",
+        "points": "T",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 72.2576,
+          "normalized": 0.9124,
+          "centers": 1.3115,
+          "aspect": 0.7028
+        }
+      },
+      {
+        "site": "fischer/Hr05/0079",
+        "line": "Hr05",
+        "points": "R",
+        "flanks": [
+          "022bfy",
+          "059x"
+        ],
+        "values": {
+          "opening": 95.4053,
+          "normalized": 1.5389,
+          "centers": 1.9546,
+          "aspect": 0.7127
+        }
+      },
+      {
+        "site": "fischer/Hr05/0084",
+        "line": "Hr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "110y"
+        ],
+        "values": {
+          "opening": 93.3145,
+          "normalized": 1.0836,
+          "centers": 1.5159,
+          "aspect": 0.7118
+        }
+      },
+      {
+        "site": "fischer/Hr06/0001",
+        "line": "Hr06",
+        "points": "T",
+        "flanks": null,
+        "values": null
+      },
+      {
+        "site": "fischer/Pr03/0059",
+        "line": "Pr03",
+        "points": "T",
+        "flanks": [
+          "010",
+          "003a"
+        ],
+        "values": {
+          "opening": 84.0396,
+          "normalized": 0.9916,
+          "centers": 1.4005,
+          "aspect": 0.8115
+        }
+      },
+      {
+        "site": "fischer/Pr03/0068",
+        "line": "Pr03",
+        "points": "R",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 84.0999,
+          "normalized": 1.0006,
+          "centers": 1.4564,
+          "aspect": 0.8034
+        }
+      },
+      {
+        "site": "fischer/Qr03/0047",
+        "line": "Qr03",
+        "points": "T",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 83.0271,
+          "normalized": 1.037,
+          "centers": 1.484,
+          "aspect": 0.753
+        }
+      },
+      {
+        "site": "fischer/Qr03/0056",
+        "line": "Qr03",
+        "points": "R",
+        "flanks": [
+          "052",
+          "003a"
+        ],
+        "values": {
+          "opening": 78.8513,
+          "normalized": 0.9788,
+          "centers": 1.431,
+          "aspect": 0.7027
+        }
+      },
+      {
+        "site": "fischer/Qr05/0061",
+        "line": "Qr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "110a"
+        ],
+        "values": {
+          "opening": 107.6628,
+          "normalized": 1.2077,
+          "centers": 1.5767,
+          "aspect": 0.7836
+        }
+      },
+      {
+        "site": "fischer/Qr05/0065",
+        "line": "Qr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "013"
+        ],
+        "values": {
+          "opening": 106.7759,
+          "normalized": 1.2349,
+          "centers": 1.6321,
+          "aspect": 0.7733
+        }
+      },
+      {
+        "site": "fischer/Qr05/0069",
+        "line": "Qr05",
+        "points": "T",
+        "flanks": [
+          "022cf",
+          "200"
+        ],
+        "values": {
+          "opening": 105.3608,
+          "normalized": 1.1813,
+          "centers": 1.6743,
+          "aspect": 0.8109
+        }
+      }
+    ],
+    "R_greater": {
+      "normalized": [
+        20,
+        42
+      ],
+      "opening": [
+        16,
+        42
+      ],
+      "centers": [
+        23,
+        42
+      ],
+      "aspect": [
+        17,
+        42
+      ]
+    }
+  }
+}

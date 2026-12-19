@@ -48,6 +48,23 @@ def generate(dest):
             ("Hr06", CACHE / "0651.jp2", 90),
         ]
     }
+    # Wider contexts for checking registration, never supplied to readers.
+    for t, bounds, zoom in [
+        ("H", (2330, 1015, 2930, 1125), 2),
+        ("P", (555, 208, 770, 245), 6),
+        ("Q", (580, 550, 875, 630), 4),
+    ]:
+        strip = ImageOps.autocontrast(sources[t].crop(bounds), cutoff=1)
+        if t == "H":
+            strip = ImageOps.invert(strip)
+        strip = strip.resize((strip.width * zoom, strip.height * zoom))
+        draw = ImageDraw.Draw(strip)
+        for line, seq, x, y, role, _ in SITES:
+            if line == t + "r03" and role in ("first", "second"):
+                u = (x - bounds[0]) * zoom
+                draw.text((u - 5, 0), str(seq), 255)
+                draw.line((u, 13, u, 20), 255)
+        strip.save(dest / f"context-{t}.png")
     for seed in (306, 932):
         panel = Image.new("L", (1080, 540))
         for i, (line, _, x, y, _, _) in enumerate(order(seed)):

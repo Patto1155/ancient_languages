@@ -60,7 +60,7 @@
       "SP1"
     ],
     "confidence": "established observation in drawings",
-    "next": "Compare Hr03/67 and /76 with P and Q counterparts on masked surface images",
+    "next": "See SP9. Obtain full-margin registered relief of Qr03/47 and /56, then H.",
     "reject": "Secure examples without the two zones reject extension"
   },
   {
@@ -570,7 +570,41 @@
       "SP7"
     ],
     "confidence": "rejected in Barthel masks",
-    "next": "Verify point counts against calibrated surface data",
+    "next": "See SP9. Obtain full-margin registered relief of Qr03/47 and /56, then H.",
     "reject": "Any unambiguous T defeats universal R"
+  },
+  {
+    "id": "SP9",
+    "description": "The line 03 reversal in 551 point counts survives on the wood",
+    "assumptions": "Published reproductions retain point boundaries",
+    "reading": "Possible variable graphic realization",
+    "support": "Both readers called Hr03/76 three points",
+    "against": "Qr03/56 split R versus T. Neither P site resolved. No print passed both controls",
+    "prediction": "H R,T versus P and Q T,R",
+    "results": "One joint target count in six. H 0/2, P 0/2, Q 1/2 controls. See print551/results.json",
+    "validation": "Two masked AI readers on prints. No relief evidence",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "unresolved",
+    "next": "Masked registered relief of both Q positions with calibrated controls",
+    "reject": "Clear opposing counts on verified surfaces reject the exact sequence"
+  },
+  {
+    "id": "SP10",
+    "description": "Three-point forms consistently have less horizontal space within each line 03 pair",
+    "assumptions": "Neighbor box gap over mean flank height proxies available room",
+    "reading": "Spatial accommodation",
+    "support": "Q supports in Barthel and P in Fischer",
+    "against": "No pair supports in both editions",
+    "prediction": "R opening greater than T in every pair",
+    "results": "1/3 per edition. All flanked comparisons 26/42 and 20/42. See print551/spacing.json",
+    "validation": "Post-scoring drawing diagnostic with fixed Barthel classes",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "rejected as consistent drawing rule",
+    "next": "Check groove clearance on relief if available",
+    "reject": "Any nonpositive R minus T difference rejects strict rule"
   }
 ]
