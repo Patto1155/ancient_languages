@@ -61,3 +61,19 @@ class SpellingTests(unittest.TestCase):
         models = study(rows)["solutions"]
         self.assertEqual(models[0], [8, 81, 82, 551, 553])
         self.assertEqual(list(map(len, models)), [5, 8, 8, 10, 10, 10, 10])
+
+    def test_flags_and_line_join_are_separate(self):
+        from spellings.boundary import audit
+
+        rows = [
+            ("Hr05", 84, 15, "numbered"),
+            ("Hr05", 85, 22, "numbered"),
+            ("Hr06", 1, 551, "numbered"),
+            ("Hr06", 2, 15, "numbered"),
+            ("Hr06", 3, 22, "flagged"),
+        ]
+        self.assertEqual(audit(rows, join=True)["n"], 0)
+        self.assertEqual(audit(rows, flags=True)["n"], 0)
+        self.assertEqual(audit(rows, True, True)["matches"], 1)
+        rows[2] = ("Hr06", 1, 551, "unknown")
+        self.assertEqual(audit(rows, True, True)["n"], 0)

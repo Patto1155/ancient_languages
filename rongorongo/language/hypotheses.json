@@ -15,6 +15,21 @@
     "reject": "minority overlap for either on new independent tracings"
   },
   {
+    "id": "SP1",
+    "description": "One member of {8,81,82,551,553} per closed 15 22 interval",
+    "assumptions": "Consecutive numbered anchors in one H/P/Q run, suffixes collapsed",
+    "reading": "Local structural class consistent with h8",
+    "support": "Unique minimum without decomposition labels across five editions",
+    "against": "Only one parallel series. Removing P gives four minima. 15 alone is competitive",
+    "prediction": "One class member in a newly collated closed interval",
+    "results": "16/16 CEIPP vs 7 literal 8. Any five fit 7/999 line shuffles. See spellings/README.md",
+    "validation": "Independent enumeration reproduced with flagged marks, 18/18. No blind text",
+    "dependencies": [],
+    "confidence": "established observation in transcription",
+    "next": "Blind surface comparisons at Pr05/58–76 and Hr06/7–11",
+    "reject": "Secure zero or multiple members reject extension"
+  },
+  {
     "id": "G4",
     "description": "6 and 64 occupy the same local slot after 4 in a repeated formula",
     "assumptions": "Matching passages share structure, variation can be editorial",
@@ -79,6 +94,21 @@
     "reject": "verified absence or misregistration of marks"
   },
   {
+    "id": "SP2",
+    "description": "560 alternates locally with 600 069h",
+    "assumptions": "Three matching flank codes each side identify the same passage",
+    "reading": "Possible contracted graphic spelling",
+    "support": "Hv04/8 versus Pv06/5–6 in three editions",
+    "against": "Different chevron placement and repeated sequence",
+    "prediction": "A corresponding intact surface shows the chevrons in both forms",
+    "results": "One ordered unequal-component hit in eight CEIPP two-flank comparisons, retained at three flanks",
+    "validation": "No exact Q test. Shared editorial sources",
+    "dependencies": [],
+    "confidence": "candidate interpretation",
+    "next": "Compare both surfaces against neighboring 560",
+    "reject": "Intact missing element or corrected alignment removes basis"
+  },
+  {
     "id": "C6",
     "description": "Small marks use narrow upper spaces",
     "assumptions": "Atlas geometry approximates relative placement",
@@ -92,6 +122,21 @@
     "confidence": "drawing observation",
     "next": "check physical spacing at Staff controls",
     "reject": "effect disappears on independent surfaces"
+  },
+  {
+    "id": "SP3",
+    "description": "Short component identity predicts placement across hosts",
+    "assumptions": "Atlas positions proxy layout",
+    "reading": "Code-specific spatial convention",
+    "support": "Positive gains mainly from 76 and 42",
+    "against": "No coverage after removing Staff, Washington and exposed lines",
+    "prediction": "Gain over geometry on new families",
+    "results": "Barthel +0.606 bits on 171/324, Fischer +0.741 on 164/338",
+    "validation": "Held family and preceding host, related tracings",
+    "dependencies": [],
+    "confidence": "structural evidence for covered subset",
+    "next": "Seek new hosts outside discovery material",
+    "reject": "No gain on adequately covered fresh families"
   },
   {
     "id": "W2",
@@ -442,5 +487,39 @@
     "confidence": "unsupported at sparse counts",
     "next": "match host and geometry distributions across rivals",
     "reject": "poor transfer with altered host or spatial measurement"
+  },
+  {
+    "id": "SP4",
+    "description": "All five numbers share a visible 008 motif",
+    "assumptions": "Local shape recognizable from Mamari examples",
+    "reading": "Possible graphic component",
+    "support": "Exploratory free ring and pointed outline on 081 and 553",
+    "against": "0/9 carriers above cutoff in both editions",
+    "prediction": "Recognizable motif in blinded views",
+    "results": "3/25 held-out positives and 1/7 same-series code 8 detected",
+    "validation": "Failed calibration, unresolved",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "inconclusive",
+    "next": "Score ring and projections separately on relief",
+    "reject": "Reliable controls with systematically absent motif reject visual extension"
+  },
+  {
+    "id": "SP5",
+    "description": "Every 15 22 requires h8 within two following positions",
+    "assumptions": "Includes open tails",
+    "reading": "Unconditional continuation",
+    "support": "17/18 versus 13/237 after other 22",
+    "against": "Pr05/88 continues 67 15",
+    "prediction": "Every complete pair of positions contains a carrier",
+    "results": "One counterexample in CEIPP, Barthel and Fischer",
+    "validation": "Exposed series",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "rejected as universal in transcription",
+    "next": "Verify terminal transition on P",
+    "reject": "Any intact exception suffices"
   }
 ]
