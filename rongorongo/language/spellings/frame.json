@@ -1102,7 +1102,7 @@
         }
       ],
       "common_period": 2322540,
-      "common_tail": null,
+      "common_tail": 1.0333514169831306e-05,
       "independent_tail": 1.0764077260240944e-05
     },
     "reverse": {

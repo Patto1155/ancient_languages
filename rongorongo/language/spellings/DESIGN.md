@@ -21,3 +21,7 @@ Before scanning other anchors, enumerate every recurring ordered pair of differe
 ## Does repetition alone identify the class?
 
 After seeing the intervals and the weak C-template calibration, ignore the map and find **all** subsets of observed raw numbers selecting exactly one position per closed gap. Compare shortest and longer solutions with the catalogue prediction. Delete each object in turn and test shortest solutions on the omitted object, counting unseen numbers as nonmembers. This asks about identifiability within exposed copies, not blind generalization. Remove each h8-bearing number from the catalogue prediction in turn.
+
+## Flexibility control
+
+Allow the shortest raw-number solution to be refitted in each of 999 CEIPP shuffles within line, preserving gap lengths, pooling only gap contents and using seed 551. Count how often any set of at most five succeeds and how often the catalogue's observed five succeed. Conditioning on the selected series does not correct for its discovery.
