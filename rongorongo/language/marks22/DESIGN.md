@@ -11,3 +11,7 @@ Pv11/58 (CEIPP) has 022h where Hv10 lacks it. This is a known example and not co
 ## Staff test after seeing four hits
 
 In one Staff example 022h 532a 700 is parallel to 532a 700 700. Test a length-compensation rule. In intact consecutive 76 frames with first non-022h component 530–539, compare remaining component counts for marked and unmarked openings, conditioning on that first code. If one mark replaces content, expect one fewer other component on average. If it adds an optional detail expect zero difference. Use exact within-code reassignment. Count the four marked starts, censor broken frames and retain flagged 22h as a challenge set. This is exploratory. Marker position and all four CEIPP starts were already seen.
+
+## Spatial rival
+
+Inspection of Cb02 and Cb04 shows short 064h between crowded forms. Compare immediate neighbor bounding gaps (right neighbor left edge minus left neighbor right edge) divided by 84, a typical sign height, for raw h vs other numbered 64 or 22 with intact flanks. Compare within object and code, remove all discovery lines including Ra02, Cb02 and Cb04 as sensitivity. Also measure the difference between available upper and lower ink gaps using actual neighboring mask rows (top 15–45 versus bottom 60–90). A simple space-filling prediction is a greater upper advantage for h. Treat this as a drawing association only. Relative scale and drawing alignment are editorial.
