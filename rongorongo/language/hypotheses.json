@@ -47,6 +47,21 @@
     "reject": "independent transcription breaks either order"
   },
   {
+    "id": "W1",
+    "description": "Variable upper-right additions beside Great Washington 607",
+    "assumptions": "Historical plate contours retain some details",
+    "reading": "possible optional graphic modifier",
+    "support": "Sa05 has two 607 before 068 with different-looking additions. Masked reader found all three targets and zero of three controls.",
+    "against": "Other face controls, unstable holes, CEIPP and rongopy omit both additions",
+    "prediction": "Independent relief retains both marks and resolves internal contrast",
+    "results": "3/3 marked vs 0/3, 7/18 threshold settings show one hole at each Sa05 mark",
+    "validation": "model reader masked, investigator exposed, no independent surface",
+    "dependencies": [],
+    "confidence": "print observation",
+    "next": "register both Sa05 marks together on relief",
+    "reject": "surface lacks the added contours"
+  },
+  {
     "id": "C5",
     "description": "Three Qr08 upper marks accompany upright forms",
     "assumptions": "Plate outlines preserve relative position",
@@ -77,6 +92,23 @@
     "confidence": "drawing observation",
     "next": "check physical spacing at Staff controls",
     "reject": "effect disappears on independent surfaces"
+  },
+  {
+    "id": "W2",
+    "description": "407 and 607 support different small signs in the same upper-right position",
+    "assumptions": "Tall hosts, small follower center above midpoint at 70 to 130 percent width",
+    "reading": "candidate graphic position",
+    "support": "Predicted two Pr07 sites and Bv09 also meets rule in both drawings",
+    "against": "Little evidence after removing discovery passages",
+    "prediction": "enrichment versus 400 and 600 outside S and H/P discovery lines",
+    "results": "Barthel 8/57 vs 7/358, reduced 2/44 vs 6/334 tail .150",
+    "validation": "post-selection sensitivity, shared sources",
+    "dependencies": [
+      "W1"
+    ],
+    "confidence": "local structural candidate",
+    "next": "check H/P contour joins and alternate grouping of 095g",
+    "reject": "failure on genuinely independent passages rejects global rule"
   },
   {
     "id": "G2",
@@ -380,5 +412,35 @@
     "confidence": "unsupported",
     "next": "inspect flagged readings",
     "reject": "no consistent shortening"
+  },
+  {
+    "id": "W3",
+    "description": "022h consistently marks a particular preceding sign",
+    "assumptions": "Comparable 22 subtype labels",
+    "reading": "possible suffix",
+    "support": "left consistency within four objects",
+    "against": "no common first grapheme across families and line confounding",
+    "prediction": "same base across families and positive line-controlled difference",
+    "results": "Barthel first-base effect +.667, line-conditioned tail .0833 with only S informative. CEIPP none informative",
+    "validation": "all examples previously inspected",
+    "dependencies": [],
+    "confidence": "unsupported globally",
+    "next": "same-face matched neighboring controls",
+    "reject": "different left bases across families"
+  },
+  {
+    "id": "W4",
+    "description": "Rare-mark distribution and gap geometry identify function robustly",
+    "assumptions": "Synthetic placements approximate held texts",
+    "reading": "no historical assignment",
+    "support": "above chance discrimination in the eight-role benchmark",
+    "against": "strong dependence on single host and geometry channels",
+    "prediction": "retain at least 80 percent recall across genres under stress",
+    "results": "4 marks on chants 51.9 percent overall, fresh detached detail 77.8 to 12.5 percent under combined changes",
+    "validation": "frozen simulation and fresh stress seeds, repeated texts",
+    "dependencies": [],
+    "confidence": "unsupported at sparse counts",
+    "next": "match host and geometry distributions across rivals",
+    "reject": "poor transfer with altered host or spatial measurement"
   }
 ]

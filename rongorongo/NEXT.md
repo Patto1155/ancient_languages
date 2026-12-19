@@ -2,6 +2,7 @@
 
 | Lead | Evidence and next decision |
 |---|---|
+| [Great Washington additions](language/host22/README.md) and [synthetic role stress test](language/markstress/README.md) | Prioritize Sa05/11–17 relief with both 607s and flanking 068s. Sparse synthetic role recovery depends on host and geometry assumptions. |
 | [Masked 522 gaps](language/context.md) and [Keiti replay](identification/PILOT.md) | Six one-sign gaps in one family. [G/K plate check and C/Q alternating series](language/variants/README.md) completed. [Masked Q, H and P print comparison](language/marks22/README.md) narrows the match to five components. Seek relief at the endpoint. Keiti registration stopped before fitting. |
 | [Masked attachment comparison](language/junctions/README.md) | Da04 fork resolved against curved control. G/K alternate 4.6 and 4.64 in a shared passage. [P/H print audit](language/junctions/surface/README.md) abstained. Seek raking-light views of Pr04 components 84–94 with both terminals. |
 | [Corrected frame and particle studies](language/REPORT.md) | 182/225 ABXC openings share a catalogue unit. Whole-unit shuffles reproduce the frame count. Check 4.64 and 73.6 attachment on blinded images before proposing word boundaries. [Ranked hypotheses](language/hypotheses.json) |

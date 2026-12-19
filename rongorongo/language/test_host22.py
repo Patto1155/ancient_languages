@@ -53,3 +53,32 @@ class HostChecks(unittest.TestCase):
         self.assertEqual(holes(x), 1)
         x[0, 2] = False
         self.assertEqual(holes(x), 0)
+
+
+class SlotChecks(unittest.TestCase):
+    def test_transfer(self):
+        from host22.paired import anchored, geometry
+
+        for ed in ("ceipp", "barthel", "fischer", "rrtop", "rongopy"):
+            self.assertEqual([h["line"][0] for h in anchored(ed)], ["H", "P"])
+        for ed in ("barthel", "fischer"):
+            d = geometry(ed)
+            self.assertEqual(d["counts"]["407"]["h_slot"], 3)
+            self.assertEqual(d["counts"]["607"]["h_slot"], 5)
+
+    def test_tails(self):
+        from host22.control import exact, study as controls
+
+        self.assertAlmostEqual(exact([(1, 2, 0, 2), (1, 2, 0, 2)]), 0.25)
+        self.assertEqual(exact([(0, 1, 0, 3)]), 1)
+        d = controls("barthel")
+        self.assertEqual(d["all"]["slot"]["total"], [8, 57, 7, 358])
+        self.assertEqual(d["reduced"]["slot"]["total"], [2, 44, 6, 334])
+
+    def test_precision(self):
+        from host22.precision import audit
+        from pathlib import Path
+        import json
+
+        d = audit(json.loads(Path("markbench/results.json").read_text()))
+        self.assertLess(d["chants"]["60"]["phonetic_complement"]["recall"], 0.5)
