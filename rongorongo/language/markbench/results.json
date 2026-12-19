@@ -1,0 +1,6555 @@
+{
+  "protocol": "functional_proxies_v1",
+  "source_sha256": {
+    "rapanui_chants.txt": "a836ec855047a08cba12b07abef2e4be8a8543d01d6ebcd3d8c123b1c2c625e9",
+    "rapanui_lexicon.json": "38b656ce2fa02a36a08041ed5e7aebb2a28eb38c1ce425a370603f68f7271f87"
+  },
+  "role_order": [
+    "particle",
+    "phonetic_complement",
+    "semantic_classifier",
+    "boundary",
+    "repetition",
+    "detached_detail",
+    "space",
+    "artefact"
+  ],
+  "analysis": "holdout",
+  "features": [
+    "marks_per_1000_signs",
+    "left_collision",
+    "right_collision",
+    "pair_collision",
+    "left_frequency",
+    "right_frequency",
+    "pair_frequency",
+    "near_repeat",
+    "cross_gap_repeat",
+    "distance_to_edge",
+    "recurrent_frame",
+    "cross_line_frame",
+    "gap_width",
+    "upper_clearance",
+    "mark_offset",
+    "offset_spread"
+  ],
+  "fit_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "trials_per_seed_per_role": 12,
+  "fit_corpus": [
+    {
+      "signs": 15224,
+      "physical_lines": 201,
+      "eligible_gaps": 12977,
+      "rule_support": {
+        "particle": 117,
+        "phonetic_complement": 701,
+        "semantic_classifier": 217,
+        "boundary": 775,
+        "repetition": 578,
+        "detached_detail": 1023,
+        "space": 2789,
+        "artefact": 11827
+      },
+      "damage_signs": 1071
+    },
+    {
+      "signs": 15237,
+      "physical_lines": 200,
+      "eligible_gaps": 12920,
+      "rule_support": {
+        "particle": 122,
+        "phonetic_complement": 658,
+        "semantic_classifier": 199,
+        "boundary": 782,
+        "repetition": 573,
+        "detached_detail": 806,
+        "space": 2840,
+        "artefact": 11800
+      },
+      "damage_signs": 1121
+    },
+    {
+      "signs": 14914,
+      "physical_lines": 199,
+      "eligible_gaps": 12597,
+      "rule_support": {
+        "particle": 130,
+        "phonetic_complement": 706,
+        "semantic_classifier": 205,
+        "boundary": 776,
+        "repetition": 584,
+        "detached_detail": 671,
+        "space": 2973,
+        "artefact": 11513
+      },
+      "damage_signs": 1115
+    },
+    {
+      "signs": 14845,
+      "physical_lines": 199,
+      "eligible_gaps": 12602,
+      "rule_support": {
+        "particle": 129,
+        "phonetic_complement": 686,
+        "semantic_classifier": 222,
+        "boundary": 761,
+        "repetition": 585,
+        "detached_detail": 959,
+        "space": 3282,
+        "artefact": 11495
+      },
+      "damage_signs": 1070
+    },
+    {
+      "signs": 14834,
+      "physical_lines": 200,
+      "eligible_gaps": 12652,
+      "rule_support": {
+        "particle": 262,
+        "phonetic_complement": 424,
+        "semantic_classifier": 218,
+        "boundary": 783,
+        "repetition": 559,
+        "detached_detail": 893,
+        "space": 2833,
+        "artefact": 11517
+      },
+      "damage_signs": 1041
+    },
+    {
+      "signs": 15364,
+      "physical_lines": 207,
+      "eligible_gaps": 13146,
+      "rule_support": {
+        "particle": 119,
+        "phonetic_complement": 666,
+        "semantic_classifier": 222,
+        "boundary": 776,
+        "repetition": 614,
+        "detached_detail": 936,
+        "space": 3391,
+        "artefact": 11934
+      },
+      "damage_signs": 1056
+    },
+    {
+      "signs": 15436,
+      "physical_lines": 210,
+      "eligible_gaps": 12990,
+      "rule_support": {
+        "particle": 113,
+        "phonetic_complement": 651,
+        "semantic_classifier": 211,
+        "boundary": 791,
+        "repetition": 540,
+        "detached_detail": 999,
+        "space": 2525,
+        "artefact": 11800
+      },
+      "damage_signs": 1175
+    },
+    {
+      "signs": 15306,
+      "physical_lines": 201,
+      "eligible_gaps": 13063,
+      "rule_support": {
+        "particle": 253,
+        "phonetic_complement": 419,
+        "semantic_classifier": 218,
+        "boundary": 769,
+        "repetition": 555,
+        "detached_detail": 885,
+        "space": 2962,
+        "artefact": 11821
+      },
+      "damage_signs": 1076
+    },
+    {
+      "signs": 15121,
+      "physical_lines": 207,
+      "eligible_gaps": 12791,
+      "rule_support": {
+        "particle": 121,
+        "phonetic_complement": 530,
+        "semantic_classifier": 203,
+        "boundary": 753,
+        "repetition": 546,
+        "detached_detail": 903,
+        "space": 3325,
+        "artefact": 11608
+      },
+      "damage_signs": 1113
+    },
+    {
+      "signs": 15024,
+      "physical_lines": 198,
+      "eligible_gaps": 12847,
+      "rule_support": {
+        "particle": 245,
+        "phonetic_complement": 686,
+        "semantic_classifier": 219,
+        "boundary": 786,
+        "repetition": 604,
+        "detached_detail": 1011,
+        "space": 2967,
+        "artefact": 11660
+      },
+      "damage_signs": 1042
+    },
+    {
+      "signs": 14572,
+      "physical_lines": 196,
+      "eligible_gaps": 12207,
+      "rule_support": {
+        "particle": 125,
+        "phonetic_complement": 925,
+        "semantic_classifier": 213,
+        "boundary": 774,
+        "repetition": 549,
+        "detached_detail": 809,
+        "space": 2849,
+        "artefact": 11092
+      },
+      "damage_signs": 1140
+    },
+    {
+      "signs": 15163,
+      "physical_lines": 206,
+      "eligible_gaps": 12885,
+      "rule_support": {
+        "particle": 112,
+        "phonetic_complement": 687,
+        "semantic_classifier": 219,
+        "boundary": 774,
+        "repetition": 570,
+        "detached_detail": 534,
+        "space": 3351,
+        "artefact": 11740
+      },
+      "damage_signs": 1088
+    },
+    {
+      "signs": 15486,
+      "physical_lines": 204,
+      "eligible_gaps": 13010,
+      "rule_support": {
+        "particle": 104,
+        "phonetic_complement": 601,
+        "semantic_classifier": 232,
+        "boundary": 766,
+        "repetition": 597,
+        "detached_detail": 541,
+        "space": 3200,
+        "artefact": 11835
+      },
+      "damage_signs": 1190
+    },
+    {
+      "signs": 15523,
+      "physical_lines": 209,
+      "eligible_gaps": 13166,
+      "rule_support": {
+        "particle": 116,
+        "phonetic_complement": 591,
+        "semantic_classifier": 219,
+        "boundary": 764,
+        "repetition": 600,
+        "detached_detail": 875,
+        "space": 3118,
+        "artefact": 12063
+      },
+      "damage_signs": 1130
+    },
+    {
+      "signs": 14646,
+      "physical_lines": 196,
+      "eligible_gaps": 12427,
+      "rule_support": {
+        "particle": 288,
+        "phonetic_complement": 388,
+        "semantic_classifier": 232,
+        "boundary": 776,
+        "repetition": 598,
+        "detached_detail": 913,
+        "space": 3275,
+        "artefact": 11316
+      },
+      "damage_signs": 1061
+    },
+    {
+      "signs": 15058,
+      "physical_lines": 204,
+      "eligible_gaps": 12843,
+      "rule_support": {
+        "particle": 118,
+        "phonetic_complement": 944,
+        "semantic_classifier": 209,
+        "boundary": 788,
+        "repetition": 596,
+        "detached_detail": 630,
+        "space": 3274,
+        "artefact": 11759
+      },
+      "damage_signs": 1054
+    },
+    {
+      "signs": 15058,
+      "physical_lines": 202,
+      "eligible_gaps": 12779,
+      "rule_support": {
+        "particle": 95,
+        "phonetic_complement": 652,
+        "semantic_classifier": 219,
+        "boundary": 781,
+        "repetition": 586,
+        "detached_detail": 791,
+        "space": 2825,
+        "artefact": 11645
+      },
+      "damage_signs": 1089
+    },
+    {
+      "signs": 15108,
+      "physical_lines": 191,
+      "eligible_gaps": 12833,
+      "rule_support": {
+        "particle": 121,
+        "phonetic_complement": 300,
+        "semantic_classifier": 213,
+        "boundary": 770,
+        "repetition": 548,
+        "detached_detail": 900,
+        "space": 2869,
+        "artefact": 11704
+      },
+      "damage_signs": 1092
+    },
+    {
+      "signs": 14715,
+      "physical_lines": 197,
+      "eligible_gaps": 12356,
+      "rule_support": {
+        "particle": 266,
+        "phonetic_complement": 823,
+        "semantic_classifier": 216,
+        "boundary": 788,
+        "repetition": 573,
+        "detached_detail": 545,
+        "space": 2985,
+        "artefact": 11197
+      },
+      "damage_signs": 1133
+    },
+    {
+      "signs": 15002,
+      "physical_lines": 201,
+      "eligible_gaps": 12741,
+      "rule_support": {
+        "particle": 252,
+        "phonetic_complement": 473,
+        "semantic_classifier": 214,
+        "boundary": 784,
+        "repetition": 552,
+        "detached_detail": 923,
+        "space": 3343,
+        "artefact": 11578
+      },
+      "damage_signs": 1087
+    }
+  ],
+  "test": {
+    "kieviet_held_chapters": {
+      "seeds": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020
+      ],
+      "source_phrases": 851,
+      "source_words": 11474,
+      "corpus": [
+        {
+          "signs": 16450,
+          "physical_lines": 216,
+          "eligible_gaps": 13975,
+          "rule_support": {
+            "particle": 317,
+            "phonetic_complement": 483,
+            "semantic_classifier": 243,
+            "boundary": 723,
+            "repetition": 654,
+            "detached_detail": 920,
+            "space": 3007,
+            "artefact": 12733
+          },
+          "damage_signs": 1183
+        },
+        {
+          "signs": 17130,
+          "physical_lines": 228,
+          "eligible_gaps": 14572,
+          "rule_support": {
+            "particle": 313,
+            "phonetic_complement": 494,
+            "semantic_classifier": 229,
+            "boundary": 741,
+            "repetition": 668,
+            "detached_detail": 986,
+            "space": 2802,
+            "artefact": 13282
+          },
+          "damage_signs": 1225
+        },
+        {
+          "signs": 15932,
+          "physical_lines": 211,
+          "eligible_gaps": 13566,
+          "rule_support": {
+            "particle": 152,
+            "phonetic_complement": 1049,
+            "semantic_classifier": 243,
+            "boundary": 767,
+            "repetition": 706,
+            "detached_detail": 867,
+            "space": 3690,
+            "artefact": 12325
+          },
+          "damage_signs": 1134
+        },
+        {
+          "signs": 16762,
+          "physical_lines": 227,
+          "eligible_gaps": 14198,
+          "rule_support": {
+            "particle": 124,
+            "phonetic_complement": 807,
+            "semantic_classifier": 247,
+            "boundary": 737,
+            "repetition": 681,
+            "detached_detail": 941,
+            "space": 3199,
+            "artefact": 12956
+          },
+          "damage_signs": 1222
+        },
+        {
+          "signs": 17276,
+          "physical_lines": 238,
+          "eligible_gaps": 14637,
+          "rule_support": {
+            "particle": 139,
+            "phonetic_complement": 769,
+            "semantic_classifier": 258,
+            "boundary": 739,
+            "repetition": 678,
+            "detached_detail": 611,
+            "space": 3672,
+            "artefact": 13384
+          },
+          "damage_signs": 1255
+        },
+        {
+          "signs": 16250,
+          "physical_lines": 214,
+          "eligible_gaps": 13929,
+          "rule_support": {
+            "particle": 133,
+            "phonetic_complement": 833,
+            "semantic_classifier": 248,
+            "boundary": 753,
+            "repetition": 682,
+            "detached_detail": 956,
+            "space": 3191,
+            "artefact": 12692
+          },
+          "damage_signs": 1111
+        },
+        {
+          "signs": 17236,
+          "physical_lines": 228,
+          "eligible_gaps": 14798,
+          "rule_support": {
+            "particle": 128,
+            "phonetic_complement": 330,
+            "semantic_classifier": 258,
+            "boundary": 754,
+            "repetition": 711,
+            "detached_detail": 1140,
+            "space": 3447,
+            "artefact": 13423
+          },
+          "damage_signs": 1150
+        },
+        {
+          "signs": 17001,
+          "physical_lines": 232,
+          "eligible_gaps": 14287,
+          "rule_support": {
+            "particle": 292,
+            "phonetic_complement": 765,
+            "semantic_classifier": 231,
+            "boundary": 727,
+            "repetition": 663,
+            "detached_detail": 963,
+            "space": 3605,
+            "artefact": 13007
+          },
+          "damage_signs": 1304
+        },
+        {
+          "signs": 16405,
+          "physical_lines": 227,
+          "eligible_gaps": 14035,
+          "rule_support": {
+            "particle": 315,
+            "phonetic_complement": 888,
+            "semantic_classifier": 254,
+            "boundary": 762,
+            "repetition": 659,
+            "detached_detail": 951,
+            "space": 3221,
+            "artefact": 12764
+          },
+          "damage_signs": 1119
+        },
+        {
+          "signs": 16092,
+          "physical_lines": 212,
+          "eligible_gaps": 13683,
+          "rule_support": {
+            "particle": 338,
+            "phonetic_complement": 710,
+            "semantic_classifier": 240,
+            "boundary": 737,
+            "repetition": 653,
+            "detached_detail": 582,
+            "space": 2947,
+            "artefact": 12473
+          },
+          "damage_signs": 1150
+        },
+        {
+          "signs": 16671,
+          "physical_lines": 220,
+          "eligible_gaps": 14217,
+          "rule_support": {
+            "particle": 311,
+            "phonetic_complement": 753,
+            "semantic_classifier": 237,
+            "boundary": 744,
+            "repetition": 680,
+            "detached_detail": 901,
+            "space": 3370,
+            "artefact": 12951
+          },
+          "damage_signs": 1186
+        },
+        {
+          "signs": 15820,
+          "physical_lines": 211,
+          "eligible_gaps": 13456,
+          "rule_support": {
+            "particle": 315,
+            "phonetic_complement": 483,
+            "semantic_classifier": 241,
+            "boundary": 702,
+            "repetition": 635,
+            "detached_detail": 935,
+            "space": 3059,
+            "artefact": 12244
+          },
+          "damage_signs": 1139
+        },
+        {
+          "signs": 16728,
+          "physical_lines": 222,
+          "eligible_gaps": 14187,
+          "rule_support": {
+            "particle": 320,
+            "phonetic_complement": 895,
+            "semantic_classifier": 246,
+            "boundary": 732,
+            "repetition": 737,
+            "detached_detail": 631,
+            "space": 3204,
+            "artefact": 12873
+          },
+          "damage_signs": 1215
+        },
+        {
+          "signs": 16472,
+          "physical_lines": 223,
+          "eligible_gaps": 14042,
+          "rule_support": {
+            "particle": 314,
+            "phonetic_complement": 809,
+            "semantic_classifier": 242,
+            "boundary": 736,
+            "repetition": 660,
+            "detached_detail": 605,
+            "space": 2835,
+            "artefact": 12714
+          },
+          "damage_signs": 1157
+        },
+        {
+          "signs": 15734,
+          "physical_lines": 208,
+          "eligible_gaps": 13433,
+          "rule_support": {
+            "particle": 318,
+            "phonetic_complement": 317,
+            "semantic_classifier": 244,
+            "boundary": 752,
+            "repetition": 705,
+            "detached_detail": 754,
+            "space": 3453,
+            "artefact": 12206
+          },
+          "damage_signs": 1106
+        },
+        {
+          "signs": 16927,
+          "physical_lines": 223,
+          "eligible_gaps": 14425,
+          "rule_support": {
+            "particle": 332,
+            "phonetic_complement": 306,
+            "semantic_classifier": 247,
+            "boundary": 744,
+            "repetition": 667,
+            "detached_detail": 894,
+            "space": 2981,
+            "artefact": 13151
+          },
+          "damage_signs": 1203
+        },
+        {
+          "signs": 16499,
+          "physical_lines": 219,
+          "eligible_gaps": 14063,
+          "rule_support": {
+            "particle": 303,
+            "phonetic_complement": 923,
+            "semantic_classifier": 249,
+            "boundary": 739,
+            "repetition": 678,
+            "detached_detail": 809,
+            "space": 2952,
+            "artefact": 12770
+          },
+          "damage_signs": 1157
+        },
+        {
+          "signs": 15750,
+          "physical_lines": 210,
+          "eligible_gaps": 13345,
+          "rule_support": {
+            "particle": 354,
+            "phonetic_complement": 968,
+            "semantic_classifier": 248,
+            "boundary": 736,
+            "repetition": 684,
+            "detached_detail": 629,
+            "space": 2859,
+            "artefact": 12142
+          },
+          "damage_signs": 1155
+        },
+        {
+          "signs": 17344,
+          "physical_lines": 226,
+          "eligible_gaps": 14758,
+          "rule_support": {
+            "particle": 305,
+            "phonetic_complement": 502,
+            "semantic_classifier": 242,
+            "boundary": 728,
+            "repetition": 686,
+            "detached_detail": 1070,
+            "space": 3339,
+            "artefact": 13434
+          },
+          "damage_signs": 1248
+        },
+        {
+          "signs": 17093,
+          "physical_lines": 230,
+          "eligible_gaps": 14494,
+          "rule_support": {
+            "particle": 329,
+            "phonetic_complement": 512,
+            "semantic_classifier": 254,
+            "boundary": 726,
+            "repetition": 682,
+            "detached_detail": 926,
+            "space": 3316,
+            "artefact": 13167
+          },
+          "damage_signs": 1244
+        }
+      ],
+      "scores": {
+        "4": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  116,
+                  8,
+                  31,
+                  14,
+                  47,
+                  2,
+                  11,
+                  11
+                ],
+                [
+                  41,
+                  60,
+                  22,
+                  36,
+                  25,
+                  25,
+                  20,
+                  11
+                ],
+                [
+                  17,
+                  8,
+                  144,
+                  48,
+                  3,
+                  1,
+                  1,
+                  18
+                ],
+                [
+                  31,
+                  1,
+                  54,
+                  93,
+                  29,
+                  2,
+                  16,
+                  14
+                ],
+                [
+                  32,
+                  4,
+                  9,
+                  12,
+                  143,
+                  3,
+                  11,
+                  26
+                ],
+                [
+                  1,
+                  27,
+                  0,
+                  0,
+                  7,
+                  200,
+                  0,
+                  5
+                ],
+                [
+                  42,
+                  3,
+                  15,
+                  35,
+                  46,
+                  2,
+                  40,
+                  57
+                ],
+                [
+                  46,
+                  4,
+                  17,
+                  28,
+                  42,
+                  4,
+                  40,
+                  59
+                ]
+              ],
+              "recall": [
+                0.48333,
+                0.25,
+                0.6,
+                0.3875,
+                0.59583,
+                0.83333,
+                0.16667,
+                0.24583
+              ],
+              "macro_recall": 0.44531,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.42341,
+                0.46826
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.4,
+                  0.57083
+                ],
+                [
+                  0.17083,
+                  0.3375
+                ],
+                [
+                  0.52479,
+                  0.66667
+                ],
+                [
+                  0.33333,
+                  0.44167
+                ],
+                [
+                  0.54167,
+                  0.65417
+                ],
+                [
+                  0.7875,
+                  0.875
+                ],
+                [
+                  0.12083,
+                  0.2125
+                ],
+                [
+                  0.18333,
+                  0.30833
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  115,
+                  8,
+                  24,
+                  25,
+                  41,
+                  0,
+                  7,
+                  20
+                ],
+                [
+                  42,
+                  65,
+                  21,
+                  30,
+                  21,
+                  17,
+                  15,
+                  29
+                ],
+                [
+                  22,
+                  7,
+                  144,
+                  40,
+                  1,
+                  1,
+                  4,
+                  21
+                ],
+                [
+                  24,
+                  2,
+                  37,
+                  103,
+                  15,
+                  1,
+                  42,
+                  16
+                ],
+                [
+                  30,
+                  5,
+                  8,
+                  10,
+                  138,
+                  2,
+                  18,
+                  29
+                ],
+                [
+                  1,
+                  15,
+                  0,
+                  0,
+                  6,
+                  212,
+                  3,
+                  3
+                ],
+                [
+                  1,
+                  1,
+                  3,
+                  20,
+                  2,
+                  1,
+                  202,
+                  10
+                ],
+                [
+                  44,
+                  3,
+                  20,
+                  25,
+                  38,
+                  1,
+                  19,
+                  90
+                ]
+              ],
+              "recall": [
+                0.47917,
+                0.27083,
+                0.6,
+                0.42917,
+                0.575,
+                0.88333,
+                0.84167,
+                0.375
+              ],
+              "macro_recall": 0.55677,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.53435,
+                0.58229
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.41667,
+                  0.54187
+                ],
+                [
+                  0.19167,
+                  0.35437
+                ],
+                [
+                  0.52917,
+                  0.66667
+                ],
+                [
+                  0.375,
+                  0.49167
+                ],
+                [
+                  0.5125,
+                  0.6375
+                ],
+                [
+                  0.84583,
+                  0.92083
+                ],
+                [
+                  0.78729,
+                  0.89167
+                ],
+                [
+                  0.32083,
+                  0.425
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  53,
+                  4,
+                  20,
+                  34,
+                  40,
+                  0,
+                  22,
+                  67
+                ],
+                [
+                  58,
+                  2,
+                  15,
+                  35,
+                  32,
+                  1,
+                  20,
+                  77
+                ],
+                [
+                  53,
+                  7,
+                  11,
+                  33,
+                  41,
+                  2,
+                  19,
+                  74
+                ],
+                [
+                  55,
+                  3,
+                  18,
+                  30,
+                  36,
+                  2,
+                  19,
+                  77
+                ],
+                [
+                  52,
+                  5,
+                  20,
+                  32,
+                  42,
+                  1,
+                  22,
+                  66
+                ],
+                [
+                  29,
+                  8,
+                  29,
+                  33,
+                  40,
+                  8,
+                  18,
+                  75
+                ],
+                [
+                  42,
+                  6,
+                  15,
+                  38,
+                  43,
+                  4,
+                  18,
+                  74
+                ],
+                [
+                  50,
+                  5,
+                  16,
+                  29,
+                  43,
+                  2,
+                  21,
+                  74
+                ]
+              ],
+              "recall": [
+                0.22083,
+                0.00833,
+                0.04583,
+                0.125,
+                0.175,
+                0.03333,
+                0.075,
+                0.30833
+              ],
+              "macro_recall": 0.12396,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11094,
+                0.13544
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.16667,
+                  0.275
+                ],
+                [
+                  0.0,
+                  0.02083
+                ],
+                [
+                  0.01667,
+                  0.07917
+                ],
+                [
+                  0.07917,
+                  0.17104
+                ],
+                [
+                  0.12083,
+                  0.22917
+                ],
+                [
+                  0.01667,
+                  0.05
+                ],
+                [
+                  0.05,
+                  0.1
+                ],
+                [
+                  0.25833,
+                  0.35833
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  30,
+                  34,
+                  27,
+                  30,
+                  30,
+                  35,
+                  27,
+                  27
+                ],
+                [
+                  23,
+                  30,
+                  29,
+                  30,
+                  31,
+                  32,
+                  32,
+                  33
+                ],
+                [
+                  32,
+                  29,
+                  32,
+                  26,
+                  27,
+                  23,
+                  34,
+                  37
+                ],
+                [
+                  30,
+                  23,
+                  25,
+                  29,
+                  39,
+                  35,
+                  35,
+                  24
+                ],
+                [
+                  25,
+                  24,
+                  43,
+                  22,
+                  31,
+                  35,
+                  29,
+                  31
+                ],
+                [
+                  25,
+                  30,
+                  46,
+                  22,
+                  30,
+                  33,
+                  28,
+                  26
+                ],
+                [
+                  36,
+                  32,
+                  32,
+                  29,
+                  24,
+                  23,
+                  32,
+                  32
+                ],
+                [
+                  42,
+                  38,
+                  29,
+                  26,
+                  27,
+                  29,
+                  21,
+                  28
+                ]
+              ],
+              "recall": [
+                0.125,
+                0.125,
+                0.13333,
+                0.12083,
+                0.12917,
+                0.1375,
+                0.13333,
+                0.11667
+              ],
+              "macro_recall": 0.1276,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11667,
+                0.13802
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.08333,
+                  0.16667
+                ],
+                [
+                  0.07083,
+                  0.18333
+                ],
+                [
+                  0.09583,
+                  0.17083
+                ],
+                [
+                  0.07917,
+                  0.16667
+                ],
+                [
+                  0.09146,
+                  0.175
+                ],
+                [
+                  0.1125,
+                  0.16687
+                ],
+                [
+                  0.09167,
+                  0.16667
+                ],
+                [
+                  0.07896,
+                  0.15833
+                ]
+              ]
+            }
+          }
+        },
+        "10": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  147,
+                  10,
+                  9,
+                  22,
+                  25,
+                  0,
+                  19,
+                  8
+                ],
+                [
+                  47,
+                  77,
+                  24,
+                  30,
+                  5,
+                  7,
+                  30,
+                  20
+                ],
+                [
+                  8,
+                  2,
+                  160,
+                  52,
+                  0,
+                  0,
+                  15,
+                  3
+                ],
+                [
+                  38,
+                  0,
+                  42,
+                  111,
+                  6,
+                  0,
+                  11,
+                  32
+                ],
+                [
+                  29,
+                  1,
+                  4,
+                  5,
+                  167,
+                  1,
+                  21,
+                  12
+                ],
+                [
+                  0,
+                  18,
+                  0,
+                  0,
+                  5,
+                  216,
+                  1,
+                  0
+                ],
+                [
+                  45,
+                  4,
+                  8,
+                  27,
+                  16,
+                  0,
+                  74,
+                  66
+                ],
+                [
+                  50,
+                  2,
+                  2,
+                  23,
+                  20,
+                  3,
+                  86,
+                  54
+                ]
+              ],
+              "recall": [
+                0.6125,
+                0.32083,
+                0.66667,
+                0.4625,
+                0.69583,
+                0.9,
+                0.30833,
+                0.225
+              ],
+              "macro_recall": 0.52396,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.49635,
+                0.54896
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.52083,
+                  0.7
+                ],
+                [
+                  0.22083,
+                  0.44167
+                ],
+                [
+                  0.6,
+                  0.72937
+                ],
+                [
+                  0.40417,
+                  0.51667
+                ],
+                [
+                  0.6375,
+                  0.75
+                ],
+                [
+                  0.87083,
+                  0.93333
+                ],
+                [
+                  0.25,
+                  0.375
+                ],
+                [
+                  0.17917,
+                  0.275
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  151,
+                  12,
+                  11,
+                  13,
+                  22,
+                  0,
+                  6,
+                  25
+                ],
+                [
+                  46,
+                  87,
+                  26,
+                  18,
+                  6,
+                  4,
+                  4,
+                  49
+                ],
+                [
+                  8,
+                  4,
+                  167,
+                  44,
+                  0,
+                  0,
+                  1,
+                  16
+                ],
+                [
+                  16,
+                  1,
+                  22,
+                  151,
+                  4,
+                  0,
+                  28,
+                  18
+                ],
+                [
+                  34,
+                  3,
+                  3,
+                  6,
+                  163,
+                  0,
+                  1,
+                  30
+                ],
+                [
+                  0,
+                  7,
+                  0,
+                  0,
+                  4,
+                  229,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  14,
+                  2,
+                  0,
+                  220,
+                  2
+                ],
+                [
+                  50,
+                  2,
+                  3,
+                  16,
+                  23,
+                  1,
+                  7,
+                  138
+                ]
+              ],
+              "recall": [
+                0.62917,
+                0.3625,
+                0.69583,
+                0.62917,
+                0.67917,
+                0.95417,
+                0.91667,
+                0.575
+              ],
+              "macro_recall": 0.68021,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.66143,
+                0.69896
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.55,
+                  0.7125
+                ],
+                [
+                  0.25417,
+                  0.48354
+                ],
+                [
+                  0.65417,
+                  0.7375
+                ],
+                [
+                  0.56667,
+                  0.6875
+                ],
+                [
+                  0.61667,
+                  0.73333
+                ],
+                [
+                  0.925,
+                  0.97917
+                ],
+                [
+                  0.88333,
+                  0.95
+                ],
+                [
+                  0.5125,
+                  0.62917
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  47,
+                  1,
+                  5,
+                  21,
+                  12,
+                  0,
+                  8,
+                  146
+                ],
+                [
+                  63,
+                  2,
+                  1,
+                  18,
+                  17,
+                  0,
+                  7,
+                  132
+                ],
+                [
+                  56,
+                  2,
+                  15,
+                  19,
+                  16,
+                  0,
+                  8,
+                  124
+                ],
+                [
+                  61,
+                  5,
+                  7,
+                  13,
+                  11,
+                  0,
+                  13,
+                  130
+                ],
+                [
+                  50,
+                  2,
+                  11,
+                  20,
+                  27,
+                  0,
+                  11,
+                  119
+                ],
+                [
+                  50,
+                  0,
+                  5,
+                  11,
+                  20,
+                  9,
+                  5,
+                  140
+                ],
+                [
+                  58,
+                  6,
+                  8,
+                  17,
+                  17,
+                  0,
+                  11,
+                  123
+                ],
+                [
+                  54,
+                  1,
+                  5,
+                  16,
+                  23,
+                  0,
+                  14,
+                  127
+                ]
+              ],
+              "recall": [
+                0.19583,
+                0.00833,
+                0.0625,
+                0.05417,
+                0.1125,
+                0.0375,
+                0.04583,
+                0.52917
+              ],
+              "macro_recall": 0.13073,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11875,
+                0.14427
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.15,
+                  0.25021
+                ],
+                [
+                  0.0,
+                  0.02083
+                ],
+                [
+                  0.03333,
+                  0.1
+                ],
+                [
+                  0.025,
+                  0.08333
+                ],
+                [
+                  0.07917,
+                  0.14583
+                ],
+                [
+                  0.0125,
+                  0.07083
+                ],
+                [
+                  0.025,
+                  0.07083
+                ],
+                [
+                  0.45417,
+                  0.59583
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  29,
+                  30,
+                  28,
+                  33,
+                  29,
+                  32,
+                  27,
+                  32
+                ],
+                [
+                  37,
+                  20,
+                  30,
+                  35,
+                  27,
+                  21,
+                  39,
+                  31
+                ],
+                [
+                  35,
+                  34,
+                  31,
+                  23,
+                  28,
+                  31,
+                  23,
+                  35
+                ],
+                [
+                  26,
+                  26,
+                  34,
+                  39,
+                  28,
+                  36,
+                  22,
+                  29
+                ],
+                [
+                  30,
+                  28,
+                  32,
+                  29,
+                  34,
+                  25,
+                  31,
+                  31
+                ],
+                [
+                  29,
+                  24,
+                  43,
+                  28,
+                  34,
+                  34,
+                  29,
+                  19
+                ],
+                [
+                  45,
+                  34,
+                  25,
+                  24,
+                  27,
+                  28,
+                  29,
+                  28
+                ],
+                [
+                  24,
+                  29,
+                  29,
+                  33,
+                  26,
+                  41,
+                  30,
+                  28
+                ]
+              ],
+              "recall": [
+                0.12083,
+                0.08333,
+                0.12917,
+                0.1625,
+                0.14167,
+                0.14167,
+                0.12083,
+                0.11667
+              ],
+              "macro_recall": 0.12708,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11302,
+                0.14062
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.08333,
+                  0.1625
+                ],
+                [
+                  0.05417,
+                  0.10833
+                ],
+                [
+                  0.0875,
+                  0.17083
+                ],
+                [
+                  0.11667,
+                  0.2125
+                ],
+                [
+                  0.11667,
+                  0.17083
+                ],
+                [
+                  0.10417,
+                  0.17917
+                ],
+                [
+                  0.08333,
+                  0.15833
+                ],
+                [
+                  0.07917,
+                  0.15833
+                ]
+              ]
+            }
+          }
+        },
+        "30": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  205,
+                  1,
+                  1,
+                  6,
+                  5,
+                  0,
+                  6,
+                  16
+                ],
+                [
+                  37,
+                  100,
+                  22,
+                  33,
+                  0,
+                  3,
+                  24,
+                  21
+                ],
+                [
+                  2,
+                  1,
+                  156,
+                  58,
+                  0,
+                  0,
+                  5,
+                  18
+                ],
+                [
+                  21,
+                  0,
+                  18,
+                  184,
+                  0,
+                  0,
+                  8,
+                  9
+                ],
+                [
+                  27,
+                  0,
+                  0,
+                  2,
+                  196,
+                  0,
+                  5,
+                  10
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  0,
+                  0,
+                  238,
+                  0,
+                  0
+                ],
+                [
+                  44,
+                  0,
+                  0,
+                  7,
+                  3,
+                  0,
+                  77,
+                  109
+                ],
+                [
+                  51,
+                  0,
+                  1,
+                  13,
+                  4,
+                  0,
+                  73,
+                  98
+                ]
+              ],
+              "recall": [
+                0.85417,
+                0.41667,
+                0.65,
+                0.76667,
+                0.81667,
+                0.99167,
+                0.32083,
+                0.40833
+              ],
+              "macro_recall": 0.65313,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.63021,
+                0.67917
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.78333,
+                  0.91667
+                ],
+                [
+                  0.3,
+                  0.55
+                ],
+                [
+                  0.58333,
+                  0.725
+                ],
+                [
+                  0.70833,
+                  0.82083
+                ],
+                [
+                  0.7625,
+                  0.87083
+                ],
+                [
+                  0.97917,
+                  1.0
+                ],
+                [
+                  0.26646,
+                  0.37917
+                ],
+                [
+                  0.35812,
+                  0.46667
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  207,
+                  1,
+                  1,
+                  0,
+                  6,
+                  0,
+                  0,
+                  25
+                ],
+                [
+                  39,
+                  108,
+                  27,
+                  15,
+                  0,
+                  2,
+                  1,
+                  48
+                ],
+                [
+                  3,
+                  1,
+                  186,
+                  27,
+                  0,
+                  0,
+                  0,
+                  23
+                ],
+                [
+                  8,
+                  0,
+                  9,
+                  211,
+                  0,
+                  0,
+                  7,
+                  5
+                ],
+                [
+                  28,
+                  0,
+                  0,
+                  1,
+                  196,
+                  0,
+                  0,
+                  15
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  240,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  4,
+                  0,
+                  0,
+                  236,
+                  0
+                ],
+                [
+                  52,
+                  0,
+                  1,
+                  9,
+                  7,
+                  0,
+                  0,
+                  171
+                ]
+              ],
+              "recall": [
+                0.8625,
+                0.45,
+                0.775,
+                0.87917,
+                0.81667,
+                1.0,
+                0.98333,
+                0.7125
+              ],
+              "macro_recall": 0.8099,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.79008,
+                0.83182
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.7875,
+                  0.92083
+                ],
+                [
+                  0.32479,
+                  0.58354
+                ],
+                [
+                  0.7125,
+                  0.84188
+                ],
+                [
+                  0.84167,
+                  0.91667
+                ],
+                [
+                  0.76667,
+                  0.86667
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.96667,
+                  0.99583
+                ],
+                [
+                  0.65833,
+                  0.7625
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  46,
+                  3,
+                  1,
+                  7,
+                  1,
+                  0,
+                  0,
+                  182
+                ],
+                [
+                  53,
+                  0,
+                  1,
+                  4,
+                  2,
+                  0,
+                  1,
+                  179
+                ],
+                [
+                  43,
+                  0,
+                  1,
+                  4,
+                  10,
+                  0,
+                  1,
+                  181
+                ],
+                [
+                  56,
+                  0,
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  174
+                ],
+                [
+                  45,
+                  1,
+                  1,
+                  7,
+                  4,
+                  0,
+                  0,
+                  182
+                ],
+                [
+                  39,
+                  0,
+                  0,
+                  7,
+                  6,
+                  0,
+                  0,
+                  188
+                ],
+                [
+                  44,
+                  0,
+                  0,
+                  2,
+                  3,
+                  0,
+                  0,
+                  191
+                ],
+                [
+                  54,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  184
+                ]
+              ],
+              "recall": [
+                0.19167,
+                0.0,
+                0.00417,
+                0.01667,
+                0.01667,
+                0.0,
+                0.0,
+                0.76667
+              ],
+              "macro_recall": 0.12448,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11352,
+                0.13594
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.14583,
+                  0.2375
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.00417,
+                  0.03333
+                ],
+                [
+                  0.00417,
+                  0.03333
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.7125,
+                  0.81667
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  35,
+                  23,
+                  29,
+                  22,
+                  23,
+                  39,
+                  29,
+                  40
+                ],
+                [
+                  29,
+                  26,
+                  32,
+                  46,
+                  34,
+                  20,
+                  29,
+                  24
+                ],
+                [
+                  25,
+                  36,
+                  33,
+                  28,
+                  30,
+                  32,
+                  31,
+                  25
+                ],
+                [
+                  32,
+                  34,
+                  36,
+                  31,
+                  23,
+                  33,
+                  25,
+                  26
+                ],
+                [
+                  23,
+                  20,
+                  35,
+                  40,
+                  32,
+                  29,
+                  29,
+                  32
+                ],
+                [
+                  35,
+                  29,
+                  37,
+                  31,
+                  23,
+                  18,
+                  40,
+                  27
+                ],
+                [
+                  32,
+                  33,
+                  34,
+                  29,
+                  22,
+                  33,
+                  30,
+                  27
+                ],
+                [
+                  26,
+                  26,
+                  36,
+                  26,
+                  28,
+                  32,
+                  34,
+                  32
+                ]
+              ],
+              "recall": [
+                0.14583,
+                0.10833,
+                0.1375,
+                0.12917,
+                0.13333,
+                0.075,
+                0.125,
+                0.13333
+              ],
+              "macro_recall": 0.12344,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.10779,
+                0.14013
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.10833,
+                  0.18333
+                ],
+                [
+                  0.07917,
+                  0.14167
+                ],
+                [
+                  0.07917,
+                  0.19167
+                ],
+                [
+                  0.08333,
+                  0.17917
+                ],
+                [
+                  0.09167,
+                  0.17917
+                ],
+                [
+                  0.04167,
+                  0.10833
+                ],
+                [
+                  0.09167,
+                  0.16667
+                ],
+                [
+                  0.0875,
+                  0.18333
+                ]
+              ]
+            }
+          }
+        },
+        "60": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  216,
+                  4,
+                  2,
+                  3,
+                  1,
+                  0,
+                  8,
+                  6
+                ],
+                [
+                  26,
+                  112,
+                  23,
+                  28,
+                  0,
+                  1,
+                  19,
+                  31
+                ],
+                [
+                  0,
+                  0,
+                  139,
+                  81,
+                  0,
+                  0,
+                  20,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  6,
+                  213,
+                  0,
+                  0,
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  0,
+                  1,
+                  231,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  5,
+                  0,
+                  0,
+                  0,
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  1,
+                  1,
+                  2,
+                  0,
+                  0,
+                  109,
+                  104
+                ],
+                [
+                  20,
+                  1,
+                  0,
+                  2,
+                  0,
+                  0,
+                  117,
+                  100
+                ]
+              ],
+              "recall": [
+                0.9,
+                0.46667,
+                0.57917,
+                0.8875,
+                0.9625,
+                0.97917,
+                0.45417,
+                0.41667
+              ],
+              "macro_recall": 0.70573,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.67862,
+                0.73385
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.83312,
+                  0.95833
+                ],
+                [
+                  0.32062,
+                  0.61271
+                ],
+                [
+                  0.475,
+                  0.6875
+                ],
+                [
+                  0.8375,
+                  0.93333
+                ],
+                [
+                  0.9375,
+                  0.98333
+                ],
+                [
+                  0.95833,
+                  0.99583
+                ],
+                [
+                  0.40417,
+                  0.50833
+                ],
+                [
+                  0.36667,
+                  0.46667
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  219,
+                  3,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  15
+                ],
+                [
+                  31,
+                  119,
+                  24,
+                  12,
+                  0,
+                  0,
+                  0,
+                  54
+                ],
+                [
+                  0,
+                  0,
+                  192,
+                  32,
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  235,
+                  0,
+                  0,
+                  1,
+                  2
+                ],
+                [
+                  4,
+                  0,
+                  0,
+                  1,
+                  232,
+                  0,
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  239,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  239,
+                  0
+                ],
+                [
+                  17,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  222
+                ]
+              ],
+              "recall": [
+                0.9125,
+                0.49583,
+                0.8,
+                0.97917,
+                0.96667,
+                0.99583,
+                0.99583,
+                0.925
+              ],
+              "macro_recall": 0.88385,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.86198,
+                0.90781
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.84562,
+                  0.97104
+                ],
+                [
+                  0.35,
+                  0.62917
+                ],
+                [
+                  0.71646,
+                  0.875
+                ],
+                [
+                  0.95833,
+                  0.99583
+                ],
+                [
+                  0.94583,
+                  0.9875
+                ],
+                [
+                  0.9875,
+                  1.0
+                ],
+                [
+                  0.9875,
+                  1.0
+                ],
+                [
+                  0.89583,
+                  0.95417
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  23,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  216
+                ],
+                [
+                  20,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  219
+                ],
+                [
+                  27,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  211
+                ],
+                [
+                  30,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  209
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  227
+                ],
+                [
+                  16,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  224
+                ],
+                [
+                  21,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  219
+                ],
+                [
+                  25,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  214
+                ]
+              ],
+              "recall": [
+                0.09583,
+                0.00417,
+                0.00417,
+                0.00417,
+                0.0,
+                0.0,
+                0.0,
+                0.89167
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11771,
+                0.13177
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.05833,
+                  0.13333
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.85417,
+                  0.925
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  25,
+                  33,
+                  25,
+                  35,
+                  29,
+                  34,
+                  30,
+                  29
+                ],
+                [
+                  32,
+                  38,
+                  26,
+                  27,
+                  30,
+                  28,
+                  31,
+                  28
+                ],
+                [
+                  32,
+                  29,
+                  29,
+                  29,
+                  30,
+                  29,
+                  29,
+                  33
+                ],
+                [
+                  24,
+                  34,
+                  34,
+                  29,
+                  31,
+                  23,
+                  28,
+                  37
+                ],
+                [
+                  29,
+                  28,
+                  39,
+                  26,
+                  26,
+                  34,
+                  28,
+                  30
+                ],
+                [
+                  27,
+                  27,
+                  38,
+                  37,
+                  26,
+                  30,
+                  26,
+                  29
+                ],
+                [
+                  31,
+                  29,
+                  31,
+                  36,
+                  31,
+                  34,
+                  27,
+                  21
+                ],
+                [
+                  34,
+                  30,
+                  20,
+                  25,
+                  31,
+                  30,
+                  30,
+                  40
+                ]
+              ],
+              "recall": [
+                0.10417,
+                0.15833,
+                0.12083,
+                0.12083,
+                0.10833,
+                0.125,
+                0.1125,
+                0.16667
+              ],
+              "macro_recall": 0.12708,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11143,
+                0.14271
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.0625,
+                  0.15
+                ],
+                [
+                  0.1125,
+                  0.2
+                ],
+                [
+                  0.08333,
+                  0.15833
+                ],
+                [
+                  0.07917,
+                  0.15833
+                ],
+                [
+                  0.07917,
+                  0.1375
+                ],
+                [
+                  0.08333,
+                  0.17083
+                ],
+                [
+                  0.08333,
+                  0.14167
+                ],
+                [
+                  0.1125,
+                  0.22083
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "chants": {
+      "seeds": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110,
+        1111,
+        1112,
+        1113,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1119,
+        1120
+      ],
+      "source_phrases": 85,
+      "source_words": 4951,
+      "corpus": [
+        {
+          "signs": 7087,
+          "physical_lines": 92,
+          "eligible_gaps": 5985,
+          "rule_support": {
+            "particle": 135,
+            "phonetic_complement": 201,
+            "semantic_classifier": 143,
+            "boundary": 79,
+            "repetition": 438,
+            "detached_detail": 311,
+            "space": 1486,
+            "artefact": 5454
+          },
+          "damage_signs": 528
+        },
+        {
+          "signs": 7255,
+          "physical_lines": 98,
+          "eligible_gaps": 6076,
+          "rule_support": {
+            "particle": 144,
+            "phonetic_complement": 338,
+            "semantic_classifier": 123,
+            "boundary": 76,
+            "repetition": 462,
+            "detached_detail": 241,
+            "space": 1224,
+            "artefact": 5506
+          },
+          "damage_signs": 565
+        },
+        {
+          "signs": 7521,
+          "physical_lines": 101,
+          "eligible_gaps": 6385,
+          "rule_support": {
+            "particle": 141,
+            "phonetic_complement": 203,
+            "semantic_classifier": 148,
+            "boundary": 73,
+            "repetition": 438,
+            "detached_detail": 424,
+            "space": 1433,
+            "artefact": 5786
+          },
+          "damage_signs": 538
+        },
+        {
+          "signs": 7324,
+          "physical_lines": 101,
+          "eligible_gaps": 6152,
+          "rule_support": {
+            "particle": 129,
+            "phonetic_complement": 136,
+            "semantic_classifier": 137,
+            "boundary": 78,
+            "repetition": 449,
+            "detached_detail": 284,
+            "space": 1437,
+            "artefact": 5572
+          },
+          "damage_signs": 559
+        },
+        {
+          "signs": 7170,
+          "physical_lines": 98,
+          "eligible_gaps": 6060,
+          "rule_support": {
+            "particle": 138,
+            "phonetic_complement": 362,
+            "semantic_classifier": 139,
+            "boundary": 81,
+            "repetition": 465,
+            "detached_detail": 365,
+            "space": 1405,
+            "artefact": 5518
+          },
+          "damage_signs": 530
+        },
+        {
+          "signs": 7156,
+          "physical_lines": 99,
+          "eligible_gaps": 6056,
+          "rule_support": {
+            "particle": 151,
+            "phonetic_complement": 192,
+            "semantic_classifier": 138,
+            "boundary": 72,
+            "repetition": 409,
+            "detached_detail": 355,
+            "space": 1391,
+            "artefact": 5489
+          },
+          "damage_signs": 524
+        },
+        {
+          "signs": 7051,
+          "physical_lines": 94,
+          "eligible_gaps": 5975,
+          "rule_support": {
+            "particle": 119,
+            "phonetic_complement": 238,
+            "semantic_classifier": 136,
+            "boundary": 72,
+            "repetition": 422,
+            "detached_detail": 242,
+            "space": 1434,
+            "artefact": 5447
+          },
+          "damage_signs": 517
+        },
+        {
+          "signs": 7372,
+          "physical_lines": 98,
+          "eligible_gaps": 6193,
+          "rule_support": {
+            "particle": 136,
+            "phonetic_complement": 254,
+            "semantic_classifier": 138,
+            "boundary": 72,
+            "repetition": 424,
+            "detached_detail": 365,
+            "space": 1273,
+            "artefact": 5605
+          },
+          "damage_signs": 564
+        },
+        {
+          "signs": 6804,
+          "physical_lines": 95,
+          "eligible_gaps": 5770,
+          "rule_support": {
+            "particle": 134,
+            "phonetic_complement": 206,
+            "semantic_classifier": 133,
+            "boundary": 76,
+            "repetition": 403,
+            "detached_detail": 291,
+            "space": 1328,
+            "artefact": 5256
+          },
+          "damage_signs": 492
+        },
+        {
+          "signs": 7523,
+          "physical_lines": 99,
+          "eligible_gaps": 6348,
+          "rule_support": {
+            "particle": 136,
+            "phonetic_complement": 372,
+            "semantic_classifier": 140,
+            "boundary": 71,
+            "repetition": 456,
+            "detached_detail": 351,
+            "space": 1408,
+            "artefact": 5830
+          },
+          "damage_signs": 568
+        },
+        {
+          "signs": 7213,
+          "physical_lines": 100,
+          "eligible_gaps": 6157,
+          "rule_support": {
+            "particle": 141,
+            "phonetic_complement": 160,
+            "semantic_classifier": 137,
+            "boundary": 73,
+            "repetition": 467,
+            "detached_detail": 327,
+            "space": 1231,
+            "artefact": 5589
+          },
+          "damage_signs": 500
+        },
+        {
+          "signs": 7732,
+          "physical_lines": 107,
+          "eligible_gaps": 6521,
+          "rule_support": {
+            "particle": 145,
+            "phonetic_complement": 163,
+            "semantic_classifier": 176,
+            "boundary": 77,
+            "repetition": 470,
+            "detached_detail": 334,
+            "space": 1558,
+            "artefact": 5980
+          },
+          "damage_signs": 584
+        },
+        {
+          "signs": 7087,
+          "physical_lines": 95,
+          "eligible_gaps": 6033,
+          "rule_support": {
+            "particle": 131,
+            "phonetic_complement": 304,
+            "semantic_classifier": 148,
+            "boundary": 75,
+            "repetition": 444,
+            "detached_detail": 228,
+            "space": 1395,
+            "artefact": 5518
+          },
+          "damage_signs": 504
+        },
+        {
+          "signs": 7165,
+          "physical_lines": 96,
+          "eligible_gaps": 6090,
+          "rule_support": {
+            "particle": 129,
+            "phonetic_complement": 318,
+            "semantic_classifier": 137,
+            "boundary": 74,
+            "repetition": 444,
+            "detached_detail": 358,
+            "space": 1478,
+            "artefact": 5556
+          },
+          "damage_signs": 511
+        },
+        {
+          "signs": 7000,
+          "physical_lines": 96,
+          "eligible_gaps": 5845,
+          "rule_support": {
+            "particle": 132,
+            "phonetic_complement": 239,
+            "semantic_classifier": 138,
+            "boundary": 74,
+            "repetition": 408,
+            "detached_detail": 333,
+            "space": 1044,
+            "artefact": 5325
+          },
+          "damage_signs": 558
+        },
+        {
+          "signs": 7265,
+          "physical_lines": 100,
+          "eligible_gaps": 6227,
+          "rule_support": {
+            "particle": 126,
+            "phonetic_complement": 252,
+            "semantic_classifier": 133,
+            "boundary": 73,
+            "repetition": 436,
+            "detached_detail": 327,
+            "space": 1334,
+            "artefact": 5693
+          },
+          "damage_signs": 488
+        },
+        {
+          "signs": 7211,
+          "physical_lines": 93,
+          "eligible_gaps": 6134,
+          "rule_support": {
+            "particle": 117,
+            "phonetic_complement": 228,
+            "semantic_classifier": 122,
+            "boundary": 68,
+            "repetition": 441,
+            "detached_detail": 348,
+            "space": 1547,
+            "artefact": 5572
+          },
+          "damage_signs": 516
+        },
+        {
+          "signs": 7280,
+          "physical_lines": 96,
+          "eligible_gaps": 6126,
+          "rule_support": {
+            "particle": 106,
+            "phonetic_complement": 222,
+            "semantic_classifier": 133,
+            "boundary": 77,
+            "repetition": 442,
+            "detached_detail": 312,
+            "space": 1291,
+            "artefact": 5585
+          },
+          "damage_signs": 552
+        },
+        {
+          "signs": 7282,
+          "physical_lines": 98,
+          "eligible_gaps": 6121,
+          "rule_support": {
+            "particle": 122,
+            "phonetic_complement": 154,
+            "semantic_classifier": 143,
+            "boundary": 72,
+            "repetition": 478,
+            "detached_detail": 377,
+            "space": 1344,
+            "artefact": 5568
+          },
+          "damage_signs": 554
+        },
+        {
+          "signs": 6863,
+          "physical_lines": 91,
+          "eligible_gaps": 5878,
+          "rule_support": {
+            "particle": 141,
+            "phonetic_complement": 276,
+            "semantic_classifier": 143,
+            "boundary": 72,
+            "repetition": 390,
+            "detached_detail": 228,
+            "space": 1309,
+            "artefact": 5376
+          },
+          "damage_signs": 466
+        }
+      ],
+      "scores": {
+        "4": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  82,
+                  0,
+                  32,
+                  27,
+                  57,
+                  0,
+                  22,
+                  20
+                ],
+                [
+                  23,
+                  62,
+                  45,
+                  37,
+                  26,
+                  15,
+                  14,
+                  18
+                ],
+                [
+                  21,
+                  3,
+                  143,
+                  41,
+                  7,
+                  0,
+                  5,
+                  20
+                ],
+                [
+                  36,
+                  8,
+                  26,
+                  77,
+                  43,
+                  7,
+                  33,
+                  10
+                ],
+                [
+                  20,
+                  3,
+                  8,
+                  7,
+                  162,
+                  2,
+                  15,
+                  23
+                ],
+                [
+                  0,
+                  43,
+                  0,
+                  1,
+                  10,
+                  179,
+                  4,
+                  3
+                ],
+                [
+                  40,
+                  0,
+                  19,
+                  40,
+                  52,
+                  3,
+                  48,
+                  38
+                ],
+                [
+                  33,
+                  5,
+                  9,
+                  48,
+                  51,
+                  0,
+                  43,
+                  51
+                ]
+              ],
+              "recall": [
+                0.34167,
+                0.25833,
+                0.59583,
+                0.32083,
+                0.675,
+                0.74583,
+                0.2,
+                0.2125
+              ],
+              "macro_recall": 0.41875,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.39531,
+                0.44378
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.27917,
+                  0.40833
+                ],
+                [
+                  0.1875,
+                  0.32917
+                ],
+                [
+                  0.51667,
+                  0.675
+                ],
+                [
+                  0.2625,
+                  0.38333
+                ],
+                [
+                  0.6125,
+                  0.73333
+                ],
+                [
+                  0.69583,
+                  0.79167
+                ],
+                [
+                  0.15417,
+                  0.24167
+                ],
+                [
+                  0.15417,
+                  0.27083
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  78,
+                  0,
+                  26,
+                  30,
+                  50,
+                  0,
+                  14,
+                  42
+                ],
+                [
+                  23,
+                  68,
+                  44,
+                  31,
+                  25,
+                  10,
+                  11,
+                  28
+                ],
+                [
+                  28,
+                  4,
+                  131,
+                  41,
+                  3,
+                  0,
+                  11,
+                  22
+                ],
+                [
+                  19,
+                  8,
+                  17,
+                  84,
+                  23,
+                  2,
+                  63,
+                  24
+                ],
+                [
+                  22,
+                  8,
+                  6,
+                  11,
+                  142,
+                  0,
+                  21,
+                  30
+                ],
+                [
+                  0,
+                  27,
+                  0,
+                  1,
+                  8,
+                  195,
+                  5,
+                  4
+                ],
+                [
+                  1,
+                  0,
+                  3,
+                  17,
+                  5,
+                  3,
+                  209,
+                  2
+                ],
+                [
+                  37,
+                  8,
+                  11,
+                  28,
+                  49,
+                  0,
+                  18,
+                  89
+                ]
+              ],
+              "recall": [
+                0.325,
+                0.28333,
+                0.54583,
+                0.35,
+                0.59167,
+                0.8125,
+                0.87083,
+                0.37083
+              ],
+              "macro_recall": 0.51875,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.49424,
+                0.54375
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.26646,
+                  0.39167
+                ],
+                [
+                  0.19583,
+                  0.3625
+                ],
+                [
+                  0.47917,
+                  0.61667
+                ],
+                [
+                  0.29167,
+                  0.42083
+                ],
+                [
+                  0.53312,
+                  0.65417
+                ],
+                [
+                  0.76667,
+                  0.85
+                ],
+                [
+                  0.82083,
+                  0.9125
+                ],
+                [
+                  0.32083,
+                  0.425
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  31,
+                  3,
+                  23,
+                  37,
+                  45,
+                  0,
+                  21,
+                  80
+                ],
+                [
+                  36,
+                  1,
+                  20,
+                  34,
+                  29,
+                  0,
+                  18,
+                  102
+                ],
+                [
+                  47,
+                  5,
+                  11,
+                  31,
+                  39,
+                  1,
+                  18,
+                  88
+                ],
+                [
+                  36,
+                  6,
+                  23,
+                  36,
+                  42,
+                  1,
+                  28,
+                  68
+                ],
+                [
+                  36,
+                  3,
+                  11,
+                  30,
+                  52,
+                  0,
+                  32,
+                  76
+                ],
+                [
+                  29,
+                  7,
+                  23,
+                  23,
+                  39,
+                  6,
+                  25,
+                  88
+                ],
+                [
+                  40,
+                  4,
+                  12,
+                  31,
+                  45,
+                  1,
+                  26,
+                  81
+                ],
+                [
+                  40,
+                  4,
+                  17,
+                  31,
+                  54,
+                  0,
+                  19,
+                  75
+                ]
+              ],
+              "recall": [
+                0.12917,
+                0.00417,
+                0.04583,
+                0.15,
+                0.21667,
+                0.025,
+                0.10833,
+                0.3125
+              ],
+              "macro_recall": 0.12396,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11198,
+                0.1349
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.09583,
+                  0.16667
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.01667,
+                  0.07917
+                ],
+                [
+                  0.10833,
+                  0.19167
+                ],
+                [
+                  0.1625,
+                  0.26667
+                ],
+                [
+                  0.00833,
+                  0.04583
+                ],
+                [
+                  0.06667,
+                  0.15417
+                ],
+                [
+                  0.2625,
+                  0.3625
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  35,
+                  23,
+                  43,
+                  30,
+                  31,
+                  24,
+                  24,
+                  30
+                ],
+                [
+                  26,
+                  39,
+                  34,
+                  30,
+                  27,
+                  27,
+                  30,
+                  27
+                ],
+                [
+                  29,
+                  30,
+                  24,
+                  37,
+                  25,
+                  26,
+                  43,
+                  26
+                ],
+                [
+                  21,
+                  28,
+                  37,
+                  20,
+                  36,
+                  41,
+                  30,
+                  27
+                ],
+                [
+                  27,
+                  33,
+                  39,
+                  27,
+                  34,
+                  23,
+                  38,
+                  19
+                ],
+                [
+                  29,
+                  27,
+                  35,
+                  31,
+                  25,
+                  27,
+                  34,
+                  32
+                ],
+                [
+                  32,
+                  28,
+                  18,
+                  29,
+                  26,
+                  31,
+                  35,
+                  41
+                ],
+                [
+                  26,
+                  45,
+                  27,
+                  28,
+                  29,
+                  26,
+                  30,
+                  29
+                ]
+              ],
+              "recall": [
+                0.14583,
+                0.1625,
+                0.1,
+                0.08333,
+                0.14167,
+                0.1125,
+                0.14583,
+                0.12083
+              ],
+              "macro_recall": 0.12656,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.1151,
+                0.13802
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.10417,
+                  0.19167
+                ],
+                [
+                  0.10417,
+                  0.22104
+                ],
+                [
+                  0.07062,
+                  0.13333
+                ],
+                [
+                  0.05,
+                  0.11667
+                ],
+                [
+                  0.10417,
+                  0.18333
+                ],
+                [
+                  0.075,
+                  0.15
+                ],
+                [
+                  0.1125,
+                  0.17917
+                ],
+                [
+                  0.08333,
+                  0.1625
+                ]
+              ]
+            }
+          }
+        },
+        "10": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  111,
+                  11,
+                  11,
+                  18,
+                  21,
+                  0,
+                  36,
+                  32
+                ],
+                [
+                  25,
+                  86,
+                  28,
+                  26,
+                  8,
+                  12,
+                  37,
+                  18
+                ],
+                [
+                  11,
+                  1,
+                  135,
+                  45,
+                  0,
+                  0,
+                  38,
+                  10
+                ],
+                [
+                  50,
+                  4,
+                  5,
+                  92,
+                  18,
+                  0,
+                  24,
+                  47
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  6,
+                  181,
+                  1,
+                  29,
+                  11
+                ],
+                [
+                  0,
+                  35,
+                  0,
+                  0,
+                  5,
+                  198,
+                  2,
+                  0
+                ],
+                [
+                  33,
+                  3,
+                  5,
+                  15,
+                  27,
+                  0,
+                  83,
+                  74
+                ],
+                [
+                  38,
+                  1,
+                  1,
+                  29,
+                  23,
+                  0,
+                  72,
+                  76
+                ]
+              ],
+              "recall": [
+                0.4625,
+                0.35833,
+                0.5625,
+                0.38333,
+                0.75417,
+                0.825,
+                0.34583,
+                0.31667
+              ],
+              "macro_recall": 0.50104,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.47292,
+                0.52604
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.36667,
+                  0.55854
+                ],
+                [
+                  0.24167,
+                  0.47917
+                ],
+                [
+                  0.48333,
+                  0.62917
+                ],
+                [
+                  0.31667,
+                  0.45
+                ],
+                [
+                  0.70833,
+                  0.79583
+                ],
+                [
+                  0.76229,
+                  0.88333
+                ],
+                [
+                  0.2875,
+                  0.4125
+                ],
+                [
+                  0.2625,
+                  0.37917
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  111,
+                  11,
+                  7,
+                  14,
+                  23,
+                  0,
+                  5,
+                  69
+                ],
+                [
+                  24,
+                  95,
+                  33,
+                  22,
+                  9,
+                  3,
+                  9,
+                  45
+                ],
+                [
+                  12,
+                  1,
+                  138,
+                  38,
+                  1,
+                  0,
+                  5,
+                  45
+                ],
+                [
+                  25,
+                  2,
+                  2,
+                  116,
+                  14,
+                  0,
+                  43,
+                  38
+                ],
+                [
+                  15,
+                  0,
+                  0,
+                  3,
+                  183,
+                  1,
+                  7,
+                  31
+                ],
+                [
+                  0,
+                  16,
+                  0,
+                  0,
+                  2,
+                  221,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  7,
+                  2,
+                  0,
+                  230,
+                  1
+                ],
+                [
+                  42,
+                  4,
+                  1,
+                  22,
+                  27,
+                  0,
+                  6,
+                  138
+                ]
+              ],
+              "recall": [
+                0.4625,
+                0.39583,
+                0.575,
+                0.48333,
+                0.7625,
+                0.92083,
+                0.95833,
+                0.575
+              ],
+              "macro_recall": 0.64167,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.61555,
+                0.66562
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.38312,
+                  0.55
+                ],
+                [
+                  0.2625,
+                  0.525
+                ],
+                [
+                  0.5,
+                  0.65833
+                ],
+                [
+                  0.40833,
+                  0.55021
+                ],
+                [
+                  0.71667,
+                  0.80833
+                ],
+                [
+                  0.8875,
+                  0.94604
+                ],
+                [
+                  0.92917,
+                  0.98333
+                ],
+                [
+                  0.51229,
+                  0.6375
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  41,
+                  1,
+                  2,
+                  9,
+                  15,
+                  0,
+                  12,
+                  160
+                ],
+                [
+                  24,
+                  8,
+                  5,
+                  13,
+                  24,
+                  0,
+                  14,
+                  152
+                ],
+                [
+                  40,
+                  4,
+                  7,
+                  12,
+                  17,
+                  0,
+                  7,
+                  153
+                ],
+                [
+                  40,
+                  3,
+                  2,
+                  12,
+                  32,
+                  1,
+                  8,
+                  142
+                ],
+                [
+                  37,
+                  3,
+                  8,
+                  15,
+                  22,
+                  0,
+                  12,
+                  143
+                ],
+                [
+                  35,
+                  3,
+                  0,
+                  13,
+                  27,
+                  4,
+                  5,
+                  153
+                ],
+                [
+                  41,
+                  3,
+                  1,
+                  15,
+                  25,
+                  0,
+                  14,
+                  141
+                ],
+                [
+                  44,
+                  1,
+                  0,
+                  18,
+                  25,
+                  0,
+                  11,
+                  141
+                ]
+              ],
+              "recall": [
+                0.17083,
+                0.03333,
+                0.02917,
+                0.05,
+                0.09167,
+                0.01667,
+                0.05833,
+                0.5875
+              ],
+              "macro_recall": 0.12969,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11719,
+                0.14167
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.13333,
+                  0.20833
+                ],
+                [
+                  0.0125,
+                  0.05417
+                ],
+                [
+                  0.00833,
+                  0.05417
+                ],
+                [
+                  0.025,
+                  0.07917
+                ],
+                [
+                  0.04583,
+                  0.13333
+                ],
+                [
+                  0.0,
+                  0.0375
+                ],
+                [
+                  0.02917,
+                  0.0875
+                ],
+                [
+                  0.53333,
+                  0.64167
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  41,
+                  24,
+                  38,
+                  24,
+                  23,
+                  27,
+                  38,
+                  25
+                ],
+                [
+                  34,
+                  29,
+                  39,
+                  31,
+                  24,
+                  26,
+                  31,
+                  26
+                ],
+                [
+                  24,
+                  26,
+                  30,
+                  26,
+                  30,
+                  36,
+                  34,
+                  34
+                ],
+                [
+                  33,
+                  28,
+                  28,
+                  33,
+                  38,
+                  29,
+                  29,
+                  22
+                ],
+                [
+                  37,
+                  24,
+                  28,
+                  26,
+                  34,
+                  28,
+                  29,
+                  34
+                ],
+                [
+                  34,
+                  31,
+                  20,
+                  37,
+                  28,
+                  29,
+                  35,
+                  26
+                ],
+                [
+                  43,
+                  31,
+                  29,
+                  37,
+                  31,
+                  18,
+                  29,
+                  22
+                ],
+                [
+                  38,
+                  37,
+                  27,
+                  25,
+                  24,
+                  31,
+                  32,
+                  26
+                ]
+              ],
+              "recall": [
+                0.17083,
+                0.12083,
+                0.125,
+                0.1375,
+                0.14167,
+                0.12083,
+                0.12083,
+                0.10833
+              ],
+              "macro_recall": 0.13073,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11664,
+                0.14427
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.12896,
+                  0.2125
+                ],
+                [
+                  0.0875,
+                  0.15833
+                ],
+                [
+                  0.09583,
+                  0.15833
+                ],
+                [
+                  0.09583,
+                  0.18333
+                ],
+                [
+                  0.10417,
+                  0.17917
+                ],
+                [
+                  0.0875,
+                  0.15833
+                ],
+                [
+                  0.0875,
+                  0.15417
+                ],
+                [
+                  0.06667,
+                  0.15417
+                ]
+              ]
+            }
+          }
+        },
+        "30": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  133,
+                  2,
+                  0,
+                  12,
+                  5,
+                  0,
+                  46,
+                  42
+                ],
+                [
+                  24,
+                  92,
+                  34,
+                  24,
+                  4,
+                  0,
+                  32,
+                  30
+                ],
+                [
+                  8,
+                  1,
+                  136,
+                  41,
+                  0,
+                  0,
+                  10,
+                  44
+                ],
+                [
+                  51,
+                  0,
+                  2,
+                  138,
+                  4,
+                  0,
+                  31,
+                  14
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0,
+                  214,
+                  0,
+                  14,
+                  11
+                ],
+                [
+                  0,
+                  26,
+                  0,
+                  0,
+                  0,
+                  214,
+                  0,
+                  0
+                ],
+                [
+                  27,
+                  0,
+                  1,
+                  2,
+                  4,
+                  0,
+                  88,
+                  118
+                ],
+                [
+                  29,
+                  0,
+                  0,
+                  1,
+                  3,
+                  0,
+                  77,
+                  130
+                ]
+              ],
+              "recall": [
+                0.55417,
+                0.38333,
+                0.56667,
+                0.575,
+                0.89167,
+                0.89167,
+                0.36667,
+                0.54167
+              ],
+              "macro_recall": 0.59636,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.55414,
+                0.64169
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.40417,
+                  0.6875
+                ],
+                [
+                  0.25417,
+                  0.52917
+                ],
+                [
+                  0.46667,
+                  0.65417
+                ],
+                [
+                  0.45833,
+                  0.6875
+                ],
+                [
+                  0.85833,
+                  0.92083
+                ],
+                [
+                  0.80417,
+                  0.95417
+                ],
+                [
+                  0.30396,
+                  0.42917
+                ],
+                [
+                  0.4875,
+                  0.60417
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  135,
+                  3,
+                  2,
+                  3,
+                  6,
+                  0,
+                  0,
+                  91
+                ],
+                [
+                  28,
+                  97,
+                  39,
+                  16,
+                  6,
+                  0,
+                  0,
+                  54
+                ],
+                [
+                  7,
+                  1,
+                  161,
+                  17,
+                  0,
+                  0,
+                  0,
+                  54
+                ],
+                [
+                  17,
+                  0,
+                  1,
+                  181,
+                  3,
+                  0,
+                  16,
+                  22
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0,
+                  216,
+                  0,
+                  0,
+                  23
+                ],
+                [
+                  0,
+                  4,
+                  0,
+                  0,
+                  0,
+                  236,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  240,
+                  0
+                ],
+                [
+                  29,
+                  0,
+                  0,
+                  0,
+                  3,
+                  0,
+                  0,
+                  208
+                ]
+              ],
+              "recall": [
+                0.5625,
+                0.40417,
+                0.67083,
+                0.75417,
+                0.9,
+                0.98333,
+                1.0,
+                0.86667
+              ],
+              "macro_recall": 0.76771,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.73594,
+                0.80159
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.42083,
+                  0.69167
+                ],
+                [
+                  0.27917,
+                  0.54167
+                ],
+                [
+                  0.58333,
+                  0.75417
+                ],
+                [
+                  0.65417,
+                  0.84167
+                ],
+                [
+                  0.87083,
+                  0.92917
+                ],
+                [
+                  0.95417,
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.825,
+                  0.90417
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  20,
+                  0,
+                  0,
+                  1,
+                  5,
+                  0,
+                  1,
+                  213
+                ],
+                [
+                  20,
+                  0,
+                  0,
+                  0,
+                  2,
+                  0,
+                  0,
+                  218
+                ],
+                [
+                  27,
+                  0,
+                  0,
+                  2,
+                  6,
+                  0,
+                  0,
+                  205
+                ],
+                [
+                  28,
+                  0,
+                  0,
+                  1,
+                  3,
+                  0,
+                  0,
+                  208
+                ],
+                [
+                  17,
+                  1,
+                  0,
+                  0,
+                  12,
+                  0,
+                  1,
+                  209
+                ],
+                [
+                  23,
+                  0,
+                  0,
+                  2,
+                  4,
+                  2,
+                  1,
+                  208
+                ],
+                [
+                  22,
+                  0,
+                  0,
+                  2,
+                  5,
+                  0,
+                  1,
+                  210
+                ],
+                [
+                  23,
+                  0,
+                  0,
+                  3,
+                  4,
+                  0,
+                  0,
+                  210
+                ]
+              ],
+              "recall": [
+                0.08333,
+                0.0,
+                0.0,
+                0.00417,
+                0.05,
+                0.00833,
+                0.00417,
+                0.875
+              ],
+              "macro_recall": 0.12812,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.12083,
+                0.13594
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.05,
+                  0.12083
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.025,
+                  0.07083
+                ],
+                [
+                  0.0,
+                  0.02083
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.84146,
+                  0.9125
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  22,
+                  31,
+                  36,
+                  32,
+                  32,
+                  36,
+                  25,
+                  26
+                ],
+                [
+                  30,
+                  29,
+                  34,
+                  23,
+                  31,
+                  34,
+                  26,
+                  33
+                ],
+                [
+                  25,
+                  26,
+                  36,
+                  26,
+                  31,
+                  33,
+                  25,
+                  38
+                ],
+                [
+                  27,
+                  30,
+                  34,
+                  30,
+                  27,
+                  22,
+                  32,
+                  38
+                ],
+                [
+                  43,
+                  34,
+                  35,
+                  35,
+                  20,
+                  18,
+                  27,
+                  28
+                ],
+                [
+                  26,
+                  31,
+                  34,
+                  28,
+                  30,
+                  27,
+                  20,
+                  44
+                ],
+                [
+                  27,
+                  37,
+                  36,
+                  29,
+                  21,
+                  24,
+                  37,
+                  29
+                ],
+                [
+                  26,
+                  31,
+                  28,
+                  32,
+                  28,
+                  37,
+                  26,
+                  32
+                ]
+              ],
+              "recall": [
+                0.09167,
+                0.12083,
+                0.15,
+                0.125,
+                0.08333,
+                0.1125,
+                0.15417,
+                0.13333
+              ],
+              "macro_recall": 0.12135,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11091,
+                0.13333
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.05813,
+                  0.125
+                ],
+                [
+                  0.0875,
+                  0.15854
+                ],
+                [
+                  0.10833,
+                  0.19583
+                ],
+                [
+                  0.08333,
+                  0.1625
+                ],
+                [
+                  0.05417,
+                  0.11667
+                ],
+                [
+                  0.07917,
+                  0.14167
+                ],
+                [
+                  0.10417,
+                  0.20417
+                ],
+                [
+                  0.09167,
+                  0.175
+                ]
+              ]
+            }
+          }
+        },
+        "60": {
+          "fit_per_role": {
+            "particle": 240,
+            "phonetic_complement": 240,
+            "semantic_classifier": 240,
+            "boundary": 240,
+            "repetition": 240,
+            "detached_detail": 240,
+            "space": 240,
+            "artefact": 240
+          },
+          "controls": {
+            "frequency": {
+              "confusion": [
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  240,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "recall": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "macro_recall": 0.125,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.125,
+                0.125
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "sequence": {
+              "confusion": [
+                [
+                  121,
+                  9,
+                  1,
+                  5,
+                  2,
+                  0,
+                  47,
+                  55
+                ],
+                [
+                  14,
+                  105,
+                  34,
+                  9,
+                  5,
+                  0,
+                  30,
+                  43
+                ],
+                [
+                  8,
+                  1,
+                  130,
+                  47,
+                  0,
+                  0,
+                  43,
+                  11
+                ],
+                [
+                  45,
+                  0,
+                  0,
+                  164,
+                  0,
+                  0,
+                  4,
+                  27
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  236,
+                  0,
+                  4,
+                  0
+                ],
+                [
+                  0,
+                  21,
+                  0,
+                  0,
+                  0,
+                  219,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  104,
+                  124
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  113,
+                  116
+                ]
+              ],
+              "recall": [
+                0.50417,
+                0.4375,
+                0.54167,
+                0.68333,
+                0.98333,
+                0.9125,
+                0.43333,
+                0.48333
+              ],
+              "macro_recall": 0.6224,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.58122,
+                0.66302
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.32917,
+                  0.66271
+                ],
+                [
+                  0.28312,
+                  0.6125
+                ],
+                [
+                  0.45,
+                  0.6375
+                ],
+                [
+                  0.50417,
+                  0.85833
+                ],
+                [
+                  0.9625,
+                  1.0
+                ],
+                [
+                  0.8125,
+                  0.98333
+                ],
+                [
+                  0.34562,
+                  0.5125
+                ],
+                [
+                  0.43333,
+                  0.53354
+                ]
+              ]
+            },
+            "full": {
+              "confusion": [
+                [
+                  117,
+                  10,
+                  2,
+                  1,
+                  2,
+                  0,
+                  0,
+                  108
+                ],
+                [
+                  12,
+                  112,
+                  36,
+                  5,
+                  6,
+                  0,
+                  0,
+                  69
+                ],
+                [
+                  7,
+                  1,
+                  165,
+                  15,
+                  0,
+                  0,
+                  0,
+                  52
+                ],
+                [
+                  6,
+                  0,
+                  0,
+                  211,
+                  0,
+                  0,
+                  10,
+                  13
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  237,
+                  0,
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  8,
+                  0,
+                  0,
+                  0,
+                  232,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  240,
+                  0
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  229
+                ]
+              ],
+              "recall": [
+                0.4875,
+                0.46667,
+                0.6875,
+                0.87917,
+                0.9875,
+                0.96667,
+                1.0,
+                0.95417
+              ],
+              "macro_recall": 0.80365,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.76924,
+                0.84117
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.3125,
+                  0.65
+                ],
+                [
+                  0.32083,
+                  0.625
+                ],
+                [
+                  0.59583,
+                  0.77917
+                ],
+                [
+                  0.79167,
+                  0.95833
+                ],
+                [
+                  0.96667,
+                  1.0
+                ],
+                [
+                  0.9,
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.93312,
+                  0.975
+                ]
+              ]
+            },
+            "shuffled_sites": {
+              "confusion": [
+                [
+                  6,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  233
+                ],
+                [
+                  9,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  231
+                ],
+                [
+                  9,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  231
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  227
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  238
+                ],
+                [
+                  6,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  233
+                ],
+                [
+                  5,
+                  0,
+                  0,
+                  0,
+                  2,
+                  0,
+                  0,
+                  233
+                ],
+                [
+                  10,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  229
+                ]
+              ],
+              "recall": [
+                0.025,
+                0.0,
+                0.0,
+                0.00417,
+                0.00417,
+                0.0,
+                0.0,
+                0.95417
+              ],
+              "macro_recall": 0.12344,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11823,
+                0.12865
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.00833,
+                  0.04583
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.0,
+                  0.0125
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.92896,
+                  0.97917
+                ]
+              ]
+            },
+            "uniform_guess": {
+              "confusion": [
+                [
+                  29,
+                  27,
+                  31,
+                  26,
+                  39,
+                  26,
+                  30,
+                  32
+                ],
+                [
+                  38,
+                  26,
+                  23,
+                  40,
+                  27,
+                  23,
+                  40,
+                  23
+                ],
+                [
+                  32,
+                  22,
+                  29,
+                  38,
+                  27,
+                  30,
+                  29,
+                  33
+                ],
+                [
+                  30,
+                  26,
+                  21,
+                  33,
+                  27,
+                  47,
+                  29,
+                  27
+                ],
+                [
+                  27,
+                  28,
+                  38,
+                  26,
+                  28,
+                  29,
+                  34,
+                  30
+                ],
+                [
+                  34,
+                  33,
+                  25,
+                  20,
+                  30,
+                  42,
+                  29,
+                  27
+                ],
+                [
+                  33,
+                  41,
+                  23,
+                  24,
+                  36,
+                  22,
+                  31,
+                  30
+                ],
+                [
+                  22,
+                  31,
+                  34,
+                  20,
+                  27,
+                  40,
+                  33,
+                  33
+                ]
+              ],
+              "recall": [
+                0.12083,
+                0.10833,
+                0.12083,
+                0.1375,
+                0.11667,
+                0.175,
+                0.12917,
+                0.1375
+              ],
+              "macro_recall": 0.13073,
+              "test_seeds": 20,
+              "seed_bootstrap_accuracy_95": [
+                0.11562,
+                0.14479
+              ],
+              "seed_bootstrap_recall_95": [
+                [
+                  0.08333,
+                  0.15833
+                ],
+                [
+                  0.07083,
+                  0.14583
+                ],
+                [
+                  0.09167,
+                  0.15417
+                ],
+                [
+                  0.09583,
+                  0.17917
+                ],
+                [
+                  0.08333,
+                  0.15417
+                ],
+                [
+                  0.1375,
+                  0.2125
+                ],
+                [
+                  0.10417,
+                  0.15417
+                ],
+                [
+                  0.1,
+                  0.175
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

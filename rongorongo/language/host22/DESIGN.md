@@ -9,3 +9,7 @@ A stable left preference conditional on line would motivate looking for a suffix
 ## Great Washington plate test
 
 The only non-Staff, non-Q object with left recurrence over two lines is S. In Barthel Sa05/12–17 reads 607 005h 068 607 022h 068. Sa06/3–5 reads 607 022h 045. CEIPP and rongopy omit all three small components. The raw H-like suffix is editorial. Investigator inspected prints and selected boxes, so test only reader reproducibility. Before dispatching a masked scorer, predict upper-right additions on panels 1,2,5 and none on 0,3,4. The latter are all three numbered 607 on Sb03, a different side and a different print page. Predict clear simple loop on 5, narrow loop on 2, more complex interior on 1. Score visible upper projections separately from separation from the arm, allow abstentions. Never infer physical contact from a printed join. The first two Sa05 hosts and their identical following 068 provide a direct test for invariant spelling. Inspect source editions separately.
+
+## Transfer beyond S
+
+Sa05 contains 607 005h 068 and 607 022h 068 with the same left and right signs. Search for 607 followed by 5 or 22 in any variant outside S (immediate, both numbered), report all exposures including reverse. Test the broader class of any h-ending neighbor, before and after. The prior Q and Staff results already make a single universal 607 association unlikely. No independent photo assumed.
