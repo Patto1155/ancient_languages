@@ -2,6 +2,7 @@
 
 | Lead | Evidence and next decision |
 |---|---|
+| [551 across families](language/class551/README.md) | Direct examples restricted to A/H/P/Q. Compare Hr03/67,76 to P and Q in masked surface views. Check whether the R/T reversal survives. |
 | [Compound spellings](language/spellings/README.md) and [008 visual calibration](language/eight/REPORT.md) | Five numbers uniquely cover the 16 strict H/P/Q intervals. [Masked prints](language/relief8/README.md) support radial 081 and 553. Seek depth data for Hr06/9–10 and Pr05/74–75. Check Hv04/8 against Pv06/5–6 for chevron placement. |
 | [Great Washington additions](language/host22/README.md) and [synthetic role stress test](language/markstress/README.md) | Prioritize Sa05/11–17 relief with both 607s and flanking 068s. Sparse synthetic role recovery depends on host and geometry assumptions. |
 | [Masked 522 gaps](language/context.md) and [Keiti replay](identification/PILOT.md) | Six one-sign gaps in one family. [G/K plate check and C/Q alternating series](language/variants/README.md) completed. [Masked Q, H and P print comparison](language/marks22/README.md) narrows the match to five components. Seek relief at the endpoint. Keiti registration stopped before fitting. |

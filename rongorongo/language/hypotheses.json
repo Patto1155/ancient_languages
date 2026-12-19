@@ -47,6 +47,23 @@
     "reject": "Corrected registration or contradictory clear independent images defeat extension to the wood"
   },
   {
+    "id": "SP7",
+    "description": "551 combines a notched head with a lower radial form",
+    "assumptions": "Barthel drawing components and masked reader criteria",
+    "reading": "Graphic class with variable number of points",
+    "support": "14/14 H, 6 R and 8 T. Both external reference features passed 4/4 with 4/4 opposite negatives",
+    "against": "No external 551. Neither 380 vs 381 nor 8 vs reduced form is identified uniquely",
+    "prediction": "A new intact 551 shows both zones",
+    "results": "All six 03 examples split one R and one T per witness. See class551/README.md",
+    "validation": "Two masked AI readers on tracings. Related editions, no physical verification",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "established observation in drawings",
+    "next": "Compare Hr03/67 and /76 with P and Q counterparts on masked surface images",
+    "reject": "Secure examples without the two zones reject extension"
+  },
+  {
     "id": "G4",
     "description": "6 and 64 occupy the same local slot after 4 in a repeated formula",
     "assumptions": "Matching passages share structure, variation can be editorial",
@@ -519,7 +536,7 @@
       "SP1"
     ],
     "confidence": "inconclusive",
-    "next": "Isolate 005 from 082bx on relief and compare 551 independently",
+    "next": "Test loss of radial points against physical evidence for 551 and the 554 comparison. See SP7 and SP8.",
     "reject": "Reliable controls with systematically absent motif reject visual extension"
   },
   {
@@ -538,5 +555,22 @@
     "confidence": "rejected as universal in transcription",
     "next": "Verify terminal transition on P",
     "reject": "Any intact exception suffices"
+  },
+  {
+    "id": "SP8",
+    "description": "Four or more points persist in every 551 and occupy the same repeated position",
+    "assumptions": "Exclude stem and arm from point counts",
+    "reading": "Literal invariant 008 motif",
+    "support": "Both Aa01 examples pass",
+    "against": "Eight T including every 551d. H reverses P and Q in the 03 passage",
+    "prediction": "All joint R and consistent order",
+    "results": "6/14 R. H R,T versus P and Q T,R",
+    "validation": "Selected repeated passages in one cluster",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "rejected in Barthel masks",
+    "next": "Verify point counts against calibrated surface data",
+    "reject": "Any unambiguous T defeats universal R"
   }
 ]
