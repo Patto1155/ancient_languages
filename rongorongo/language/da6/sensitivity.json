@@ -1,0 +1,62 @@
+{
+  "Da6_gap": {
+    "min": 11,
+    "max": 20,
+    "narrower": 45,
+    "n": 45
+  },
+  "Da6_1": {
+    "min": 1,
+    "max": 4,
+    "narrower": 45,
+    "n": 45
+  },
+  "Da6_50": {
+    "min": -15,
+    "max": 48,
+    "narrower": 30,
+    "n": 45
+  },
+  "Da6_700a": {
+    "min": -42,
+    "max": -3,
+    "narrower": 0,
+    "n": 45
+  },
+  "Da6_700b": {
+    "min": -25,
+    "max": 30,
+    "narrower": 25,
+    "n": 45
+  },
+  "Db4_22": {
+    "min": -23,
+    "max": 22,
+    "narrower": 37,
+    "n": 45
+  },
+  "Db4_1": {
+    "min": 1,
+    "max": 5,
+    "narrower": 45,
+    "n": 45
+  },
+  "Db4_50a": {
+    "min": -9,
+    "max": 44,
+    "narrower": 41,
+    "n": 45
+  },
+  "Db4_50b": {
+    "min": 0,
+    "max": 45,
+    "narrower": 43,
+    "n": 45
+  },
+  "Db6_22f": {
+    "min": 10,
+    "max": 23,
+    "narrower": 45,
+    "n": 45
+  }
+}

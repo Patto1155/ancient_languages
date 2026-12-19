@@ -46,6 +46,18 @@ def relief(a, sigma=10):
 
 
 def generate(folder):
+    # Wider registration views for audit, not part of the reader sheets.
+    for face, y, x, width in [("depth", 1630, 2600, 1600), ("back", 1200, 2800, 1300)]:
+        strip = read(folder, face)[y : y + 460, x : x + width]
+        context = Image.fromarray(
+            np.clip(145 + relief(strip) * 650, 0, 255).astype("uint8")
+        )
+        draw = ImageDraw.Draw(context)
+        for key, (src, u, v) in SITES.items():
+            if src == face and x <= u < x + width and y <= v < y + 460:
+                draw.text((u - x - 24, 430), key, 255)
+                draw.line((u - x, 409, u - x, 425), 255)
+        context.save(folder / f"context-{face}.png")
     for seed in (1806, 617):
         im = Image.new("L", (1300, 690), 20)
         for i, k in enumerate(order(seed)):

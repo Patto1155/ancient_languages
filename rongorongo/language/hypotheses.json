@@ -8,10 +8,10 @@
     "against": "Nine share a unit. Equivalent expansions 253 and 343 break the rule. Da06 unknown",
     "prediction": "Predict 22 immediately before confirmed Da6 243 if recoverable",
     "results": "Only fixed predecessor among 146 eligible types. 0/9999 per shuffle design. See syntax/README.md",
-    "validation": "Exposed data. Da6 missing position inspected and prediction frozen, no recovered answer",
+    "validation": "Da6 relief examined. Both masked readers saw taper but the reference failed the interior criterion. No new count. See SY6.",
     "dependencies": [],
     "confidence": "established transcription observation",
-    "next": "Masked independent Da6 assessment",
+    "next": "Masked specialist comparison with damage-matched 1, 22 and 50, or a new intact 243 occurrence",
     "reject": "Clear intact non-22 predecessor defeats extension"
   },
   {
@@ -685,5 +685,22 @@
     "confidence": "candidate graphic alternation",
     "next": "Check a new occurrence with complete arms",
     "reject": "Revised alignment or absence of arm difference on verified surfaces"
+  },
+  {
+    "id": "SY6",
+    "description": "Da06/18 is a 22 before the proposed 243",
+    "assumptions": "Slot registration and one sign, 243 correctly identified",
+    "reading": "Conditional 22 candidate only",
+    "support": "Both masked readers saw a tapered end. Groove spacing 48 to 34 pixels",
+    "against": "Closure unresolved, reference 22 interior mismatch and tapered 50 controls",
+    "prediction": "Independent intact morphology should distinguish 22 from narrow alternatives",
+    "results": "45/45 settings narrow by 11–20 pixels. Primary gate failed. See da6/README.md",
+    "validation": "Blinded readers on same INSCRIBE geometry as published reading. No edit to transcript",
+    "dependencies": [
+      "SY1"
+    ],
+    "confidence": "unresolved",
+    "next": "Specialist examination with damage-matched alternatives",
+    "reject": "A secure alternative in that position refutes this prediction"
   }
 ]

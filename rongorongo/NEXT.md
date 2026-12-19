@@ -2,7 +2,7 @@
 
 | Lead | Evidence and next decision |
 |---|---|
-| [Contextual substitutions](language/syntax/README.md) | Check the unreadable Da6 predecessor blind. Keep Aa02 and Sa02 together for validation of the 5 versus 27 6 position. |
+| [Contextual substitutions](language/syntax/README.md) | [Da6 blinded relief](language/da6/README.md) found a taper but failed the sign test. Retain unknown. Keep Aa02 and Sa02 together for validation of the 5 versus 27 6 position. |
 | [551 across families](language/class551/README.md) | Direct examples restricted to A/H/P/Q. [Masked line 03 prints](language/print551/README.md) unresolved. Spacing prediction fails. Prioritize Qr03/47 and /56 depth views. |
 | [Compound spellings](language/spellings/README.md) and [008 visual calibration](language/eight/REPORT.md) | Five numbers uniquely cover the 16 strict H/P/Q intervals. [Masked prints](language/relief8/README.md) support radial 081 and 553. Seek depth data for Hr06/9–10 and Pr05/74–75. Check Hv04/8 against Pv06/5–6 for chevron placement. |
 | [Great Washington additions](language/host22/README.md) and [synthetic role stress test](language/markstress/README.md) | Prioritize Sa05/11–17 relief with both 607s and flanking 068s. Sparse synthetic role recovery depends on host and geometry assumptions. |

@@ -14,11 +14,11 @@ def valley(profile, center):
     ]
 
 
-def sample(z, sigma, offset):
+def sample(z, sigma, offset, dy=0):
     contrast = relief(z, sigma)
     cuts = []
     for h in [90, 30]:
-        y = 220 - h
+        y = 220 - h + dy
         p = contrast[y - 5 : y + 6].mean(axis=0)
         a, b = valley(p, 130 + offset)
         cuts.append(
@@ -43,7 +43,29 @@ def study(folder):
     }
 
 
+def sensitivity(folder):
+    out = {}
+    for k in SITES:
+        z = tile(folder, k)
+        d = [
+            sample(z, s, o, y)["reduction"]
+            for y in (-10, -5, 0, 5, 10)
+            for s in (10, 7, 14)
+            for o in (-5, 0, 5)
+        ]
+        out[k] = {
+            "min": min(d),
+            "max": max(d),
+            "narrower": sum(x > 0 for x in d),
+            "n": len(d),
+        }
+    return out
+
+
 if __name__ == "__main__":
+    Path(__file__).with_name("sensitivity.json").write_text(
+        json.dumps(sensitivity(Path(sys.argv[1])), indent=2) + "\n"
+    )
     Path(__file__).with_name("profiles.json").write_text(
         json.dumps(study(Path(sys.argv[1])), indent=2) + "\n"
     )
