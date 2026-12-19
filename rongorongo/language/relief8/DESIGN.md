@@ -1,0 +1,7 @@
+# Masked reader protocol
+
+Question selected after the spelling study and visual review of drawings. The preparer sees both labels and prints. Readers receive only numbered crops from published reproductions, independently reordered. They have no access to each other's calls. The registration agent only locates H. Reader judgments may be correlated through common model and identical print. These are exposed copies of one passage.
+
+Record three separate features on the central figure only. Ring R means a small distinct closed loop around a dark center near the hub, radial S means at least four pointed projections in different directions from one hub, contact J means a visible bridge from the ring to outer strokes. Use N for clear absence, ? for unresolved or inapplicable. Avoid inferring hidden contours. Primary feature S, secondary R and descriptive J. A positive requires both readers to call the feature, a negative both N, otherwise abstain. Keep all cases in denominators.
+
+For P require at least three of four ordinary 8 sites positive and at least three of four off-class sites negative per feature before interpreting 81 or 553 for that feature. Score stacked 5/8 separately. Treat touching 61 as a spatial rival. H requires two positive references and two negative controls passing unanimously per feature to interpret 82. No pooling sources to rescue calibration. A feature on a registered print supports resemblance only. Do not infer carving, unit boundaries, sound or meaning. No rescoring after opening the key.
