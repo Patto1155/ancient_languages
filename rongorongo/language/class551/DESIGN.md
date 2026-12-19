@@ -1,0 +1,7 @@
+# 551 morphology and external opportunity audit
+
+Retrospective. The preparer saw Barthel masks, the Tier 1 assignment and CEIPP adjacency list, including X and I. No independent 551 family. Use two fresh readers on unlabeled reordered masks to test a narrower feature hypothesis. Do not supply labels, examples, co-occurrence or expected counts. Record notched head on a stem (H), radial hub with four or more points (R), reduced hub with three (T), and upturned right arm with separated fingers (F). Use N for clear absence, ? for unclear. Primary question is whether H and R co-occur. Keep T separate. No reinterpretation of T as R. F exploratory.
+
+Use all numbered Barthel 551. For external references take the first numbered 381 and 8 per nonshared object where both occur. Include external 380, where present on those objects. Also include all numbered 550,552–555 for near controls. Calibration per feature requires joint positive calls for at least 75% of 381 for H or 8 for R, and joint negatives for at least 75% of the opposite class. Report abstentions in denominators. Report 551 separately for A, HPQ 03 and HPQ 05–06. Compare against suffixes, with no independence claimed across copies or between code and tracing. No inference about incisions.
+
+Census all exact 551, adjacent singleton h8 and h381 in both orders, and looser adjacent component carriers excluding 551. Retain edition, direction, unit and flanks. Check the X 380 8 adjacency against Aa01 22 551 with both outer flanks, and check division in I. A one-sided match does not establish substitution.
