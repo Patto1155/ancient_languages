@@ -1,5 +1,20 @@
 [
   {
+    "id": "SY1",
+    "description": "22 precedes every intact 243",
+    "assumptions": "Raw numbered positions in line order",
+    "reading": "Local graphic group",
+    "support": "10/10 CEIPP spanning A C H P Q S, same ten in three other layers and 11/11 RRTop",
+    "against": "Nine share a unit. Equivalent expansions 253 and 343 break the rule. Da06 unknown",
+    "prediction": "Predict 22 immediately before confirmed Da6 243 if recoverable",
+    "results": "Only fixed predecessor among 146 eligible types. 0/9999 per shuffle design. See syntax/README.md",
+    "validation": "Da6 relief examined. Both masked readers saw taper but the reference failed the interior criterion. No new count. See SY6.",
+    "dependencies": [],
+    "confidence": "established transcription observation",
+    "next": "Masked specialist comparison with damage-matched 1, 22 and 50, or a new intact 243 occurrence",
+    "reject": "Clear intact non-22 predecessor defeats extension"
+  },
+  {
     "id": "G1",
     "description": "Forward 4.64 and 73.6 favor horizontal overlap",
     "assumptions": "Adjacent numbered paths, non-Staff",
@@ -15,6 +30,72 @@
     "reject": "minority overlap for either on new independent tracings"
   },
   {
+    "id": "SP1",
+    "description": "One member of {8,81,82,551,553} per closed 15 22 interval",
+    "assumptions": "Consecutive numbered anchors in one H/P/Q run, suffixes collapsed",
+    "reading": "Local structural class consistent with h8",
+    "support": "Unique minimum without decomposition labels across five editions",
+    "against": "Only one parallel series. Removing P gives four minima. 15 alone is competitive",
+    "prediction": "One class member in a newly collated closed interval",
+    "results": "16/16 CEIPP vs 7 literal 8. Any five fit 7/999 line shuffles. See spellings/README.md",
+    "validation": "Independent enumeration reproduced with flagged marks, 18/18. No blind text",
+    "dependencies": [],
+    "confidence": "established observation in transcription",
+    "next": "Blind surface comparisons at Pr05/58–76 and Hr06/7–11",
+    "reject": "Secure zero or multiple members reject extension"
+  },
+  {
+    "id": "SY2",
+    "description": "Aa02 and Sa02 share a variable position in 22 243 X 77 34 522 11",
+    "assumptions": "Same order with flexible segmentation",
+    "reading": "Candidate repeated construction with 5 versus 27 6",
+    "support": "Only qualifying unequal gap with 2 left and 4 right and no retained singleton in each layer",
+    "against": "Different unit assignment in RRTop, potential copy relationship",
+    "prediction": "New corresponding passage retains flanks with variable interior",
+    "results": "One comparison in five editions. CEIPP has five units on both",
+    "validation": "Selected on the observed pair. Quarantine together",
+    "dependencies": [
+      "SY1"
+    ],
+    "confidence": "structural correspondence",
+    "next": "Independently trace the two interiors",
+    "reject": "Corrected flanks removing correspondence or insertion without replacement"
+  },
+  {
+    "id": "SP6",
+    "description": "081 and 553 share a radial outline with local 008 in the Pr05 print",
+    "assumptions": "Barthel positions registered correctly, central projections distinguish the motif",
+    "reading": "Local graphic resemblance",
+    "support": "Two masked readers agree at Pr05/55,60,87. Adjacent 61 negative",
+    "against": "Central rings fail calibration. Hr06/9–10 and Pr05/74–75 unresolved",
+    "prediction": "Radial projections recur on independently imaged P surfaces",
+    "results": "P radial controls 4/4 positive and 4/4 negative. H 2/2 each. See relief8/results.json",
+    "validation": "Blinded AI readers on selected published prints of exposed passage",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "established observation in print",
+    "next": "Trace stacked forms separately on depth data",
+    "reject": "Corrected registration or contradictory clear independent images defeat extension to the wood"
+  },
+  {
+    "id": "SP7",
+    "description": "551 combines a notched head with a lower radial form",
+    "assumptions": "Barthel drawing components and masked reader criteria",
+    "reading": "Graphic class with variable number of points",
+    "support": "14/14 H, 6 R and 8 T. Both external reference features passed 4/4 with 4/4 opposite negatives",
+    "against": "No external 551. Neither 380 vs 381 nor 8 vs reduced form is identified uniquely",
+    "prediction": "A new intact 551 shows both zones",
+    "results": "All six 03 examples split one R and one T per witness. See class551/README.md",
+    "validation": "Two masked AI readers on tracings. Related editions, no physical verification",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "established observation in drawings",
+    "next": "See SP9. Obtain full-margin registered relief of Qr03/47 and /56, then H.",
+    "reject": "Secure examples without the two zones reject extension"
+  },
+  {
     "id": "G4",
     "description": "6 and 64 occupy the same local slot after 4 in a repeated formula",
     "assumptions": "Matching passages share structure, variation can be editorial",
@@ -28,8 +109,117 @@
       "G2"
     ],
     "confidence": "established positional correspondence, interpretation unresolved",
-    "next": "Raking-light or depth imaging of P84\u201394 and H17\u201327 with nearby controls",
+    "next": "Raking-light or depth imaging of P84–94 and H17–27 with nearby controls",
     "reject": "reject this spelling argument if G and K tips are identical on verified surfaces"
+  },
+  {
+    "id": "C3",
+    "description": "Cb02 and Qr08 share the five-component core 600 X 400 X 660",
+    "assumptions": "Base numbers for arguments, raw identity for intervening X within each line",
+    "reading": "ordered series, no lexical gloss",
+    "support": "Unique pair among 438 exact-separator CEIPP five-component windows, present in all editions",
+    "against": "Third X differs in raw form on both tablets. Q has 244 after it, not predicted 660.",
+    "prediction": "same ordered arguments under a changed repeated sign",
+    "results": "1 matching pair at five components. Numeric six-component hit disappears with identical raw X or uniform height.",
+    "validation": "independent count replay, post hoc search, quarantine Cb02 with Qr08",
+    "dependencies": [],
+    "confidence": "observed",
+    "next": "check relief at the Q endpoint and compare Cb04",
+    "reject": "independent transcription breaks either order"
+  },
+  {
+    "id": "W1",
+    "description": "Variable upper-right additions beside Great Washington 607",
+    "assumptions": "Historical plate contours retain some details",
+    "reading": "possible optional graphic modifier",
+    "support": "Sa05 has two 607 before 068 with different-looking additions. Masked reader found all three targets and zero of three controls.",
+    "against": "Other face controls, unstable holes, CEIPP and rongopy omit both additions",
+    "prediction": "Independent relief retains both marks and resolves internal contrast",
+    "results": "3/3 marked vs 0/3, 7/18 threshold settings show one hole at each Sa05 mark",
+    "validation": "model reader masked, investigator exposed, no independent surface",
+    "dependencies": [],
+    "confidence": "print observation",
+    "next": "register both Sa05 marks together on relief",
+    "reject": "surface lacks the added contours"
+  },
+  {
+    "id": "C5",
+    "description": "Three Qr08 upper marks accompany upright forms",
+    "assumptions": "Plate outlines preserve relative position",
+    "reading": "candidate local modifier or separator",
+    "support": "Two masked readers place them after groups 1, 3 and 4 of five. H readers find no comparable oval series.",
+    "against": "P count disagrees. Q endpoint unreadable. Enhancement unknown.",
+    "prediction": "Independent surface shows these three marks and no fourth after either 660",
+    "results": "Q 3/3 upright forms vs 0/2 bent in one sequence",
+    "validation": "shared plate, masked readers, no independent surface",
+    "dependencies": [
+      "C3"
+    ],
+    "confidence": "local observation",
+    "next": "masked relief with empty-gap controls",
+    "reject": "verified absence or misregistration of marks"
+  },
+  {
+    "id": "SP2",
+    "description": "560 alternates locally with 600 069h",
+    "assumptions": "Three matching flank codes each side identify the same passage",
+    "reading": "Possible contracted graphic spelling",
+    "support": "Hv04/8 versus Pv06/5–6 in three editions",
+    "against": "Different chevron placement and repeated sequence",
+    "prediction": "A corresponding intact surface shows the chevrons in both forms",
+    "results": "One ordered unequal-component hit in eight CEIPP two-flank comparisons, retained at three flanks",
+    "validation": "No exact Q test. Shared editorial sources",
+    "dependencies": [],
+    "confidence": "candidate interpretation",
+    "next": "Compare both surfaces against neighboring 560",
+    "reject": "Intact missing element or corrected alignment removes basis"
+  },
+  {
+    "id": "C6",
+    "description": "Small marks use narrow upper spaces",
+    "assumptions": "Atlas geometry approximates relative placement",
+    "reading": "interstitial detail, possible separate sign",
+    "support": "Narrower median gap than other same-code marks in all measured groups",
+    "against": "Only Staff and S left after exclusions, missing upper ink, editorial dependence",
+    "prediction": "Staff marked gaps wider than direct 76 to 53x",
+    "results": "16.95 vs 2.87 median, 4 vs 41. Matched wider-gap tail 2/2880 Barthel and 5/2880 Fischer",
+    "validation": "post hoc drawing test",
+    "dependencies": [],
+    "confidence": "drawing observation",
+    "next": "check physical spacing at Staff controls",
+    "reject": "effect disappears on independent surfaces"
+  },
+  {
+    "id": "SP3",
+    "description": "Short component identity predicts placement across hosts",
+    "assumptions": "Atlas positions proxy layout",
+    "reading": "Code-specific spatial convention",
+    "support": "Positive gains mainly from 76 and 42",
+    "against": "No coverage after removing Staff, Washington and exposed lines",
+    "prediction": "Gain over geometry on new families",
+    "results": "Barthel +0.606 bits on 171/324, Fischer +0.741 on 164/338",
+    "validation": "Held family and preceding host, related tracings",
+    "dependencies": [],
+    "confidence": "structural evidence for covered subset",
+    "next": "Seek new hosts outside discovery material",
+    "reject": "No gain on adequately covered fresh families"
+  },
+  {
+    "id": "W2",
+    "description": "407 and 607 support different small signs in the same upper-right position",
+    "assumptions": "Tall hosts, small follower center above midpoint at 70 to 130 percent width",
+    "reading": "candidate graphic position",
+    "support": "Predicted two Pr07 sites and Bv09 also meets rule in both drawings",
+    "against": "Little evidence after removing discovery passages",
+    "prediction": "enrichment versus 400 and 600 outside S and H/P discovery lines",
+    "results": "Barthel 8/57 vs 7/358, reduced 2/44 vs 6/334 tail .150",
+    "validation": "post-selection sensitivity, shared sources",
+    "dependencies": [
+      "W1"
+    ],
+    "confidence": "local structural candidate",
+    "next": "check H/P contour joins and alternate grouping of 095g",
+    "reject": "failure on genuinely independent passages rejects global rule"
   },
   {
     "id": "G2",
@@ -203,7 +393,314 @@
       "G4"
     ],
     "confidence": "unresolved competing reading",
-    "next": "Capture Pr04/84\u201394 with opposing illumination",
+    "next": "Capture Pr04/84–94 with opposing illumination",
     "reject": "Unambiguous curved fingers at either first tip with resolved fork control"
+  },
+  {
+    "id": "V1",
+    "description": "Keiti localization benefit",
+    "assumptions": "shared landmarks",
+    "reading": "graphic only",
+    "support": "three tentative defects",
+    "against": "outer defects unclear",
+    "prediction": "registration improves retrieval",
+    "results": "HOG 24 vs frequency 20, 13 gains 9 losses",
+    "validation": "gate failed",
+    "dependencies": [],
+    "confidence": "unresolved",
+    "next": "independent cast landmarks",
+    "reject": "no gain after verified registration"
+  },
+  {
+    "id": "C1",
+    "description": "Bounded 522 sequence",
+    "assumptions": "CEIPP adjacency",
+    "reading": "shared expression",
+    "support": "six single slots, zero omitted, expanded or reversed",
+    "against": "no unrelated examples",
+    "prediction": "fixed gap variable continuation",
+    "results": "six vs permutation maximum one, five continuation fragments",
+    "validation": "retrospective",
+    "dependencies": [],
+    "confidence": "observed",
+    "next": "test covariation outside G/K",
+    "reject": "new extended or missing slots"
+  },
+  {
+    "id": "C2",
+    "description": "G/K coordinated 600 versus 400",
+    "assumptions": "edition codes preserve distinctions",
+    "reading": "possible copied variant",
+    "support": "three coordinated positions across five editions",
+    "against": "only N and O outside family after X 4, neither 405 nor 605",
+    "prediction": "prefix tracks slot",
+    "results": "two matches in 27 forward starts, no reverse among three",
+    "validation": "Registered both plates. Six masked head directions agree, confounded with image and object. K hand target and control unreadable.",
+    "dependencies": [],
+    "confidence": "unresolved",
+    "next": "seek independently lit surfaces for G and K",
+    "reject": "mismatched verified prefix and slot"
+  },
+  {
+    "id": "V2",
+    "description": "400 and 600 are graphically separable bases",
+    "assumptions": "indexed drawings approximate editorial shapes",
+    "reading": "maintain raw alternatives",
+    "support": "upper halves retain discrimination",
+    "against": "whole derived labels only 55.0 and 55.6 percent balanced accuracy",
+    "prediction": "base centroids transfer across objects",
+    "results": "95.0 and 85.8 percent balanced vs chance 50",
+    "validation": "object-disjoint drawings, no verified surface validation",
+    "dependencies": [],
+    "confidence": "drawing observation",
+    "next": "independent groove samples on mixed objects",
+    "reject": "failure on new drawings"
+  },
+  {
+    "id": "C4",
+    "description": "Internal repeats can drop while the last remains",
+    "assumptions": "fold 400 to 600 locally",
+    "reading": "possible abbreviation or expansion",
+    "support": "Q to H after three internal 22 deletions",
+    "against": "Q internal marks are 022h but terminal is 022bf grouped with next sign in CEIPP. P diverges. H/P 9 and 5 order disputed.",
+    "prediction": "other series preserve both flanks and terminal only",
+    "results": "0 anchored of 121 windows, 2 unanchored in one family vs 0 first or middle",
+    "validation": "exploratory, Qr01 gap unscorable",
+    "dependencies": [
+      "C3"
+    ],
+    "confidence": "unsupported as a general rule",
+    "next": "test short marks separately from columns",
+    "reject": "reject general rule if apparent omissions are editorial"
+  },
+  {
+    "id": "V3",
+    "description": "Immediate neighbors predict base contrast across families",
+    "assumptions": "unseen two-sided flanks, equal object weight",
+    "reading": "possible distinct functions",
+    "support": "C AUC 0.825",
+    "against": "S 0.25, Staff 0.365, C drops to 0.646 after exclusions",
+    "prediction": "above chance transferable ranks",
+    "results": "CEIPP 0.538 vs 0.5, permutation p=0.4484",
+    "validation": "only two mixed objects",
+    "dependencies": [
+      "V2"
+    ],
+    "confidence": "unsupported",
+    "next": "additional mixed-object contexts",
+    "reject": "no transferable advantage for this estimator"
+  },
+  {
+    "id": "V4",
+    "description": "Object base majority predicts 4xx versus 6xx derivatives better than suffix",
+    "assumptions": "Tier 1 paired expansions",
+    "reading": "object preference",
+    "support": "shared cluster 101 vs 93 of 119",
+    "against": "both isolated 4xx missed",
+    "prediction": "positive object sign test",
+    "results": "33 vs 36 of 38, zero wins, one loss, p=1",
+    "validation": "pre-specified retrospective isolated comparison",
+    "dependencies": [
+      "C2"
+    ],
+    "confidence": "failed under tested conditions",
+    "next": "test specific suffixes on new mixed objects",
+    "reject": "no advantage outside shared family"
+  },
+  {
+    "id": "C7",
+    "description": "Staff 022h compensates for a missing component",
+    "assumptions": "76 frames matched on following 53x",
+    "reading": "replacement or count marker",
+    "support": "Ia01 and Ia03 near-match with extra 700",
+    "against": "Other frames vary, only two complete marked cases in vector editions",
+    "prediction": "one fewer remaining component",
+    "results": "CEIPP +0.507, shortening p=.795, drawing editions -0.55 p=.378",
+    "validation": "retrospective",
+    "dependencies": [
+      "C6"
+    ],
+    "confidence": "unsupported",
+    "next": "inspect flagged readings",
+    "reject": "no consistent shortening"
+  },
+  {
+    "id": "W3",
+    "description": "022h consistently marks a particular preceding sign",
+    "assumptions": "Comparable 22 subtype labels",
+    "reading": "possible suffix",
+    "support": "left consistency within four objects",
+    "against": "no common first grapheme across families and line confounding",
+    "prediction": "same base across families and positive line-controlled difference",
+    "results": "Barthel first-base effect +.667, line-conditioned tail .0833 with only S informative. CEIPP none informative",
+    "validation": "all examples previously inspected",
+    "dependencies": [],
+    "confidence": "unsupported globally",
+    "next": "same-face matched neighboring controls",
+    "reject": "different left bases across families"
+  },
+  {
+    "id": "W4",
+    "description": "Rare-mark distribution and gap geometry identify function robustly",
+    "assumptions": "Synthetic placements approximate held texts",
+    "reading": "no historical assignment",
+    "support": "above chance discrimination in the eight-role benchmark",
+    "against": "strong dependence on single host and geometry channels",
+    "prediction": "retain at least 80 percent recall across genres under stress",
+    "results": "4 marks on chants 51.9 percent overall, fresh detached detail 77.8 to 12.5 percent under combined changes",
+    "validation": "frozen simulation and fresh stress seeds, repeated texts",
+    "dependencies": [],
+    "confidence": "unsupported at sparse counts",
+    "next": "match host and geometry distributions across rivals",
+    "reject": "poor transfer with altered host or spatial measurement"
+  },
+  {
+    "id": "SP4",
+    "description": "All five numbers share a visible 008 motif",
+    "assumptions": "Local shape recognizable from Mamari examples",
+    "reading": "Possible graphic component",
+    "support": "Exploratory free ring and pointed outline on 081 and 553",
+    "against": "0/9 carriers above cutoff in both editions",
+    "prediction": "Recognizable motif in blinded views",
+    "results": "3/25 held-out positives and 1/7 same-series code 8 detected",
+    "validation": "Template calibration failed. SP6 supports only the radial outline on 081 and 553. Ring calibration failed.",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "inconclusive",
+    "next": "Test loss of radial points against physical evidence for 551 and the 554 comparison. See SP7 and SP8.",
+    "reject": "Reliable controls with systematically absent motif reject visual extension"
+  },
+  {
+    "id": "SP5",
+    "description": "Every 15 22 requires h8 within two following positions",
+    "assumptions": "Includes open tails",
+    "reading": "Unconditional continuation",
+    "support": "17/18 versus 13/237 after other 22",
+    "against": "Pr05/88 continues 67 15",
+    "prediction": "Every complete pair of positions contains a carrier",
+    "results": "One counterexample in CEIPP, Barthel and Fischer",
+    "validation": "Exposed series",
+    "dependencies": [
+      "SP1"
+    ],
+    "confidence": "rejected as universal in transcription",
+    "next": "Verify terminal transition on P",
+    "reject": "Any intact exception suffices"
+  },
+  {
+    "id": "SP8",
+    "description": "Four or more points persist in every 551 and occupy the same repeated position",
+    "assumptions": "Exclude stem and arm from point counts",
+    "reading": "Literal invariant 008 motif",
+    "support": "Both Aa01 examples pass",
+    "against": "Eight T including every 551d. H reverses P and Q in the 03 passage",
+    "prediction": "All joint R and consistent order",
+    "results": "6/14 R. H R,T versus P and Q T,R",
+    "validation": "Selected repeated passages in one cluster",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "rejected in Barthel masks",
+    "next": "See SP9. Obtain full-margin registered relief of Qr03/47 and /56, then H.",
+    "reject": "Any unambiguous T defeats universal R"
+  },
+  {
+    "id": "SP9",
+    "description": "The line 03 reversal in 551 point counts survives on the wood",
+    "assumptions": "Published reproductions retain point boundaries",
+    "reading": "Possible variable graphic realization",
+    "support": "Both readers called Hr03/76 three points",
+    "against": "Qr03/56 split R versus T. Neither P site resolved. No print passed both controls",
+    "prediction": "H R,T versus P and Q T,R",
+    "results": "One joint target count in six. H 0/2, P 0/2, Q 1/2 controls. See print551/results.json",
+    "validation": "Two masked AI readers on prints. No relief evidence",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "unresolved",
+    "next": "Masked registered relief of both Q positions with calibrated controls",
+    "reject": "Clear opposing counts on verified surfaces reject the exact sequence"
+  },
+  {
+    "id": "SP10",
+    "description": "Three-point forms consistently have less horizontal space within each line 03 pair",
+    "assumptions": "Neighbor box gap over mean flank height proxies available room",
+    "reading": "Spatial accommodation",
+    "support": "Q supports in Barthel and P in Fischer",
+    "against": "No pair supports in both editions",
+    "prediction": "R opening greater than T in every pair",
+    "results": "1/3 per edition. All flanked comparisons 26/42 and 20/42. See print551/spacing.json",
+    "validation": "Post-scoring drawing diagnostic with fixed Barthel classes",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "rejected as consistent drawing rule",
+    "next": "Check groove clearance on relief if available",
+    "reject": "Any nonpositive R minus T difference rejects strict rule"
+  },
+  {
+    "id": "SY3",
+    "description": "Catalogue order predicts compound edges across families better than marginal frequencies",
+    "assumptions": "Single-label context transfer",
+    "reading": "Possible ordered writing",
+    "support": "Forward beats reverse by 0.365 bits in CEIPP",
+    "against": "Loss of 1.910 bits to marginal. Outside shared cluster directional gain disappears",
+    "prediction": "Positive absolute and directional gains across splits",
+    "results": "749/885 scored, 150 types. Known chants gain 2.481 directionally despite absolute loss",
+    "validation": "Held-family retrospective with controls",
+    "dependencies": [],
+    "confidence": "failed for primary model",
+    "next": "Test on reliably segmented new text",
+    "reject": "Nonpositive gains against either control"
+  },
+  {
+    "id": "SY4",
+    "description": "Reverse 551 transfers to the 52 … 3 frame",
+    "assumptions": "h381 precedes h8",
+    "reading": "Candidate local ordering",
+    "support": "Ab03 alternative agrees with 5.978-bit reverse advantage",
+    "against": "Remove C and order ties. Across units overall tie",
+    "prediction": "Reverse wins after removing any one training object",
+    "results": "8 contexts, both orders below marginal overall",
+    "validation": "Previously seen parallel and exposed C evidence",
+    "dependencies": [
+      "SP7"
+    ],
+    "confidence": "unsupported as general order",
+    "next": "New independent exterior contexts",
+    "reject": "Tie after removing C defeats robustness"
+  },
+  {
+    "id": "SY5",
+    "description": "205 and 215 alternate in the same 4 64 22 X 381 9 slot",
+    "assumptions": "B and N comparable passages",
+    "reading": "Possible additional raised arm",
+    "support": "Masked B both, N right only",
+    "against": "No independent matching environment, 215 arm exceptions",
+    "prediction": "Variation repeats elsewhere in the same frame",
+    "results": "One of ten different-center pairs with shared labels. 2508/9999 shuffles have overlap",
+    "validation": "Drawing check only",
+    "dependencies": [],
+    "confidence": "candidate graphic alternation",
+    "next": "Check a new occurrence with complete arms",
+    "reject": "Revised alignment or absence of arm difference on verified surfaces"
+  },
+  {
+    "id": "SY6",
+    "description": "Da06/18 is a 22 before the proposed 243",
+    "assumptions": "Slot registration and one sign, 243 correctly identified",
+    "reading": "Conditional 22 candidate only",
+    "support": "Both masked readers saw a tapered end. Groove spacing 48 to 34 pixels",
+    "against": "Closure unresolved, reference 22 interior mismatch and tapered 50 controls",
+    "prediction": "Independent intact morphology should distinguish 22 from narrow alternatives",
+    "results": "45/45 settings narrow by 11–20 pixels. Primary gate failed. See da6/README.md",
+    "validation": "Blinded readers on same INSCRIBE geometry as published reading. No edit to transcript",
+    "dependencies": [
+      "SY1"
+    ],
+    "confidence": "unresolved",
+    "next": "Specialist examination with damage-matched alternatives",
+    "reject": "A secure alternative in that position refutes this prediction"
   }
 ]

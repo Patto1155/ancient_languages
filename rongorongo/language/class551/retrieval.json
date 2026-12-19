@@ -1,0 +1,304 @@
+{
+  "barthel": {
+    "n": 4868,
+    "top": [
+      {
+        "id": "barthel/Ia04/0038",
+        "code": "326",
+        "nearest": "barthel/Hr05/0079",
+        "score": 0.780933
+      },
+      {
+        "id": "barthel/Sb08/0022",
+        "code": "381",
+        "nearest": "barthel/Hr05/0079",
+        "score": 0.779063
+      },
+      {
+        "id": "barthel/Sa05/0059",
+        "code": "301",
+        "nearest": "barthel/Hr05/0079",
+        "score": 0.778445
+      },
+      {
+        "id": "barthel/Ia06/0036",
+        "code": "302",
+        "nearest": "barthel/Hr05/0079",
+        "score": 0.777325
+      },
+      {
+        "id": "barthel/Ia10/0137",
+        "code": "12",
+        "nearest": "barthel/Hr05/0084",
+        "score": 0.777202
+      },
+      {
+        "id": "barthel/Ia01/0137",
+        "code": "305",
+        "nearest": "barthel/Hr05/0079",
+        "score": 0.775939
+      },
+      {
+        "id": "barthel/Ia06/0091",
+        "code": "381",
+        "nearest": "barthel/Qr03/0056",
+        "score": 0.775139
+      },
+      {
+        "id": "barthel/Ia08/0050",
+        "code": "381",
+        "nearest": "barthel/Qr03/0056",
+        "score": 0.774507
+      },
+      {
+        "id": "barthel/Ia01/0052",
+        "code": "381",
+        "nearest": "barthel/Qr05/0060",
+        "score": 0.774152
+      },
+      {
+        "id": "barthel/Ia05/0130",
+        "code": "518",
+        "nearest": "barthel/Pr03/0059",
+        "score": 0.77385
+      }
+    ],
+    "held": [
+      {
+        "id": "barthel/Aa01/0022",
+        "code": "551",
+        "nearest": "barthel/Qr05/0068",
+        "score": 0.689631
+      },
+      {
+        "id": "barthel/Aa01/0027",
+        "code": "551",
+        "nearest": "barthel/Qr03/0056",
+        "score": 0.657091
+      },
+      {
+        "id": "barthel/Hr03/0067",
+        "code": "551",
+        "nearest": "barthel/Pr03/0068",
+        "score": 0.805047
+      },
+      {
+        "id": "barthel/Hr03/0076",
+        "code": "551",
+        "nearest": "barthel/Pr03/0068",
+        "score": 0.779604
+      },
+      {
+        "id": "barthel/Hr05/0079",
+        "code": "551",
+        "nearest": "barthel/Qr05/0060",
+        "score": 0.833839
+      },
+      {
+        "id": "barthel/Hr05/0084",
+        "code": "551",
+        "nearest": "barthel/Qr05/0064",
+        "score": 0.802485
+      },
+      {
+        "id": "barthel/Hr06/0001",
+        "code": "551",
+        "nearest": "barthel/Qr05/0060",
+        "score": 0.853013
+      },
+      {
+        "id": "barthel/Pr03/0059",
+        "code": "551",
+        "nearest": "barthel/Hr03/0067",
+        "score": 0.7498
+      },
+      {
+        "id": "barthel/Pr03/0068",
+        "code": "551",
+        "nearest": "barthel/Hr03/0067",
+        "score": 0.805047
+      },
+      {
+        "id": "barthel/Qr03/0047",
+        "code": "551",
+        "nearest": "barthel/Hr06/0001",
+        "score": 0.800806
+      },
+      {
+        "id": "barthel/Qr03/0056",
+        "code": "551",
+        "nearest": "barthel/Hr05/0079",
+        "score": 0.823733
+      },
+      {
+        "id": "barthel/Qr05/0060",
+        "code": "551",
+        "nearest": "barthel/Hr06/0001",
+        "score": 0.853013
+      },
+      {
+        "id": "barthel/Qr05/0064",
+        "code": "551",
+        "nearest": "barthel/Hr05/0084",
+        "score": 0.802485
+      },
+      {
+        "id": "barthel/Qr05/0068",
+        "code": "551",
+        "nearest": "barthel/Hr06/0001",
+        "score": 0.740473
+      }
+    ]
+  },
+  "fischer": {
+    "n": 5060,
+    "top": [
+      {
+        "id": "fischer/Ia01/0024",
+        "code": "396",
+        "nearest": "fischer/Hr05/0079",
+        "score": 0.819102
+      },
+      {
+        "id": "fischer/Ia02/0043",
+        "code": "306",
+        "nearest": "fischer/Hr05/0079",
+        "score": 0.809741
+      },
+      {
+        "id": "fischer/Ia05/0131",
+        "code": "518",
+        "nearest": "fischer/Pr03/0059",
+        "score": 0.806684
+      },
+      {
+        "id": "fischer/Ia01/0052",
+        "code": "381",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.798331
+      },
+      {
+        "id": "fischer/La01/0011",
+        "code": "376",
+        "nearest": "fischer/Hr05/0079",
+        "score": 0.796249
+      },
+      {
+        "id": "fischer/Ia01/0170",
+        "code": "202",
+        "nearest": "fischer/Hr05/0079",
+        "score": 0.79426
+      },
+      {
+        "id": "fischer/Ia02/0007",
+        "code": "381",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.790949
+      },
+      {
+        "id": "fischer/Ia03/0163",
+        "code": "304",
+        "nearest": "fischer/Hr05/0079",
+        "score": 0.784769
+      },
+      {
+        "id": "fischer/Ia10/0008",
+        "code": "381",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.78353
+      },
+      {
+        "id": "fischer/Ia01/0046",
+        "code": "376",
+        "nearest": "fischer/Hr05/0079",
+        "score": 0.781825
+      }
+    ],
+    "held": [
+      {
+        "id": "fischer/Aa01/0022",
+        "code": "551",
+        "nearest": "fischer/Hr03/0076",
+        "score": 0.664616
+      },
+      {
+        "id": "fischer/Aa01/0027",
+        "code": "551",
+        "nearest": "fischer/Qr05/0069",
+        "score": 0.657168
+      },
+      {
+        "id": "fischer/Hr03/0067",
+        "code": "551",
+        "nearest": "fischer/Qr03/0056",
+        "score": 0.742154
+      },
+      {
+        "id": "fischer/Hr03/0076",
+        "code": "551",
+        "nearest": "fischer/Qr05/0061",
+        "score": 0.786065
+      },
+      {
+        "id": "fischer/Hr05/0079",
+        "code": "551",
+        "nearest": "fischer/Qr05/0065",
+        "score": 0.886842
+      },
+      {
+        "id": "fischer/Hr05/0084",
+        "code": "551",
+        "nearest": "fischer/Qr05/0065",
+        "score": 0.907528
+      },
+      {
+        "id": "fischer/Hr06/0001",
+        "code": "551",
+        "nearest": "fischer/Qr05/0065",
+        "score": 0.904836
+      },
+      {
+        "id": "fischer/Pr03/0059",
+        "code": "551",
+        "nearest": "fischer/Hr03/0076",
+        "score": 0.731666
+      },
+      {
+        "id": "fischer/Pr03/0068",
+        "code": "551",
+        "nearest": "fischer/Qr03/0056",
+        "score": 0.744814
+      },
+      {
+        "id": "fischer/Qr03/0047",
+        "code": "551",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.767645
+      },
+      {
+        "id": "fischer/Qr03/0056",
+        "code": "551",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.83746
+      },
+      {
+        "id": "fischer/Qr05/0061",
+        "code": "551",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.906928
+      },
+      {
+        "id": "fischer/Qr05/0065",
+        "code": "551",
+        "nearest": "fischer/Hr05/0084",
+        "score": 0.907528
+      },
+      {
+        "id": "fischer/Qr05/0069",
+        "code": "551",
+        "nearest": "fischer/Hr06/0001",
+        "score": 0.81083
+      }
+    ]
+  }
+}

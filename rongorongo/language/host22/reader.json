@@ -1,0 +1,11 @@
+{
+  "scope": "One masked model run on six historical print crops selected by an informed investigator. Only the six images and scoring rubric supplied.",
+  "panels": [
+    {"id":0,"mark":"absent"},
+    {"id":1,"mark":"complex","gap":"clear","note":"Internal dark structure, strokes blurred"},
+    {"id":2,"mark":"simple oval","gap":"uncertain","note":"Appears to meet the limb, tiny gap unresolved"},
+    {"id":3,"mark":"absent"},
+    {"id":4,"mark":"absent"},
+    {"id":5,"mark":"simple oval","gap":"clear"}
+  ]
+}

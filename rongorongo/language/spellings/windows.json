@@ -1,0 +1,2492 @@
+{
+  "ceipp": {
+    "1_2": {
+      "counts": {
+        "external": {
+          "miss": 148,
+          "forward": 2
+        },
+        "shared": {
+          "miss": 188,
+          "reverse": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Hr07",
+            48,
+            343
+          ],
+          "target": [
+            "Ca03",
+            4,
+            [
+              254,
+              63
+            ]
+          ],
+          "flanks": [
+            22,
+            5
+          ],
+          "pred": [
+            "h256",
+            "h63"
+          ],
+          "obs": [
+            "h256",
+            "h63"
+          ],
+          "call": "forward",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr07",
+            10,
+            343
+          ],
+          "target": [
+            "Ca03",
+            4,
+            [
+              254,
+              63
+            ]
+          ],
+          "flanks": [
+            22,
+            5
+          ],
+          "pred": [
+            "h256",
+            "h63"
+          ],
+          "obs": [
+            "h256",
+            "h63"
+          ],
+          "call": "forward",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr03",
+            67,
+            551
+          ],
+          "target": [
+            "Ab03",
+            31,
+            [
+              741,
+              8
+            ]
+          ],
+          "flanks": [
+            52,
+            3
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h381",
+            "h8"
+          ],
+          "call": "reverse",
+          "group": "shared",
+          "same_unit": false
+        }
+      ]
+    },
+    "1_1": {
+      "counts": {
+        "external": {
+          "miss": 169,
+          "last": 4,
+          "first": 5
+        },
+        "shared": {
+          "miss": 178,
+          "last": 12,
+          "first": 18
+        }
+      },
+      "examples": []
+    },
+    "2_2": {
+      "counts": {
+        "shared": {
+          "miss": 5,
+          "repeat": 1,
+          "forward": 1
+        },
+        "external": {
+          "miss": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Gr06",
+            24,
+            371
+          ],
+          "target": [
+            "Ev04",
+            29,
+            [
+              607,
+              650
+            ]
+          ],
+          "flanks": [
+            1,
+            607,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h61"
+          ],
+          "obs": [
+            "h607",
+            "h660"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Ev04",
+            38,
+            376
+          ],
+          "target": [
+            "Kv02",
+            7,
+            [
+              3,
+              62
+            ]
+          ],
+          "flanks": [
+            380,
+            1,
+            1,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h6"
+          ],
+          "obs": [
+            "h3",
+            "h62"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Hr05",
+            67,
+            100
+          ],
+          "target": [
+            "Pr05",
+            41,
+            [
+              22,
+              22
+            ]
+          ],
+          "flanks": [
+            1,
+            66,
+            66,
+            9
+          ],
+          "pred": [
+            "h22",
+            "h22"
+          ],
+          "obs": [
+            "h22",
+            "h22"
+          ],
+          "call": "repeat",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Hv04",
+            8,
+            560
+          ],
+          "target": [
+            "Pv06",
+            5,
+            [
+              600,
+              69
+            ]
+          ],
+          "flanks": [
+            600,
+            200,
+            200,
+            560
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h600",
+            "h69"
+          ],
+          "call": "forward",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Qr05",
+            62,
+            551
+          ],
+          "target": [
+            "Pr05",
+            60,
+            [
+              81,
+              61
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            13,
+            15
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h8",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Qr05",
+            66,
+            551
+          ],
+          "target": [
+            "Pr05",
+            65,
+            [
+              8,
+              61
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            200,
+            15
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h8",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Qv08",
+            35,
+            540
+          ],
+          "target": [
+            "Pv07",
+            47,
+            [
+              43,
+              246
+            ]
+          ],
+          "flanks": [
+            45,
+            711,
+            45,
+            711
+          ],
+          "pred": [
+            "h200",
+            "h79"
+          ],
+          "obs": [
+            "h40",
+            "h256"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Sa05",
+            54,
+            301
+          ],
+          "target": [
+            "Gr01",
+            6,
+            [
+              45,
+              61
+            ]
+          ],
+          "flanks": [
+            739,
+            522,
+            9,
+            260
+          ],
+          "pred": [
+            "h200",
+            "h61"
+          ],
+          "obs": [
+            "h45",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        }
+      ]
+    },
+    "2_1": {
+      "counts": {
+        "shared": {
+          "miss": 4,
+          "last": 4,
+          "first": 4
+        },
+        "external": {
+          "miss": 2
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Er04",
+            45,
+            520
+          ],
+          "target": [
+            "Bv11",
+            22,
+            [
+              380
+            ]
+          ],
+          "flanks": [
+            191,
+            48,
+            44,
+            7
+          ],
+          "pred": [
+            "h200",
+            "h522"
+          ],
+          "obs": [
+            "h381"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Na04",
+            20,
+            584
+          ],
+          "target": [
+            "Gr06",
+            44,
+            [
+              66
+            ]
+          ],
+          "flanks": [
+            290,
+            1,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h69"
+          ],
+          "obs": [
+            "h66"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Na04",
+            20,
+            584
+          ],
+          "target": [
+            "Kv03",
+            26,
+            [
+              9
+            ]
+          ],
+          "flanks": [
+            290,
+            1,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h69"
+          ],
+          "obs": [
+            "h9"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr02",
+            23,
+            431
+          ],
+          "target": [
+            "Hr02",
+            33,
+            [
+              430
+            ]
+          ],
+          "flanks": [
+            50,
+            2,
+            65,
+            1
+          ],
+          "pred": [
+            "h10",
+            "h430"
+          ],
+          "obs": [
+            "h430"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr02",
+            26,
+            431
+          ],
+          "target": [
+            "Hr02",
+            36,
+            [
+              631
+            ]
+          ],
+          "flanks": [
+            65,
+            1,
+            65,
+            1
+          ],
+          "pred": [
+            "h10",
+            "h430"
+          ],
+          "obs": [
+            "h430"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr04",
+            38,
+            614
+          ],
+          "target": [
+            "Qr04",
+            6,
+            [
+              600
+            ]
+          ],
+          "flanks": [
+            600,
+            121,
+            600,
+            600
+          ],
+          "pred": [
+            "h778",
+            "h600"
+          ],
+          "obs": [
+            "h600"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr06",
+            10,
+            82
+          ],
+          "target": [
+            "Pr05",
+            75,
+            [
+              8
+            ]
+          ],
+          "flanks": [
+            22,
+            5,
+            15,
+            22
+          ],
+          "pred": [
+            "h45",
+            "h8"
+          ],
+          "obs": [
+            "h8"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr09",
+            12,
+            405
+          ],
+          "target": [
+            "Hr09",
+            51,
+            [
+              400
+            ]
+          ],
+          "flanks": [
+            214,
+            1,
+            755,
+            6
+          ],
+          "pred": [
+            "h600",
+            "h10"
+          ],
+          "obs": [
+            "h600"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr09",
+            22,
+            206
+          ],
+          "target": [
+            "Hr10",
+            6,
+            [
+              70
+            ]
+          ],
+          "flanks": [
+            61,
+            386,
+            91,
+            91
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h70"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr12",
+            18,
+            305
+          ],
+          "target": [
+            "Pv02",
+            7,
+            [
+              300
+            ]
+          ],
+          "flanks": [
+            600,
+            326,
+            9,
+            308
+          ],
+          "pred": [
+            "h200",
+            "h10"
+          ],
+          "obs": [
+            "h200"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hv02",
+            26,
+            205
+          ],
+          "target": [
+            "Qv05",
+            6,
+            [
+              200
+            ]
+          ],
+          "flanks": [
+            87,
+            62,
+            700,
+            61
+          ],
+          "pred": [
+            "h200",
+            "h10"
+          ],
+          "obs": [
+            "h200"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv07",
+            85,
+            464
+          ],
+          "target": [
+            "Hv06",
+            22,
+            [
+              344
+            ]
+          ],
+          "flanks": [
+            1,
+            77,
+            78,
+            78
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h256"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv08",
+            80,
+            464
+          ],
+          "target": [
+            "Hv07",
+            37,
+            [
+              309
+            ]
+          ],
+          "flanks": [
+            3,
+            180,
+            6,
+            3
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h208"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv09",
+            35,
+            245
+          ],
+          "target": [
+            "Hv08",
+            6,
+            [
+              254
+            ]
+          ],
+          "flanks": [
+            2,
+            10,
+            79,
+            1
+          ],
+          "pred": [
+            "h256",
+            "h10"
+          ],
+          "obs": [
+            "h256"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        }
+      ]
+    },
+    "3_2": {
+      "counts": {
+        "shared": {
+          "forward": 1,
+          "miss": 1
+        },
+        "external": {
+          "miss": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Hv04",
+            8,
+            560
+          ],
+          "target": [
+            "Pv06",
+            5,
+            [
+              600,
+              69
+            ]
+          ],
+          "flanks": [
+            209,
+            600,
+            200,
+            200,
+            560,
+            1
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h600",
+            "h69"
+          ],
+          "call": "forward",
+          "group": "shared",
+          "same_unit": true
+        }
+      ]
+    },
+    "3_1": {
+      "counts": {
+        "shared": {
+          "last": 1,
+          "first": 2,
+          "miss": 1
+        }
+      },
+      "examples": []
+    }
+  },
+  "barthel": {
+    "1_2": {
+      "counts": {
+        "external": {
+          "miss": 144
+        },
+        "shared": {
+          "miss": 185,
+          "reverse": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Pr03",
+            68,
+            551
+          ],
+          "target": [
+            "Ab03",
+            31,
+            [
+              741,
+              8
+            ]
+          ],
+          "flanks": [
+            52,
+            3
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h381",
+            "h8"
+          ],
+          "call": "reverse",
+          "group": "shared",
+          "same_unit": false
+        }
+      ]
+    },
+    "1_1": {
+      "counts": {
+        "external": {
+          "miss": 164,
+          "last": 4,
+          "first": 5
+        },
+        "shared": {
+          "miss": 163,
+          "last": 8,
+          "first": 18
+        }
+      },
+      "examples": []
+    },
+    "2_2": {
+      "counts": {
+        "shared": {
+          "miss": 4,
+          "repeat": 1,
+          "forward": 1
+        },
+        "external": {
+          "miss": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Gr06",
+            24,
+            371
+          ],
+          "target": [
+            "Ev04",
+            29,
+            [
+              607,
+              650
+            ]
+          ],
+          "flanks": [
+            1,
+            607,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h61"
+          ],
+          "obs": [
+            "h607",
+            "h660"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Hr05",
+            69,
+            100
+          ],
+          "target": [
+            "Pr05",
+            41,
+            [
+              22,
+              22
+            ]
+          ],
+          "flanks": [
+            1,
+            66,
+            66,
+            9
+          ],
+          "pred": [
+            "h22",
+            "h22"
+          ],
+          "obs": [
+            "h22",
+            "h22"
+          ],
+          "call": "repeat",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Hv04",
+            8,
+            560
+          ],
+          "target": [
+            "Pv06",
+            5,
+            [
+              600,
+              69
+            ]
+          ],
+          "flanks": [
+            600,
+            200,
+            200,
+            560
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h600",
+            "h69"
+          ],
+          "call": "forward",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Qr05",
+            64,
+            551
+          ],
+          "target": [
+            "Pr05",
+            60,
+            [
+              81,
+              61
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            13,
+            15
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h8",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Qr05",
+            68,
+            551
+          ],
+          "target": [
+            "Pr05",
+            65,
+            [
+              8,
+              61
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            200,
+            15
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h8",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Qv08",
+            34,
+            540
+          ],
+          "target": [
+            "Pv07",
+            47,
+            [
+              246,
+              43
+            ]
+          ],
+          "flanks": [
+            45,
+            711,
+            45,
+            711
+          ],
+          "pred": [
+            "h200",
+            "h79"
+          ],
+          "obs": [
+            "h256",
+            "h40"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Sa05",
+            59,
+            301
+          ],
+          "target": [
+            "Gr01",
+            7,
+            [
+              45,
+              61
+            ]
+          ],
+          "flanks": [
+            739,
+            522,
+            9,
+            260
+          ],
+          "pred": [
+            "h200",
+            "h61"
+          ],
+          "obs": [
+            "h45",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": false
+        }
+      ]
+    },
+    "2_1": {
+      "counts": {
+        "shared": {
+          "miss": 5,
+          "last": 3,
+          "first": 4
+        },
+        "external": {
+          "miss": 2
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Er04",
+            45,
+            520
+          ],
+          "target": [
+            "Bv11",
+            22,
+            [
+              380
+            ]
+          ],
+          "flanks": [
+            191,
+            48,
+            44,
+            7
+          ],
+          "pred": [
+            "h200",
+            "h522"
+          ],
+          "obs": [
+            "h381"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Na04",
+            19,
+            584
+          ],
+          "target": [
+            "Gr06",
+            44,
+            [
+              66
+            ]
+          ],
+          "flanks": [
+            290,
+            1,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h69"
+          ],
+          "obs": [
+            "h66"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Na04",
+            19,
+            584
+          ],
+          "target": [
+            "Kv03",
+            26,
+            [
+              9
+            ]
+          ],
+          "flanks": [
+            290,
+            1,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h69"
+          ],
+          "obs": [
+            "h9"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr02",
+            24,
+            431
+          ],
+          "target": [
+            "Hr02",
+            33,
+            [
+              430
+            ]
+          ],
+          "flanks": [
+            50,
+            2,
+            65,
+            1
+          ],
+          "pred": [
+            "h10",
+            "h430"
+          ],
+          "obs": [
+            "h430"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr02",
+            27,
+            431
+          ],
+          "target": [
+            "Hr02",
+            36,
+            [
+              631
+            ]
+          ],
+          "flanks": [
+            65,
+            1,
+            65,
+            1
+          ],
+          "pred": [
+            "h10",
+            "h430"
+          ],
+          "obs": [
+            "h430"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr06",
+            9,
+            82
+          ],
+          "target": [
+            "Pr05",
+            74,
+            [
+              8
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            5,
+            15
+          ],
+          "pred": [
+            "h45",
+            "h8"
+          ],
+          "obs": [
+            "h8"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr09",
+            12,
+            405
+          ],
+          "target": [
+            "Hr09",
+            51,
+            [
+              400
+            ]
+          ],
+          "flanks": [
+            214,
+            1,
+            755,
+            6
+          ],
+          "pred": [
+            "h600",
+            "h10"
+          ],
+          "obs": [
+            "h600"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr09",
+            22,
+            206
+          ],
+          "target": [
+            "Hr10",
+            6,
+            [
+              70
+            ]
+          ],
+          "flanks": [
+            61,
+            386,
+            91,
+            91
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h70"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr12",
+            18,
+            305
+          ],
+          "target": [
+            "Pv02",
+            8,
+            [
+              300
+            ]
+          ],
+          "flanks": [
+            600,
+            326,
+            9,
+            308
+          ],
+          "pred": [
+            "h200",
+            "h10"
+          ],
+          "obs": [
+            "h200"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hv02",
+            29,
+            205
+          ],
+          "target": [
+            "Qv05",
+            6,
+            [
+              200
+            ]
+          ],
+          "flanks": [
+            87,
+            62,
+            700,
+            61
+          ],
+          "pred": [
+            "h200",
+            "h10"
+          ],
+          "obs": [
+            "h200"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv06",
+            11,
+            560
+          ],
+          "target": [
+            "Hv04",
+            13,
+            [
+              532
+            ]
+          ],
+          "flanks": [
+            1,
+            200,
+            70,
+            200
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h532"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv07",
+            85,
+            464
+          ],
+          "target": [
+            "Hv06",
+            22,
+            [
+              346
+            ]
+          ],
+          "flanks": [
+            1,
+            77,
+            78,
+            78
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h256"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv08",
+            80,
+            464
+          ],
+          "target": [
+            "Hv07",
+            37,
+            [
+              309
+            ]
+          ],
+          "flanks": [
+            3,
+            180,
+            6,
+            3
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h208"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv09",
+            35,
+            245
+          ],
+          "target": [
+            "Hv08",
+            6,
+            [
+              254
+            ]
+          ],
+          "flanks": [
+            2,
+            10,
+            79,
+            1
+          ],
+          "pred": [
+            "h256",
+            "h10"
+          ],
+          "obs": [
+            "h256"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        }
+      ]
+    },
+    "3_2": {
+      "counts": {
+        "shared": {
+          "forward": 1,
+          "miss": 1
+        },
+        "external": {
+          "miss": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Hv04",
+            8,
+            560
+          ],
+          "target": [
+            "Pv06",
+            5,
+            [
+              600,
+              69
+            ]
+          ],
+          "flanks": [
+            209,
+            600,
+            200,
+            200,
+            560,
+            1
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h600",
+            "h69"
+          ],
+          "call": "forward",
+          "group": "shared",
+          "same_unit": false
+        }
+      ]
+    },
+    "3_1": {
+      "counts": {
+        "shared": {
+          "last": 1,
+          "first": 2,
+          "miss": 1
+        }
+      },
+      "examples": []
+    }
+  },
+  "fischer": {
+    "1_2": {
+      "counts": {
+        "external": {
+          "miss": 159
+        },
+        "shared": {
+          "miss": 186,
+          "reverse": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Pr03",
+            68,
+            551
+          ],
+          "target": [
+            "Ab03",
+            31,
+            [
+              741,
+              8
+            ]
+          ],
+          "flanks": [
+            52,
+            3
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h381",
+            "h8"
+          ],
+          "call": "reverse",
+          "group": "shared",
+          "same_unit": false
+        }
+      ]
+    },
+    "1_1": {
+      "counts": {
+        "external": {
+          "miss": 167,
+          "last": 6,
+          "first": 9
+        },
+        "shared": {
+          "miss": 162,
+          "last": 8,
+          "first": 19
+        }
+      },
+      "examples": []
+    },
+    "2_2": {
+      "counts": {
+        "shared": {
+          "miss": 4,
+          "repeat": 1,
+          "forward": 1
+        },
+        "external": {
+          "miss": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Gr06",
+            24,
+            371
+          ],
+          "target": [
+            "Ev04",
+            29,
+            [
+              607,
+              650
+            ]
+          ],
+          "flanks": [
+            1,
+            607,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h61"
+          ],
+          "obs": [
+            "h607",
+            "h660"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Hr05",
+            69,
+            100
+          ],
+          "target": [
+            "Pr05",
+            41,
+            [
+              22,
+              22
+            ]
+          ],
+          "flanks": [
+            1,
+            66,
+            66,
+            9
+          ],
+          "pred": [
+            "h22",
+            "h22"
+          ],
+          "obs": [
+            "h22",
+            "h22"
+          ],
+          "call": "repeat",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Hv04",
+            8,
+            560
+          ],
+          "target": [
+            "Pv06",
+            5,
+            [
+              600,
+              69
+            ]
+          ],
+          "flanks": [
+            600,
+            200,
+            200,
+            560
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h600",
+            "h69"
+          ],
+          "call": "forward",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Qr05",
+            65,
+            551
+          ],
+          "target": [
+            "Pr05",
+            60,
+            [
+              81,
+              61
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            13,
+            15
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h8",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Qr05",
+            69,
+            551
+          ],
+          "target": [
+            "Pr05",
+            65,
+            [
+              8,
+              61
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            200,
+            15
+          ],
+          "pred": [
+            "h8",
+            "h381"
+          ],
+          "obs": [
+            "h8",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Qv08",
+            35,
+            540
+          ],
+          "target": [
+            "Pv07",
+            48,
+            [
+              246,
+              43
+            ]
+          ],
+          "flanks": [
+            45,
+            711,
+            45,
+            711
+          ],
+          "pred": [
+            "h200",
+            "h79"
+          ],
+          "obs": [
+            "h256",
+            "h40"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": false
+        },
+        {
+          "source": [
+            "Sa05",
+            61,
+            301
+          ],
+          "target": [
+            "Gr01",
+            7,
+            [
+              45,
+              61
+            ]
+          ],
+          "flanks": [
+            739,
+            522,
+            9,
+            260
+          ],
+          "pred": [
+            "h200",
+            "h61"
+          ],
+          "obs": [
+            "h45",
+            "h61"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": false
+        }
+      ]
+    },
+    "2_1": {
+      "counts": {
+        "shared": {
+          "miss": 6,
+          "last": 3,
+          "first": 4
+        },
+        "external": {
+          "miss": 2
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Er04",
+            45,
+            520
+          ],
+          "target": [
+            "Bv11",
+            22,
+            [
+              380
+            ]
+          ],
+          "flanks": [
+            191,
+            48,
+            44,
+            7
+          ],
+          "pred": [
+            "h200",
+            "h522"
+          ],
+          "obs": [
+            "h381"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Kv02",
+            22,
+            371
+          ],
+          "target": [
+            "Gr04",
+            23,
+            [
+              90
+            ]
+          ],
+          "flanks": [
+            1,
+            3,
+            1,
+            380
+          ],
+          "pred": [
+            "h270",
+            "h61"
+          ],
+          "obs": [
+            "h90"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Na04",
+            22,
+            584
+          ],
+          "target": [
+            "Gr06",
+            44,
+            [
+              66
+            ]
+          ],
+          "flanks": [
+            290,
+            1,
+            380,
+            1
+          ],
+          "pred": [
+            "h270",
+            "h69"
+          ],
+          "obs": [
+            "h66"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr02",
+            24,
+            431
+          ],
+          "target": [
+            "Hr02",
+            33,
+            [
+              430
+            ]
+          ],
+          "flanks": [
+            50,
+            2,
+            65,
+            1
+          ],
+          "pred": [
+            "h10",
+            "h430"
+          ],
+          "obs": [
+            "h430"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr02",
+            27,
+            431
+          ],
+          "target": [
+            "Hr02",
+            36,
+            [
+              631
+            ]
+          ],
+          "flanks": [
+            65,
+            1,
+            65,
+            1
+          ],
+          "pred": [
+            "h10",
+            "h430"
+          ],
+          "obs": [
+            "h430"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr06",
+            9,
+            82
+          ],
+          "target": [
+            "Pr05",
+            74,
+            [
+              8
+            ]
+          ],
+          "flanks": [
+            15,
+            22,
+            5,
+            15
+          ],
+          "pred": [
+            "h45",
+            "h8"
+          ],
+          "obs": [
+            "h8"
+          ],
+          "call": "last",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr09",
+            11,
+            405
+          ],
+          "target": [
+            "Hr09",
+            52,
+            [
+              400
+            ]
+          ],
+          "flanks": [
+            214,
+            1,
+            755,
+            6
+          ],
+          "pred": [
+            "h600",
+            "h10"
+          ],
+          "obs": [
+            "h600"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pr09",
+            21,
+            206
+          ],
+          "target": [
+            "Hr10",
+            6,
+            [
+              70
+            ]
+          ],
+          "flanks": [
+            61,
+            386,
+            91,
+            91
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h70"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hr12",
+            18,
+            305
+          ],
+          "target": [
+            "Pv02",
+            8,
+            [
+              300
+            ]
+          ],
+          "flanks": [
+            600,
+            326,
+            9,
+            308
+          ],
+          "pred": [
+            "h200",
+            "h10"
+          ],
+          "obs": [
+            "h200"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Hv02",
+            29,
+            205
+          ],
+          "target": [
+            "Qv05",
+            5,
+            [
+              200
+            ]
+          ],
+          "flanks": [
+            87,
+            62,
+            700,
+            61
+          ],
+          "pred": [
+            "h200",
+            "h10"
+          ],
+          "obs": [
+            "h200"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv06",
+            11,
+            560
+          ],
+          "target": [
+            "Hv04",
+            13,
+            [
+              532
+            ]
+          ],
+          "flanks": [
+            1,
+            200,
+            70,
+            200
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h532"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv07",
+            86,
+            464
+          ],
+          "target": [
+            "Hv06",
+            22,
+            [
+              346
+            ]
+          ],
+          "flanks": [
+            1,
+            77,
+            78,
+            78
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h256"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv08",
+            80,
+            464
+          ],
+          "target": [
+            "Hv07",
+            38,
+            [
+              309
+            ]
+          ],
+          "flanks": [
+            3,
+            180,
+            6,
+            3
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h208"
+          ],
+          "call": "miss",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Pv09",
+            35,
+            245
+          ],
+          "target": [
+            "Hv08",
+            6,
+            [
+              254
+            ]
+          ],
+          "flanks": [
+            2,
+            10,
+            79,
+            1
+          ],
+          "pred": [
+            "h256",
+            "h10"
+          ],
+          "obs": [
+            "h256"
+          ],
+          "call": "first",
+          "group": "shared",
+          "same_unit": true
+        },
+        {
+          "source": [
+            "Oa07",
+            36,
+            306
+          ],
+          "target": [
+            "Pr10",
+            39,
+            [
+              710
+            ]
+          ],
+          "flanks": [
+            700,
+            1,
+            700,
+            700
+          ],
+          "pred": [
+            "h200",
+            "h6"
+          ],
+          "obs": [
+            "h700"
+          ],
+          "call": "miss",
+          "group": "external",
+          "same_unit": true
+        }
+      ]
+    },
+    "3_2": {
+      "counts": {
+        "shared": {
+          "forward": 1,
+          "miss": 1
+        },
+        "external": {
+          "miss": 1
+        }
+      },
+      "examples": [
+        {
+          "source": [
+            "Hv04",
+            8,
+            560
+          ],
+          "target": [
+            "Pv06",
+            5,
+            [
+              600,
+              69
+            ]
+          ],
+          "flanks": [
+            209,
+            600,
+            200,
+            200,
+            560,
+            1
+          ],
+          "pred": [
+            "h600",
+            "h69"
+          ],
+          "obs": [
+            "h600",
+            "h69"
+          ],
+          "call": "forward",
+          "group": "shared",
+          "same_unit": false
+        }
+      ]
+    },
+    "3_1": {
+      "counts": {
+        "shared": {
+          "miss": 2,
+          "last": 1,
+          "first": 2
+        }
+      },
+      "examples": []
+    }
+  }
+}

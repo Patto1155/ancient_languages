@@ -1,0 +1,1000 @@
+{
+  "fold": {
+    "queries": 121,
+    "results": {
+      "last": {
+        "n": 2,
+        "anchored": 0,
+        "related": 2,
+        "hits": [
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "H",
+              "Hr01",
+              39,
+              3,
+              74
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "P",
+              "Pr01",
+              39,
+              3,
+              74
+            ],
+            "related": true,
+            "anchored": false
+          }
+        ]
+      },
+      "first": {
+        "n": 0,
+        "anchored": 0,
+        "related": 0,
+        "hits": []
+      },
+      "middle": {
+        "n": 0,
+        "anchored": 0,
+        "related": 0,
+        "hits": []
+      },
+      "none": {
+        "n": 24,
+        "anchored": 0,
+        "related": 24,
+        "hits": [
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              14,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              68,
+              600,
+              607
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              9,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              52,
+              741,
+              306
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              117,
+              95,
+              216
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              7,
+              661,
+              390
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              77,
+              52,
+              212
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab08",
+              63,
+              5,
+              254
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "H",
+              "Hr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "P",
+              "Pr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "R",
+              "Ra06",
+              31,
+              null,
+              40
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "R",
+              "Ra07",
+              10,
+              4,
+              215
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              14,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              68,
+              600,
+              607
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              9,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              52,
+              741,
+              306
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              117,
+              95,
+              216
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              7,
+              661,
+              390
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              77,
+              52,
+              212
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab08",
+              63,
+              5,
+              254
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "H",
+              "Hr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "P",
+              "Pr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "R",
+              "Ra06",
+              31,
+              null,
+              40
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "R",
+              "Ra07",
+              10,
+              4,
+              215
+            ],
+            "related": true,
+            "anchored": false
+          }
+        ]
+      }
+    }
+  },
+  "raw": {
+    "queries": 121,
+    "results": {
+      "last": {
+        "n": 2,
+        "anchored": 0,
+        "related": 2,
+        "hits": [
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "H",
+              "Hr01",
+              39,
+              3,
+              74
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "P",
+              "Pr01",
+              39,
+              3,
+              74
+            ],
+            "related": true,
+            "anchored": false
+          }
+        ]
+      },
+      "first": {
+        "n": 0,
+        "anchored": 0,
+        "related": 0,
+        "hits": []
+      },
+      "middle": {
+        "n": 0,
+        "anchored": 0,
+        "related": 0,
+        "hits": []
+      },
+      "none": {
+        "n": 24,
+        "anchored": 0,
+        "related": 24,
+        "hits": [
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              14,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              68,
+              600,
+              607
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              9,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              52,
+              741,
+              306
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              117,
+              95,
+              216
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              7,
+              661,
+              390
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              77,
+              52,
+              212
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "A",
+              "Ab08",
+              63,
+              5,
+              254
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "H",
+              "Hr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "P",
+              "Pr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "R",
+              "Ra06",
+              31,
+              null,
+              40
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "B",
+              "Bv04",
+              37,
+              3,
+              1
+            ],
+            "target": [
+              "R",
+              "Ra07",
+              10,
+              4,
+              215
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              14,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab01",
+              68,
+              600,
+              607
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              9,
+              4,
+              300
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              52,
+              741,
+              306
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab02",
+              117,
+              95,
+              216
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              7,
+              661,
+              390
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab07",
+              77,
+              52,
+              212
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "A",
+              "Ab08",
+              63,
+              5,
+              254
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "H",
+              "Hr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "P",
+              "Pr01",
+              39,
+              3,
+              6
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "R",
+              "Ra06",
+              31,
+              null,
+              40
+            ],
+            "related": true,
+            "anchored": false
+          },
+          {
+            "source": [
+              "E",
+              "Ev07",
+              24,
+              92,
+              5
+            ],
+            "target": [
+              "R",
+              "Ra07",
+              10,
+              4,
+              215
+            ],
+            "related": true,
+            "anchored": false
+          }
+        ]
+      }
+    }
+  }
+}

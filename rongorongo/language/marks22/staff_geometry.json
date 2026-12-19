@@ -1,0 +1,1576 @@
+{
+  "method": "Consecutive numbered Barthel Staff drawing slots within a line. 53x covers codes 530\u2013539. Geometry uses native drawing units. Signed x gaps are next left edge minus previous right edge. Ink distance is the minimum Euclidean distance between centers of alpha>=128 pixels mapped back to the drawing. Adjacent values are in left\u2013mark, mark\u2013right order.",
+  "triples": [
+    {
+      "ids": [
+        "barthel/Ia08/0097",
+        "barthel/Ia08/0098",
+        "barthel/Ia08/0099"
+      ],
+      "raw": [
+        "076",
+        "022h",
+        "536s"
+      ],
+      "units": [
+        100,
+        101,
+        102
+      ],
+      "boxes": [
+        [
+          4139.5,
+          51.0,
+          4187.77,
+          99.0
+        ],
+        [
+          4192.4,
+          18.64,
+          4203.13,
+          48.95
+        ],
+        [
+          4204.62,
+          18.05,
+          4307.0,
+          101.19
+        ]
+      ],
+      "flank_x_gap": 16.84,
+      "flank_ink_distance": 19.72,
+      "left_top_minus_right_top": 32.95,
+      "mark_width": 10.73,
+      "mark_height": 30.31,
+      "mark_bottom_minus_right_top": 30.9,
+      "adjacent_x_gaps": [
+        4.63,
+        1.48
+      ],
+      "adjacent_ink_distances": [
+        10.41,
+        17.5
+      ]
+    },
+    {
+      "ids": [
+        "barthel/Ia09/0108",
+        "barthel/Ia09/0109",
+        "barthel/Ia09/0110"
+      ],
+      "raw": [
+        "076",
+        "022h",
+        "530"
+      ],
+      "units": [
+        110,
+        111,
+        112
+      ],
+      "boxes": [
+        [
+          4515.16,
+          24.63,
+          4559.85,
+          96.0
+        ],
+        [
+          4558.2,
+          23.39,
+          4570.53,
+          50.88
+        ],
+        [
+          4577.28,
+          24.0,
+          4641.0,
+          96.0
+        ]
+      ],
+      "flank_x_gap": 17.43,
+      "flank_ink_distance": 17.83,
+      "left_top_minus_right_top": 0.63,
+      "mark_width": 12.33,
+      "mark_height": 27.49,
+      "mark_bottom_minus_right_top": 26.88,
+      "adjacent_x_gaps": [
+        -1.65,
+        6.75
+      ],
+      "adjacent_ink_distances": [
+        9.53,
+        19.74
+      ]
+    },
+    {
+      "ids": [
+        "barthel/Ia11/0034",
+        "barthel/Ia11/0035",
+        "barthel/Ia11/0036"
+      ],
+      "raw": [
+        "076",
+        "022h",
+        "532a"
+      ],
+      "units": [
+        35,
+        36,
+        37
+      ],
+      "boxes": [
+        [
+          1413.91,
+          60.0,
+          1463.93,
+          98.78
+        ],
+        [
+          1472.19,
+          18.7,
+          1482.97,
+          44.63
+        ],
+        [
+          1481.0,
+          20.32,
+          1555.62,
+          104.05
+        ]
+      ],
+      "flank_x_gap": 17.07,
+      "flank_ink_distance": 21.27,
+      "left_top_minus_right_top": 39.68,
+      "mark_width": 10.77,
+      "mark_height": 25.93,
+      "mark_bottom_minus_right_top": 24.31,
+      "adjacent_x_gaps": [
+        8.26,
+        -1.97
+      ],
+      "adjacent_ink_distances": [
+        22.01,
+        17.56
+      ]
+    },
+    {
+      "ids": [
+        "barthel/Ia13/0063",
+        "barthel/Ia13/0064",
+        "barthel/Ia13/0065"
+      ],
+      "raw": [
+        "076",
+        "022h",
+        "530"
+      ],
+      "units": [
+        63,
+        64,
+        65
+      ],
+      "boxes": [
+        [
+          2174.66,
+          58.63,
+          2198.86,
+          100.93
+        ],
+        [
+          2189.12,
+          18.2,
+          2201.05,
+          44.91
+        ],
+        [
+          2207.0,
+          18.11,
+          2276.0,
+          101.07
+        ]
+      ],
+      "flank_x_gap": 8.14,
+      "flank_ink_distance": 9.34,
+      "left_top_minus_right_top": 40.52,
+      "mark_width": 11.93,
+      "mark_height": 26.7,
+      "mark_bottom_minus_right_top": 26.8,
+      "adjacent_x_gaps": [
+        -9.73,
+        5.95
+      ],
+      "adjacent_ink_distances": [
+        13.91,
+        18.48
+      ]
+    }
+  ],
+  "triple_summary": {
+    "count": 4,
+    "flank_x_gap": {
+      "min": 8.14,
+      "median": 16.95,
+      "max": 17.43
+    },
+    "flank_ink_distance": {
+      "min": 9.34,
+      "median": 18.77,
+      "max": 21.27
+    },
+    "left_top_minus_right_top": {
+      "min": 0.63,
+      "median": 36.31,
+      "max": 40.52
+    }
+  },
+  "control_summary": {
+    "count": 41,
+    "flank_x_gap": {
+      "min": -14.62,
+      "median": 2.87,
+      "max": 32.92
+    },
+    "flank_ink_distance": {
+      "min": 3.07,
+      "median": 8.84,
+      "max": 32.99
+    },
+    "left_top_minus_right_top": {
+      "min": -2.72,
+      "median": 3.89,
+      "max": 58.35
+    }
+  },
+  "control_summary_by_matching_right_raw": {
+    "530": {
+      "count": 14,
+      "flank_x_gap": {
+        "min": -14.62,
+        "median": 1.44,
+        "max": 10.33
+      },
+      "flank_ink_distance": {
+        "min": 3.54,
+        "median": 7.96,
+        "max": 15.86
+      },
+      "left_top_minus_right_top": {
+        "min": -0.98,
+        "median": 6.47,
+        "max": 58.35
+      }
+    },
+    "532a": {
+      "count": 11,
+      "flank_x_gap": {
+        "min": -1.91,
+        "median": 3.0,
+        "max": 13.03
+      },
+      "flank_ink_distance": {
+        "min": 4.19,
+        "median": 8.17,
+        "max": 20.1
+      },
+      "left_top_minus_right_top": {
+        "min": -2.72,
+        "median": 2.26,
+        "max": 36.21
+      }
+    },
+    "536s": {
+      "count": 1,
+      "flank_x_gap": {
+        "min": -6.32,
+        "median": -6.32,
+        "max": -6.32
+      },
+      "flank_ink_distance": {
+        "min": 3.55,
+        "median": 3.55,
+        "max": 3.55
+      },
+      "left_top_minus_right_top": {
+        "min": 2.62,
+        "median": 2.62,
+        "max": 2.62
+      }
+    }
+  },
+  "interpretation": "All four marks sit in the upper band, with tops within 1.62 drawing units of the following sign's top. Three overlap a flank's horizontal box projection, and all four have an ink gap on both sides. Three marks are closer in ink distance to 076, one to 53x. The flanking signs in three triples have wider horizontal and ink gaps than every direct control with the same right raw variant. The fourth falls within the same-variant range. The marks occupy upper interstitial space, consistent with detached details or intervening small marks.",
+  "controls": [
+    {
+      "ids": [
+        "barthel/Ia01/0034",
+        "barthel/Ia01/0035"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        34,
+        35
+      ],
+      "boxes": [
+        [
+          1409.5,
+          22.38,
+          1444.0,
+          100.5
+        ],
+        [
+          1438.19,
+          21.69,
+          1519.69,
+          103.91
+        ]
+      ],
+      "flank_x_gap": -5.81,
+      "flank_ink_distance": 5.13,
+      "left_top_minus_right_top": 0.69
+    },
+    {
+      "ids": [
+        "barthel/Ia01/0089",
+        "barthel/Ia01/0090"
+      ],
+      "raw": [
+        "076",
+        "534"
+      ],
+      "units": [
+        89,
+        90
+      ],
+      "boxes": [
+        [
+          3629.0,
+          18.0,
+          3658.91,
+          93.22
+        ],
+        [
+          3654.0,
+          16.59,
+          3719.0,
+          97.97
+        ]
+      ],
+      "flank_x_gap": -4.91,
+      "flank_ink_distance": 3.07,
+      "left_top_minus_right_top": 1.41
+    },
+    {
+      "ids": [
+        "barthel/Ia01/0117",
+        "barthel/Ia01/0118"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        117,
+        118
+      ],
+      "boxes": [
+        [
+          4782.34,
+          23.04,
+          4821.67,
+          94.97
+        ],
+        [
+          4832.0,
+          17.53,
+          4910.98,
+          101.07
+        ]
+      ],
+      "flank_x_gap": 10.33,
+      "flank_ink_distance": 15.86,
+      "left_top_minus_right_top": 5.51
+    },
+    {
+      "ids": [
+        "barthel/Ia02/0049",
+        "barthel/Ia02/0050"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        49,
+        50
+      ],
+      "boxes": [
+        [
+          2057.0,
+          21.49,
+          2098.89,
+          98.94
+        ],
+        [
+          2101.0,
+          20.31,
+          2171.66,
+          98.94
+        ]
+      ],
+      "flank_x_gap": 2.11,
+      "flank_ink_distance": 8.99,
+      "left_top_minus_right_top": 1.18
+    },
+    {
+      "ids": [
+        "barthel/Ia02/0191",
+        "barthel/Ia02/0192"
+      ],
+      "raw": [
+        "076",
+        "532"
+      ],
+      "units": [
+        193,
+        194
+      ],
+      "boxes": [
+        [
+          7464.34,
+          27.14,
+          7496.79,
+          96.91
+        ],
+        [
+          7498.0,
+          23.45,
+          7566.76,
+          101.98
+        ]
+      ],
+      "flank_x_gap": 1.21,
+      "flank_ink_distance": 7.59,
+      "left_top_minus_right_top": 3.68
+    },
+    {
+      "ids": [
+        "barthel/Ia03/0025",
+        "barthel/Ia03/0026"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        27,
+        28
+      ],
+      "boxes": [
+        [
+          957.16,
+          21.96,
+          982.89,
+          91.75
+        ],
+        [
+          984.0,
+          18.0,
+          1053.34,
+          99.59
+        ]
+      ],
+      "flank_x_gap": 1.12,
+      "flank_ink_distance": 8.17,
+      "left_top_minus_right_top": 3.96
+    },
+    {
+      "ids": [
+        "barthel/Ia03/0043",
+        "barthel/Ia03/0044"
+      ],
+      "raw": [
+        "076",
+        "532"
+      ],
+      "units": [
+        45,
+        46
+      ],
+      "boxes": [
+        [
+          1716.5,
+          19.55,
+          1759.06,
+          98.65
+        ],
+        [
+          1770.09,
+          17.69,
+          1836.8,
+          100.52
+        ]
+      ],
+      "flank_x_gap": 11.03,
+      "flank_ink_distance": 14.16,
+      "left_top_minus_right_top": 1.86
+    },
+    {
+      "ids": [
+        "barthel/Ia03/0055",
+        "barthel/Ia03/0056"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        57,
+        58
+      ],
+      "boxes": [
+        [
+          2414.0,
+          20.0,
+          2456.77,
+          89.0
+        ],
+        [
+          2464.0,
+          18.03,
+          2534.98,
+          100.74
+        ]
+      ],
+      "flank_x_gap": 7.23,
+      "flank_ink_distance": 10.84,
+      "left_top_minus_right_top": 1.97
+    },
+    {
+      "ids": [
+        "barthel/Ia04/0039",
+        "barthel/Ia04/0040"
+      ],
+      "raw": [
+        "076",
+        "532"
+      ],
+      "units": [
+        39,
+        40
+      ],
+      "boxes": [
+        [
+          1566.5,
+          63.2,
+          1597.89,
+          95.31
+        ],
+        [
+          1615.0,
+          20.0,
+          1684.0,
+          97.95
+        ]
+      ],
+      "flank_x_gap": 17.11,
+      "flank_ink_distance": 20.56,
+      "left_top_minus_right_top": 43.2
+    },
+    {
+      "ids": [
+        "barthel/Ia04/0044",
+        "barthel/Ia04/0045"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        44,
+        45
+      ],
+      "boxes": [
+        [
+          1833.12,
+          23.16,
+          1877.5,
+          100.94
+        ],
+        [
+          1878.02,
+          18.29,
+          1952.72,
+          99.42
+        ]
+      ],
+      "flank_x_gap": 0.52,
+      "flank_ink_distance": 8.91,
+      "left_top_minus_right_top": 4.87
+    },
+    {
+      "ids": [
+        "barthel/Ia04/0050",
+        "barthel/Ia04/0051"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        50,
+        51
+      ],
+      "boxes": [
+        [
+          2128.81,
+          25.15,
+          2172.0,
+          99.05
+        ],
+        [
+          2170.09,
+          22.0,
+          2250.9,
+          99.97
+        ]
+      ],
+      "flank_x_gap": -1.91,
+      "flank_ink_distance": 4.19,
+      "left_top_minus_right_top": 3.15
+    },
+    {
+      "ids": [
+        "barthel/Ia04/0085",
+        "barthel/Ia04/0086"
+      ],
+      "raw": [
+        "076",
+        "533a"
+      ],
+      "units": [
+        85,
+        86
+      ],
+      "boxes": [
+        [
+          3551.5,
+          60.11,
+          3584.42,
+          94.11
+        ],
+        [
+          3595.35,
+          17.02,
+          3653.51,
+          95.87
+        ]
+      ],
+      "flank_x_gap": 10.93,
+      "flank_ink_distance": 11.44,
+      "left_top_minus_right_top": 43.09
+    },
+    {
+      "ids": [
+        "barthel/Ia04/0137",
+        "barthel/Ia04/0138"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        137,
+        138
+      ],
+      "boxes": [
+        [
+          5646.69,
+          20.08,
+          5681.67,
+          95.85
+        ],
+        [
+          5680.48,
+          19.38,
+          5750.84,
+          95.92
+        ]
+      ],
+      "flank_x_gap": -1.19,
+      "flank_ink_distance": 7.26,
+      "left_top_minus_right_top": 0.7
+    },
+    {
+      "ids": [
+        "barthel/Ia05/0048",
+        "barthel/Ia05/0049"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        48,
+        49
+      ],
+      "boxes": [
+        [
+          1959.53,
+          80.34,
+          1988.81,
+          104.97
+        ],
+        [
+          1974.19,
+          21.99,
+          2045.82,
+          101.0
+        ]
+      ],
+      "flank_x_gap": -14.62,
+      "flank_ink_distance": 5.0,
+      "left_top_minus_right_top": 58.35
+    },
+    {
+      "ids": [
+        "barthel/Ia05/0098",
+        "barthel/Ia05/0099"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        98,
+        99
+      ],
+      "boxes": [
+        [
+          4106.03,
+          22.0,
+          4155.86,
+          91.5
+        ],
+        [
+          4156.0,
+          17.06,
+          4232.51,
+          102.98
+        ]
+      ],
+      "flank_x_gap": 0.14,
+      "flank_ink_distance": 11.34,
+      "left_top_minus_right_top": 4.95
+    },
+    {
+      "ids": [
+        "barthel/Ia06/0025",
+        "barthel/Ia06/0026"
+      ],
+      "raw": [
+        "076",
+        "537"
+      ],
+      "units": [
+        25,
+        26
+      ],
+      "boxes": [
+        [
+          895.19,
+          21.02,
+          943.0,
+          83.0
+        ],
+        [
+          943.0,
+          20.54,
+          1040.7,
+          99.97
+        ]
+      ],
+      "flank_x_gap": 0.0,
+      "flank_ink_distance": 11.7,
+      "left_top_minus_right_top": 0.47
+    },
+    {
+      "ids": [
+        "barthel/Ia06/0057",
+        "barthel/Ia06/0058"
+      ],
+      "raw": [
+        "076",
+        "534b"
+      ],
+      "units": [
+        57,
+        58
+      ],
+      "boxes": [
+        [
+          2341.21,
+          20.05,
+          2371.0,
+          101.98
+        ],
+        [
+          2375.63,
+          19.0,
+          2459.95,
+          103.98
+        ]
+      ],
+      "flank_x_gap": 4.63,
+      "flank_ink_distance": 11.5,
+      "left_top_minus_right_top": 1.05
+    },
+    {
+      "ids": [
+        "barthel/Ia06/0113",
+        "barthel/Ia06/0114"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        113,
+        114
+      ],
+      "boxes": [
+        [
+          4536.81,
+          26.0,
+          4573.9,
+          85.52
+        ],
+        [
+          4569.03,
+          23.74,
+          4649.02,
+          102.96
+        ]
+      ],
+      "flank_x_gap": -4.87,
+      "flank_ink_distance": 7.99,
+      "left_top_minus_right_top": 2.25
+    },
+    {
+      "ids": [
+        "barthel/Ia07/0021",
+        "barthel/Ia07/0022"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        21,
+        22
+      ],
+      "boxes": [
+        [
+          908.09,
+          52.17,
+          936.0,
+          101.6
+        ],
+        [
+          939.39,
+          21.02,
+          1019.92,
+          101.03
+        ]
+      ],
+      "flank_x_gap": 3.39,
+      "flank_ink_distance": 11.18,
+      "left_top_minus_right_top": 31.15
+    },
+    {
+      "ids": [
+        "barthel/Ia07/0106",
+        "barthel/Ia07/0107"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        106,
+        107
+      ],
+      "boxes": [
+        [
+          4192.25,
+          23.0,
+          4230.27,
+          100.59
+        ],
+        [
+          4231.0,
+          23.98,
+          4306.59,
+          99.6
+        ]
+      ],
+      "flank_x_gap": 0.73,
+      "flank_ink_distance": 9.17,
+      "left_top_minus_right_top": -0.98
+    },
+    {
+      "ids": [
+        "barthel/Ia07/0163",
+        "barthel/Ia07/0164"
+      ],
+      "raw": [
+        "076",
+        "534"
+      ],
+      "units": [
+        163,
+        164
+      ],
+      "boxes": [
+        [
+          6779.16,
+          24.14,
+          6824.83,
+          99.67
+        ],
+        [
+          6833.0,
+          18.0,
+          6892.34,
+          92.0
+        ]
+      ],
+      "flank_x_gap": 8.17,
+      "flank_ink_distance": 8.84,
+      "left_top_minus_right_top": 6.14
+    },
+    {
+      "ids": [
+        "barthel/Ia08/0034",
+        "barthel/Ia08/0035"
+      ],
+      "raw": [
+        "076",
+        "531a"
+      ],
+      "units": [
+        37,
+        38
+      ],
+      "boxes": [
+        [
+          1372.06,
+          52.32,
+          1401.3,
+          98.56
+        ],
+        [
+          1408.22,
+          17.98,
+          1480.12,
+          98.0
+        ]
+      ],
+      "flank_x_gap": 6.92,
+      "flank_ink_distance": 9.11,
+      "left_top_minus_right_top": 34.35
+    },
+    {
+      "ids": [
+        "barthel/Ia08/0037",
+        "barthel/Ia08/0038"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        40,
+        41
+      ],
+      "boxes": [
+        [
+          1524.84,
+          19.7,
+          1558.97,
+          94.98
+        ],
+        [
+          1572.0,
+          21.19,
+          1649.0,
+          101.0
+        ]
+      ],
+      "flank_x_gap": 13.03,
+      "flank_ink_distance": 20.1,
+      "left_top_minus_right_top": -1.49
+    },
+    {
+      "ids": [
+        "barthel/Ia08/0054",
+        "barthel/Ia08/0055"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        57,
+        58
+      ],
+      "boxes": [
+        [
+          2241.0,
+          20.21,
+          2290.25,
+          100.76
+        ],
+        [
+          2295.0,
+          20.74,
+          2369.98,
+          99.7
+        ]
+      ],
+      "flank_x_gap": 4.75,
+      "flank_ink_distance": 7.5,
+      "left_top_minus_right_top": -0.53
+    },
+    {
+      "ids": [
+        "barthel/Ia08/0109",
+        "barthel/Ia08/0110"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        112,
+        113
+      ],
+      "boxes": [
+        [
+          4740.78,
+          25.0,
+          4788.95,
+          97.79
+        ],
+        [
+          4786.0,
+          21.11,
+          4865.0,
+          101.85
+        ]
+      ],
+      "flank_x_gap": -2.95,
+      "flank_ink_distance": 7.6,
+      "left_top_minus_right_top": 3.89
+    },
+    {
+      "ids": [
+        "barthel/Ia09/0011",
+        "barthel/Ia09/0012"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        12,
+        13
+      ],
+      "boxes": [
+        [
+          375.75,
+          25.22,
+          415.71,
+          97.0
+        ],
+        [
+          417.0,
+          17.78,
+          500.67,
+          100.0
+        ]
+      ],
+      "flank_x_gap": 1.29,
+      "flank_ink_distance": 9.02,
+      "left_top_minus_right_top": 7.44
+    },
+    {
+      "ids": [
+        "barthel/Ia09/0019",
+        "barthel/Ia09/0020"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        20,
+        21
+      ],
+      "boxes": [
+        [
+          861.28,
+          55.21,
+          910.0,
+          100.3
+        ],
+        [
+          913.0,
+          19.0,
+          984.5,
+          97.93
+        ]
+      ],
+      "flank_x_gap": 3.0,
+      "flank_ink_distance": 6.85,
+      "left_top_minus_right_top": 36.21
+    },
+    {
+      "ids": [
+        "barthel/Ia09/0029",
+        "barthel/Ia09/0030"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        30,
+        31
+      ],
+      "boxes": [
+        [
+          1264.41,
+          56.9,
+          1316.0,
+          95.91
+        ],
+        [
+          1323.23,
+          20.11,
+          1392.0,
+          96.0
+        ]
+      ],
+      "flank_x_gap": 7.23,
+      "flank_ink_distance": 7.54,
+      "left_top_minus_right_top": 36.8
+    },
+    {
+      "ids": [
+        "barthel/Ia09/0113",
+        "barthel/Ia09/0114"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        115,
+        116
+      ],
+      "boxes": [
+        [
+          4727.25,
+          57.18,
+          4749.85,
+          98.68
+        ],
+        [
+          4757.96,
+          25.12,
+          4823.96,
+          98.89
+        ]
+      ],
+      "flank_x_gap": 8.12,
+      "flank_ink_distance": 12.49,
+      "left_top_minus_right_top": 32.05
+    },
+    {
+      "ids": [
+        "barthel/Ia09/0143",
+        "barthel/Ia09/0144"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        145,
+        146
+      ],
+      "boxes": [
+        [
+          6255.53,
+          58.2,
+          6309.96,
+          101.59
+        ],
+        [
+          6316.35,
+          21.47,
+          6381.7,
+          99.72
+        ]
+      ],
+      "flank_x_gap": 6.39,
+      "flank_ink_distance": 7.92,
+      "left_top_minus_right_top": 36.73
+    },
+    {
+      "ids": [
+        "barthel/Ia10/0062",
+        "barthel/Ia10/0063"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        62,
+        63
+      ],
+      "boxes": [
+        [
+          2499.66,
+          20.0,
+          2545.93,
+          101.72
+        ],
+        [
+          2550.62,
+          22.72,
+          2617.04,
+          98.96
+        ]
+      ],
+      "flank_x_gap": 4.68,
+      "flank_ink_distance": 6.55,
+      "left_top_minus_right_top": -2.72
+    },
+    {
+      "ids": [
+        "barthel/Ia10/0131",
+        "barthel/Ia10/0132"
+      ],
+      "raw": [
+        "076",
+        "535s"
+      ],
+      "units": [
+        131,
+        132
+      ],
+      "boxes": [
+        [
+          5688.0,
+          40.0,
+          5727.0,
+          98.64
+        ],
+        [
+          5731.81,
+          17.38,
+          5815.21,
+          97.8
+        ]
+      ],
+      "flank_x_gap": 4.81,
+      "flank_ink_distance": 6.87,
+      "left_top_minus_right_top": 22.62
+    },
+    {
+      "ids": [
+        "barthel/Ia11/0118",
+        "barthel/Ia11/0119"
+      ],
+      "raw": [
+        "076",
+        "532a"
+      ],
+      "units": [
+        119,
+        120
+      ],
+      "boxes": [
+        [
+          4972.94,
+          23.26,
+          5020.04,
+          98.67
+        ],
+        [
+          5031.19,
+          21.0,
+          5092.55,
+          96.95
+        ]
+      ],
+      "flank_x_gap": 11.16,
+      "flank_ink_distance": 13.05,
+      "left_top_minus_right_top": 2.26
+    },
+    {
+      "ids": [
+        "barthel/Ia11/0174",
+        "barthel/Ia11/0175"
+      ],
+      "raw": [
+        "076",
+        "532"
+      ],
+      "units": [
+        175,
+        176
+      ],
+      "boxes": [
+        [
+          7293.08,
+          21.4,
+          7317.87,
+          92.94
+        ],
+        [
+          7320.73,
+          19.4,
+          7403.8,
+          94.93
+        ]
+      ],
+      "flank_x_gap": 2.87,
+      "flank_ink_distance": 13.8,
+      "left_top_minus_right_top": 2.0
+    },
+    {
+      "ids": [
+        "barthel/Ia12/0013",
+        "barthel/Ia12/0014"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        14,
+        15
+      ],
+      "boxes": [
+        [
+          393.31,
+          67.72,
+          423.81,
+          105.89
+        ],
+        [
+          425.4,
+          19.0,
+          485.58,
+          102.95
+        ]
+      ],
+      "flank_x_gap": 1.59,
+      "flank_ink_distance": 3.54,
+      "left_top_minus_right_top": 48.72
+    },
+    {
+      "ids": [
+        "barthel/Ia12/0029",
+        "barthel/Ia12/0030"
+      ],
+      "raw": [
+        "076",
+        "531"
+      ],
+      "units": [
+        30,
+        31
+      ],
+      "boxes": [
+        [
+          1198.0,
+          58.86,
+          1239.22,
+          101.49
+        ],
+        [
+          1257.37,
+          20.75,
+          1346.56,
+          104.0
+        ]
+      ],
+      "flank_x_gap": 18.14,
+      "flank_ink_distance": 23.06,
+      "left_top_minus_right_top": 38.11
+    },
+    {
+      "ids": [
+        "barthel/Ia12/0167",
+        "barthel/Ia12/0168"
+      ],
+      "raw": [
+        "076",
+        "536s"
+      ],
+      "units": [
+        168,
+        169
+      ],
+      "boxes": [
+        [
+          7352.5,
+          23.35,
+          7391.94,
+          84.7
+        ],
+        [
+          7385.62,
+          20.73,
+          7491.9,
+          101.56
+        ]
+      ],
+      "flank_x_gap": -6.32,
+      "flank_ink_distance": 3.55,
+      "left_top_minus_right_top": 2.62
+    },
+    {
+      "ids": [
+        "barthel/Ia13/0131",
+        "barthel/Ia13/0132"
+      ],
+      "raw": [
+        "076",
+        "532"
+      ],
+      "units": [
+        132,
+        133
+      ],
+      "boxes": [
+        [
+          4760.0,
+          70.2,
+          4777.88,
+          99.12
+        ],
+        [
+          4810.79,
+          21.77,
+          4872.04,
+          100.94
+        ]
+      ],
+      "flank_x_gap": 32.92,
+      "flank_ink_distance": 32.99,
+      "left_top_minus_right_top": 48.43
+    },
+    {
+      "ids": [
+        "barthel/Ia13/0187",
+        "barthel/Ia13/0188"
+      ],
+      "raw": [
+        "076",
+        "530"
+      ],
+      "units": [
+        188,
+        189
+      ],
+      "boxes": [
+        [
+          7108.03,
+          24.92,
+          7146.12,
+          100.95
+        ],
+        [
+          7146.0,
+          21.09,
+          7221.88,
+          101.7
+        ]
+      ],
+      "flank_x_gap": -0.12,
+      "flank_ink_distance": 6.94,
+      "left_top_minus_right_top": 3.83
+    },
+    {
+      "ids": [
+        "barthel/Ia13/0194",
+        "barthel/Ia13/0195"
+      ],
+      "raw": [
+        "076",
+        "537"
+      ],
+      "units": [
+        195,
+        196
+      ],
+      "boxes": [
+        [
+          7377.81,
+          25.74,
+          7412.86,
+          97.92
+        ],
+        [
+          7413.55,
+          22.54,
+          7482.47,
+          100.98
+        ]
+      ],
+      "flank_x_gap": 0.69,
+      "flank_ink_distance": 7.56,
+      "left_top_minus_right_top": 3.2
+    },
+    {
+      "ids": [
+        "barthel/Ia14/0143",
+        "barthel/Ia14/0144"
+      ],
+      "raw": [
+        "076",
+        "536"
+      ],
+      "units": [
+        144,
+        145
+      ],
+      "boxes": [
+        [
+          5280.5,
+          64.86,
+          5314.98,
+          105.94
+        ],
+        [
+          5308.98,
+          28.98,
+          5383.08,
+          108.97
+        ]
+      ],
+      "flank_x_gap": -6.0,
+      "flank_ink_distance": 6.26,
+      "left_top_minus_right_top": 35.88
+    }
+  ],
+  "limitations": "These are tight boxes and reconstructed ink positions from a digitized editorial drawing. Small ink distances have raster discretization error. The sample consists of four reviewed cases from one object. Form, size, and local placement are not matched by 53x family controls. Comparison is descriptive and cannot establish which glyph a mark belongs to, a functional separator, or a reading."
+}

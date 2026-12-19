@@ -1,0 +1,2945 @@
+{
+  "barthel": {
+    "direct": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 22,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "554a",
+          "022bf"
+        ],
+        "right": [
+          "061c",
+          "022bfy"
+        ]
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 27,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "552",
+          "022bfy"
+        ],
+        "right": [
+          "022bfy",
+          "301"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr03",
+        "seq": 67,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr03",
+        "seq": 76,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr05",
+        "seq": 79,
+        "raw": [
+          "551c"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022bfy"
+        ],
+        "right": [
+          "059x",
+          "141h"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr05",
+        "seq": 84,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015b",
+          "022cf"
+        ],
+        "right": [
+          "110y",
+          "015b"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr06",
+        "seq": 1,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [],
+        "right": [
+          "200",
+          "015"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr03",
+        "seq": 59,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "010"
+        ],
+        "right": [
+          "003a",
+          "600a"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr03",
+        "seq": 68,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "606a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr03",
+        "seq": 47,
+        "raw": [
+          "551es"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr03",
+        "seq": 56,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 60,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022cf"
+        ],
+        "right": [
+          "110a",
+          "015a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 64,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022cf"
+        ],
+        "right": [
+          "013",
+          "015b"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 68,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015b",
+          "022cf"
+        ],
+        "right": [
+          "200",
+          "015"
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab03",
+        "seq": 31,
+        "raw": [
+          "741",
+          "008cx"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab07",
+        "seq": 93,
+        "raw": [
+          "745",
+          "008h"
+        ],
+        "status": "numbered",
+        "left": [
+          "099",
+          "606s"
+        ],
+        "right": [
+          "599",
+          "300"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br07",
+        "seq": 50,
+        "raw": [
+          "008",
+          "745"
+        ],
+        "status": "numbered",
+        "left": [
+          "008",
+          "095f"
+        ],
+        "right": [
+          "041",
+          "164"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br07",
+        "seq": 55,
+        "raw": [
+          "384",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "164",
+          "001"
+        ],
+        "right": [
+          "066"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Bv06",
+        "seq": 27,
+        "raw": [
+          "385",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "300",
+          "048"
+        ],
+        "right": [
+          "200",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr06",
+        "seq": 37,
+        "raw": [
+          "381",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "070",
+          "520"
+        ],
+        "right": [
+          "001",
+          "008"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hv05",
+        "seq": 70,
+        "raw": [
+          "081",
+          "482"
+        ],
+        "status": "numbered",
+        "left": [
+          "205s",
+          "549t"
+        ],
+        "right": [
+          "002",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "I",
+        "family": "I",
+        "line": "Ia12",
+        "seq": 27,
+        "raw": [
+          "082b",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "076",
+          "011"
+        ],
+        "right": [
+          "076",
+          "531"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr05",
+        "seq": 50,
+        "raw": [
+          "008",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022f"
+        ],
+        "right": [
+          "110",
+          "015"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pv07",
+        "seq": 53,
+        "raw": [
+          "081a",
+          "482a"
+        ],
+        "status": "numbered",
+        "left": [
+          "381y",
+          "205sy"
+        ],
+        "right": [
+          "021e",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "X",
+        "family": "X",
+        "line": "Xa06",
+        "seq": 4,
+        "raw": [
+          "380",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "205",
+          "022f"
+        ],
+        "right": [
+          "024"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      }
+    ],
+    "X": [
+      [
+        "Xa01",
+        [
+          "004",
+          "000!",
+          "000!",
+          "004",
+          "_",
+          "099?",
+          "000!",
+          "000!",
+          "001?",
+          "000!",
+          "014?",
+          "008",
+          "600?",
+          "001?"
+        ]
+      ],
+      [
+        "Xa02",
+        [
+          "385",
+          "001"
+        ]
+      ],
+      [
+        "Xa03",
+        [
+          "000!",
+          "059f",
+          "022f",
+          "022f",
+          "_",
+          "_"
+        ]
+      ],
+      [
+        "Xa04",
+        [
+          "510",
+          "040h?",
+          "073?",
+          "006?"
+        ]
+      ],
+      [
+        "Xa05",
+        [
+          "000!",
+          "000!",
+          "000!",
+          "000!",
+          "000!",
+          "000!"
+        ]
+      ],
+      [
+        "Xa06",
+        [
+          "023",
+          "205",
+          "022f",
+          "380",
+          "008",
+          "024"
+        ]
+      ],
+      [
+        "Xa07",
+        [
+          "400?",
+          "546"
+        ]
+      ]
+    ]
+  },
+  "ceipp": {
+    "direct": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 21,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "554a",
+          "22b"
+        ],
+        "right": [
+          "61c",
+          "22by"
+        ]
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 26,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "552",
+          "22by"
+        ],
+        "right": [
+          "22by",
+          "301"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr03",
+        "seq": 67,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr03",
+        "seq": 76,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr05",
+        "seq": 77,
+        "raw": [
+          "551c"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022bfy"
+        ],
+        "right": [
+          "141h",
+          "059x"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr05",
+        "seq": 82,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015b",
+          "022cf"
+        ],
+        "right": [
+          "110y",
+          "015b"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr06",
+        "seq": 1,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [],
+        "right": [
+          "200",
+          "015"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr03",
+        "seq": 58,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "010"
+        ],
+        "right": [
+          "003a",
+          "600a"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr03",
+        "seq": 67,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "606a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr03",
+        "seq": 47,
+        "raw": [
+          "551es"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr03",
+        "seq": 56,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 58,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022cf"
+        ],
+        "right": [
+          "110a",
+          "015a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 62,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022cf"
+        ],
+        "right": [
+          "013",
+          "015b"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 66,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015b",
+          "022cf"
+        ],
+        "right": [
+          "200",
+          "015"
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab03",
+        "seq": 31,
+        "raw": [
+          "741",
+          "008cx"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab07",
+        "seq": 93,
+        "raw": [
+          "745",
+          "008h"
+        ],
+        "status": "numbered",
+        "left": [
+          "099",
+          "606s"
+        ],
+        "right": [
+          "599",
+          "300"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br07",
+        "seq": 50,
+        "raw": [
+          "008",
+          "745"
+        ],
+        "status": "numbered",
+        "left": [
+          "008",
+          "095f"
+        ],
+        "right": [
+          "041",
+          "164"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br07",
+        "seq": 55,
+        "raw": [
+          "384",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "164",
+          "001"
+        ],
+        "right": [
+          "066"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Bv06",
+        "seq": 27,
+        "raw": [
+          "385",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "300",
+          "048"
+        ],
+        "right": [
+          "200",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "E",
+        "family": "shared",
+        "line": "Ev05",
+        "seq": 36,
+        "raw": [
+          "008",
+          "380"
+        ],
+        "status": "numbered",
+        "left": [
+          "631",
+          "009"
+        ],
+        "right": [
+          "001",
+          "091"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr06",
+        "seq": 35,
+        "raw": [
+          "381",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "070",
+          "520"
+        ],
+        "right": [
+          "001",
+          "008"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hv05",
+        "seq": 70,
+        "raw": [
+          "081",
+          "482"
+        ],
+        "status": "numbered",
+        "left": [
+          "205s",
+          "549t"
+        ],
+        "right": [
+          "002",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "I",
+        "family": "I",
+        "line": "Ia14",
+        "seq": 25,
+        "raw": [
+          "082b",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "076",
+          "011"
+        ],
+        "right": [
+          "076",
+          "531"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr05",
+        "seq": 50,
+        "raw": [
+          "386",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022f"
+        ],
+        "right": [
+          "110",
+          "015"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pv07",
+        "seq": 53,
+        "raw": [
+          "081a",
+          "482a"
+        ],
+        "status": "numbered",
+        "left": [
+          "381y",
+          "205sy"
+        ],
+        "right": [
+          "021e",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "X",
+        "family": "X",
+        "line": "Xa06",
+        "seq": 3,
+        "raw": [
+          "380",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "205",
+          "022f"
+        ],
+        "right": [
+          "000!",
+          "000!"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      }
+    ],
+    "X": [
+      [
+        "Xa01",
+        [
+          "004",
+          "000!",
+          "000!",
+          "004",
+          "099?",
+          "000!",
+          "000!",
+          "001?",
+          "000!",
+          "014?",
+          "008",
+          "600?",
+          "001?"
+        ]
+      ],
+      [
+        "Xa02",
+        [
+          "385",
+          "001"
+        ]
+      ],
+      [
+        "Xa03",
+        [
+          "000!",
+          "059f",
+          "022f",
+          "022f"
+        ]
+      ],
+      [
+        "Xa04",
+        [
+          "510",
+          "040h?",
+          "073?",
+          "006?"
+        ]
+      ],
+      [
+        "Xa05",
+        [
+          "(8-20)!"
+        ]
+      ],
+      [
+        "Xa06",
+        [
+          "205",
+          "022f",
+          "380",
+          "008",
+          "000!",
+          "000!",
+          "000!",
+          "000!",
+          "000!",
+          "024"
+        ]
+      ],
+      [
+        "Xa07",
+        [
+          "400?",
+          "546"
+        ]
+      ]
+    ]
+  },
+  "fischer": {
+    "direct": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 22,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "554a",
+          "022bf"
+        ],
+        "right": [
+          "061c",
+          "022bfy"
+        ]
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 27,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "552",
+          "022bfy"
+        ],
+        "right": [
+          "022bfy",
+          "301"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr03",
+        "seq": 67,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr03",
+        "seq": 76,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr05",
+        "seq": 79,
+        "raw": [
+          "551c"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022bfy"
+        ],
+        "right": [
+          "059x",
+          "141h"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr05",
+        "seq": 84,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015b",
+          "022cf"
+        ],
+        "right": [
+          "110y",
+          "015b"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr06",
+        "seq": 1,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [],
+        "right": [
+          "200",
+          "015"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr03",
+        "seq": 59,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "010"
+        ],
+        "right": [
+          "003a",
+          "600a"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr03",
+        "seq": 68,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "606a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr03",
+        "seq": 47,
+        "raw": [
+          "551es"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr03",
+        "seq": 56,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 61,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022cf"
+        ],
+        "right": [
+          "110a",
+          "015a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 65,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022cf"
+        ],
+        "right": [
+          "013",
+          "015b"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr05",
+        "seq": 69,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015b",
+          "022cf"
+        ],
+        "right": [
+          "200",
+          "015"
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab03",
+        "seq": 31,
+        "raw": [
+          "741",
+          "008cx"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab07",
+        "seq": 93,
+        "raw": [
+          "745",
+          "008h"
+        ],
+        "status": "numbered",
+        "left": [
+          "099",
+          "606s"
+        ],
+        "right": [
+          "599",
+          "300"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br07",
+        "seq": 50,
+        "raw": [
+          "008",
+          "745"
+        ],
+        "status": "numbered",
+        "left": [
+          "008",
+          "095f"
+        ],
+        "right": [
+          "041",
+          "164"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br07",
+        "seq": 55,
+        "raw": [
+          "384",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "164",
+          "001"
+        ],
+        "right": [
+          "066"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Bv06",
+        "seq": 27,
+        "raw": [
+          "385",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "300",
+          "048"
+        ],
+        "right": [
+          "200",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr06",
+        "seq": 40,
+        "raw": [
+          "381",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "070",
+          "520"
+        ],
+        "right": [
+          "001",
+          "008"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hv05",
+        "seq": 70,
+        "raw": [
+          "081",
+          "482"
+        ],
+        "status": "numbered",
+        "left": [
+          "205s",
+          "549t"
+        ],
+        "right": [
+          "002",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "I",
+        "family": "I",
+        "line": "Ia12",
+        "seq": 28,
+        "raw": [
+          "082b",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "076",
+          "011"
+        ],
+        "right": [
+          "076",
+          "531"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr05",
+        "seq": 50,
+        "raw": [
+          "008",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022f"
+        ],
+        "right": [
+          "110",
+          "015"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pv07",
+        "seq": 54,
+        "raw": [
+          "081a",
+          "482a"
+        ],
+        "status": "numbered",
+        "left": [
+          "381y",
+          "205sy"
+        ],
+        "right": [
+          "021e",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "X",
+        "family": "X",
+        "line": "Xa06",
+        "seq": 4,
+        "raw": [
+          "380",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "205",
+          "022f"
+        ],
+        "right": [
+          "024"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      }
+    ],
+    "X": [
+      [
+        "Xa01",
+        [
+          "004",
+          "000!",
+          "000!",
+          "004",
+          "_",
+          "099?",
+          "000!",
+          "000!",
+          "001?",
+          "000!",
+          "014?",
+          "008",
+          "600?",
+          "001?"
+        ]
+      ],
+      [
+        "Xa02",
+        [
+          "385",
+          "001"
+        ]
+      ],
+      [
+        "Xa03",
+        [
+          "000!",
+          "059f",
+          "022f",
+          "022f",
+          "_",
+          "_"
+        ]
+      ],
+      [
+        "Xa04",
+        [
+          "510",
+          "040h?",
+          "073?",
+          "006?"
+        ]
+      ],
+      [
+        "Xa05",
+        [
+          "000!",
+          "000!",
+          "000!",
+          "000!",
+          "000!",
+          "000!"
+        ]
+      ],
+      [
+        "Xa06",
+        [
+          "023",
+          "205",
+          "022f",
+          "380",
+          "008",
+          "024"
+        ]
+      ],
+      [
+        "Xa07",
+        [
+          "400?",
+          "546"
+        ]
+      ]
+    ]
+  },
+  "rongopy": {
+    "direct": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa1",
+        "seq": 22,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "554a",
+          "022bf"
+        ],
+        "right": [
+          "061c",
+          "022bfy"
+        ]
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa1",
+        "seq": 27,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "552",
+          "022bfy"
+        ],
+        "right": [
+          "022bfy",
+          "301"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr3",
+        "seq": 67,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "52"
+        ],
+        "right": [
+          "3a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr3",
+        "seq": 76,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "52"
+        ],
+        "right": [
+          "3a",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr5",
+        "seq": 77,
+        "raw": [
+          "551c"
+        ],
+        "status": "numbered",
+        "left": [
+          "15a",
+          "22bfy"
+        ],
+        "right": [
+          "141h",
+          "59x"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr5",
+        "seq": 82,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "15b",
+          "22cf"
+        ],
+        "right": [
+          "110y",
+          "15b"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr6",
+        "seq": 1,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [],
+        "right": [
+          "200",
+          "15"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr3",
+        "seq": 58,
+        "raw": [
+          "551b"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "10"
+        ],
+        "right": [
+          "3a",
+          "600a"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr3",
+        "seq": 67,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "52"
+        ],
+        "right": [
+          "3a",
+          "606a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr3",
+        "seq": 47,
+        "raw": [
+          "551es"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "52"
+        ],
+        "right": [
+          "3a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr3",
+        "seq": 56,
+        "raw": [
+          "551a"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "52"
+        ],
+        "right": [
+          "3a",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr5",
+        "seq": 58,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "15a",
+          "22cf"
+        ],
+        "right": [
+          "110a",
+          "15a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr5",
+        "seq": 62,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "15a",
+          "22cf"
+        ],
+        "right": [
+          "13",
+          "15b"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qr5",
+        "seq": 66,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "15b",
+          "22cf"
+        ],
+        "right": [
+          "200",
+          "15"
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab3",
+        "seq": 31,
+        "raw": [
+          "741",
+          "008cx"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003a",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab7",
+        "seq": 93,
+        "raw": [
+          "745",
+          "008h"
+        ],
+        "status": "numbered",
+        "left": [
+          "099",
+          "606s"
+        ],
+        "right": [
+          "599",
+          "300"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br7",
+        "seq": 50,
+        "raw": [
+          "8",
+          "745"
+        ],
+        "status": "numbered",
+        "left": [
+          "8",
+          "95f"
+        ],
+        "right": [
+          "41",
+          "164"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Br7",
+        "seq": 55,
+        "raw": [
+          "384",
+          "8"
+        ],
+        "status": "numbered",
+        "left": [
+          "164",
+          "1"
+        ],
+        "right": [
+          "66"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Bv6",
+        "seq": 27,
+        "raw": [
+          "385",
+          "8"
+        ],
+        "status": "numbered",
+        "left": [
+          "300",
+          "48"
+        ],
+        "right": [
+          "200",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "E",
+        "family": "shared",
+        "line": "Ev5",
+        "seq": 36,
+        "raw": [
+          "8",
+          "380"
+        ],
+        "status": "numbered",
+        "left": [
+          "631",
+          "9"
+        ],
+        "right": [
+          "1",
+          "91"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hr6",
+        "seq": 35,
+        "raw": [
+          "381",
+          "8"
+        ],
+        "status": "numbered",
+        "left": [
+          "70",
+          "520"
+        ],
+        "right": [
+          "1",
+          "8"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hv5",
+        "seq": 70,
+        "raw": [
+          "81",
+          "482"
+        ],
+        "status": "numbered",
+        "left": [
+          "205s",
+          "549t"
+        ],
+        "right": [
+          "2",
+          "10"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pr5",
+        "seq": 50,
+        "raw": [
+          "386",
+          "8"
+        ],
+        "status": "numbered",
+        "left": [
+          "15a",
+          "22f"
+        ],
+        "right": [
+          "110",
+          "15"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pv7",
+        "seq": 51,
+        "raw": [
+          "81a",
+          "482a"
+        ],
+        "status": "numbered",
+        "left": [
+          "381y",
+          "205sy"
+        ],
+        "right": [
+          "21e",
+          "10"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      }
+    ],
+    "X": []
+  },
+  "rrtop": {
+    "direct": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 22,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "554",
+          "022"
+        ],
+        "right": [
+          "061",
+          "022"
+        ]
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Aa01",
+        "seq": 27,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "552",
+          "022"
+        ],
+        "right": [
+          "022",
+          "301"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Ha03",
+        "seq": 67,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Ha03",
+        "seq": 76,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003",
+          "600"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Ha05",
+        "seq": 77,
+        "raw": [
+          "551c"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022"
+        ],
+        "right": [
+          "059",
+          "141"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Ha05",
+        "seq": 82,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015",
+          "022c"
+        ],
+        "right": [
+          "110",
+          "015"
+        ]
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Ha06",
+        "seq": 1,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [],
+        "right": [
+          "200",
+          "015"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pa03",
+        "seq": 58,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "010"
+        ],
+        "right": [
+          "003",
+          "600"
+        ]
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pa03",
+        "seq": 67,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003",
+          "606"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qa03",
+        "seq": 47,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qa03",
+        "seq": 56,
+        "raw": [
+          "551"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003",
+          "600"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qa05",
+        "seq": 58,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022c"
+        ],
+        "right": [
+          "110a",
+          "015a"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qa05",
+        "seq": 62,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022c"
+        ],
+        "right": [
+          "013",
+          "015"
+        ]
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qa05",
+        "seq": 66,
+        "raw": [
+          "551d"
+        ],
+        "status": "numbered",
+        "left": [
+          "015",
+          "022c"
+        ],
+        "right": [
+          "200",
+          "015"
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab03",
+        "seq": 31,
+        "raw": [
+          "741",
+          "008c"
+        ],
+        "status": "numbered",
+        "left": [
+          "450",
+          "052"
+        ],
+        "right": [
+          "003",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "A",
+        "family": "shared",
+        "line": "Ab07",
+        "seq": 93,
+        "raw": [
+          "745",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "099",
+          "606"
+        ],
+        "right": [
+          "599",
+          "300"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Ba07",
+        "seq": 50,
+        "raw": [
+          "008",
+          "745"
+        ],
+        "status": "numbered",
+        "left": [
+          "008",
+          "095"
+        ],
+        "right": [
+          "041",
+          "164"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Ba07",
+        "seq": 55,
+        "raw": [
+          "384",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "164",
+          "001"
+        ],
+        "right": [
+          "066"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "B",
+        "family": "shared",
+        "line": "Bb06",
+        "seq": 27,
+        "raw": [
+          "385",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "300",
+          "048"
+        ],
+        "right": [
+          "200",
+          "600"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": false,
+        "unit": true
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Ha06",
+        "seq": 35,
+        "raw": [
+          "381",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "070",
+          "520"
+        ],
+        "right": [
+          "001",
+          "008"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      },
+      {
+        "item": "H",
+        "family": "shared",
+        "line": "Hb05",
+        "seq": 70,
+        "raw": [
+          "081",
+          "482"
+        ],
+        "status": "numbered",
+        "left": [
+          "205",
+          "549"
+        ],
+        "right": [
+          "002",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "I",
+        "family": "I",
+        "line": "Ia12",
+        "seq": 25,
+        "raw": [
+          "082",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "076",
+          "011"
+        ],
+        "right": [
+          "076",
+          "531"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pa05",
+        "seq": 50,
+        "raw": [
+          "008",
+          "386"
+        ],
+        "status": "numbered",
+        "left": [
+          "015a",
+          "022"
+        ],
+        "right": [
+          "110",
+          "015"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "P",
+        "family": "shared",
+        "line": "Pb07",
+        "seq": 53,
+        "raw": [
+          "081a",
+          "482a"
+        ],
+        "status": "numbered",
+        "left": [
+          "381",
+          "205"
+        ],
+        "right": [
+          "021e",
+          "010"
+        ],
+        "order": [
+          "h8",
+          "h381"
+        ],
+        "exact": false,
+        "unit": false
+      },
+      {
+        "item": "Q",
+        "family": "shared",
+        "line": "Qa06",
+        "seq": 2,
+        "raw": [
+          "381",
+          "008"
+        ],
+        "status": "numbered",
+        "left": [
+          "520"
+        ],
+        "right": [
+          "001",
+          "008"
+        ],
+        "order": [
+          "h381",
+          "h8"
+        ],
+        "exact": true,
+        "unit": false
+      }
+    ],
+    "X": [
+      [
+        "Xb01",
+        [
+          "004",
+          "024",
+          "099",
+          "004",
+          "099",
+          "007",
+          "000",
+          "001",
+          "000",
+          "014",
+          "008",
+          "600",
+          "022"
+        ]
+      ],
+      [
+        "Xc01",
+        [
+          "385",
+          "001"
+        ]
+      ],
+      [
+        "Xd01",
+        [
+          "007",
+          "059",
+          "022",
+          "022"
+        ]
+      ],
+      [
+        "Xe01",
+        [
+          "510",
+          "040h",
+          "073"
+        ]
+      ],
+      [
+        "Xf01",
+        [
+          "077",
+          "053"
+        ]
+      ],
+      [
+        "Xg01",
+        [
+          "205",
+          "022",
+          "380"
+        ]
+      ],
+      [
+        "Xg02",
+        [
+          "381",
+          "070"
+        ]
+      ],
+      [
+        "Xh01",
+        [
+          "600",
+          "600"
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5015 @@
+{
+  "source_sha256": {
+    "rapanui_chants.txt": "a836ec855047a08cba12b07abef2e4be8a8543d01d6ebcd3d8c123b1c2c625e9",
+    "rapanui_lexicon.json": "38b656ce2fa02a36a08041ed5e7aebb2a28eb38c1ce425a370603f68f7271f87"
+  },
+  "role_order": [
+    "particle",
+    "phonetic_complement",
+    "semantic_classifier",
+    "boundary",
+    "repetition",
+    "detached_detail",
+    "space",
+    "artefact"
+  ],
+  "fit_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "fit_per_role": {
+    "4": {
+      "particle": 240,
+      "phonetic_complement": 240,
+      "semantic_classifier": 240,
+      "boundary": 240,
+      "repetition": 240,
+      "detached_detail": 240,
+      "space": 240,
+      "artefact": 240
+    },
+    "10": {
+      "particle": 240,
+      "phonetic_complement": 240,
+      "semantic_classifier": 240,
+      "boundary": 240,
+      "repetition": 240,
+      "detached_detail": 240,
+      "space": 240,
+      "artefact": 240
+    }
+  },
+  "trials_per_seed_per_role": 12,
+  "test": {
+    "kieviet_held_chapters": {
+      "canvases": [
+        {
+          "seed": 2001,
+          "signs": 17244,
+          "visible_gaps": 14635,
+          "rule_support": {
+            "particle": 149,
+            "phonetic_complement": 726,
+            "semantic_classifier": 233,
+            "boundary": 736,
+            "repetition": 668,
+            "detached_detail": 952,
+            "space": 2980,
+            "artefact": 13289
+          },
+          "expanded_detail_host_support": {
+            "561": 952,
+            "863": 652,
+            "329": 624,
+            "310": 576
+          }
+        },
+        {
+          "seed": 2002,
+          "signs": 16561,
+          "visible_gaps": 14037,
+          "rule_support": {
+            "particle": 335,
+            "phonetic_complement": 564,
+            "semantic_classifier": 236,
+            "boundary": 746,
+            "repetition": 695,
+            "detached_detail": 855,
+            "space": 3175,
+            "artefact": 12748
+          },
+          "expanded_detail_host_support": {
+            "569": 855,
+            "136": 744,
+            "715": 678,
+            "382": 392
+          }
+        },
+        {
+          "seed": 2003,
+          "signs": 15791,
+          "visible_gaps": 13411,
+          "rule_support": {
+            "particle": 152,
+            "phonetic_complement": 949,
+            "semantic_classifier": 235,
+            "boundary": 743,
+            "repetition": 656,
+            "detached_detail": 630,
+            "space": 3139,
+            "artefact": 12257
+          },
+          "expanded_detail_host_support": {
+            "146": 630,
+            "254": 602,
+            "182": 405,
+            "916": 401
+          }
+        },
+        {
+          "seed": 2004,
+          "signs": 16661,
+          "visible_gaps": 14133,
+          "rule_support": {
+            "particle": 135,
+            "phonetic_complement": 597,
+            "semantic_classifier": 255,
+            "boundary": 764,
+            "repetition": 684,
+            "detached_detail": 867,
+            "space": 3358,
+            "artefact": 12805
+          },
+          "expanded_detail_host_support": {
+            "529": 867,
+            "49": 548,
+            "920": 513,
+            "771": 432
+          }
+        },
+        {
+          "seed": 2005,
+          "signs": 16913,
+          "visible_gaps": 14335,
+          "rule_support": {
+            "particle": 335,
+            "phonetic_complement": 599,
+            "semantic_classifier": 241,
+            "boundary": 723,
+            "repetition": 636,
+            "detached_detail": 853,
+            "space": 3497,
+            "artefact": 12999
+          },
+          "expanded_detail_host_support": {
+            "357": 853,
+            "676": 757,
+            "318": 465,
+            "619": 412
+          }
+        },
+        {
+          "seed": 2006,
+          "signs": 16655,
+          "visible_gaps": 14109,
+          "rule_support": {
+            "particle": 147,
+            "phonetic_complement": 766,
+            "semantic_classifier": 240,
+            "boundary": 751,
+            "repetition": 699,
+            "detached_detail": 803,
+            "space": 3576,
+            "artefact": 12858
+          },
+          "expanded_detail_host_support": {
+            "900": 931,
+            "262": 803,
+            "846": 620,
+            "20": 540
+          }
+        }
+      ],
+      "scores": {
+        "4": {
+          "unchanged": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.45312,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.38889,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.43056,
+                "repetition": 0.68056,
+                "detached_detail": 0.83333,
+                "space": 0.19444,
+                "artefact": 0.18056
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  11,
+                  0,
+                  6,
+                  5
+                ],
+                [
+                  7,
+                  28,
+                  16,
+                  11,
+                  4,
+                  0,
+                  2,
+                  4
+                ],
+                [
+                  5,
+                  2,
+                  40,
+                  11,
+                  3,
+                  0,
+                  2,
+                  9
+                ],
+                [
+                  14,
+                  0,
+                  14,
+                  31,
+                  4,
+                  0,
+                  3,
+                  6
+                ],
+                [
+                  10,
+                  0,
+                  4,
+                  1,
+                  49,
+                  1,
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  10,
+                  0,
+                  0,
+                  1,
+                  60,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  3,
+                  6,
+                  12,
+                  10,
+                  1,
+                  14,
+                  14
+                ],
+                [
+                  12,
+                  1,
+                  7,
+                  10,
+                  17,
+                  0,
+                  12,
+                  13
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.55035,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.375,
+                "semantic_classifier": 0.59722,
+                "boundary": 0.52778,
+                "repetition": 0.625,
+                "detached_detail": 0.875,
+                "space": 0.76389,
+                "artefact": 0.27778
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  10,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  7,
+                  27,
+                  17,
+                  7,
+                  2,
+                  0,
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  1,
+                  43,
+                  11,
+                  3,
+                  0,
+                  1,
+                  9
+                ],
+                [
+                  9,
+                  0,
+                  6,
+                  38,
+                  4,
+                  0,
+                  9,
+                  6
+                ],
+                [
+                  16,
+                  1,
+                  2,
+                  2,
+                  45,
+                  0,
+                  0,
+                  6
+                ],
+                [
+                  0,
+                  6,
+                  0,
+                  0,
+                  1,
+                  63,
+                  2,
+                  0
+                ],
+                [
+                  2,
+                  1,
+                  3,
+                  9,
+                  1,
+                  1,
+                  55,
+                  0
+                ],
+                [
+                  11,
+                  1,
+                  5,
+                  10,
+                  17,
+                  0,
+                  8,
+                  20
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "four_hosts": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.38368,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.38889,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.43056,
+                "repetition": 0.68056,
+                "detached_detail": 0.27778,
+                "space": 0.19444,
+                "artefact": 0.18056
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  11,
+                  0,
+                  6,
+                  5
+                ],
+                [
+                  7,
+                  28,
+                  16,
+                  11,
+                  4,
+                  0,
+                  2,
+                  4
+                ],
+                [
+                  5,
+                  2,
+                  40,
+                  11,
+                  3,
+                  0,
+                  2,
+                  9
+                ],
+                [
+                  14,
+                  0,
+                  14,
+                  31,
+                  4,
+                  0,
+                  3,
+                  6
+                ],
+                [
+                  10,
+                  0,
+                  4,
+                  1,
+                  49,
+                  1,
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  10,
+                  0,
+                  1,
+                  21,
+                  20,
+                  8,
+                  9
+                ],
+                [
+                  12,
+                  3,
+                  6,
+                  12,
+                  10,
+                  1,
+                  14,
+                  14
+                ],
+                [
+                  12,
+                  1,
+                  7,
+                  10,
+                  17,
+                  0,
+                  12,
+                  13
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 53,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50174,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.375,
+                "semantic_classifier": 0.59722,
+                "boundary": 0.52778,
+                "repetition": 0.625,
+                "detached_detail": 0.48611,
+                "space": 0.76389,
+                "artefact": 0.27778
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  10,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  7,
+                  27,
+                  17,
+                  7,
+                  2,
+                  0,
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  1,
+                  43,
+                  11,
+                  3,
+                  0,
+                  1,
+                  9
+                ],
+                [
+                  9,
+                  0,
+                  6,
+                  38,
+                  4,
+                  0,
+                  9,
+                  6
+                ],
+                [
+                  16,
+                  1,
+                  2,
+                  2,
+                  45,
+                  0,
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  10,
+                  0,
+                  0,
+                  14,
+                  35,
+                  4,
+                  8
+                ],
+                [
+                  2,
+                  1,
+                  3,
+                  9,
+                  1,
+                  1,
+                  55,
+                  0
+                ],
+                [
+                  11,
+                  1,
+                  5,
+                  10,
+                  17,
+                  0,
+                  8,
+                  20
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 37,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "neutral_offset": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.45312,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.38889,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.43056,
+                "repetition": 0.68056,
+                "detached_detail": 0.83333,
+                "space": 0.19444,
+                "artefact": 0.18056
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  11,
+                  0,
+                  6,
+                  5
+                ],
+                [
+                  7,
+                  28,
+                  16,
+                  11,
+                  4,
+                  0,
+                  2,
+                  4
+                ],
+                [
+                  5,
+                  2,
+                  40,
+                  11,
+                  3,
+                  0,
+                  2,
+                  9
+                ],
+                [
+                  14,
+                  0,
+                  14,
+                  31,
+                  4,
+                  0,
+                  3,
+                  6
+                ],
+                [
+                  10,
+                  0,
+                  4,
+                  1,
+                  49,
+                  1,
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  10,
+                  0,
+                  0,
+                  1,
+                  60,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  3,
+                  6,
+                  12,
+                  10,
+                  1,
+                  14,
+                  14
+                ],
+                [
+                  12,
+                  1,
+                  7,
+                  10,
+                  17,
+                  0,
+                  12,
+                  13
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.53472,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.375,
+                "semantic_classifier": 0.59722,
+                "boundary": 0.52778,
+                "repetition": 0.625,
+                "detached_detail": 0.75,
+                "space": 0.76389,
+                "artefact": 0.27778
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  10,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  7,
+                  27,
+                  17,
+                  7,
+                  2,
+                  0,
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  1,
+                  43,
+                  11,
+                  3,
+                  0,
+                  1,
+                  9
+                ],
+                [
+                  9,
+                  0,
+                  6,
+                  38,
+                  4,
+                  0,
+                  9,
+                  6
+                ],
+                [
+                  16,
+                  1,
+                  2,
+                  2,
+                  45,
+                  0,
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  12,
+                  0,
+                  0,
+                  1,
+                  54,
+                  4,
+                  0
+                ],
+                [
+                  2,
+                  1,
+                  3,
+                  9,
+                  1,
+                  1,
+                  55,
+                  0
+                ],
+                [
+                  11,
+                  1,
+                  5,
+                  10,
+                  17,
+                  0,
+                  8,
+                  20
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 10,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "permuted_geometry": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.45312,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.38889,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.43056,
+                "repetition": 0.68056,
+                "detached_detail": 0.83333,
+                "space": 0.19444,
+                "artefact": 0.18056
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  11,
+                  0,
+                  6,
+                  5
+                ],
+                [
+                  7,
+                  28,
+                  16,
+                  11,
+                  4,
+                  0,
+                  2,
+                  4
+                ],
+                [
+                  5,
+                  2,
+                  40,
+                  11,
+                  3,
+                  0,
+                  2,
+                  9
+                ],
+                [
+                  14,
+                  0,
+                  14,
+                  31,
+                  4,
+                  0,
+                  3,
+                  6
+                ],
+                [
+                  10,
+                  0,
+                  4,
+                  1,
+                  49,
+                  1,
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  10,
+                  0,
+                  0,
+                  1,
+                  60,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  3,
+                  6,
+                  12,
+                  10,
+                  1,
+                  14,
+                  14
+                ],
+                [
+                  12,
+                  1,
+                  7,
+                  10,
+                  17,
+                  0,
+                  12,
+                  13
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.42882,
+              "recall": {
+                "particle": 0.34722,
+                "phonetic_complement": 0.34722,
+                "semantic_classifier": 0.59722,
+                "boundary": 0.26389,
+                "repetition": 0.63889,
+                "detached_detail": 0.875,
+                "space": 0.04167,
+                "artefact": 0.31944
+              },
+              "confusion": [
+                [
+                  25,
+                  3,
+                  9,
+                  10,
+                  12,
+                  0,
+                  2,
+                  11
+                ],
+                [
+                  6,
+                  25,
+                  18,
+                  11,
+                  4,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  5,
+                  2,
+                  43,
+                  9,
+                  2,
+                  0,
+                  1,
+                  10
+                ],
+                [
+                  16,
+                  0,
+                  16,
+                  19,
+                  5,
+                  0,
+                  0,
+                  16
+                ],
+                [
+                  13,
+                  1,
+                  3,
+                  2,
+                  46,
+                  0,
+                  0,
+                  7
+                ],
+                [
+                  0,
+                  8,
+                  0,
+                  0,
+                  1,
+                  63,
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  3,
+                  7,
+                  9,
+                  10,
+                  2,
+                  3,
+                  27
+                ],
+                [
+                  13,
+                  1,
+                  5,
+                  8,
+                  21,
+                  0,
+                  1,
+                  23
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 16,
+                "phonetic_complement": 15,
+                "semantic_classifier": 17,
+                "boundary": 32,
+                "repetition": 8,
+                "detached_detail": 2,
+                "space": 58,
+                "artefact": 21
+              }
+            }
+          },
+          "combined": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.38368,
+              "recall": {
+                "particle": 0.36111,
+                "phonetic_complement": 0.38889,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.43056,
+                "repetition": 0.68056,
+                "detached_detail": 0.27778,
+                "space": 0.19444,
+                "artefact": 0.18056
+              },
+              "confusion": [
+                [
+                  26,
+                  2,
+                  8,
+                  14,
+                  11,
+                  0,
+                  6,
+                  5
+                ],
+                [
+                  7,
+                  28,
+                  16,
+                  11,
+                  4,
+                  0,
+                  2,
+                  4
+                ],
+                [
+                  5,
+                  2,
+                  40,
+                  11,
+                  3,
+                  0,
+                  2,
+                  9
+                ],
+                [
+                  14,
+                  0,
+                  14,
+                  31,
+                  4,
+                  0,
+                  3,
+                  6
+                ],
+                [
+                  10,
+                  0,
+                  4,
+                  1,
+                  49,
+                  1,
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  10,
+                  0,
+                  1,
+                  21,
+                  20,
+                  8,
+                  9
+                ],
+                [
+                  12,
+                  3,
+                  6,
+                  12,
+                  10,
+                  1,
+                  14,
+                  14
+                ],
+                [
+                  12,
+                  1,
+                  7,
+                  10,
+                  17,
+                  0,
+                  12,
+                  13
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 53,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.34549,
+              "recall": {
+                "particle": 0.34722,
+                "phonetic_complement": 0.34722,
+                "semantic_classifier": 0.59722,
+                "boundary": 0.26389,
+                "repetition": 0.63889,
+                "detached_detail": 0.20833,
+                "space": 0.04167,
+                "artefact": 0.31944
+              },
+              "confusion": [
+                [
+                  25,
+                  3,
+                  9,
+                  10,
+                  12,
+                  0,
+                  2,
+                  11
+                ],
+                [
+                  6,
+                  25,
+                  18,
+                  11,
+                  4,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  5,
+                  2,
+                  43,
+                  9,
+                  2,
+                  0,
+                  1,
+                  10
+                ],
+                [
+                  16,
+                  0,
+                  16,
+                  19,
+                  5,
+                  0,
+                  0,
+                  16
+                ],
+                [
+                  13,
+                  1,
+                  3,
+                  2,
+                  46,
+                  0,
+                  0,
+                  7
+                ],
+                [
+                  4,
+                  13,
+                  0,
+                  0,
+                  22,
+                  15,
+                  3,
+                  15
+                ],
+                [
+                  11,
+                  3,
+                  7,
+                  9,
+                  10,
+                  2,
+                  3,
+                  27
+                ],
+                [
+                  13,
+                  1,
+                  5,
+                  8,
+                  21,
+                  0,
+                  1,
+                  23
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 16,
+                "phonetic_complement": 15,
+                "semantic_classifier": 17,
+                "boundary": 32,
+                "repetition": 8,
+                "detached_detail": 56,
+                "space": 58,
+                "artefact": 21
+              }
+            }
+          }
+        },
+        "10": {
+          "unchanged": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50347,
+              "recall": {
+                "particle": 0.51389,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.63889,
+                "boundary": 0.55556,
+                "repetition": 0.59722,
+                "detached_detail": 0.90278,
+                "space": 0.29167,
+                "artefact": 0.23611
+              },
+              "confusion": [
+                [
+                  37,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  21,
+                  12,
+                  15,
+                  1,
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  1,
+                  46,
+                  18,
+                  0,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  9,
+                  40,
+                  1,
+                  0,
+                  9,
+                  5
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  3,
+                  43,
+                  0,
+                  9,
+                  4
+                ],
+                [
+                  0,
+                  5,
+                  0,
+                  0,
+                  1,
+                  65,
+                  1,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  8,
+                  4,
+                  0,
+                  21,
+                  21
+                ],
+                [
+                  18,
+                  1,
+                  2,
+                  4,
+                  7,
+                  0,
+                  23,
+                  17
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.65625,
+              "recall": {
+                "particle": 0.58333,
+                "phonetic_complement": 0.31944,
+                "semantic_classifier": 0.68056,
+                "boundary": 0.65278,
+                "repetition": 0.59722,
+                "detached_detail": 0.95833,
+                "space": 0.93056,
+                "artefact": 0.52778
+              },
+              "confusion": [
+                [
+                  42,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  0,
+                  9
+                ],
+                [
+                  11,
+                  23,
+                  16,
+                  8,
+                  0,
+                  0,
+                  1,
+                  13
+                ],
+                [
+                  1,
+                  1,
+                  49,
+                  14,
+                  0,
+                  0,
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  0,
+                  6,
+                  47,
+                  2,
+                  0,
+                  7,
+                  7
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  4,
+                  43,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  0,
+                  3,
+                  0,
+                  0,
+                  0,
+                  69,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  3,
+                  0,
+                  0,
+                  67,
+                  2
+                ],
+                [
+                  19,
+                  1,
+                  2,
+                  5,
+                  6,
+                  0,
+                  1,
+                  38
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "four_hosts": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.44444,
+              "recall": {
+                "particle": 0.51389,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.63889,
+                "boundary": 0.55556,
+                "repetition": 0.59722,
+                "detached_detail": 0.43056,
+                "space": 0.29167,
+                "artefact": 0.23611
+              },
+              "confusion": [
+                [
+                  37,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  21,
+                  12,
+                  15,
+                  1,
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  1,
+                  46,
+                  18,
+                  0,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  9,
+                  40,
+                  1,
+                  0,
+                  9,
+                  5
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  3,
+                  43,
+                  0,
+                  9,
+                  4
+                ],
+                [
+                  1,
+                  11,
+                  0,
+                  1,
+                  7,
+                  31,
+                  16,
+                  5
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  8,
+                  4,
+                  0,
+                  21,
+                  21
+                ],
+                [
+                  18,
+                  1,
+                  2,
+                  4,
+                  7,
+                  0,
+                  23,
+                  17
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 39,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.61806,
+              "recall": {
+                "particle": 0.58333,
+                "phonetic_complement": 0.31944,
+                "semantic_classifier": 0.68056,
+                "boundary": 0.65278,
+                "repetition": 0.59722,
+                "detached_detail": 0.65278,
+                "space": 0.93056,
+                "artefact": 0.52778
+              },
+              "confusion": [
+                [
+                  42,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  0,
+                  9
+                ],
+                [
+                  11,
+                  23,
+                  16,
+                  8,
+                  0,
+                  0,
+                  1,
+                  13
+                ],
+                [
+                  1,
+                  1,
+                  49,
+                  14,
+                  0,
+                  0,
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  0,
+                  6,
+                  47,
+                  2,
+                  0,
+                  7,
+                  7
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  4,
+                  43,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  2,
+                  6,
+                  0,
+                  0,
+                  4,
+                  47,
+                  2,
+                  11
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  3,
+                  0,
+                  0,
+                  67,
+                  2
+                ],
+                [
+                  19,
+                  1,
+                  2,
+                  5,
+                  6,
+                  0,
+                  1,
+                  38
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 26,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "neutral_offset": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50347,
+              "recall": {
+                "particle": 0.51389,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.63889,
+                "boundary": 0.55556,
+                "repetition": 0.59722,
+                "detached_detail": 0.90278,
+                "space": 0.29167,
+                "artefact": 0.23611
+              },
+              "confusion": [
+                [
+                  37,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  21,
+                  12,
+                  15,
+                  1,
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  1,
+                  46,
+                  18,
+                  0,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  9,
+                  40,
+                  1,
+                  0,
+                  9,
+                  5
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  3,
+                  43,
+                  0,
+                  9,
+                  4
+                ],
+                [
+                  0,
+                  5,
+                  0,
+                  0,
+                  1,
+                  65,
+                  1,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  8,
+                  4,
+                  0,
+                  21,
+                  21
+                ],
+                [
+                  18,
+                  1,
+                  2,
+                  4,
+                  7,
+                  0,
+                  23,
+                  17
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.62674,
+              "recall": {
+                "particle": 0.58333,
+                "phonetic_complement": 0.31944,
+                "semantic_classifier": 0.68056,
+                "boundary": 0.65278,
+                "repetition": 0.59722,
+                "detached_detail": 0.72222,
+                "space": 0.93056,
+                "artefact": 0.52778
+              },
+              "confusion": [
+                [
+                  42,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  0,
+                  9
+                ],
+                [
+                  11,
+                  23,
+                  16,
+                  8,
+                  0,
+                  0,
+                  1,
+                  13
+                ],
+                [
+                  1,
+                  1,
+                  49,
+                  14,
+                  0,
+                  0,
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  0,
+                  6,
+                  47,
+                  2,
+                  0,
+                  7,
+                  7
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  4,
+                  43,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  0,
+                  16,
+                  0,
+                  0,
+                  3,
+                  52,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  3,
+                  0,
+                  0,
+                  67,
+                  2
+                ],
+                [
+                  19,
+                  1,
+                  2,
+                  5,
+                  6,
+                  0,
+                  1,
+                  38
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 17,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "permuted_geometry": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50347,
+              "recall": {
+                "particle": 0.51389,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.63889,
+                "boundary": 0.55556,
+                "repetition": 0.59722,
+                "detached_detail": 0.90278,
+                "space": 0.29167,
+                "artefact": 0.23611
+              },
+              "confusion": [
+                [
+                  37,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  21,
+                  12,
+                  15,
+                  1,
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  1,
+                  46,
+                  18,
+                  0,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  9,
+                  40,
+                  1,
+                  0,
+                  9,
+                  5
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  3,
+                  43,
+                  0,
+                  9,
+                  4
+                ],
+                [
+                  0,
+                  5,
+                  0,
+                  0,
+                  1,
+                  65,
+                  1,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  8,
+                  4,
+                  0,
+                  21,
+                  21
+                ],
+                [
+                  18,
+                  1,
+                  2,
+                  4,
+                  7,
+                  0,
+                  23,
+                  17
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50694,
+              "recall": {
+                "particle": 0.52778,
+                "phonetic_complement": 0.34722,
+                "semantic_classifier": 0.69444,
+                "boundary": 0.36111,
+                "repetition": 0.61111,
+                "detached_detail": 0.95833,
+                "space": 0.0,
+                "artefact": 0.55556
+              },
+              "confusion": [
+                [
+                  38,
+                  2,
+                  7,
+                  3,
+                  10,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  13,
+                  25,
+                  13,
+                  9,
+                  0,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  50,
+                  12,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                [
+                  12,
+                  0,
+                  13,
+                  26,
+                  1,
+                  0,
+                  0,
+                  20
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  2,
+                  44,
+                  0,
+                  0,
+                  13
+                ],
+                [
+                  0,
+                  3,
+                  0,
+                  0,
+                  0,
+                  69,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  3,
+                  5,
+                  0,
+                  0,
+                  46
+                ],
+                [
+                  18,
+                  1,
+                  4,
+                  4,
+                  5,
+                  0,
+                  0,
+                  40
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 7,
+                "phonetic_complement": 14,
+                "semantic_classifier": 20,
+                "boundary": 32,
+                "repetition": 7,
+                "detached_detail": 0,
+                "space": 69,
+                "artefact": 12
+              }
+            }
+          },
+          "combined": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.44444,
+              "recall": {
+                "particle": 0.51389,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.63889,
+                "boundary": 0.55556,
+                "repetition": 0.59722,
+                "detached_detail": 0.43056,
+                "space": 0.29167,
+                "artefact": 0.23611
+              },
+              "confusion": [
+                [
+                  37,
+                  1,
+                  7,
+                  3,
+                  10,
+                  0,
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  21,
+                  12,
+                  15,
+                  1,
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  1,
+                  46,
+                  18,
+                  0,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  9,
+                  40,
+                  1,
+                  0,
+                  9,
+                  5
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  3,
+                  43,
+                  0,
+                  9,
+                  4
+                ],
+                [
+                  1,
+                  11,
+                  0,
+                  1,
+                  7,
+                  31,
+                  16,
+                  5
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  8,
+                  4,
+                  0,
+                  21,
+                  21
+                ],
+                [
+                  18,
+                  1,
+                  2,
+                  4,
+                  7,
+                  0,
+                  23,
+                  17
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 39,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.40625,
+              "recall": {
+                "particle": 0.52778,
+                "phonetic_complement": 0.34722,
+                "semantic_classifier": 0.69444,
+                "boundary": 0.36111,
+                "repetition": 0.61111,
+                "detached_detail": 0.15278,
+                "space": 0.0,
+                "artefact": 0.55556
+              },
+              "confusion": [
+                [
+                  38,
+                  2,
+                  7,
+                  3,
+                  10,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  13,
+                  25,
+                  13,
+                  9,
+                  0,
+                  0,
+                  0,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  50,
+                  12,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                [
+                  12,
+                  0,
+                  13,
+                  26,
+                  1,
+                  0,
+                  0,
+                  20
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  2,
+                  44,
+                  0,
+                  0,
+                  13
+                ],
+                [
+                  2,
+                  17,
+                  0,
+                  0,
+                  17,
+                  11,
+                  0,
+                  25
+                ],
+                [
+                  12,
+                  0,
+                  6,
+                  3,
+                  5,
+                  0,
+                  0,
+                  46
+                ],
+                [
+                  18,
+                  1,
+                  4,
+                  4,
+                  5,
+                  0,
+                  0,
+                  40
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 7,
+                "phonetic_complement": 14,
+                "semantic_classifier": 20,
+                "boundary": 32,
+                "repetition": 7,
+                "detached_detail": 61,
+                "space": 69,
+                "artefact": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    "chants": {
+      "canvases": [
+        {
+          "seed": 2101,
+          "signs": 7556,
+          "visible_gaps": 6412,
+          "rule_support": {
+            "particle": 127,
+            "phonetic_complement": 128,
+            "semantic_classifier": 156,
+            "boundary": 77,
+            "repetition": 460,
+            "detached_detail": 394,
+            "space": 1433,
+            "artefact": 5817
+          },
+          "expanded_detail_host_support": {
+            "318": 394,
+            "593": 274,
+            "665": 245,
+            "414": 231
+          }
+        },
+        {
+          "seed": 2102,
+          "signs": 7181,
+          "visible_gaps": 6062,
+          "rule_support": {
+            "particle": 127,
+            "phonetic_complement": 189,
+            "semantic_classifier": 139,
+            "boundary": 72,
+            "repetition": 450,
+            "detached_detail": 362,
+            "space": 1419,
+            "artefact": 5531
+          },
+          "expanded_detail_host_support": {
+            "112": 362,
+            "934": 247,
+            "952": 235,
+            "154": 185
+          }
+        },
+        {
+          "seed": 2103,
+          "signs": 7328,
+          "visible_gaps": 6183,
+          "rule_support": {
+            "particle": 132,
+            "phonetic_complement": 227,
+            "semantic_classifier": 133,
+            "boundary": 68,
+            "repetition": 416,
+            "detached_detail": 240,
+            "space": 1467,
+            "artefact": 5600
+          },
+          "expanded_detail_host_support": {
+            "749": 276,
+            "783": 254,
+            "419": 240,
+            "42": 203
+          }
+        },
+        {
+          "seed": 2104,
+          "signs": 7135,
+          "visible_gaps": 5975,
+          "rule_support": {
+            "particle": 114,
+            "phonetic_complement": 282,
+            "semantic_classifier": 128,
+            "boundary": 73,
+            "repetition": 430,
+            "detached_detail": 243,
+            "space": 1252,
+            "artefact": 5447
+          },
+          "expanded_detail_host_support": {
+            "579": 260,
+            "246": 243,
+            "319": 202,
+            "37": 153
+          }
+        },
+        {
+          "seed": 2105,
+          "signs": 7818,
+          "visible_gaps": 6587,
+          "rule_support": {
+            "particle": 129,
+            "phonetic_complement": 201,
+            "semantic_classifier": 149,
+            "boundary": 67,
+            "repetition": 493,
+            "detached_detail": 346,
+            "space": 1408,
+            "artefact": 5974
+          },
+          "expanded_detail_host_support": {
+            "704": 346,
+            "834": 283,
+            "570": 221,
+            "947": 175
+          }
+        },
+        {
+          "seed": 2106,
+          "signs": 7251,
+          "visible_gaps": 6188,
+          "rule_support": {
+            "particle": 128,
+            "phonetic_complement": 245,
+            "semantic_classifier": 137,
+            "boundary": 74,
+            "repetition": 432,
+            "detached_detail": 294,
+            "space": 1525,
+            "artefact": 5627
+          },
+          "expanded_detail_host_support": {
+            "166": 294,
+            "943": 211,
+            "446": 210,
+            "523": 194
+          }
+        }
+      ],
+      "scores": {
+        "4": {
+          "unchanged": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.37847,
+              "recall": {
+                "particle": 0.26389,
+                "phonetic_complement": 0.18056,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.25,
+                "repetition": 0.68056,
+                "detached_detail": 0.76389,
+                "space": 0.20833,
+                "artefact": 0.16667
+              },
+              "confusion": [
+                [
+                  19,
+                  1,
+                  8,
+                  12,
+                  21,
+                  1,
+                  6,
+                  4
+                ],
+                [
+                  11,
+                  13,
+                  13,
+                  11,
+                  10,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  16,
+                  5,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  18,
+                  1,
+                  9,
+                  18,
+                  15,
+                  0,
+                  10,
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  2,
+                  49,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  0,
+                  14,
+                  0,
+                  0,
+                  3,
+                  55,
+                  0,
+                  0
+                ],
+                [
+                  9,
+                  1,
+                  3,
+                  14,
+                  15,
+                  0,
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  1,
+                  4,
+                  7,
+                  16,
+                  0,
+                  17,
+                  12
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.4809,
+              "recall": {
+                "particle": 0.25,
+                "phonetic_complement": 0.13889,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.36111,
+                "repetition": 0.63889,
+                "detached_detail": 0.77778,
+                "space": 0.83333,
+                "artefact": 0.33333
+              },
+              "confusion": [
+                [
+                  18,
+                  2,
+                  6,
+                  11,
+                  18,
+                  1,
+                  6,
+                  10
+                ],
+                [
+                  13,
+                  10,
+                  12,
+                  12,
+                  9,
+                  2,
+                  2,
+                  12
+                ],
+                [
+                  5,
+                  0,
+                  37,
+                  11,
+                  4,
+                  0,
+                  6,
+                  9
+                ],
+                [
+                  7,
+                  0,
+                  4,
+                  26,
+                  10,
+                  0,
+                  20,
+                  5
+                ],
+                [
+                  5,
+                  0,
+                  1,
+                  3,
+                  46,
+                  0,
+                  6,
+                  11
+                ],
+                [
+                  0,
+                  13,
+                  0,
+                  0,
+                  2,
+                  56,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  8,
+                  2,
+                  0,
+                  60,
+                  2
+                ],
+                [
+                  17,
+                  0,
+                  4,
+                  9,
+                  12,
+                  0,
+                  6,
+                  24
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "four_hosts": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.30556,
+              "recall": {
+                "particle": 0.26389,
+                "phonetic_complement": 0.18056,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.25,
+                "repetition": 0.68056,
+                "detached_detail": 0.18056,
+                "space": 0.20833,
+                "artefact": 0.16667
+              },
+              "confusion": [
+                [
+                  19,
+                  1,
+                  8,
+                  12,
+                  21,
+                  1,
+                  6,
+                  4
+                ],
+                [
+                  11,
+                  13,
+                  13,
+                  11,
+                  10,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  16,
+                  5,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  18,
+                  1,
+                  9,
+                  18,
+                  15,
+                  0,
+                  10,
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  2,
+                  49,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  2,
+                  15,
+                  0,
+                  2,
+                  22,
+                  13,
+                  5,
+                  13
+                ],
+                [
+                  9,
+                  1,
+                  3,
+                  14,
+                  15,
+                  0,
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  1,
+                  4,
+                  7,
+                  16,
+                  0,
+                  17,
+                  12
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 58,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.42535,
+              "recall": {
+                "particle": 0.25,
+                "phonetic_complement": 0.13889,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.36111,
+                "repetition": 0.63889,
+                "detached_detail": 0.33333,
+                "space": 0.83333,
+                "artefact": 0.33333
+              },
+              "confusion": [
+                [
+                  18,
+                  2,
+                  6,
+                  11,
+                  18,
+                  1,
+                  6,
+                  10
+                ],
+                [
+                  13,
+                  10,
+                  12,
+                  12,
+                  9,
+                  2,
+                  2,
+                  12
+                ],
+                [
+                  5,
+                  0,
+                  37,
+                  11,
+                  4,
+                  0,
+                  6,
+                  9
+                ],
+                [
+                  7,
+                  0,
+                  4,
+                  26,
+                  10,
+                  0,
+                  20,
+                  5
+                ],
+                [
+                  5,
+                  0,
+                  1,
+                  3,
+                  46,
+                  0,
+                  6,
+                  11
+                ],
+                [
+                  2,
+                  15,
+                  0,
+                  2,
+                  14,
+                  24,
+                  6,
+                  9
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  8,
+                  2,
+                  0,
+                  60,
+                  2
+                ],
+                [
+                  17,
+                  0,
+                  4,
+                  9,
+                  12,
+                  0,
+                  6,
+                  24
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 42,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "neutral_offset": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.37847,
+              "recall": {
+                "particle": 0.26389,
+                "phonetic_complement": 0.18056,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.25,
+                "repetition": 0.68056,
+                "detached_detail": 0.76389,
+                "space": 0.20833,
+                "artefact": 0.16667
+              },
+              "confusion": [
+                [
+                  19,
+                  1,
+                  8,
+                  12,
+                  21,
+                  1,
+                  6,
+                  4
+                ],
+                [
+                  11,
+                  13,
+                  13,
+                  11,
+                  10,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  16,
+                  5,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  18,
+                  1,
+                  9,
+                  18,
+                  15,
+                  0,
+                  10,
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  2,
+                  49,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  0,
+                  14,
+                  0,
+                  0,
+                  3,
+                  55,
+                  0,
+                  0
+                ],
+                [
+                  9,
+                  1,
+                  3,
+                  14,
+                  15,
+                  0,
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  1,
+                  4,
+                  7,
+                  16,
+                  0,
+                  17,
+                  12
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.46181,
+              "recall": {
+                "particle": 0.25,
+                "phonetic_complement": 0.13889,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.36111,
+                "repetition": 0.63889,
+                "detached_detail": 0.625,
+                "space": 0.83333,
+                "artefact": 0.33333
+              },
+              "confusion": [
+                [
+                  18,
+                  2,
+                  6,
+                  11,
+                  18,
+                  1,
+                  6,
+                  10
+                ],
+                [
+                  13,
+                  10,
+                  12,
+                  12,
+                  9,
+                  2,
+                  2,
+                  12
+                ],
+                [
+                  5,
+                  0,
+                  37,
+                  11,
+                  4,
+                  0,
+                  6,
+                  9
+                ],
+                [
+                  7,
+                  0,
+                  4,
+                  26,
+                  10,
+                  0,
+                  20,
+                  5
+                ],
+                [
+                  5,
+                  0,
+                  1,
+                  3,
+                  46,
+                  0,
+                  6,
+                  11
+                ],
+                [
+                  0,
+                  21,
+                  0,
+                  0,
+                  3,
+                  45,
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  8,
+                  2,
+                  0,
+                  60,
+                  2
+                ],
+                [
+                  17,
+                  0,
+                  4,
+                  9,
+                  12,
+                  0,
+                  6,
+                  24
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 13,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "permuted_geometry": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.37847,
+              "recall": {
+                "particle": 0.26389,
+                "phonetic_complement": 0.18056,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.25,
+                "repetition": 0.68056,
+                "detached_detail": 0.76389,
+                "space": 0.20833,
+                "artefact": 0.16667
+              },
+              "confusion": [
+                [
+                  19,
+                  1,
+                  8,
+                  12,
+                  21,
+                  1,
+                  6,
+                  4
+                ],
+                [
+                  11,
+                  13,
+                  13,
+                  11,
+                  10,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  16,
+                  5,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  18,
+                  1,
+                  9,
+                  18,
+                  15,
+                  0,
+                  10,
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  2,
+                  49,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  0,
+                  14,
+                  0,
+                  0,
+                  3,
+                  55,
+                  0,
+                  0
+                ],
+                [
+                  9,
+                  1,
+                  3,
+                  14,
+                  15,
+                  0,
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  1,
+                  4,
+                  7,
+                  16,
+                  0,
+                  17,
+                  12
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.38368,
+              "recall": {
+                "particle": 0.29167,
+                "phonetic_complement": 0.16667,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.22222,
+                "repetition": 0.69444,
+                "detached_detail": 0.77778,
+                "space": 0.02778,
+                "artefact": 0.375
+              },
+              "confusion": [
+                [
+                  21,
+                  2,
+                  10,
+                  7,
+                  18,
+                  1,
+                  3,
+                  10
+                ],
+                [
+                  14,
+                  12,
+                  12,
+                  9,
+                  9,
+                  3,
+                  0,
+                  13
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  13,
+                  5,
+                  0,
+                  0,
+                  11
+                ],
+                [
+                  16,
+                  2,
+                  9,
+                  16,
+                  15,
+                  0,
+                  1,
+                  13
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  3,
+                  50,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  0,
+                  13,
+                  0,
+                  0,
+                  2,
+                  56,
+                  1,
+                  0
+                ],
+                [
+                  9,
+                  2,
+                  3,
+                  9,
+                  16,
+                  0,
+                  2,
+                  31
+                ],
+                [
+                  17,
+                  1,
+                  4,
+                  6,
+                  14,
+                  0,
+                  3,
+                  27
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 21,
+                "phonetic_complement": 20,
+                "semantic_classifier": 28,
+                "boundary": 40,
+                "repetition": 10,
+                "detached_detail": 4,
+                "space": 63,
+                "artefact": 24
+              }
+            }
+          },
+          "combined": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.30556,
+              "recall": {
+                "particle": 0.26389,
+                "phonetic_complement": 0.18056,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.25,
+                "repetition": 0.68056,
+                "detached_detail": 0.18056,
+                "space": 0.20833,
+                "artefact": 0.16667
+              },
+              "confusion": [
+                [
+                  19,
+                  1,
+                  8,
+                  12,
+                  21,
+                  1,
+                  6,
+                  4
+                ],
+                [
+                  11,
+                  13,
+                  13,
+                  11,
+                  10,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  16,
+                  5,
+                  0,
+                  2,
+                  6
+                ],
+                [
+                  18,
+                  1,
+                  9,
+                  18,
+                  15,
+                  0,
+                  10,
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  2,
+                  49,
+                  3,
+                  5,
+                  6
+                ],
+                [
+                  2,
+                  15,
+                  0,
+                  2,
+                  22,
+                  13,
+                  5,
+                  13
+                ],
+                [
+                  9,
+                  1,
+                  3,
+                  14,
+                  15,
+                  0,
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  1,
+                  4,
+                  7,
+                  16,
+                  0,
+                  17,
+                  12
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 58,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.30208,
+              "recall": {
+                "particle": 0.29167,
+                "phonetic_complement": 0.16667,
+                "semantic_classifier": 0.51389,
+                "boundary": 0.22222,
+                "repetition": 0.69444,
+                "detached_detail": 0.125,
+                "space": 0.02778,
+                "artefact": 0.375
+              },
+              "confusion": [
+                [
+                  21,
+                  2,
+                  10,
+                  7,
+                  18,
+                  1,
+                  3,
+                  10
+                ],
+                [
+                  14,
+                  12,
+                  12,
+                  9,
+                  9,
+                  3,
+                  0,
+                  13
+                ],
+                [
+                  6,
+                  0,
+                  37,
+                  13,
+                  5,
+                  0,
+                  0,
+                  11
+                ],
+                [
+                  16,
+                  2,
+                  9,
+                  16,
+                  15,
+                  0,
+                  1,
+                  13
+                ],
+                [
+                  5,
+                  0,
+                  2,
+                  3,
+                  50,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  17,
+                  0,
+                  1,
+                  20,
+                  9,
+                  2,
+                  20
+                ],
+                [
+                  9,
+                  2,
+                  3,
+                  9,
+                  16,
+                  0,
+                  2,
+                  31
+                ],
+                [
+                  17,
+                  1,
+                  4,
+                  6,
+                  14,
+                  0,
+                  3,
+                  27
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 21,
+                "phonetic_complement": 20,
+                "semantic_classifier": 28,
+                "boundary": 40,
+                "repetition": 10,
+                "detached_detail": 62,
+                "space": 63,
+                "artefact": 24
+              }
+            }
+          }
+        },
+        "10": {
+          "unchanged": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50174,
+              "recall": {
+                "particle": 0.44444,
+                "phonetic_complement": 0.27778,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.48611,
+                "repetition": 0.77778,
+                "detached_detail": 0.73611,
+                "space": 0.47222,
+                "artefact": 0.26389
+              },
+              "confusion": [
+                [
+                  32,
+                  1,
+                  4,
+                  6,
+                  1,
+                  0,
+                  15,
+                  13
+                ],
+                [
+                  12,
+                  20,
+                  13,
+                  6,
+                  2,
+                  1,
+                  9,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  40,
+                  9,
+                  0,
+                  0,
+                  14,
+                  2
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  35,
+                  7,
+                  1,
+                  5,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  1,
+                  56,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  0,
+                  17,
+                  0,
+                  0,
+                  2,
+                  53,
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  3,
+                  6,
+                  0,
+                  34,
+                  18
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  4,
+                  4,
+                  0,
+                  33,
+                  19
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.63715,
+              "recall": {
+                "particle": 0.41667,
+                "phonetic_complement": 0.26389,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.59722,
+                "repetition": 0.75,
+                "detached_detail": 0.88889,
+                "space": 1.0,
+                "artefact": 0.625
+              },
+              "confusion": [
+                [
+                  30,
+                  1,
+                  2,
+                  6,
+                  3,
+                  0,
+                  1,
+                  29
+                ],
+                [
+                  13,
+                  19,
+                  13,
+                  5,
+                  2,
+                  1,
+                  1,
+                  18
+                ],
+                [
+                  6,
+                  2,
+                  40,
+                  7,
+                  0,
+                  0,
+                  2,
+                  15
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  43,
+                  3,
+                  1,
+                  14,
+                  9
+                ],
+                [
+                  4,
+                  1,
+                  0,
+                  1,
+                  54,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  0,
+                  8,
+                  0,
+                  0,
+                  0,
+                  64,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  72,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  2,
+                  4,
+                  4,
+                  0,
+                  5,
+                  45
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "four_hosts": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.42708,
+              "recall": {
+                "particle": 0.44444,
+                "phonetic_complement": 0.27778,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.48611,
+                "repetition": 0.77778,
+                "detached_detail": 0.13889,
+                "space": 0.47222,
+                "artefact": 0.26389
+              },
+              "confusion": [
+                [
+                  32,
+                  1,
+                  4,
+                  6,
+                  1,
+                  0,
+                  15,
+                  13
+                ],
+                [
+                  12,
+                  20,
+                  13,
+                  6,
+                  2,
+                  1,
+                  9,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  40,
+                  9,
+                  0,
+                  0,
+                  14,
+                  2
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  35,
+                  7,
+                  1,
+                  5,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  1,
+                  56,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  0,
+                  15,
+                  0,
+                  0,
+                  22,
+                  10,
+                  20,
+                  5
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  3,
+                  6,
+                  0,
+                  34,
+                  18
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  4,
+                  4,
+                  0,
+                  33,
+                  19
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 63,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.58333,
+              "recall": {
+                "particle": 0.41667,
+                "phonetic_complement": 0.26389,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.59722,
+                "repetition": 0.75,
+                "detached_detail": 0.45833,
+                "space": 1.0,
+                "artefact": 0.625
+              },
+              "confusion": [
+                [
+                  30,
+                  1,
+                  2,
+                  6,
+                  3,
+                  0,
+                  1,
+                  29
+                ],
+                [
+                  13,
+                  19,
+                  13,
+                  5,
+                  2,
+                  1,
+                  1,
+                  18
+                ],
+                [
+                  6,
+                  2,
+                  40,
+                  7,
+                  0,
+                  0,
+                  2,
+                  15
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  43,
+                  3,
+                  1,
+                  14,
+                  9
+                ],
+                [
+                  4,
+                  1,
+                  0,
+                  1,
+                  54,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  1,
+                  11,
+                  0,
+                  0,
+                  14,
+                  33,
+                  0,
+                  13
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  72,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  2,
+                  4,
+                  4,
+                  0,
+                  5,
+                  45
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 43,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "neutral_offset": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50174,
+              "recall": {
+                "particle": 0.44444,
+                "phonetic_complement": 0.27778,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.48611,
+                "repetition": 0.77778,
+                "detached_detail": 0.73611,
+                "space": 0.47222,
+                "artefact": 0.26389
+              },
+              "confusion": [
+                [
+                  32,
+                  1,
+                  4,
+                  6,
+                  1,
+                  0,
+                  15,
+                  13
+                ],
+                [
+                  12,
+                  20,
+                  13,
+                  6,
+                  2,
+                  1,
+                  9,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  40,
+                  9,
+                  0,
+                  0,
+                  14,
+                  2
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  35,
+                  7,
+                  1,
+                  5,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  1,
+                  56,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  0,
+                  17,
+                  0,
+                  0,
+                  2,
+                  53,
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  3,
+                  6,
+                  0,
+                  34,
+                  18
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  4,
+                  4,
+                  0,
+                  33,
+                  19
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.59375,
+              "recall": {
+                "particle": 0.41667,
+                "phonetic_complement": 0.26389,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.59722,
+                "repetition": 0.75,
+                "detached_detail": 0.54167,
+                "space": 1.0,
+                "artefact": 0.625
+              },
+              "confusion": [
+                [
+                  30,
+                  1,
+                  2,
+                  6,
+                  3,
+                  0,
+                  1,
+                  29
+                ],
+                [
+                  13,
+                  19,
+                  13,
+                  5,
+                  2,
+                  1,
+                  1,
+                  18
+                ],
+                [
+                  6,
+                  2,
+                  40,
+                  7,
+                  0,
+                  0,
+                  2,
+                  15
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  43,
+                  3,
+                  1,
+                  14,
+                  9
+                ],
+                [
+                  4,
+                  1,
+                  0,
+                  1,
+                  54,
+                  0,
+                  2,
+                  10
+                ],
+                [
+                  0,
+                  29,
+                  0,
+                  0,
+                  2,
+                  39,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  72,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  2,
+                  4,
+                  4,
+                  0,
+                  5,
+                  45
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 25,
+                "space": 0,
+                "artefact": 0
+              }
+            }
+          },
+          "permuted_geometry": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.50174,
+              "recall": {
+                "particle": 0.44444,
+                "phonetic_complement": 0.27778,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.48611,
+                "repetition": 0.77778,
+                "detached_detail": 0.73611,
+                "space": 0.47222,
+                "artefact": 0.26389
+              },
+              "confusion": [
+                [
+                  32,
+                  1,
+                  4,
+                  6,
+                  1,
+                  0,
+                  15,
+                  13
+                ],
+                [
+                  12,
+                  20,
+                  13,
+                  6,
+                  2,
+                  1,
+                  9,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  40,
+                  9,
+                  0,
+                  0,
+                  14,
+                  2
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  35,
+                  7,
+                  1,
+                  5,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  1,
+                  56,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  0,
+                  17,
+                  0,
+                  0,
+                  2,
+                  53,
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  3,
+                  6,
+                  0,
+                  34,
+                  18
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  4,
+                  4,
+                  0,
+                  33,
+                  19
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 0,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.5,
+              "recall": {
+                "particle": 0.47222,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.26389,
+                "repetition": 0.80556,
+                "detached_detail": 0.88889,
+                "space": 0.01389,
+                "artefact": 0.70833
+              },
+              "confusion": [
+                [
+                  34,
+                  1,
+                  4,
+                  3,
+                  2,
+                  0,
+                  0,
+                  28
+                ],
+                [
+                  10,
+                  21,
+                  14,
+                  4,
+                  3,
+                  1,
+                  0,
+                  19
+                ],
+                [
+                  8,
+                  3,
+                  40,
+                  6,
+                  0,
+                  0,
+                  0,
+                  15
+                ],
+                [
+                  18,
+                  0,
+                  2,
+                  19,
+                  6,
+                  1,
+                  0,
+                  26
+                ],
+                [
+                  3,
+                  1,
+                  0,
+                  0,
+                  58,
+                  0,
+                  0,
+                  10
+                ],
+                [
+                  0,
+                  8,
+                  0,
+                  0,
+                  0,
+                  64,
+                  0,
+                  0
+                ],
+                [
+                  13,
+                  1,
+                  0,
+                  0,
+                  8,
+                  0,
+                  1,
+                  49
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  2,
+                  6,
+                  0,
+                  1,
+                  51
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 9,
+                "phonetic_complement": 15,
+                "semantic_classifier": 20,
+                "boundary": 41,
+                "repetition": 6,
+                "detached_detail": 4,
+                "space": 71,
+                "artefact": 13
+              }
+            }
+          },
+          "combined": {
+            "sequence": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.42708,
+              "recall": {
+                "particle": 0.44444,
+                "phonetic_complement": 0.27778,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.48611,
+                "repetition": 0.77778,
+                "detached_detail": 0.13889,
+                "space": 0.47222,
+                "artefact": 0.26389
+              },
+              "confusion": [
+                [
+                  32,
+                  1,
+                  4,
+                  6,
+                  1,
+                  0,
+                  15,
+                  13
+                ],
+                [
+                  12,
+                  20,
+                  13,
+                  6,
+                  2,
+                  1,
+                  9,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  40,
+                  9,
+                  0,
+                  0,
+                  14,
+                  2
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  35,
+                  7,
+                  1,
+                  5,
+                  12
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  1,
+                  56,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  0,
+                  15,
+                  0,
+                  0,
+                  22,
+                  10,
+                  20,
+                  5
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  3,
+                  6,
+                  0,
+                  34,
+                  18
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  4,
+                  4,
+                  0,
+                  33,
+                  19
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 0,
+                "phonetic_complement": 0,
+                "semantic_classifier": 0,
+                "boundary": 0,
+                "repetition": 0,
+                "detached_detail": 63,
+                "space": 0,
+                "artefact": 0
+              }
+            },
+            "full": {
+              "trial_count": 576,
+              "trials_per_role": {
+                "particle": 72,
+                "phonetic_complement": 72,
+                "semantic_classifier": 72,
+                "boundary": 72,
+                "repetition": 72,
+                "detached_detail": 72,
+                "space": 72,
+                "artefact": 72
+              },
+              "macro_recall": 0.3941,
+              "recall": {
+                "particle": 0.47222,
+                "phonetic_complement": 0.29167,
+                "semantic_classifier": 0.55556,
+                "boundary": 0.26389,
+                "repetition": 0.80556,
+                "detached_detail": 0.04167,
+                "space": 0.01389,
+                "artefact": 0.70833
+              },
+              "confusion": [
+                [
+                  34,
+                  1,
+                  4,
+                  3,
+                  2,
+                  0,
+                  0,
+                  28
+                ],
+                [
+                  10,
+                  21,
+                  14,
+                  4,
+                  3,
+                  1,
+                  0,
+                  19
+                ],
+                [
+                  8,
+                  3,
+                  40,
+                  6,
+                  0,
+                  0,
+                  0,
+                  15
+                ],
+                [
+                  18,
+                  0,
+                  2,
+                  19,
+                  6,
+                  1,
+                  0,
+                  26
+                ],
+                [
+                  3,
+                  1,
+                  0,
+                  0,
+                  58,
+                  0,
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  21,
+                  0,
+                  0,
+                  21,
+                  3,
+                  1,
+                  25
+                ],
+                [
+                  13,
+                  1,
+                  0,
+                  0,
+                  8,
+                  0,
+                  1,
+                  49
+                ],
+                [
+                  10,
+                  1,
+                  1,
+                  2,
+                  6,
+                  0,
+                  1,
+                  51
+                ]
+              ],
+              "changed_from_unchanged": {
+                "particle": 9,
+                "phonetic_complement": 15,
+                "semantic_classifier": 20,
+                "boundary": 41,
+                "repetition": 6,
+                "detached_detail": 68,
+                "space": 71,
+                "artefact": 13
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

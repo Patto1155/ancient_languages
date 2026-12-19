@@ -1,0 +1,17 @@
+{
+  "scope": "Masked model readings of prints. Counts refer to visible groups, not verified incisions. Coordinates in displayed crop pixels.",
+  "first": {
+    "0": {"site":"Pr08","count":5,"uncertainty":"approximate, last uncertain, no clear free upper marks or tooth column"},
+    "1": {"site":"Qr08","count":5,"gap_after":[1,3,4],"x":[173,459,621],"forms":["oval","oval","pointed loop"],"end":"uncertain"},
+    "2": {"site":"Hr08","count":5,"gap_after":[],"end":"about four teeth or dots left of upright, attachment unclear"},
+    "3":"four tapered marks, bottom possibly joined",
+    "4":"connected horizontal bands, aperture closure uncertain",
+    "5":"S-like, likely upper loop"
+  },
+  "wide": {
+    "w0":{"site":"Qr08","count":5,"gap_after":[1,3,4],"x":[229,468,602],"forms":["oval","oval","pointed loop"],"end":"uncertain"},
+    "w1":{"site":"Cb02","count":null,"uncertainty":"two clear and possible third arch between x360 and x680, possible fork at x465"},
+    "w2":{"site":"Pr08","count":4,"uncertainty":"lower edge clips legs, crowded gaps"},
+    "w3":{"site":"Hr08","count":5,"uncertainty":"possible fork touching arch 2","end":"three teeth or dots and possible fourth"}
+  }
+}

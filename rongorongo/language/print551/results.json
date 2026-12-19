@@ -1,0 +1,275 @@
+{
+  "H": {
+    "rows": [
+      {
+        "site": "Hr03/67",
+        "role": "first",
+        "prior": "R",
+        "a": [
+          8,
+          "?"
+        ],
+        "b": [
+          13,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Hr03/76",
+        "role": "second",
+        "prior": "T",
+        "a": [
+          2,
+          "T"
+        ],
+        "b": [
+          14,
+          "T"
+        ],
+        "joint": "T"
+      },
+      {
+        "site": "Hr05/79",
+        "role": "control",
+        "prior": "R",
+        "a": [
+          16,
+          "?"
+        ],
+        "b": [
+          7,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Hr05/84",
+        "role": "control",
+        "prior": "T",
+        "a": [
+          5,
+          "?"
+        ],
+        "b": [
+          6,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Hr06/5",
+        "role": "extra",
+        "prior": "R",
+        "a": [
+          11,
+          "?"
+        ],
+        "b": [
+          10,
+          "?"
+        ],
+        "joint": "?"
+      }
+    ],
+    "controls": 0,
+    "pair": "?T",
+    "supported_order": null
+  },
+  "P": {
+    "rows": [
+      {
+        "site": "Pr03/59",
+        "role": "first",
+        "prior": "T",
+        "a": [
+          4,
+          "?"
+        ],
+        "b": [
+          15,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Pr03/68",
+        "role": "second",
+        "prior": "R",
+        "a": [
+          12,
+          "?"
+        ],
+        "b": [
+          17,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Pr05/60",
+        "role": "control",
+        "prior": "R",
+        "a": [
+          9,
+          "?"
+        ],
+        "b": [
+          5,
+          "R"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Pr05/47",
+        "role": "control",
+        "prior": "T",
+        "a": [
+          13,
+          "T"
+        ],
+        "b": [
+          8,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Pr05/87",
+        "role": "extra",
+        "prior": "R",
+        "a": [
+          7,
+          "?"
+        ],
+        "b": [
+          12,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Pr05/57",
+        "role": "extra",
+        "prior": "N",
+        "a": [
+          17,
+          "N"
+        ],
+        "b": [
+          18,
+          "N"
+        ],
+        "joint": "N"
+      }
+    ],
+    "controls": 0,
+    "pair": "??",
+    "supported_order": null
+  },
+  "Q": {
+    "rows": [
+      {
+        "site": "Qr03/47",
+        "role": "first",
+        "prior": "T",
+        "a": [
+          15,
+          "T"
+        ],
+        "b": [
+          1,
+          "?"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Qr03/56",
+        "role": "second",
+        "prior": "R",
+        "a": [
+          3,
+          "R"
+        ],
+        "b": [
+          4,
+          "T"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Qr06/3",
+        "role": "control",
+        "prior": "R",
+        "a": [
+          10,
+          "?"
+        ],
+        "b": [
+          2,
+          "R"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Qr05/64",
+        "role": "control",
+        "prior": "T",
+        "a": [
+          1,
+          "T"
+        ],
+        "b": [
+          9,
+          "T"
+        ],
+        "joint": "T"
+      },
+      {
+        "site": "Qr05/60",
+        "role": "extra",
+        "prior": "T",
+        "a": [
+          14,
+          "T"
+        ],
+        "b": [
+          11,
+          "T"
+        ],
+        "joint": "T"
+      },
+      {
+        "site": "Qr05/68",
+        "role": "extra",
+        "prior": "T",
+        "a": [
+          18,
+          "R"
+        ],
+        "b": [
+          16,
+          "T"
+        ],
+        "joint": "?"
+      },
+      {
+        "site": "Qr03/60",
+        "role": "extra",
+        "prior": "N",
+        "a": [
+          6,
+          "N"
+        ],
+        "b": [
+          3,
+          "N"
+        ],
+        "joint": "N"
+      }
+    ],
+    "controls": 1,
+    "pair": "??",
+    "supported_order": null
+  }
+}

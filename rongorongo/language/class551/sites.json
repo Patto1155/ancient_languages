@@ -1,0 +1,527 @@
+{
+  "barthel/Aa01/0020": {
+    "raw": "554a",
+    "code": 554,
+    "calls": [
+      [
+        11,
+        "NRNN"
+      ],
+      [
+        26,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Aa01/0022": {
+    "raw": "551",
+    "code": 551,
+    "calls": [
+      [
+        24,
+        "HRNN"
+      ],
+      [
+        19,
+        "HRN?"
+      ]
+    ],
+    "joint": "HRN?"
+  },
+  "barthel/Aa01/0025": {
+    "raw": "552",
+    "code": 552,
+    "calls": [
+      [
+        23,
+        "NRNF"
+      ],
+      [
+        15,
+        "NRNF"
+      ]
+    ],
+    "joint": "NRNF"
+  },
+  "barthel/Aa01/0027": {
+    "raw": "551",
+    "code": 551,
+    "calls": [
+      [
+        28,
+        "HRNF"
+      ],
+      [
+        6,
+        "HRNF"
+      ]
+    ],
+    "joint": "HRNF"
+  },
+  "barthel/Aa01/0045": {
+    "raw": "553",
+    "code": 553,
+    "calls": [
+      [
+        1,
+        "NRNN"
+      ],
+      [
+        25,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Ca01/0027": {
+    "raw": "380",
+    "code": 380,
+    "calls": [
+      [
+        21,
+        "HNN?"
+      ],
+      [
+        18,
+        "HNN?"
+      ]
+    ],
+    "joint": "HNN?"
+  },
+  "barthel/Ca05/0018": {
+    "raw": "550",
+    "code": 550,
+    "calls": [
+      [
+        17,
+        "NRNN"
+      ],
+      [
+        31,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Ca06/0011": {
+    "raw": "381f",
+    "code": 381,
+    "calls": [
+      [
+        26,
+        "HNN?"
+      ],
+      [
+        24,
+        "HNNN"
+      ]
+    ],
+    "joint": "HNN?"
+  },
+  "barthel/Ca06/0030": {
+    "raw": "008",
+    "code": 8,
+    "calls": [
+      [
+        3,
+        "NRNN"
+      ],
+      [
+        32,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Da01/0008": {
+    "raw": "381",
+    "code": 381,
+    "calls": [
+      [
+        9,
+        "HNN?"
+      ],
+      [
+        8,
+        "HNN?"
+      ]
+    ],
+    "joint": "HNN?"
+  },
+  "barthel/Db02/0019": {
+    "raw": "008",
+    "code": 8,
+    "calls": [
+      [
+        32,
+        "NRNN"
+      ],
+      [
+        17,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Hr03/0067": {
+    "raw": "551a",
+    "code": 551,
+    "calls": [
+      [
+        31,
+        "HRNF"
+      ],
+      [
+        4,
+        "HRNF"
+      ]
+    ],
+    "joint": "HRNF"
+  },
+  "barthel/Hr03/0076": {
+    "raw": "551b",
+    "code": 551,
+    "calls": [
+      [
+        25,
+        "HNTF"
+      ],
+      [
+        27,
+        "HNTF"
+      ]
+    ],
+    "joint": "HNTF"
+  },
+  "barthel/Hr05/0076": {
+    "raw": "554",
+    "code": 554,
+    "calls": [
+      [
+        19,
+        "NNTN"
+      ],
+      [
+        20,
+        "NNTN"
+      ]
+    ],
+    "joint": "NNTN"
+  },
+  "barthel/Hr05/0079": {
+    "raw": "551c",
+    "code": 551,
+    "calls": [
+      [
+        34,
+        "HRNF"
+      ],
+      [
+        30,
+        "HRNF"
+      ]
+    ],
+    "joint": "HRNF"
+  },
+  "barthel/Hr05/0084": {
+    "raw": "551d",
+    "code": 551,
+    "calls": [
+      [
+        2,
+        "HNTF"
+      ],
+      [
+        3,
+        "HNTF"
+      ]
+    ],
+    "joint": "HNTF"
+  },
+  "barthel/Hr06/0001": {
+    "raw": "551d",
+    "code": 551,
+    "calls": [
+      [
+        5,
+        "HNTF"
+      ],
+      [
+        12,
+        "HNTF"
+      ]
+    ],
+    "joint": "HNTF"
+  },
+  "barthel/Ia01/0052": {
+    "raw": "381",
+    "code": 381,
+    "calls": [
+      [
+        22,
+        "HNNF"
+      ],
+      [
+        13,
+        "HNNF"
+      ]
+    ],
+    "joint": "HNNF"
+  },
+  "barthel/Ia05/0108": {
+    "raw": "008",
+    "code": 8,
+    "calls": [
+      [
+        8,
+        "NRNN"
+      ],
+      [
+        2,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Ia11/0061": {
+    "raw": "380",
+    "code": 380,
+    "calls": [
+      [
+        18,
+        "HNN?"
+      ],
+      [
+        10,
+        "HNN?"
+      ]
+    ],
+    "joint": "HNN?"
+  },
+  "barthel/Pr03/0059": {
+    "raw": "551b",
+    "code": 551,
+    "calls": [
+      [
+        16,
+        "HNTF"
+      ],
+      [
+        29,
+        "HNTF"
+      ]
+    ],
+    "joint": "HNTF"
+  },
+  "barthel/Pr03/0068": {
+    "raw": "551",
+    "code": 551,
+    "calls": [
+      [
+        10,
+        "HRNF"
+      ],
+      [
+        22,
+        "HRNF"
+      ]
+    ],
+    "joint": "HRNF"
+  },
+  "barthel/Pr05/0047": {
+    "raw": "554",
+    "code": 554,
+    "calls": [
+      [
+        14,
+        "NNTN"
+      ],
+      [
+        1,
+        "NRNN"
+      ]
+    ],
+    "joint": "N??N"
+  },
+  "barthel/Pr05/0087": {
+    "raw": "553",
+    "code": 553,
+    "calls": [
+      [
+        27,
+        "NRNN"
+      ],
+      [
+        9,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Qr03/0047": {
+    "raw": "551es",
+    "code": 551,
+    "calls": [
+      [
+        15,
+        "HNTN"
+      ],
+      [
+        21,
+        "HNTN"
+      ]
+    ],
+    "joint": "HNTN"
+  },
+  "barthel/Qr03/0056": {
+    "raw": "551a",
+    "code": 551,
+    "calls": [
+      [
+        29,
+        "HRNF"
+      ],
+      [
+        33,
+        "HRNF"
+      ]
+    ],
+    "joint": "HRNF"
+  },
+  "barthel/Qr05/0057": {
+    "raw": "554b",
+    "code": 554,
+    "calls": [
+      [
+        30,
+        "NNTN"
+      ],
+      [
+        16,
+        "NNTN"
+      ]
+    ],
+    "joint": "NNTN"
+  },
+  "barthel/Qr05/0060": {
+    "raw": "551d",
+    "code": 551,
+    "calls": [
+      [
+        35,
+        "HNTF"
+      ],
+      [
+        23,
+        "HNTF"
+      ]
+    ],
+    "joint": "HNTF"
+  },
+  "barthel/Qr05/0064": {
+    "raw": "551d",
+    "code": 551,
+    "calls": [
+      [
+        33,
+        "HNTN"
+      ],
+      [
+        28,
+        "HNTN"
+      ]
+    ],
+    "joint": "HNTN"
+  },
+  "barthel/Qr05/0068": {
+    "raw": "551d",
+    "code": 551,
+    "calls": [
+      [
+        13,
+        "HNTF"
+      ],
+      [
+        11,
+        "HNTF"
+      ]
+    ],
+    "joint": "HNTF"
+  },
+  "barthel/Sa03/0037": {
+    "raw": "380",
+    "code": 380,
+    "calls": [
+      [
+        20,
+        "HNN?"
+      ],
+      [
+        34,
+        "HNN?"
+      ]
+    ],
+    "joint": "HNN?"
+  },
+  "barthel/Sa03/0040": {
+    "raw": "555",
+    "code": 555,
+    "calls": [
+      [
+        6,
+        "NRNN"
+      ],
+      [
+        5,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Sa03/0043": {
+    "raw": "008",
+    "code": 8,
+    "calls": [
+      [
+        4,
+        "NRNN"
+      ],
+      [
+        35,
+        "NRNN"
+      ]
+    ],
+    "joint": "NRNN"
+  },
+  "barthel/Sb04/0022": {
+    "raw": "381",
+    "code": 381,
+    "calls": [
+      [
+        12,
+        "HNNF"
+      ],
+      [
+        7,
+        "HNNF"
+      ]
+    ],
+    "joint": "HNNF"
+  },
+  "barthel/Ua03/0019": {
+    "raw": "550",
+    "code": 550,
+    "calls": [
+      [
+        7,
+        "NRNN"
+      ],
+      [
+        14,
+        "N?NN"
+      ]
+    ],
+    "joint": "N?NN"
+  }
+}
