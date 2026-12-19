@@ -13,3 +13,7 @@ The only non-Staff, non-Q object with left recurrence over two lines is S. In Ba
 ## Transfer beyond S
 
 Sa05 contains 607 005h 068 and 607 022h 068 with the same left and right signs. Search for 607 followed by 5 or 22 in any variant outside S (immediate, both numbered), report all exposures including reverse. Test the broader class of any h-ending neighbor, before and after. The prior Q and Staff results already make a single universal 607 association unlikely. No independent photo assumed.
+
+## Does 607 have an upper accessory position beyond S?
+
+The only h-ending followers of 607 elsewhere in Barthel are Hr08/25 (062h after 607s) and Pv04/15 (006h). Predict both marks occupy the upper-right of the 607 drawing, as in S. Before inspecting geometry, define center above 0.5 and right of 0.7 of the preceding drawn box in top-origin coordinates. Allow extension up to 1.3 widths. Compare all other eligible 607 followers under the same criterion. Exclude S throughout. Compare Fischer. These candidates were selected by transcription suffix, which itself may encode vertical placement. Report h-suffixed followers elsewhere and a within-607 test restricted to signs of height <0.6 of host. Ask whether H/P/Q copies preserve the same slot after a three-component flank. Use exact numbered triples on either side of the 607 X pair independently, never bridge damage. Detect possible omissions by reporting context surrounding anchors, without imputing values.
