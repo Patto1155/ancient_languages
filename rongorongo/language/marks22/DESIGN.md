@@ -7,3 +7,7 @@ Print predictions from drawings, before masked scoring. H and Q have a column of
 ## Optionality test
 
 Pv11/58 (CEIPP) has 022h where Hv10 lacks it. This is a known example and not confirmation. Elsewhere compare the proportion of 022h against other numbered 22s whose immediate left and right neighbors also occur consecutively without the mark, within the same object and on another object. Exclude the original three lines and Pv11/Hv10 throughout. Repeat requiring two neighbors per side. Contrast within Staff, within object and other-family evidence, record exact loci. Test whether these observations can support an optional intervening mark rather than a necessary spoken syllable. Adjacent high-frequency signs and repeated formulas can generate false matches.
+
+## Staff test after seeing four hits
+
+In one Staff example 022h 532a 700 is parallel to 532a 700 700. Test a length-compensation rule. In intact consecutive 76 frames with first non-022h component 530–539, compare remaining component counts for marked and unmarked openings, conditioning on that first code. If one mark replaces content, expect one fewer other component on average. If it adds an optional detail expect zero difference. Use exact within-code reassignment. Count the four marked starts, censor broken frames and retain flagged 22h as a challenge set. This is exploratory. Marker position and all four CEIPP starts were already seen.
