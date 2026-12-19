@@ -1,0 +1,300 @@
+{
+  "Hr06": {
+    "sites": [
+      {
+        "seq": "2",
+        "role": "negative",
+        "calls": [
+          [
+            14,
+            "NN?"
+          ],
+          [
+            4,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "5",
+        "role": "positive",
+        "calls": [
+          [
+            15,
+            "?S?"
+          ],
+          [
+            7,
+            "?S?"
+          ]
+        ],
+        "consensus": "?S?"
+      },
+      {
+        "seq": "6",
+        "role": "negative",
+        "calls": [
+          [
+            17,
+            "NN?"
+          ],
+          [
+            17,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "9-10",
+        "role": "target82",
+        "calls": [
+          [
+            4,
+            "N??"
+          ],
+          [
+            16,
+            "N??"
+          ]
+        ],
+        "consensus": "N??"
+      },
+      {
+        "seq": "13",
+        "role": "positive",
+        "calls": [
+          [
+            9,
+            "?S?"
+          ],
+          [
+            13,
+            "?S?"
+          ]
+        ],
+        "consensus": "?S?"
+      }
+    ],
+    "R": {
+      "detected": 0,
+      "rejected": 2,
+      "pass": false
+    },
+    "S": {
+      "detected": 2,
+      "rejected": 2,
+      "pass": true
+    }
+  },
+  "Pr05": {
+    "sites": [
+      {
+        "seq": "52",
+        "role": "negative",
+        "calls": [
+          [
+            11,
+            "NN?"
+          ],
+          [
+            6,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "55",
+        "role": "target81",
+        "calls": [
+          [
+            5,
+            "?S?"
+          ],
+          [
+            3,
+            "RSJ"
+          ]
+        ],
+        "consensus": "?S?"
+      },
+      {
+        "seq": "57",
+        "role": "negative",
+        "calls": [
+          [
+            8,
+            "NN?"
+          ],
+          [
+            5,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "60",
+        "role": "target81",
+        "calls": [
+          [
+            13,
+            "RS?"
+          ],
+          [
+            9,
+            "RSJ"
+          ]
+        ],
+        "consensus": "RS?"
+      },
+      {
+        "seq": "61",
+        "role": "rival",
+        "calls": [
+          [
+            1,
+            "NN?"
+          ],
+          [
+            15,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "65",
+        "role": "positive",
+        "calls": [
+          [
+            10,
+            "RSJ"
+          ],
+          [
+            14,
+            "RSJ"
+          ]
+        ],
+        "consensus": "RSJ"
+      },
+      {
+        "seq": "67",
+        "role": "negative",
+        "calls": [
+          [
+            12,
+            "NN?"
+          ],
+          [
+            11,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "70",
+        "role": "positive",
+        "calls": [
+          [
+            3,
+            "?S?"
+          ],
+          [
+            12,
+            "?S?"
+          ]
+        ],
+        "consensus": "?S?"
+      },
+      {
+        "seq": "71",
+        "role": "negative",
+        "calls": [
+          [
+            2,
+            "NN?"
+          ],
+          [
+            18,
+            "NN?"
+          ]
+        ],
+        "consensus": "NN?"
+      },
+      {
+        "seq": "74-75",
+        "role": "stack",
+        "calls": [
+          [
+            7,
+            "RSJ"
+          ],
+          [
+            10,
+            "R?J"
+          ]
+        ],
+        "consensus": "R?J"
+      },
+      {
+        "seq": "78",
+        "role": "positive",
+        "calls": [
+          [
+            18,
+            "?S?"
+          ],
+          [
+            8,
+            "?S?"
+          ]
+        ],
+        "consensus": "?S?"
+      },
+      {
+        "seq": "82",
+        "role": "positive",
+        "calls": [
+          [
+            16,
+            "RSJ"
+          ],
+          [
+            2,
+            "RSJ"
+          ]
+        ],
+        "consensus": "RSJ"
+      },
+      {
+        "seq": "87",
+        "role": "target553",
+        "calls": [
+          [
+            6,
+            "RSJ"
+          ],
+          [
+            1,
+            "?S?"
+          ]
+        ],
+        "consensus": "?S?"
+      }
+    ],
+    "R": {
+      "detected": 2,
+      "rejected": 4,
+      "pass": false
+    },
+    "S": {
+      "detected": 4,
+      "rejected": 4,
+      "pass": true
+    }
+  }
+}
