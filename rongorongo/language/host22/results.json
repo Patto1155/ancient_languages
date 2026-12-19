@@ -1,0 +1,2061 @@
+{
+  "barthel": {
+    "number": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              98,
+              76,
+              536,
+              true
+            ],
+            [
+              "Ia09",
+              109,
+              76,
+              530,
+              true
+            ],
+            [
+              "Ia11",
+              35,
+              76,
+              532,
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              76,
+              530,
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 3,
+          "left": 1.0,
+          "right": 0.16666666666666666
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              600,
+              660,
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              600,
+              400,
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              400,
+              660,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 3,
+          "left": 0.3333333333333333,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              28,
+              207,
+              207,
+              true
+            ],
+            [
+              "Ra02",
+              30,
+              207,
+              226,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        },
+        "S": {
+          "pool": 20,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              607,
+              68,
+              true
+            ],
+            [
+              "Sa06",
+              4,
+              607,
+              45,
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.7083333333333334,
+            "assignments": 217255500,
+            "varying": 4,
+            "tail": 0.0001310898918554421
+          },
+          {
+            "effect": 0.7083333333333334,
+            "assignments": 96,
+            "varying": 2,
+            "tail": 0.010416666666666666
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 658350,
+            "varying": 3,
+            "tail": 0.0023999392420445053
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.9444444444444444,
+            "assignments": 1316700,
+            "varying": 3,
+            "tail": 3.79737221842485e-05
+          },
+          {
+            "effect": 0.9444444444444444,
+            "assignments": 96,
+            "varying": 2,
+            "tail": 0.010416666666666666
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 3990,
+            "varying": 2,
+            "tail": 0.002506265664160401
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "nearest": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              98,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia09",
+              109,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia11",
+              35,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              28,
+              "h999",
+              "h200",
+              true
+            ],
+            [
+              "Ra02",
+              30,
+              "h999",
+              "h226",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        },
+        "S": {
+          "pool": 20,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              "h607",
+              "h68",
+              true
+            ],
+            [
+              "Sa06",
+              4,
+              "h607",
+              "h45",
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 217255500,
+            "varying": 4,
+            "tail": 0.00011709715058997356
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 658350,
+            "varying": 3,
+            "tail": 6.07579554947976e-05
+          },
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 1316700,
+            "varying": 3,
+            "tail": 0.001898686109212425
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 3990,
+            "varying": 2,
+            "tail": 0.002506265664160401
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "first": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              98,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia09",
+              109,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia11",
+              35,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              28,
+              "h200",
+              "h200",
+              true
+            ],
+            [
+              "Ra02",
+              30,
+              "h200",
+              "h226",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        },
+        "S": {
+          "pool": 20,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              "h607",
+              "h68",
+              true
+            ],
+            [
+              "Sa06",
+              4,
+              "h607",
+              "h45",
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 217255500,
+            "varying": 4,
+            "tail": 0.00023419430117994713
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 658350,
+            "varying": 3,
+            "tail": 0.0001215159109895952
+          },
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 1316700,
+            "varying": 3,
+            "tail": 0.00379737221842485
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 3990,
+            "varying": 2,
+            "tail": 0.005012531328320802
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "known": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              98,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia09",
+              109,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia11",
+              35,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "S": {
+          "pool": 19,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              "h607",
+              "h68",
+              true
+            ],
+            [
+              "Sa06",
+              4,
+              "h607",
+              "h45",
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 9310950,
+            "varying": 3,
+            "tail": 0.0013661334235496915
+          },
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 28215,
+            "varying": 2,
+            "tail": 0.000708842814105972
+          },
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.5,
+            "assignments": 56430,
+            "varying": 2,
+            "tail": 0.022151337940811627
+          },
+          {
+            "effect": 0.5,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 171,
+            "varying": 1,
+            "tail": 0.029239766081871343
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    }
+  },
+  "fischer": {
+    "number": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              101,
+              76,
+              536,
+              true
+            ],
+            [
+              "Ia09",
+              111,
+              76,
+              530,
+              true
+            ],
+            [
+              "Ia11",
+              36,
+              76,
+              532,
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              76,
+              530,
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 3,
+          "left": 1.0,
+          "right": 0.16666666666666666
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              67,
+              224,
+              600,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              600,
+              660,
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              600,
+              400,
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              400,
+              660,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 3,
+          "left": 0.3333333333333333,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              28,
+              207,
+              207,
+              true
+            ],
+            [
+              "Ra02",
+              30,
+              207,
+              226,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        },
+        "S": {
+          "pool": 20,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              607,
+              68,
+              true
+            ],
+            [
+              "Sa06",
+              3,
+              607,
+              45,
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.7083333333333334,
+            "assignments": 217255500,
+            "varying": 4,
+            "tail": 0.0001310898918554421
+          },
+          {
+            "effect": 0.7083333333333334,
+            "assignments": 96,
+            "varying": 2,
+            "tail": 0.010416666666666666
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 658350,
+            "varying": 3,
+            "tail": 0.0023999392420445053
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.9444444444444444,
+            "assignments": 1316700,
+            "varying": 3,
+            "tail": 3.79737221842485e-05
+          },
+          {
+            "effect": 0.9444444444444444,
+            "assignments": 96,
+            "varying": 2,
+            "tail": 0.010416666666666666
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 3990,
+            "varying": 2,
+            "tail": 0.002506265664160401
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "nearest": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              101,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia09",
+              111,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia11",
+              36,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              67,
+              "h226",
+              "h600",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              28,
+              "h999",
+              "h200",
+              true
+            ],
+            [
+              "Ra02",
+              30,
+              "h999",
+              "h226",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        },
+        "S": {
+          "pool": 20,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              "h607",
+              "h68",
+              true
+            ],
+            [
+              "Sa06",
+              3,
+              "h607",
+              "h45",
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 217255500,
+            "varying": 4,
+            "tail": 0.00011709715058997356
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 658350,
+            "varying": 3,
+            "tail": 6.07579554947976e-05
+          },
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 1316700,
+            "varying": 3,
+            "tail": 0.001898686109212425
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 3990,
+            "varying": 2,
+            "tail": 0.002506265664160401
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "first": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              101,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia09",
+              111,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia11",
+              36,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              67,
+              "h226",
+              "h600",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              28,
+              "h200",
+              "h200",
+              true
+            ],
+            [
+              "Ra02",
+              30,
+              "h200",
+              "h226",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        },
+        "S": {
+          "pool": 20,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              "h607",
+              "h68",
+              true
+            ],
+            [
+              "Sa06",
+              3,
+              "h607",
+              "h45",
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 217255500,
+            "varying": 4,
+            "tail": 0.00023419430117994713
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 658350,
+            "varying": 3,
+            "tail": 0.0001215159109895952
+          },
+          {
+            "effect": 0.8888888888888888,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 1316700,
+            "varying": 3,
+            "tail": 0.00379737221842485
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 3990,
+            "varying": 2,
+            "tail": 0.005012531328320802
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "known": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia08",
+              101,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia09",
+              111,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia11",
+              36,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              64,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              67,
+              "h226",
+              "h600",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "S": {
+          "pool": 19,
+          "marks": [
+            [
+              "Sa05",
+              16,
+              "h607",
+              "h68",
+              true
+            ],
+            [
+              "Sa06",
+              3,
+              "h607",
+              "h45",
+              true
+            ]
+          ],
+          "lines": 2,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 9310950,
+            "varying": 3,
+            "tail": 0.0013661334235496915
+          },
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 28215,
+            "varying": 2,
+            "tail": 0.000708842814105972
+          },
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.5,
+            "assignments": 56430,
+            "varying": 2,
+            "tail": 0.022151337940811627
+          },
+          {
+            "effect": 0.5,
+            "assignments": 96,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 171,
+            "varying": 1,
+            "tail": 0.029239766081871343
+          },
+          {
+            "effect": 1.0,
+            "assignments": 12,
+            "varying": 1,
+            "tail": 0.08333333333333333
+          }
+        ]
+      },
+      "cross_family_left": []
+    }
+  },
+  "ceipp": {
+    "number": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia01",
+              34,
+              76,
+              532,
+              true
+            ],
+            [
+              "Ia03",
+              104,
+              76,
+              530,
+              true
+            ],
+            [
+              "Ia04",
+              98,
+              76,
+              536,
+              true
+            ],
+            [
+              "Ia13",
+              61,
+              76,
+              530,
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 3,
+          "left": 1.0,
+          "right": 0.16666666666666666
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              58,
+              224,
+              600,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              600,
+              660,
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              600,
+              400,
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              400,
+              660,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 3,
+          "left": 0.3333333333333333,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              27,
+              207,
+              207,
+              true
+            ],
+            [
+              "Ra02",
+              29,
+              207,
+              226,
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.6111111111111112,
+            "assignments": 1143450,
+            "varying": 3,
+            "tail": 0.0049814158905068
+          },
+          {
+            "effect": 0.6111111111111112,
+            "assignments": 8,
+            "varying": 1,
+            "tail": 0.125
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.5,
+            "assignments": 3465,
+            "varying": 2,
+            "tail": 0.0911976911976912
+          },
+          {
+            "effect": 0.5,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.9166666666666666,
+            "assignments": 6930,
+            "varying": 2,
+            "tail": 0.001443001443001443
+          },
+          {
+            "effect": 0.9166666666666666,
+            "assignments": 8,
+            "varying": 1,
+            "tail": 0.125
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 21,
+            "varying": 1,
+            "tail": 0.09523809523809523
+          },
+          {
+            "effect": 1.0,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "nearest": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia01",
+              34,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia03",
+              104,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia04",
+              98,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              61,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              58,
+              "h226",
+              "h600",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              27,
+              "h999",
+              "h200",
+              true
+            ],
+            [
+              "Ra02",
+              29,
+              "h999",
+              "h226",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 1143450,
+            "varying": 3,
+            "tail": 0.004449691722418995
+          },
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 8,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 3465,
+            "varying": 2,
+            "tail": 0.002308802308802309
+          },
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.5,
+            "assignments": 6930,
+            "varying": 2,
+            "tail": 0.07215007215007214
+          },
+          {
+            "effect": 0.5,
+            "assignments": 8,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 21,
+            "varying": 1,
+            "tail": 0.09523809523809523
+          },
+          {
+            "effect": 1.0,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "first": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia01",
+              34,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia03",
+              104,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia04",
+              98,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              61,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              58,
+              "h226",
+              "h600",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        },
+        "R": {
+          "pool": 7,
+          "marks": [
+            [
+              "Ra02",
+              27,
+              "h200",
+              "h200",
+              true
+            ],
+            [
+              "Ra02",
+              29,
+              "h200",
+              "h226",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.0
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 1143450,
+            "varying": 3,
+            "tail": 0.00889938344483799
+          },
+          {
+            "effect": 0.5555555555555556,
+            "assignments": 8,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 3465,
+            "varying": 2,
+            "tail": 0.004617604617604618
+          },
+          {
+            "effect": 0.8333333333333334,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.5,
+            "assignments": 6930,
+            "varying": 2,
+            "tail": 0.1443001443001443
+          },
+          {
+            "effect": 0.5,
+            "assignments": 8,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_IQ": [
+          {
+            "effect": 1.0,
+            "assignments": 21,
+            "varying": 1,
+            "tail": 0.19047619047619047
+          },
+          {
+            "effect": 1.0,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ]
+      },
+      "cross_family_left": []
+    },
+    "known": {
+      "objects": {
+        "I": {
+          "pool": 11,
+          "marks": [
+            [
+              "Ia01",
+              34,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia03",
+              104,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia04",
+              98,
+              "h76",
+              "h532",
+              true
+            ],
+            [
+              "Ia13",
+              61,
+              "h76",
+              "h532",
+              true
+            ]
+          ],
+          "lines": 4,
+          "contexts": 1,
+          "left": 1.0,
+          "right": 1.0
+        },
+        "P": {
+          "pool": 28,
+          "marks": [
+            [
+              "Pv11",
+              58,
+              "h226",
+              "h600",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 1
+        },
+        "Q": {
+          "pool": 11,
+          "marks": [
+            [
+              "Qr08",
+              24,
+              "h600",
+              "h660",
+              true
+            ],
+            [
+              "Qr08",
+              27,
+              "h600",
+              "h600",
+              true
+            ],
+            [
+              "Qr08",
+              29,
+              "h600",
+              "h660",
+              true
+            ]
+          ],
+          "lines": 1,
+          "contexts": 2,
+          "left": 1.0,
+          "right": 0.3333333333333333
+        }
+      },
+      "tests": {
+        "exclude_": [
+          {
+            "effect": 0.3333333333333333,
+            "assignments": 54450,
+            "varying": 2,
+            "tail": 0.04672176308539945
+          },
+          {
+            "effect": 0.3333333333333333,
+            "assignments": 8,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_I": [
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 165,
+            "varying": 1,
+            "tail": 0.024242424242424242
+          },
+          {
+            "effect": 0.6666666666666666,
+            "assignments": 1,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_Q": [
+          {
+            "effect": 0.0,
+            "assignments": 330,
+            "varying": 1,
+            "tail": 0.7575757575757576
+          },
+          {
+            "effect": 0.0,
+            "assignments": 8,
+            "varying": 0,
+            "tail": 1.0
+          }
+        ],
+        "exclude_IQ": [
+          null,
+          null
+        ]
+      },
+      "cross_family_left": []
+    }
+  }
+}
